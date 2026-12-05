@@ -20,3 +20,6 @@ Raw report: `pilot_v1_2026-12-05.md`. Manifest: `data/manifests/pilot_2026-12-05
 ## PriceCharting
 - **Products:** MTG printings are separate products, `/game/magic-<set>/<slug>-<collector#>`, with foil as its own product.
 - **The probe hit the wrong product.** It opened the Art Series product (first search hit), not the card. That page has `chart_data`, 72 `completed-auctions` mentions, and dated rows from 2025-04 to 2026-11, so a sales table and a chart series exist. Next step: confirm the same on the regular card page, and find how deep the sales list goes (pagination).
+
+## Follow-up (chud, browser DevTools on the test card)
+- Goldfish chart data loads from `/price_history_component?card_uuid=<uuid>&selector=%23tab-<type>&type=<paper|online>&price_type=card`. There is one `card_uuid` per printing/variant page. robots.txt does not disallow this path. Verified end to end by pilot v2.
