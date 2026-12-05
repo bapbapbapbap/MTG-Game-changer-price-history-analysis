@@ -16,8 +16,8 @@ already fixes and which `OPEN.md` decisions it waits on. Nothing here is final u
 ## Study information
 1. **Working title** — What does the Commander Game Changers list do to card prices? *(draft)*
 2. **Authors** — chud (ORCID: TODO). Other contributors and how they're credited: OPEN-14.
-3. **Research questions** — design §Question. Sub-questions (removal vs. addition, player vs. collector channel): OPEN-6.
-4. **Hypotheses** — sign unknown a priori (restriction lowers demand vs. strength signal raises it; design §Known confounds) → two-sided. Primary hypothesis/test: OPEN-7.
+3. **Research questions** — chud (Dec 5 2026): *the relationship between Game Changer status and price history.* Sub-questions follow from the moderators in OPEN-7.
+4. **Hypotheses** — chud (draft): the relationship is multivariate (it varies with card characteristics); no clear uniform positive effect is expected once market-wide movement is controlled for. Testable form (joint test, moderators, equivalence bound): OPEN-7.
 
 ## Data description
 5. **Datasets** — MTGGoldfish daily paper prices per printing; eBay Product Research sales; PriceCharting; TCGplayer sales history; graded auction records; Scryfall card metadata; WotC announcements. *(design §Price data, §Volume)*

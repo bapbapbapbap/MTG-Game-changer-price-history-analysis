@@ -25,10 +25,17 @@ odds-keyed buckets; printing-level foil × non-foil panel; EDHREC Wayback covari
 event-study benchmarks; positive control. *Lean:* adopt all of them except EDHREC, which is an
 extra scrape that has to earn its place.
 
-**OPEN-7 — Primary test.** Three designs × four series × four events is dozens of tests, so the
-prereg must name one confirmatory test or a corrected family. *Candidate:* synthetic control,
-series 1, Oct 21 2025 removals. Everything else is secondary, with Holm correction within the
-family. The smallest effect of interest also has to be set here.
+**OPEN-7 — Inference structure (revised).** A prereg can hold many tests. What it has to fix in
+advance is every test and how multiplicity is handled. chud hypothesizes that the effect is
+multivariate (heterogeneous), so the natural structure is one joint model with prespecified
+moderators instead of dozens of separate tests:
+- **Confirmatory:** a joint (omnibus) test that Game Changer status matters at all, plus the
+  prespecified moderator terms, with FDR (Benjamini–Hochberg) across that named family.
+- **"No clear positive effect":** a null result can't confirm this. It needs an equivalence test
+  (TOST) against a smallest effect of interest set in advance.
+- **Estimation:** every estimate is reported with its interval, whether or not it passes a
+  threshold.
+- **Needs from chud:** which moderators, and a predicted direction for each (or "non-directional").
 
 **OPEN-8 — Event-study windows.** Estimation length, gap, pre-event window, and event window.
 *Lean:* the MacKinlay convention from design.md (a 60-day gap and [−30, −1] pre-window), fixed
