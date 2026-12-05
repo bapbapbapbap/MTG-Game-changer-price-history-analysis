@@ -59,5 +59,7 @@ coverage threshold.
 
 **OPEN-15 — Laptop.** Python version on the laptop (`py --version` in PowerShell).
 
+**OP-a — RESOLVED by pilot (2026-12-05).** Scryfall `set_type == "memorabilia"` marks every CE, IE, WCD (wc97–wc04) and 30A printing and none of the ordinary contrast printings (lea, usg). The legal-printing filter is: exclude `set_type == "memorabilia"`. Border color alone fails, because CE and IE are black-bordered.
+
 **OPEN-16 — eBay pull method.** Manual paging or automated. eBay's terms restrict automated
 extraction, and the risk falls on chud's account.

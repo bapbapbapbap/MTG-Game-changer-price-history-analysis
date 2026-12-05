@@ -176,7 +176,25 @@ def scryfall_section():
     if st != 200:
         log("  Bulk index unavailable; skipping bulk counts.")
         return gc_names
-    uri = next(b["download_uri"] for b in json.loads(body)["data"] if b["type"] == "default_cards")
+    entry = next((b for b in json.loads(body).get("data", []) if b.get("type") == "default_cards"), None)
+    if entry is None:
+        log("  No 'default_cards' entry in the bulk index; skipping bulk counts.")
+        return gc_names
+
+    def find_download(obj):
+        for k, v in obj.items():
+            if "download" in k and isinstance(v, str) and v.startswith("http"):
+                return v
+        return None
+
+    uri = find_download(entry)
+    if uri is None and isinstance(entry.get("uri"), str):
+        st, body, _ = fetch(entry["uri"], "scryfall_bulk_default_cards_meta.json", "application/json")
+        if st == 200:
+            uri = find_download(json.loads(body))
+    if uri is None:
+        log(f"  Bulk entry has no download link. Keys seen: {sorted(entry.keys())}. Skipping bulk counts.")
+        return gc_names
     log("\n  Downloading Scryfall default_cards bulk (one time, ~500 MB) ...")
     path = download(uri, "scryfall_default_cards.json")
 
