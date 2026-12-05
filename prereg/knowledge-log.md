@@ -1,0 +1,14 @@
+# Knowledge log (feeds prereg item 18)
+
+Append-only. One line for every exposure to outcome data (prices, sales, directional claims about
+in-study cards) before the prereg is frozen: date, who saw it, what was seen, and where.
+
+## Before the repo existed (design work up to Dec 5 2026)
+- 2026-12-05 · chud + Claude (design sessions) · Gaea's Cradle current Goldfish prices: WCD 1999 ≈ $157, Urza's Saga ≈ $838 · MTGGoldfish
+- 2026-12-05 · chud + Claude · Judge foil Gaea's Cradle: Goldfish $2,990; dealer asks $6,500–9,500; graded eBay sales 2023–24 $1,825–3,299; 4 graded eBay sales Nov 2023–Mar 2024 · Goldfish, dealers, eBay/PriceCharting
+- 2026-12-05 · chud + Claude · Directional claim: TCGplayer price-trend posts (Mar 2025) say listed cards rose after the Feb 11 launch · TCGplayer articles
+- 2026-12-05 · chud + Claude · Anecdotes of banned cards rising (Oko, Field of the Dead) · StarCityGames
+- 2026-12-05 · chud + Claude · Mota (2026) reprint effect sizes. Different data, but it shapes expectations.
+- standing · chud · General knowledge of the MTG market as an active player and collector. **chud: add specifics (cards whose price moves around list events you recall).**
+
+## Since the repo was created

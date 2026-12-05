@@ -1,0 +1,56 @@
+# Open decisions
+
+Everything here has to be settled before the prereg is frozen. Each item lists the options, a
+lean where one exists, and the grounds for it. chud decides.
+
+**OPEN-1 — Donors "priced mainly by Commander demand."** Several Game Changers (Gaea's Cradle,
+Force of Will) are also played in Legacy/Vintage. If donors exclude cards with constructed play,
+the counterfactual no longer matches the treated cards. *Lean:* don't exclude on this. Measure
+pre-Feb-2025 constructed play (e.g. MTGTop8 decklist share) and match or stratify on it.
+
+**OPEN-2 — Feb 11 2025 launch.** It is in the main analysis, or it is reported separately. The
+launch bundled the list with brackets, and nothing separates the two shocks. *Lean:* report it
+separately. The primary analysis uses the later updates.
+
+**OPEN-3 — α.** *Lean:* .05 two-sided, the convention. The J ≥ 39 sizing already assumes it.
+
+**OPEN-4 — Filtered mean.** Keep it as an extra series or drop it. *Lean:* drop it. Each extra
+series adds another test.
+
+**OPEN-5 — TCGplayer history depth.** A metadata-only feasibility check: earliest date only, no
+values. It decides whether TCGplayer can be a pre/post source.
+
+**OPEN-6 — Candidate changes in design.md.** Adopt or reject each one: demand-side framing;
+odds-keyed buckets; printing-level foil × non-foil panel; EDHREC Wayback covariate; both
+event-study benchmarks; positive control. *Lean:* adopt all of them except EDHREC, which is an
+extra scrape that has to earn its place.
+
+**OPEN-7 — Primary test.** Three designs × four series × four events is dozens of tests, so the
+prereg must name one confirmatory test or a corrected family. *Candidate:* synthetic control,
+series 1, Oct 21 2025 removals. Everything else is secondary, with Holm correction within the
+family. The smallest effect of interest also has to be set here.
+
+**OPEN-8 — Event-study windows.** Estimation length, gap, pre-event window, and event window.
+*Lean:* the MacKinlay convention from design.md (a 60-day gap and [−30, −1] pre-window), fixed
+now.
+
+**OPEN-9 — Synthetic control post-period length.** It must end before any later list event.
+
+**OPEN-10 — Weekly sampling.** Which weekday, and whether to take the last observation or the
+weekly median.
+
+**OPEN-11 — "Drawdown not caused by a reprint" (for d).** Needs an algorithm: a reprint
+announced within X days of the drawdown window excludes it.
+
+**OPEN-12 — Strata for the donor sample.** The number of price bins and how they are cut (e.g.
+quantiles of the Game Changers' pre-period median).
+
+**OPEN-13 — Missing data / gaps / delisted printings.** Interpolate, drop, or set a minimum
+coverage threshold.
+
+**OPEN-14 — Credit and venue.** OSF account and embargo; how Claude's contribution is credited.
+
+**OPEN-15 — Laptop.** Python version on the laptop (`py --version` in PowerShell).
+
+**OPEN-16 — eBay pull method.** Manual paging or automated. eBay's terms restrict automated
+extraction, and the risk falls on chud's account.
