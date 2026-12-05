@@ -17,7 +17,7 @@ separately. The primary analysis uses the later updates.
 **OPEN-4 — Filtered mean.** Keep it as an extra series or drop it. *Lean:* drop it. Each extra
 series adds another test.
 
-**OPEN-5 — TCGplayer history depth.** A metadata-only feasibility check: earliest date only, no
+**OPEN-5 — RESOLVED: TCGplayer excluded** (its ToS forbid scraping and combining its data). Original text: TCGplayer history depth. A metadata-only feasibility check: earliest date only, no
 values. It decides whether TCGplayer can be a pre/post source.
 
 **OPEN-6 — Candidate changes in design.md.** Adopt or reject each one: demand-side framing;
@@ -25,7 +25,7 @@ odds-keyed buckets; printing-level foil × non-foil panel; EDHREC Wayback covari
 event-study benchmarks; positive control. *Lean:* adopt all of them except EDHREC, which is an
 extra scrape that has to earn its place.
 
-**OPEN-7 — Inference structure (revised).** A prereg can hold many tests. What it has to fix in
+**OPEN-7 — Inference structure (revised; full proposal in `analysis-plan-draft.md` §3–4, chud deferred the model choice to Claude, pending formal sign-off).** A prereg can hold many tests. What it has to fix in
 advance is every test and how multiplicity is handled. chud hypothesizes that the effect is
 multivariate (heterogeneous), so the natural structure is one joint model with prespecified
 moderators instead of dozens of separate tests:
@@ -57,9 +57,9 @@ coverage threshold.
 
 **OPEN-14 — Credit and venue.** OSF account and embargo; how Claude's contribution is credited.
 
-**OPEN-15 — Laptop.** Python version on the laptop (`py --version` in PowerShell).
+**OPEN-15 — RESOLVED:** Python 3.14.2, git 2.52 on Windows. Original text: Laptop. Python version on the laptop (`py --version` in PowerShell).
 
 **OP-a — RESOLVED by pilot (2026-12-05).** Scryfall `set_type == "memorabilia"` marks every CE, IE, WCD (wc97–wc04) and 30A printing and none of the ordinary contrast printings (lea, usg). The legal-printing filter is: exclude `set_type == "memorabilia"`. Border color alone fails, because CE and IE are black-bordered.
 
-**OPEN-16 — eBay pull method.** Manual paging or automated. eBay's terms restrict automated
+**OPEN-16 — RESOLVED: manual only.** eBay's User Agreement and Terapeak terms ban automated access, including LLM-driven browsers. chud saves pages by hand and a local parser reads them. Original text: eBay pull method. Manual paging or automated. eBay's terms restrict automated
 extraction, and the risk falls on chud's account.
