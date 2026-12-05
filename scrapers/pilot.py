@@ -62,8 +62,9 @@ def _decode(body, headers):
     return body
 
 
-def fetch(url, name, accept="*/*"):
+def fetch(url, name, accept="*/*", extra=None):
     """Polite GET with per-host throttle, honest UA, and on-disk cache."""
+    url = urllib.parse.quote(url, safe=":/?&=%#+,;@'~")
     path = RAW / name
     meta = RAW / (name + ".url")
     if path.exists():
@@ -74,8 +75,9 @@ def fetch(url, name, accept="*/*"):
     wait = DELAY.get(host, 6.0) - (time.time() - _last.get(host, 0))
     if wait > 0:
         time.sleep(wait)
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept,
-                                               "Accept-Encoding": "gzip"})
+    hdrs = {"User-Agent": UA, "Accept": accept, "Accept-Encoding": "gzip"}
+    hdrs.update(extra or {})
+    req = urllib.request.Request(url, headers=hdrs)
     t0 = time.time()
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
