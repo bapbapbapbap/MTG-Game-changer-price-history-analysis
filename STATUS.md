@@ -10,4 +10,4 @@ Claim a workstream before starting it, and update its row when you stop.
 | WS6 | Reprint-event table from "Collecting [Set]" articles (no prices) | `ws/reprints` | — | unclaimed |
 | WS7 | Archive Mota PDF (Wayback + local + SHA-256) | `ws/mota-archive` | — | unclaimed |
 | WS-F | Pilot v1 (scrapers/pilot.py): Scryfall fields, Goldfish + PriceCharting page structure, MTGTop8 robots | `main` | Claude (setup session) + chud runs it | script ready |
-| WS-S | Goldfish scraper, tested on out-of-study cards | `ws/goldfish-scraper` | — | unclaimed |
+| WS-S | Goldfish scraper (scrapers/goldfish.py), blind; 65 ever-listed GCs first | `main` | Claude (setup session) + chud runs it | ready |
