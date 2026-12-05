@@ -152,11 +152,26 @@ def describe(cards, label):
 
 def iter_bulk(path):
     """Scryfall bulk files hold one card object per line; parse line by line to save RAM."""
-    with open(path, encoding="utf-8") as f:
+    with open(path, "rb") as fb:
+        gz = fb.read(2) == b"\x1f\x8b"
+
+    def opener():
+        return gzip.open(path, "rt", encoding="utf-8") if gz else open(path, encoding="utf-8")
+
+    n = 0
+    with opener() as f:
         for line in f:
             line = line.strip().rstrip(",")
-            if line.startswith("{"):
-                yield json.loads(line)
+            if line.startswith("{") and line.endswith("}"):
+                try:
+                    obj = json.loads(line)
+                except json.JSONDecodeError:
+                    continue
+                n += 1
+                yield obj
+    if n == 0:  # not one-object-per-line: parse the whole array (uses more RAM)
+        with opener() as f:
+            yield from json.load(f)
 
 
 def scryfall_section():
