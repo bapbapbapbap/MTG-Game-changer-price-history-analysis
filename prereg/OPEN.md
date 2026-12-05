@@ -59,6 +59,24 @@ MUL, The List…); (b) 20 series stop before the first event (Goldfish stopped t
 Invocations/Inventions on 2018-01-09); (c) density ranges from 0.476 to 1, with 3 series below 0.5.
 The rule has to say whether a printing needs data across the whole window or a minimum share of
 days in it, and whether a card's untracked paper printings are simply absent from its panel.
+*Proposed (Claude, 2026-12-05; chud deferred; pending sign-off):*
+1. **Outcome scope.** The panel's outcome is the price of paper printings that have a Goldfish
+   series. Printings without one are absent from the panel. The same rule applies to treated
+   cards and donors. The paper states the scope and lists the excluded printings per card. No
+   imputation, and no other source is mixed into the panel (a sale-level series and Goldfish's
+   market price move differently in time; printing FE absorb levels, not dynamics).
+2. **Collector product enters as supply events, not as missing outcomes.** A collector printing
+   threatens identification only if its release (or announcement) lands near a list event and
+   moves the tracked printings. That needs its date, not its price. Scryfall gives a release date
+   for every paper printing, tracked or not, so the reprint-event table (WS6) is built from all
+   Scryfall paper printings, including Secret Lair, The List, and MB2.
+3. **Collector-driven price change as a channel.** If Game Changer status itself draws collector
+   buying, the resulting price change is part of the effect, not a confound. Goldfish does track
+   many collector-leaning treatments (borderless, extended, showcase, etched, Japanese), so the
+   panel still sees collector-leaning printings. Untracked printings go to the sale-level model
+   (§6) only if they are already on the OP-b outlier list and PriceCharting has sales for them.
+4. **Check before freeze:** after the Goldfish → Scryfall map, report per card the share of its
+   paper printings that are tracked. If any card loses its most-played printing, revisit.
 
 **OPEN-14 — Credit and venue.** OSF account and embargo; how Claude's contribution is credited.
 
