@@ -20,6 +20,7 @@ Interrupted? Run the same command again. It resumes from what is already saved.
 """
 import argparse
 import csv
+import html
 import re
 import sys
 import urllib.parse
@@ -53,6 +54,18 @@ def safe(s):
 def matches(href, sl):
     seg = urllib.parse.unquote(href).rstrip("/").split("/")[-1].replace(" ", "-")
     return seg == sl or seg.startswith(sl + "-")
+
+
+def label_name(label):
+    """Card name from a Goldfish label such as 'Farewell <extended> [NEO] (F)'."""
+    return re.split(r" <| \[", html.unescape(label))[0].strip()
+
+
+def same_card(label, name):
+    """A printing belongs to the card only if Goldfish labels it with that exact name.
+    The URL prefix alone is not enough: 'farewell-' also matches Farewell to Arms.
+    In the gc_ever run every true printing carried a label and every unlabeled one was another card."""
+    return label_name(label) in (name, name.split(" // ")[0])
 
 
 def anchor_uuid_map(page):
@@ -121,6 +134,10 @@ def scrape_card(fx, name, w_series, w_cov):
     n_ok = 0
     for href in sorted(links):
         uuid, label = amap.get(href, ("", ""))
+        if not same_card(label, name):
+            w_cov.writerow([name, href, uuid, label, 0, "", "", "other_card"])
+            print(f"  {href}: skipped, not labeled as {name}")
+            continue
         if not uuid:
             st, pg = fx.get(GF + href, f"{d}/page_{safe(href)}.html", "text/html")
             m = RE_PAGE_UUID.search(pg) if st == 200 else None
@@ -154,10 +171,11 @@ def main():
     ap.add_argument("--cards", default=str(TIMELINE), help="timeline.csv or a text file with one card name per line")
     ap.add_argument("--tag", default="gc_ever", help="label for this card set")
     ap.add_argument("--limit", type=int, default=0, help="only the first N cards (for a test run)")
+    ap.add_argument("--run", default="", help="reuse an earlier run id (YYYY-MM-DD) so cached pages are read, not refetched")
     a = ap.parse_args()
 
     base = REPO / "data" / "raw" / "goldfish"
-    rid = run_id(base, a.tag)
+    rid = a.run or run_id(base, a.tag)
     raw = base / f"{a.tag}_{rid}"
     cards = load_cards(a.cards)
     if a.limit:
@@ -183,9 +201,10 @@ def main():
 
     man = REPO / "data" / "manifests" / f"goldfish_{a.tag}_{rid}.sha256"
     write_manifest(raw, man)
-    if not a.limit:
-        (base / f"{a.tag}.run").replace(base / f"{a.tag}.run.done")
-    print(f"\nDone: {tot} printings with paper history across {len(cards)} cards.")
+    runf = base / f"{a.tag}.run"
+    if not a.limit and runf.exists():
+        runf.replace(base / f"{a.tag}.run.done")
+    print(f"\nDone: {tot} printings with paper history across {len(cards)} cards. Network requests this run: {fx.n_net}.")
     print(f"Commit: {cov_path.relative_to(REPO)}  and  {man.relative_to(REPO)}")
 
 

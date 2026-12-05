@@ -4,7 +4,7 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
 
 ## Where things stand
 - **Phase A (collection + pilot) is underway.** Nothing has been analyzed and no in-study prices have been viewed (pre-existing exposures are listed in `prereg/knowledge-log.md`).
-- **Running now on chud's laptop:** `py scrapers\goldfish.py`, the paper history of all 65 cards ever listed, run blind. When it finishes, chud pushes `prereg/coverage/goldfish_gc_ever_*.csv` and the manifest. The next chat reads the coverage (dates only): which printings are empty or short, and whether every card was matched.
+- **Goldfish gc_ever pull done (2026-12-05):** all 66 ever-listed cards (the timeline has 66 names, not 65), 1,047 raw files, manifest committed. Coverage read (metadata only): `prereg/coverage/goldfish_gc_ever_findings.md`. A name-match bug admitted *Farewell to Arms* under Farewell; `scrapers/goldfish.py` now checks the Goldfish label (`same_card`). chud re-runs with `--run 2026-12-05` (cache only, 0 network requests) and pushes the updated coverage. That fix must be in place before any donor run.
 
 ## Decided (with where it lives)
 | Topic | Decision | File |
@@ -28,6 +28,7 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
 - **Frame:** 10 of the 53 current Game Changers are on the RL. 26,111 donor-eligible names before price rules (534 RL).
 
 ## Open — in priority order
+0. **Goldfish → Scryfall printing map** (set + collector number from the Goldfish URL). OP-a, the foil moderator, OP-b and the digital-only drop all depend on it. Also: preorder points before release.
 1. **eBay volume layer: keep or drop?** It needs manual Product Research pulls. Time one card first. If kept: build the saved-page parser and decide OP-h (do category-level trend pulls first, then a random basket with the seed committed).
 2. **Smallest effect of interest (OP-i):** proposal is to anchor it to the typical Goldfish buy/sell spread on out-of-study cards.
 3. **Play60:** check MTGTop8's ToS, then build the decklist scraper (crawl-delay 5).

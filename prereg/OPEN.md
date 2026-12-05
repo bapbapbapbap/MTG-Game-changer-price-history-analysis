@@ -53,7 +53,12 @@ announced within X days of the drawdown window excludes it.
 quantiles of the Game Changers' pre-period median).
 
 **OPEN-13 — Missing data / gaps / delisted printings.** Interpolate, drop, or set a minimum
-coverage threshold.
+coverage threshold. *Facts from the gc_ever run (`prereg/coverage/goldfish_gc_ever_findings.md`):*
+(a) ~80 paper printings have no Goldfish series at all (Secret Lair, Mystical Archive, MB2, LTR,
+MUL, The List…); (b) 20 series stop before the first event (Goldfish stopped tracking FTV/EXP/
+Invocations/Inventions on 2018-01-09); (c) density ranges from 0.476 to 1, with 3 series below 0.5.
+The rule has to say whether a printing needs data across the whole window or a minimum share of
+days in it, and whether a card's untracked paper printings are simply absent from its panel.
 
 **OPEN-14 — Credit and venue.** OSF account and embargo; how Claude's contribution is credited.
 
