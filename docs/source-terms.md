@@ -2,6 +2,9 @@
 
 Every source must be cleared here before a scraper is written for it. Record what was read and when.
 
+- MTGGoldfish Terms of Use: https://www.mtggoldfish.com/policies/terms-of-use
+- PriceCharting Terms of Service: https://www.pricecharting.com/page/terms-of-service
+
 | Source | robots.txt (date) | Terms of Service (date) | Status |
 |---|---|---|---|
 | MTGGoldfish | 2026-12-05: `User-agent: *` Allow `/`, with Cloudflare content signals `search=yes, ai-train=no, use=reference`. Disallows include `/ebay_listings`, `/deck/download*`, `/widgets/price*`, `/tcgplayer/price_widget`. AI crawlers (ClaudeBot, GPTBot, …) are disallowed by name. `/price/...` pages are not disallowed. No crawl-delay. | 2026-12-05, Terms v1.1 (Mar 17 2016): no clause on automated access. The site is "solely for personal, non-commercial use"; content may be downloaded or copied for personal use only; no reproducing, publishing, distributing, displaying, or creating derivative works. No disruption of servers. | **OK to collect for personal non-commercial research.** Publishing is restricted (see rules). Permission request to contact@mtggoldfish.com recommended. |
