@@ -25,6 +25,7 @@ import re
 import statistics
 import sys
 import unicodedata
+import urllib.parse
 import urllib.robotparser
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -317,38 +318,58 @@ def cmd_format(args):
 
 # ---------------------------------------------------------------- cdx
 def cmd_cdx(args):
+    """Page through the Wayback index for each prefix. Tries the paged API (page count without a
+    field list, which garbles it); falls back to resume-key paging if no page count comes back."""
     raw = REPO / f"data/raw/wayback/{args.pull}"
     f = Fetcher(raw, log=say)
     fl = "urlkey,timestamp,statuscode,mimetype"
     try:
         for key, prefix in PREFIXES.items():
-            base = f"{CDX}?url={prefix}&matchType=prefix&from={FROM}&to={TO}&fl={fl}"
-            status, body = f.get(base + "&showNumPages=true", f"cdx/{key}/numpages.txt")
-            if status != 200:
-                say(f"{key}: page count failed (HTTP {status}); skipping this prefix")
+            base = f"{CDX}?url={prefix}&matchType=prefix&from={FROM}&to={TO}"
+            status, body = f.get(base + "&showNumPages=true", f"cdx/{key}/numpages_v2.txt", soft=True)
+            txt = body.decode("utf-8", "replace").strip() if status == 200 else ""
+            if txt.isdigit():
+                n = int(txt)
+                done = sum(1 for i in range(n) if (raw / f"cdx/{key}/page_{i:05d}.txt").exists())
+                say(f"{key} ({prefix}): {n} index pages, {done} cached; about {(n - done) * 5 / 60:.0f} min left")
+                lines = 0
+                for i in range(n):
+                    s_, b = f.get(base + f"&fl={fl}&page={i}", f"cdx/{key}/page_{i:05d}.txt")
+                    if s_ != 200:
+                        say(f"  page {i}: HTTP {s_}; rerun later to fill it")
+                        continue
+                    lines += b.count(b"\n")
+                    if i % 25 == 0 or i == n - 1:
+                        say(f"  page {i + 1}/{n}  captures so far {lines:,}")
                 continue
-            try:
-                n = int(body.decode().strip() or 0)
-            except ValueError:
-                say(f"{key}: unexpected page-count answer {body[:80]!r}; skipping this prefix")
-                continue
-            done = sum(1 for i in range(n) if (raw / f"cdx/{key}/page_{i:05d}.txt").exists())
-            say(f"{key} ({prefix}): {n} index pages, {done} already cached; "
-                f"about {(n - done) * 5 / 60:.0f} min left for this prefix")
-            lines = 0
-            for i in range(n):
-                s, b = f.get(base + f"&page={i}", f"cdx/{key}/page_{i:05d}.txt")
-                if s != 200:
-                    say(f"  page {i}: HTTP {s}; rerun later to fill it")
-                    continue
-                lines += b.count(b"\n")
-                if i % 25 == 0 or i == n - 1:
-                    say(f"  page {i + 1}/{n}  captures so far {lines:,}")
+            say(f"{key} ({prefix}): no page count (HTTP {status}, {txt[:30]!r}); using resume-key paging")
+            resume, i, lines = None, 0, 0
+            while True:
+                url = base + f"&fl={fl}&limit=25000&showResumeKey=true"
+                if resume:
+                    url += "&resumeKey=" + urllib.parse.quote(resume, safe="")
+                s_, b = f.get(url, f"cdx/{key}/rk_{i:05d}.txt")
+                if s_ != 200:
+                    say(f"  chunk {i}: HTTP {s_}; rerun later to resume")
+                    break
+                rows = b.decode("utf-8", "replace").split("\n")
+                # the resume key, if any, is the last non-empty line after a blank line
+                while rows and rows[-1] == "":
+                    rows.pop()
+                resume = None
+                if len(rows) >= 2 and rows[-2] == "" and len(rows[-1].split()) == 1:
+                    resume = rows[-1]
+                    rows = rows[:-2]
+                lines += len(rows)
+                say(f"  chunk {i + 1}: {len(rows):,} captures (total {lines:,})" + ("" if resume else "  — end"))
+                if not resume:
+                    break
+                i += 1
     except SystemExit:
         say(f"\nStopped politely. Resume with:  python scrapers/edhrec_wayback.py cdx --pull {args.pull}")
         raise
     write_manifest(raw, REPO / f"data/manifests/wayback_{args.pull}.sha256")
-    say(f"\nDone. Manifest data/manifests/wayback_{args.pull}.sha256. Next: coverage --pull {args.pull}")
+    say(f"\nDone. Manifest data/manifests/wayback_{args.pull}.sha256. Next: format, then coverage --until <date>")
 
 
 # ---------------------------------------------------------------- coverage
@@ -358,7 +379,7 @@ def read_captures(raw, until=None):
     tallies = {k: {"status": Counter(), "mime": Counter(), "subpages": 0, "rows": 0} for k in PREFIXES}
     top_paths = defaultdict(Counter)
     for key in PREFIXES:
-        for p in sorted((raw / f"cdx/{key}").glob("page_*.txt")):
+        for p in sorted(list((raw / f"cdx/{key}").glob("page_*.txt")) + list((raw / f"cdx/{key}").glob("rk_*.txt"))):
             for ln in p.read_text(encoding="utf-8", errors="replace").splitlines():
                 parts = ln.split()
                 if len(parts) < 3:
