@@ -14,9 +14,10 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
 
 ## Freeze
 - **`prereg-v1` tagged by chud 2026-12-06** on commit `d19d24b1a42b8c00f54f224856320a56b4b59c72` (tag object `c1e4fdae…`).
-- **Still blind until the OSF registration is filed** (CLAUDE.md §1). chud's ORCID: 0009-0003-3482-9888 (goes in OSF metadata; the frozen file says none yet).
+- **Filed on OSF 2026-12-06: https://osf.io/2mucp** (Secondary Data Preregistration form; CC-BY 4.0). Blind lifted. chud's ORCID: 0009-0003-3482-9888.
+- Deviations from the frozen plan go in `prereg/DEVIATIONS.md` (none yet).
 
-## Before the freeze (chud) — done except OSF filing
+## Before the freeze (chud) — done
 1. Sign off on `prereg/OPEN.md` (table) and `prereg/PREREG.md`.
 2. Add your own lines to `prereg/knowledge-log.md`.
 3. OSF account. Default: public at filing, no embargo.

@@ -5,7 +5,7 @@ Claim a workstream before starting it, and update its row when you stop.
 | ID | Workstream | Branch | Owner | State |
 |---|---|---|---|---|
 | WS0 | eBay Product Research archive (time-sensitive) | `ws/ebay-archive` | chud + Claude (ebay session) | Game Changers done (66 + 5 extra, 2026-12-06); donors after freeze, before 2027-02-11 |
-| WS-P | Preregistration draft | `main` (PREREG.md, OPEN.md, codebook.md) | Claude (prereg session) | tagged `prereg-v1` 2026-12-06 (commit d19d24b); OSF filing pending |
+| WS-P | Preregistration draft | `main` (PREREG.md, OPEN.md, codebook.md) | Claude (prereg session) | frozen: tag `prereg-v1` (d19d24b), OSF https://osf.io/2mucp, 2026-12-06 |
 | WS1 | Membership timeline from WotC announcements (no prices) | `main` | Claude (setup session) | done; reconciles to Scryfall 53; WotC-text check pending |
 | WS6 | Reprint-event table from "Collecting [Set]" articles + Scryfall release dates for ALL paper printings, tracked or not (OPEN-13 item 2; no prices) | `ws/reprints` | — | unclaimed |
 | WS7 | Archive Mota PDF (Wayback + local + SHA-256) | `ws/mota-archive` | — | unclaimed |

@@ -10,6 +10,11 @@ follows van den Akker et al. (2021), *Preregistration of secondary data analysis
 tutorial*, Meta-Psychology 5, doi:10.15626/MP.2020.2625.
 
 ## 1. Blind until frozen
+> **Frozen and filed 2026-12-06:** tag `prereg-v1` (commit `d19d24b1a42b8c00f54f224856320a56b4b59c72`),
+> OSF registration https://osf.io/2mucp. The blind below is lifted for running the frozen rules.
+> Any change to an analysis rule from here on is a **deviation**: log it in `prereg/DEVIATIONS.md`
+> with date, reason, and whether outcomes had been seen, and report it in the paper.
+
 Until `prereg/PREREG.md` is git-tagged `prereg-v1` and filed on OSF:
 - **Collecting is allowed. Looking at outcomes is not.** Do not compute, plot, summarize, sort by,
   or print any price or sale value for any card that could be in either sample (Game Changers or
