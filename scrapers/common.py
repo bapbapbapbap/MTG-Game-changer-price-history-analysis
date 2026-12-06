@@ -74,3 +74,30 @@ def write_manifest(raw_dir, manifest_path):
                     while chunk := f.read(1 << 20):
                         h.update(chunk)
                 m.write(f"{h.hexdigest()}  {p.relative_to(REPO).as_posix()}\n")
+
+
+def iter_bulk(path):
+    """Yield card objects from a Scryfall bulk file (one object per line, or a plain JSON array).
+    Callers must copy only the fields they need: bulk objects carry prices."""
+    import json
+    path = Path(path)
+    with open(path, "rb") as fb:
+        gz = fb.read(2) == b"\x1f\x8b"
+
+    def opener():
+        return gzip.open(path, "rt", encoding="utf-8") if gz else open(path, encoding="utf-8")
+
+    n = 0
+    with opener() as f:
+        for line in f:
+            line = line.strip().rstrip(",")
+            if line.startswith("{") and line.endswith("}"):
+                try:
+                    obj = json.loads(line)
+                except json.JSONDecodeError:
+                    continue
+                n += 1
+                yield obj
+    if n == 0:
+        with opener() as f:
+            yield from json.load(f)
