@@ -9,6 +9,9 @@ What it reads from each page: the "Total sold" chart (Highcharts column series).
 week; its pixel height converts back to a sale count using the y-axis labels. The x-axis labels
 date the columns. Bucket 0 starts on the search's start date; every later bucket starts on a Monday.
 
+Pages whose search isn't a list card (market series, ban benchmarks, donors) are parsed too and
+labelled "search: <keywords>".
+
 Outputs
   data/derived/ebay/weekly_sold_<run>.csv       card, week_start, sold, exact   (local, gitignored)
   prereg/coverage/ebay_<run>.csv                coverage only, no values           (commit this)
@@ -144,17 +147,23 @@ def main():
 
     cards = load_cards() + ([a.test_card] if a.test_card else [])
     by_phrase = {search_name(c).lower(): c for c in cards}
-    picked, unknown = {}, []
+    picked, unknown, others = {}, [], set()
     for f in files:
         url, html = read_mhtml(f)
         q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
         kw = (q.get("keywords") or [""])[0].strip().strip('"').lower()
         card = by_phrase.get(kw)
+        if not card and kw and not url.startswith("chrome-error"):
+            # Not a list card: a market series, benchmark, or donor search. Kept under its raw keywords.
+            card = "search: " + (q.get("keywords") or [""])[0].strip()
+            if q.get("categoryId", [""])[0] != "183454":
+                card += " [category " + (q.get("categoryId", ["all"])[0]) + "]"
+            others.add(card)
         if not card:
-            why = "load error page" if url.startswith("chrome-error") else ("no keywords" if not kw else "not a list card")
+            why = "load error page" if url.startswith("chrome-error") else "no keywords"
             unknown.append(f"{f.name} ({why})")
             continue
-        if q.get("categoryId", [""])[0] != "183454" or q.get("tabName", [""])[0] != "SOLD":
+        if (card in cards and q.get("categoryId", [""])[0] != "183454") or q.get("tabName", [""])[0] != "SOLD":
             unknown.append(f.name + " (wrong category or tab)")
             continue
         if card in picked and picked[card][0].stat().st_mtime >= f.stat().st_mtime:
@@ -172,7 +181,7 @@ def main():
         wo.writerow(["card", "week_start", "sold", "exact"])
         wc.writerow(["card", "file", "status", "n_weeks", "week_first", "week_last", "x_align_days",
                      "exact", "titles_seen", "titles_other_game", "titles_not_genuine"])
-        for card in cards:
+        for card in cards + sorted(others):
             if card not in picked:
                 wc.writerow([card, "", "missing"] + [""] * 8)
                 continue
@@ -188,7 +197,7 @@ def main():
                     wo.writerow([card, wk.isoformat(), v, info["exact"]])
 
     missing = [c for c in cards if c not in picked]
-    print(f"cards parsed ok: {n_ok} of {len(cards)}")
+    print(f"pages parsed ok: {n_ok} ({len(cards)} list cards, {len(others)} other searches)")
     if missing:
         print(f"missing ({len(missing)}): " + "; ".join(missing))
     if unknown:

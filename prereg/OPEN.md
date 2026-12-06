@@ -3,6 +3,11 @@
 Everything here has to be settled before the prereg is frozen. Each item lists the options, a
 lean where one exists, and the grounds for it. chud decides.
 
+**How items get settled (chud, 2026-12-06):** Claude resolves each item by a stated rule, a cited
+convention, or the lean plus a declared sensitivity analysis, and records which. chud signs off on
+the whole set once, before the freeze. Items go to chud individually only when they need his own
+accounts, money, or player knowledge that no convention covers.
+
 **OPEN-1 — Donors "priced mainly by Commander demand."** Several Game Changers (Gaea's Cradle,
 Force of Will) are also played in Legacy/Vintage. If donors exclude cards with constructed play,
 the counterfactual no longer matches the treated cards. *Lean:* don't exclude on this. Measure
@@ -101,4 +106,16 @@ flags other-game and proxy/custom titles among the 50 saved top listings, withou
 (`-"Farewell to Arms"`), each exclusion listed here before freeze; (c) drop flagged cards from the volume
 model only. Also open: whether the weekly average sold price in the same files (all printings mixed)
 serves any prereg analysis, or stays unparsed.
+
+**OP-h — SETTLED by Claude (2026-12-06), for chud's single sign-off.** Comparison set for the eBay
+volume model, in two layers. (1) *Market series:* one search, `MTG OR "Magic the Gathering"` in CCG
+Individual Cards, same 3-year range as the Game Changer pull; enters the volume model as the
+market control, the volume analog of the Reserved List index. (2) *Card-level controls:* the eBay
+pull for the price-study donors, drawn by the donor algorithms (OPEN-1, OPEN-11, OPEN-12, OP-g)
+with the seed committed before the draw, saved with `ebay_links.py --cards` before 2027-02-11. The
+volume and price models then share one counterfactual. Grouped OR-searches by cohort are not
+pulled: cohort series are sums of the per-card series in code (they differ only by lot listings
+naming several cards, counted once vs. per card). *Also pulled (exploratory, ban benchmark):* the
+Sept 2024 Commander bans, Mana Crypt, Jeweled Lotus, Dockside Extortionist, Nadu, Winged Wisdom, to
+compare a hard ban with Game Changer status ("soft ban", knowledge log 2026-12-06).
 
