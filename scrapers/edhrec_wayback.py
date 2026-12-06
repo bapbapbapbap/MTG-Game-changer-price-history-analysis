@@ -7,9 +7,10 @@ Three steps, run in order:
   python scrapers/edhrec_wayback.py coverage   # join captures to the study's cards; coverage report
 
 Blind rule: this script never reads an EDHREC value for an in-study card. `cdx` and `coverage` use
-capture metadata only (URL, date, HTTP status, MIME type). `probe` opens page content for Mabel, Heir
-to Cragflame (released 2024-08, never a Game Changer, so no rule can put it in either sample) and
-prints her values to learn where the numbers sit in an archived page.
+capture metadata only (URL, date, HTTP status, MIME type). `probe` opens page content for two cards
+released after 2024-02-01 and never Game Changers, so no rule can put them in either sample (Mabel,
+Heir to Cragflame, legendary; Pawpatch Formation, not legendary), and prints their values to learn
+where the numbers sit in an archived page.
 
 If Wayback answers 429 (too many requests) the script stops; rerun the same command (with the same
 --pull date it prints) and it resumes from its cache.
@@ -37,7 +38,8 @@ PREFIXES = {                                  # key -> Wayback URL prefix
     "json": "json.edhrec.com/pages/cards/",   # the JSON the card pages load
     "top": "edhrec.com/top/",                 # Top Cards lists (year / month / week tabs)
 }
-PROBE_CARD = "Mabel, Heir to Cragflame"       # out-of-study test card (CLAUDE.md, HANDOFF.md)
+PROBE_CARDS = ["Mabel, Heir to Cragflame",   # out-of-study, legendary (also a commander page)
+               "Pawpatch Formation"]        # out-of-study, non-legendary (BLB 2024, never listed)
 FRAME = REPO / "prereg/coverage/donor_frame_2026-12-06.csv"
 GC_EVER = REPO / "prereg/coverage/scryfall_cards_gc_ever.csv"
 TIMELINE = REPO / "data/membership/timeline.csv"
@@ -100,7 +102,24 @@ def find_stats(obj, path="", out=None, depth=0):
     return out
 
 
-def describe_body(body, label):
+def own_stats(obj, path="", out=None, depth=0):
+    """Dicts holding both num_decks and potential_decks, outside recommendation lists."""
+    out = [] if out is None else out
+    if depth > 14:
+        return out
+    if isinstance(obj, dict):
+        if "num_decks" in obj and "potential_decks" in obj and not re.search(r"cardlists|cardviews", path):
+            out.append((path or "(root)", {k: obj.get(k) for k in ("name", "num_decks", "potential_decks",
+                                                                    "inclusion", "label") if k in obj}))
+        for k, v in obj.items():
+            own_stats(v, f"{path}.{k}" if path else k, out, depth + 1)
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj):
+            own_stats(v, f"{path}[{i}]", out, depth + 1)
+    return out
+
+
+def describe_body(body, label, name="Mabel, Heir to Cragflame"):
     text = body.decode("utf-8", "replace")
     say(f"  {label}: {len(body):,} bytes")
     data = None
@@ -121,16 +140,43 @@ def describe_body(body, label):
         say("    contains __NEXT_DATA__: no")
     vis = re.findall(r"([\d.]+%)\s*(?:<[^>]+>\s*)*inclusion", text)
     say(f"    'NN% inclusion' text in HTML: {'yes, e.g. ' + vis[0] if vis else 'no'}")
+    rsc = "self.__next_f.push" in text
+    say(f"    contains streamed React payload (self.__next_f.push): {'yes' if rsc else 'no'}")
+    flat = text.replace('\\"', '"')
+    occ = [m.start() for m in re.finditer(r'"potential_decks":', flat)]
+    say(f"    'potential_decks' occurrences in raw text: {len(occ)}")
+    pat = re.escape(name.split(",")[0].split(" // ")[0])
+    for m in re.finditer(r'"(?:name|sanitized)":"' + pat + r'[^"]*"', flat, re.I):
+        win = flat[m.start():m.start() + 600]
+        nd = re.search(r'"num_decks":(\d+)', win)
+        pdk = re.search(r'"potential_decks":(\d+)', win)
+        if nd and pdk:
+            say(f"    probe card's own stats in raw text: num_decks={nd.group(1)} potential_decks={pdk.group(1)}")
+            say(f"      context: {win[:300]}")
+            break
+    else:
+        say("    probe card's own stats in raw text: not found next to its name")
     if data is not None:
+        mine = own_stats(data)
+        say(f"    own-stat dicts (not recommendation lists): {len(mine)}")
+        for p_, d_ in mine[:6]:
+            say(f"      {p_}: {d_}")
         hits = find_stats(data)
-        say(f"    deck-statistic keys found: {len(hits)} (first 25, out-of-study card, values shown)")
-        for p, v in hits[:25]:
+        say(f"    deck-statistic keys anywhere: {len(hits)} (first 5)")
+        for p, v in hits[:5]:
             say(f"      {p} = {str(v)[:60]}")
     return data
 
 
 def robots_ok(fetcher, host, path, outname):
+    refused = fetcher.raw / f"probe/{outname}.refused"
+    if refused.exists():
+        say(f"\nrobots.txt for {host}: refused earlier ({refused.read_text().strip()}); not asking again")
+        return False
     status, body = fetcher.get(f"https://{host}/robots.txt", f"probe/{outname}", soft=True)
+    if status in (403, 429, 503):
+        refused.parent.mkdir(parents=True, exist_ok=True)
+        refused.write_text(f"HTTP {status} on {dt.date.today().isoformat()}")
     say(f"\nrobots.txt for {host}: HTTP {status}")
     if status in (403, 429, 503):
         say(f"  -> {host} refuses this client (HTTP {status}); treated as disallowed, not retried")
@@ -155,12 +201,19 @@ def robots_ok(fetcher, host, path, outname):
 def cmd_probe(args):
     raw = REPO / f"data/raw/wayback/{args.pull}"
     f = Fetcher(raw, log=say)
-    slug = slug_candidates(PROBE_CARD)[0]
-    say(f"Probe card (out of study): {PROBE_CARD}  slug: {slug}")
-
-    edh_ok = robots_ok(f, "edhrec.com", f"/cards/{slug}", "robots_edhrec.txt")
-    json_ok = robots_ok(f, "json.edhrec.com", f"/pages/cards/{slug}.json", "robots_json_edhrec.txt")
+    edh_ok = robots_ok(f, "edhrec.com", "/cards/", "robots_edhrec.txt")
+    json_ok = robots_ok(f, "json.edhrec.com", "/pages/cards/", "robots_json_edhrec.txt")
     robots_ok(f, "web.archive.org", "/cdx/search/cdx", "robots_wayback.txt")
+    for card in PROBE_CARDS:
+        probe_card(f, card, edh_ok, json_ok)
+    write_manifest(raw, REPO / f"data/manifests/wayback_{args.pull}.sha256")
+    say(f"\nDone. Raw files in {raw.relative_to(REPO)}; manifest data/manifests/wayback_{args.pull}.sha256")
+    say("Paste this output to Claude.")
+
+
+def probe_card(f, name, edh_ok, json_ok):
+    slug = slug_candidates(name)[0]
+    say(f"\n================ Probe card (out of study): {name}  slug: {slug}")
 
     for key, url in [("html", f"edhrec.com/cards/{slug}"), ("json", f"json.edhrec.com/pages/cards/{slug}.json")]:
         q = f"{CDX}?url={url}&from={FROM}&to={TO}&fl=timestamp,original,statuscode,mimetype"
@@ -172,28 +225,26 @@ def cmd_probe(args):
         say(f"  statuses: {dict(Counter(r[2] for r in rows))}  types: {dict(Counter(r[3] for r in rows))}")
         say(f"  first {rows[0][0]}  last {rows[-1][0]}")
         ok = [r for r in rows if r[2] == "200"]
-        if ok:
-            ts, orig = ok[len(ok) // 2][0], ok[len(ok) // 2][1]
-            s2, b2 = f.get(f"https://web.archive.org/web/{ts}id_/{orig}", f"probe/capture_{key}_{ts}.bin")
-            say(f"  middle 200 capture {ts}: HTTP {s2}")
+        for pos, r in [("first", ok[0]), ("middle", ok[len(ok) // 2]), ("last", ok[-1])] if ok else []:
+            ts, orig = r[0], r[1]
+            s2, b2 = f.get(f"https://web.archive.org/web/{ts}id_/{orig}", f"probe/capture_{key}_{ts}.bin",
+                           soft=True)
+            say(f"  {pos} 200 capture {ts}: HTTP {s2}")
             if s2 == 200:
-                describe_body(b2, f"archived {key} page")
+                describe_body(b2, f"archived {key} page ({pos})", name)
 
     say("\nLive EDHREC (out-of-study card only):")
     if json_ok:
         s3, b3 = f.get(f"https://json.edhrec.com/pages/cards/{slug}.json", f"probe/live_json_{slug}.json")
         say(f"  json.edhrec.com/pages/cards/{slug}.json: HTTP {s3}")
         if s3 == 200:
-            describe_body(b3, "live json")
+            describe_body(b3, "live json", name)
     if edh_ok:
         s4, b4 = f.get(f"https://edhrec.com/cards/{slug}", f"probe/live_html_{slug}.html", soft=True)
         say(f"  edhrec.com/cards/{slug}: HTTP {s4}")
         if s4 == 200:
-            describe_body(b4, "live html")
+            describe_body(b4, "live html", name)
 
-    write_manifest(raw, REPO / f"data/manifests/wayback_{args.pull}.sha256")
-    say(f"\nDone. Raw files in {raw.relative_to(REPO)}; manifest data/manifests/wayback_{args.pull}.sha256")
-    say("Push the manifest and paste this output to Claude.")
 
 
 # ---------------------------------------------------------------- cdx
