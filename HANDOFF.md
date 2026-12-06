@@ -25,6 +25,13 @@ Then: tag `prereg-v1`, file on OSF with the tag's commit hash.
 
 ## After the freeze (phase D, in order)
 1. Donor frame from Scryfall bulk (13e), category-pattern match lists to `prereg/coverage/`.
+   **Script ready (2026-12-06): `scrapers/donor_frame.py`** (branch `ws/donor-frame`), tested on a synthetic
+   bulk. Banlist changes since 2023 are in `data/membership/commander_legality_changes.csv`.
+   **Run it on or after 2026-12-15**, after the 2026-12-14 Commander update is added to `data/membership/`
+   (it stops if Scryfall shows a Game Changer the timeline lacks). Then Claude checks the match lists and
+   near-miss lists against the category definitions, writes `prereg/coverage/donor_category_corrections.csv`
+   (plain fits/misfits only, with reasons), and chud reruns offline with `--bulk`. That frame file is
+   committed; its SHA-256 is the draw seed.
 2. Floor, ceiling, d, strata from Game Changer pre-windows (13f–g) — script, no human choice.
 3. Draw donors (seed = SHA-256 of frame file, committed first); Goldfish scrape; top up to J ≥ 39 per segment.
 4. **Donor eBay pages before 2027-02-11** (pre-launch weeks start leaving eBay's 3-year window then).
@@ -32,6 +39,13 @@ Then: tag `prereg-v1`, file on OSF with the tag's commit hash.
 6. MTGTop8 play data (Play60). Terms checked: no ToS found; crawl-delay 5.
 7. Reference sample for Δ (item 20), out-of-study cards only.
 8. Then phase E: positive control → placebo power check → H1–H4, H6 → robustness → exploratory.
+
+## Flag: the 2026-12-14 Commander update
+If it changes the Game Changers list, it is a "next list event" for the February 2026 stack. 13b ends a
+post-window the day before the next list event's lead window (2026-10-12), so the February stack would get
+35 weeks, not the 42 stated in PREREG 13b. Lean: run the rule as written and log the changed horizon in
+`prereg/DEVIATIONS.md`, with the note that no outcome had been seen. chud decides once the update is out.
+Steps 5–7 (reveal dates, MTGTop8, reference sample) don't depend on the frame and can go first.
 
 ## Pilot facts (`prereg/pilot/findings_*.md`)
 - **Goldfish:** `/price_history_component?card_uuid=…&type=paper` with the XHR header gives daily history
