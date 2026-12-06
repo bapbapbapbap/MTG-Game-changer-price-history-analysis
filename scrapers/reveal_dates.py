@@ -11,12 +11,17 @@ Scope: every paper printing (games contains "paper", real card layouts) of
   - every other timeline card (Lutri: unbanned, never listed; PREREG 11 pair), group timeline_other, and
   - every card in the donor frame (prereg/coverage/donor_frame_2026-12-06.csv).
 
-Reveal date of a printing (frozen fallback chain, PREREG 13b):
+Reveal date of a printing (PREREG 13b fallback chain, with deviations D2 and D3 of prereg/DEVIATIONS.md):
   tier 1  the printing's own Scryfall preview.previewed_at
-  tier 2  else the earliest previewed_at of any object in the same Scryfall set (set code)
-  tier 3  else the set's "Collecting [Set]" article date (WS6), from data/supply/collecting_articles.csv
-          (columns: set,article_date,url). If that file is absent or lacks the set, fall through.
+  tier 2  else the earliest previewed_at of any bulk object with the same set code AND the same
+          released_at (D2; frozen text: same set code only, which breaks for multi-release codes such
+          as plst, sld and the promo umbrella sets)
+  tier 3  else the "Collecting [Set]" article date (WS6) from data/supply/collecting_articles.csv
+          (columns: set,released_at,article_date,url,note), matched on set and released_at.
+          If that file is absent or lacks the group, fall through.
   tier 4  else released_at - 42 days
+  D3: a reveal date after released_at is capped at released_at.
+The frozen-text reveal date (set-level tier 2, no cap) is kept in column reveal_date_asfrozen.
 Supply interval of a printing: [reveal_date - 63 days, released_at + 30 days].
 
 Supply events (13b): printings of one card on one release date are one event. Its interval is the
@@ -28,7 +33,7 @@ union of its printings' intervals = [earliest reveal - 63 d, released_at + 30 d]
 Outputs (all metadata, committed)
   prereg/coverage/reveal_printings_<tag>.csv   one row per in-scope paper printing
   prereg/coverage/reveal_events_<tag>.csv      one row per card x release date x definition
-  prereg/coverage/reveal_sets_<tag>.csv        one row per set touched: preview coverage, fallback tier
+  prereg/coverage/reveal_sets_<tag>.csv        one row per set x release date touched: preview coverage, fallback tier
   prereg/coverage/reveal_dates_<tag>_summary.md  tier counts, sets needing WS6, anomalies (no prices)
 
 Usage (PowerShell, from the repo root)
@@ -147,16 +152,17 @@ def main():
     articles = {}
     if ARTICLES.exists():
         for r in read_csv(ARTICLES):
-            if valid_date(r.get("article_date")):
-                articles[r["set"].strip().lower()] = r["article_date"]
-        print(f"  WS6 article dates: {len(articles)} sets ({ARTICLES.relative_to(REPO)}).")
+            if valid_date(r.get("article_date")) and valid_date(r.get("released_at")):
+                articles[(r["set"].strip().lower(), r["released_at"])] = r["article_date"]
+        print(f"  WS6 article dates: {len(articles)} set x release-date groups ({ARTICLES.relative_to(REPO)}).")
     else:
         print(f"  WS6 article dates: none yet ({ARTICLES.relative_to(REPO)} absent); tier 3 can't fire.")
 
     # 3. One pass over the bulk
-    set_prev = {}                          # set -> earliest previewed_at over every object in the set
+    set_prev = {}                          # set -> earliest previewed_at in the set (frozen text, for reporting)
+    grp_prev = {}                          # (set, released_at) -> earliest previewed_at (D2)
     set_info = {}                          # set -> (set_name, set_type)
-    set_counts = defaultdict(lambda: [0, 0])  # set -> [objects, objects with previewed_at]
+    grp_counts = defaultdict(lambda: [0, 0])  # (set, released_at) -> [objects, objects with previewed_at]
     names_by_oid = defaultdict(Counter)
     keep = []                              # candidate printings (filtered to scope after the pass)
     n_obj = 0
@@ -164,12 +170,15 @@ def main():
         n_obj += 1
         s = (o.get("set") or "").lower()
         pv = (o.get("preview") or {}).get("previewed_at")
-        set_counts[s][0] += 1
+        g = (s, o.get("released_at", ""))
+        grp_counts[g][0] += 1
         set_info.setdefault(s, (o.get("set_name", ""), o.get("set_type", "")))
         if valid_date(pv):
-            set_counts[s][1] += 1
+            grp_counts[g][1] += 1
             if s not in set_prev or pv < set_prev[s]:
                 set_prev[s] = pv
+            if g not in grp_prev or pv < grp_prev[g]:
+                grp_prev[g] = pv
         if o.get("layout") in NONCARD_LAYOUTS:
             continue
         oid = o.get("oracle_id") or ((o.get("card_faces") or [{}])[0].get("oracle_id"))
@@ -188,8 +197,8 @@ def main():
             "previewed_at": pv if valid_date(pv) else "",
             "preview_source": (o.get("preview") or {}).get("source", "") if valid_date(pv) else "",
         })
-    print(f"  Read {n_obj:,} printing objects in {len(set_counts):,} sets; "
-          f"{len(set_prev):,} sets have at least one previewed_at.")
+    print(f"  Read {n_obj:,} printing objects in {len(set_info):,} sets / {len(grp_counts):,} set x release-date "
+          f"groups; {len(grp_prev):,} groups have at least one previewed_at.")
 
     # 4. Resolve Game Changer names to oracle ids (full name or front face; must be unique)
     by_name = defaultdict(set)
@@ -240,15 +249,22 @@ def main():
         if not valid_date(p["released_at"]):
             bad_release += 1
             continue
+        g = (p["set"], p["released_at"])
+        fallback4 = shift(p["released_at"], -REVEAL_FALLBACK_DAYS)
         if p["previewed_at"]:
             rev, tier = p["previewed_at"], 1
-        elif p["set"] in set_prev:
-            rev, tier = set_prev[p["set"]], 2
-        elif p["set"] in articles:
-            rev, tier = articles[p["set"]], 3
+        elif g in grp_prev:
+            rev, tier = grp_prev[g], 2
+        elif g in articles:
+            rev, tier = articles[g], 3
         else:
-            rev, tier = shift(p["released_at"], -REVEAL_FALLBACK_DAYS), 4
-        p.update(group=group, card=card_name(oid), reveal_date=rev, reveal_tier=tier,
+            rev, tier = fallback4, 4
+        capped = int(rev > p["released_at"])
+        if capped:
+            rev = p["released_at"]
+        frozen = p["previewed_at"] or set_prev.get(p["set"]) or fallback4  # frozen text (no WS6 file at freeze)
+        p.update(group=group, card=card_name(oid), reveal_date=rev, reveal_tier=tier, reveal_capped=capped,
+                 reveal_date_asfrozen=frozen,
                  memorabilia=int(p["set_type"] == "memorabilia"),
                  primary=int(p["set_type"] in PRIMARY_SET_TYPES),
                  supply_start=shift(rev, -SUPPLY_BEFORE_REVEAL),
@@ -261,7 +277,8 @@ def main():
                                p["collector_number"], p["id"]))
     pcols = ["group", "oracle_id", "card", "id", "name", "set", "set_name", "set_type", "collector_number",
              "lang", "finishes", "promo_types", "released_at", "previewed_at", "preview_source",
-             "reveal_date", "reveal_tier", "memorabilia", "primary", "supply_start", "supply_end"]
+             "reveal_date", "reveal_tier", "reveal_capped", "reveal_date_asfrozen", "memorabilia", "primary",
+             "supply_start", "supply_end"]
     out_p = COV / f"reveal_printings_{tag}.csv"
     write_csv(out_p, pcols, [[p[c] for c in pcols] for p in prints])
 
@@ -294,28 +311,24 @@ def main():
                               shift(e["reveal_date"], -SUPPLY_BEFORE_REVEAL),
                               shift(e["released_at"], SUPPLY_AFTER_RELEASE)] for e in events])
 
-    # 7. Sets touched by in-scope printings
+    # 7. Set x release-date groups touched by in-scope printings
     touched = defaultdict(list)
     for p in prints:
-        touched[p["set"]].append(p)
-    srows = []
-    for s, ps in touched.items():
-        if s in set_prev:
-            ft = 2
-        elif s in articles:
-            ft = 3
-        else:
-            ft = 4
-        rel = min(p["released_at"] for p in ps)
-        srows.append([s, set_info[s][0], set_info[s][1], rel, max(p["released_at"] for p in ps),
-                      set_counts[s][0], set_counts[s][1], set_prev.get(s, ""), articles.get(s, ""),
-                      ft, len(ps), int(set_info[s][1] in PRIMARY_SET_TYPES)])
-    srows.sort(key=lambda r: (r[3], r[0]))
+        touched[(p["set"], p["released_at"])].append(p)
+    G = []
+    for g, ps in touched.items():
+        s = g[0]
+        G.append({"set": s, "set_name": set_info[s][0], "set_type": set_info[s][1], "released_at": g[1],
+                  "bulk_objects": grp_counts[g][0], "bulk_objects_with_previewed_at": grp_counts[g][1],
+                  "group_earliest_previewed_at": grp_prev.get(g, ""), "set_earliest_previewed_at": set_prev.get(s, ""),
+                  "ws6_article_date": articles.get(g, ""),
+                  "fallback_tier_if_no_own_date": 2 if g in grp_prev else 3 if g in articles else 4,
+                  "in_scope_printings": len(ps), "in_scope_without_own_preview": sum(not p["previewed_at"] for p in ps),
+                  "primary": int(set_info[s][1] in PRIMARY_SET_TYPES)})
+    G.sort(key=lambda r: (r["released_at"], r["set"]))
+    gcols = list(G[0].keys()) if G else []
     out_s = COV / f"reveal_sets_{tag}.csv"
-    write_csv(out_s, ["set", "set_name", "set_type", "first_released_at", "last_released_at",
-                      "bulk_objects", "bulk_objects_with_previewed_at", "set_earliest_previewed_at",
-                      "ws6_article_date", "fallback_tier_if_no_own_date", "in_scope_printings", "primary"],
-              srows)
+    write_csv(out_s, gcols, [[r[c] for c in gcols] for r in G])
 
     # 8. Summary (metadata only)
     def tier_counts(rows):
@@ -323,45 +336,60 @@ def main():
         return " / ".join(f"{c.get(t, 0):,}" for t in (1, 2, 3, 4))
 
     recent = [p for p in prints if p["released_at"] >= REPORT_FROM]
-    need_ws6 = [r for r in srows if r[9] == 4 and r[4] >= REPORT_FROM and r[2] != "memorabilia"]
+    need = [r for r in G if r["fallback_tier_if_no_own_date"] == 4 and r["released_at"] >= REPORT_FROM
+            and r["in_scope_without_own_preview"] and r["set_type"] != "memorabilia"]
+    need_p = [r for r in need if r["primary"]]
     late = [p for p in prints if p["previewed_at"] and p["previewed_at"] > p["released_at"]]
-    early = [p for p in prints if p["previewed_at"] and p["previewed_at"] < shift(p["released_at"], -365)]
-    set_late = [r for r in srows if r[7] and r[7] > r[3]]
+    capped = [p for p in prints if p["reveal_capped"]]
+    changed = [p for p in prints if p["reveal_date"] != p["reveal_date_asfrozen"]]
+    inverted_frozen = [p for p in prints if shift(p["reveal_date_asfrozen"], -SUPPLY_BEFORE_REVEAL) > p["supply_end"]]
+    inverted_now = [p for p in prints if p["supply_start"] > p["supply_end"]]
     gc_ev = [e for e in events if e["group"] == "gc_ever"]
 
+    def cnt(rows, grp):
+        return f"{sum(r['group'] == grp for r in rows):,}"
+
     L = [f"# Reveal dates and supply intervals — {tag}", "",
-         f"Script `scrapers/reveal_dates.py`, bulk `{bulk.name}` ({'hash checked against manifest' if not a.skip_hash else 'HASH NOT CHECKED'}). "
-         "Metadata only; no prices read.", "",
+         f"Script `scrapers/reveal_dates.py`, bulk `{bulk.name}` "
+         f"({'hash checked against manifest' if not a.skip_hash else 'HASH NOT CHECKED'}). Metadata only; no prices read. "
+         "Rules: PREREG 13b with deviations D2 (tier 2 per set × release date) and D3 (reveal capped at release); "
+         "see `prereg/DEVIATIONS.md`.", "",
          "## Counts", "",
          "| Rows | Game Changers (ever) | Donor frame | All (incl. timeline_other) |", "|---|---|---|---|",
-         f"| Paper printings | {sum(p['group']=='gc_ever' for p in prints):,} | {sum(p['group']=='donor' for p in prints):,} | {len(prints):,} |",
-         f"| Events, primary | {sum(e['group']=='gc_ever' and e['definition']=='primary' for e in events):,} | {sum(e['group']=='donor' and e['definition']=='primary' for e in events):,} | {sum(e['definition']=='primary' for e in events):,} |",
-         f"| Events, every printing | {sum(e['group']=='gc_ever' and e['definition']=='every_printing' for e in events):,} | {sum(e['group']=='donor' and e['definition']=='every_printing' for e in events):,} | {sum(e['definition']=='every_printing' for e in events):,} |",
-         f"| Sets touched | | | {len(srows):,} |", "",
-         "## Reveal tier used (1 own previewed_at | 2 set earliest | 3 WS6 article | 4 release − 42)", "",
-         "| Printings | Tiers 1 / 2 / 3 / 4 |", "|---|---|",
-         f"| All in scope | {tier_counts(prints)} |",
-         f"| Released ≥ {REPORT_FROM} | {tier_counts(recent)} |",
-         f"| Game Changers, released ≥ {REPORT_FROM} | {tier_counts([p for p in recent if p['group']=='gc_ever'])} |",
-         f"| Game Changer events (both definitions) | {tier_counts(gc_ev)} |", "",
-         f"## Non-memorabilia sets released ≥ {REPORT_FROM} with no previewed_at at all (tier 3 needs a WS6 article date)", ""]
-    if need_ws6:
-        L += ["| set | name | set_type | released | in-scope printings | primary |", "|---|---|---|---|---|---|"]
-        L += [f"| {r[0]} | {r[1]} | {r[2]} | {r[3]} | {r[10]} | {r[11]} |" for r in need_ws6]
+         f"| Paper printings | {cnt(prints, 'gc_ever')} | {cnt(prints, 'donor')} | {len(prints):,} |"]
+    for d in ("primary", "every_printing"):
+        es = [e for e in events if e["definition"] == d]
+        L.append(f"| Events, {d} | {cnt(es, 'gc_ever')} | {cnt(es, 'donor')} | {len(es):,} |")
+    L += [f"| Set × release-date groups touched | | | {len(G):,} |", "",
+          "## Reveal tier used (1 own previewed_at / 2 set × date earliest / 3 WS6 article / 4 release − 42)", "",
+          "| Printings | Tiers 1 / 2 / 3 / 4 |", "|---|---|",
+          f"| All in scope | {tier_counts(prints)} |",
+          f"| Released ≥ {REPORT_FROM} | {tier_counts(recent)} |",
+          f"| Game Changers, released ≥ {REPORT_FROM} | {tier_counts([p for p in recent if p['group'] == 'gc_ever'])} |",
+          f"| Game Changer events (both definitions) | {tier_counts(gc_ev)} |", "",
+          "## Effect of the deviations (metadata only)", "",
+          f"- Printings whose reveal date differs from the frozen-text reading: {len(changed):,} "
+          f"(Game Changers: {cnt(changed, 'gc_ever')})",
+          f"- Inverted supply intervals (start after end): frozen-text reading {len(inverted_frozen):,} "
+          f"(Game Changers {cnt(inverted_frozen, 'gc_ever')}); now {len(inverted_now):,}",
+          f"- Reveal capped at release (D3): {len(capped):,} (Game Changers {cnt(capped, 'gc_ever')})", "",
+          f"## Primary set × release-date groups released ≥ {REPORT_FROM} with no previewed_at (WS6 tier 3 candidates)", ""]
+    if need_p:
+        L += ["| set | name | set_type | released | in-scope printings without own preview |", "|---|---|---|---|---|"]
+        L += [f"| {r['set']} | {r['set_name']} | {r['set_type']} | {r['released_at']} | {r['in_scope_without_own_preview']} |"
+              for r in need_p]
     else:
-        L += ["None: every set in this range has a Scryfall previewed_at, so the WS6 tier never fires there."]
-    L += ["", "## Anomalies (reported, not corrected: the rule uses previewed_at as given)", "",
-          f"- Printings whose own previewed_at is after their released_at: {len(late)}"
-          + (f" (from {REPORT_FROM}: {sum(p['released_at'] >= REPORT_FROM for p in late)})" if late else ""),
-          f"- Printings whose own previewed_at is more than 365 days before release: {len(early)}",
-          f"- Sets whose earliest previewed_at is after the set's first release date: {len(set_late)}", ""]
-    for lab, rows in (("Late previews from " + REPORT_FROM, [p for p in late if p["released_at"] >= REPORT_FROM]),
-                      ("Previews > 365 days early", early)):
-        if rows:
-            L += [f"### {lab} (first 40)", "", "| card | set | released | previewed_at | source |", "|---|---|---|---|---|"]
-            L += [f"| {p['card']} | {p['set']} | {p['released_at']} | {p['previewed_at']} | {p['preview_source']} |"
-                  for p in rows[:40]]
-            L.append("")
+        L.append("None.")
+    L += ["", f"Non-primary groups in the same range with no previewed_at (sensitivity definition only): {len(need) - len(need_p)}.",
+          "", "## Anomalies (reported)", "",
+          f"- Printings whose own previewed_at is after their released_at: {len(late)}", ""]
+    if capped:
+        L += ["### Reveals capped at release (D3)", "", "| card | set | released | reveal before cap | tier |",
+              "|---|---|---|---|---|"]
+        L += [f"| {p['card']} | {p['set']} | {p['released_at']} | "
+              f"{p['previewed_at'] or grp_prev.get((p['set'], p['released_at']), '')} | {p['reveal_tier']} |"
+              for p in capped[:60]]
+        L.append("")
     out_m = COV / f"reveal_dates_{tag}_summary.md"
     out_m.write_text("\n".join(L) + "\n", encoding="utf-8", newline="\n")
 
@@ -370,8 +398,9 @@ def main():
         print(f"  {f.relative_to(REPO).as_posix()}  ({f.stat().st_size/1e6:.1f} MB)")
     print(f"\n  Printings: {len(prints):,}   tiers 1/2/3/4: {tier_counts(prints)}")
     print(f"  Released >= {REPORT_FROM}: tiers 1/2/3/4: {tier_counts(recent)}")
-    print(f"  Non-memorabilia sets >= {REPORT_FROM} with no previewed_at (WS6 needed): {len(need_ws6)}, "
-          f"of them primary set types: {sum(r[11] for r in need_ws6)}")
+    print(f"  Inverted intervals: frozen-text reading {len(inverted_frozen):,}, now {len(inverted_now):,}; "
+          f"capped reveals {len(capped):,}")
+    print(f"  Primary set x date groups >= {REPORT_FROM} with no previewed_at (WS6 candidates): {len(need_p)}")
     print("Commit those four files (stage them by name) and push.")
 
 
