@@ -8,11 +8,11 @@ Bulk: `data/raw/scryfall/2026-12-06/scryfall_default_cards.json`; 120,283 printi
 | 1 not Commander-legal | 2,769 |
 | 2/3 legality change or ever a Game Changer | 65 |
 | 4 first paper printing on/after cutoff (or none) | 6,526 |
-| 5 category patterns (after corrections) | 495 |
+| 5 category patterns (after corrections) | 501 |
 
-**Frame: 25,566 cards** — RL 526, nonRL 25,040.
+**Frame: 25,560 cards** — RL 525, nonRL 25,035.
 
-Draw seed (SHA-256 of `donor_frame_2026-12-06.csv`): `3c639bcfa5db19aa76c59e53510060a752dc76d80bba140a9953b4e7d7e0a4bf`
+Draw seed (SHA-256 of `donor_frame_2026-12-06.csv`): `a08f8edd20534dd458171365fe5cd9eb92aa01384c950ad058cd5dc3f998dbf0`
 
 ## Category matches (cards eligible under rules 1-4)
 | Category | Cards matched | Near-miss cards (review aid) |
@@ -23,15 +23,17 @@ Draw seed (SHA-256 of `donor_frame_2026-12-06.csv`): `3c639bcfa5db19aa76c59e5351
 
 Pattern hits (matches, not cards): ET1 48, MLD1 20, MLD2 15, MLD4 2, MLD5 4, T1 430
 
-Cards excluded per reason (a card can carry several): category:extra_turn 46, category:mld 34, category:tutor 416, game_changer_ever 64, legality_change_since_2023 7
+Cards excluded per reason (a card can carry several): category:extra_turn 46, category:mld 40, category:tutor 416, game_changer_ever 64, legality_change_since_2023 7
 
 ## Corrections applied (PREREG 13e)
 - Earwig Squad — tutor: keep (searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor)
+- Infernal Darkness — mld: exclude (every land (or every nonbasic land) produces only one kind of mana; definition: 'change what mana is produced by four or more lands per player')
 - Blood Moon — mld: exclude (named as mass land denial in WotC's 'Introducing Commander Brackets Beta' (2025-02-11))
 - Dark Supplicant — tutor: exclude (searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording)
 - Back to Basics — mld: exclude (keeps every nonbasic land tapped, the same scope as Blood Moon, which WotC names; definition: 'keep lands tapped')
 - Jester's Cap — tutor: keep (searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor)
 - Ecological Appreciation — tutor: exclude (searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording)
+- Storm Cauldron — mld: exclude (returns every land tapped for mana to its owner's hand; definition: 'regularly ... bounce lands')
 - Doomsday — tutor: exclude (searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording)
 - Denying Wind — tutor: keep (searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor)
 - Myr Incubator — tutor: keep (exiles artifact cards from your library to make tokens; no card reaches you)
@@ -39,19 +41,23 @@ Cards excluded per reason (a card can carry several): category:extra_turn 46, ca
 - Invasion of Arcavios // Invocation of the Founders — tutor: exclude (searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording)
 - Chandra, Heart of Fire — tutor: exclude (searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording)
 - Runed Crown — tutor: exclude (searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording)
+- Magus of the Moon — mld: exclude ('Nonbasic lands are Mountains', the same text as Blood Moon, which WotC names as mass land denial)
 - Arachnus Spinner — tutor: exclude (searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording)
 - Bitter Ordeal — tutor: keep (searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor)
 - Catch // Release — mld: keep (each player (or opponent) sacrifices one land; the WotC definition requires several lands, or four or more per player)
 - Haunting Echoes — tutor: keep (searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor)
 - Emrakul, the Promised End — extra_turn: keep (gives an opponent the extra turn as a drawback; the bracket category is extra turns for yourself)
+- Burning of Xinye — mld: exclude (target opponent destroys four of their lands; definition: destroy 'four or more lands per player')
 - Cyclone Summoner — mld: keep (destroys or bounces all permanents except lands; lands are spared, so it is not land denial)
 - Grim Reminder — tutor: keep (reveals a card and leaves it in the library; no card reaches you)
 - Rootwater Thief — tutor: keep (searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor)
+- Ritual of Subdual — mld: exclude (every land (or every nonbasic land) produces only one kind of mana; definition: 'change what mana is produced by four or more lands per player')
 - Neverending Torment — tutor: keep (searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor)
 - Elesh Norn // The Argent Etchings — mld: keep (destroys or bounces all permanents except lands; lands are spared, so it is not land denial)
 - From the Ashes — mld: keep (each destroyed land is replaced by a basic land; the WotC definition covers denial 'without replacing them')
 - Gate to the Afterlife — tutor: exclude (searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording)
 - Selective Memory — tutor: keep (exiles cards from your own library with no way to use them (deck thinning); no card reaches you)
+- Contamination — mld: exclude (every land (or every nonbasic land) produces only one kind of mana; definition: 'change what mana is produced by four or more lands per player')
 - Elspeth Tirel — mld: keep (destroys or bounces all permanents except lands; lands are spared, so it is not land denial)
 - Hokori, Dust Drinker — mld: exclude (lands don't untap during their controllers' untap steps; definition: 'keep lands tapped')
 - Manipulate Fate — tutor: keep (exiles cards from your own library with no way to use them (deck thinning); no card reaches you)

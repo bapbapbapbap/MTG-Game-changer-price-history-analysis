@@ -59,6 +59,7 @@ dd464a76-5f96-4e21-b7c6-4a476e7f9ce6,Brainspoil,nonRL,category:tutor
 a9f98ad5-e8d4-4142-a19f-3368b85d1c95,Bringer of the Black Dawn,nonRL,category:tutor
 bdec14d1-1b38-4223-869e-a0ffc76b2b0c,Brutalizer Exarch,nonRL,category:tutor
 8203c621-a1a0-4865-8c9a-0d4064c86107,Buried Alive,nonRL,category:tutor
+3a3cec13-4766-40d2-88e0-41bcdd5249e9,Burning of Xinye,nonRL,category:mld
 d551fae8-6b40-4118-b9db-29d2f5dff405,Burning-Rune Demon,nonRL,category:tutor
 652bfa31-b2eb-4cba-850f-1db02a83bb35,Call the Gatewatch,nonRL,category:tutor
 2e7a9ea9-f76c-4c12-950f-c613fa16cfa8,Captain Sisay,nonRL,category:tutor
@@ -86,6 +87,7 @@ cd3d79e9-c72e-4321-bca1-54505d51331a,Conduit of Ruin,nonRL,category:tutor
 32ebb029-9f03-49c9-b9bb-cb1954e2a324,Conflux,nonRL,category:tutor
 b63dad39-4dd5-4340-953e-b05df1a3c776,Congregation at Dawn,nonRL,category:tutor
 311a449d-dc74-46e6-9a47-6a597931f736,Consecrated Sphinx,nonRL,game_changer_ever
+4013b4c2-c9ed-4d14-90f0-97214ec1fded,Contamination,nonRL,category:mld
 f39e2611-c837-4ad7-b3a8-1ee48b74777c,Corpse Connoisseur,nonRL,category:tutor
 56204530-7ab5-4610-9570-fba2673725ad,Coveted Prize,nonRL,category:tutor
 28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,nonRL,game_changer_ever
@@ -235,6 +237,7 @@ cf0799f3-ef64-4fcc-924a-5265e52c9727,Impending Disaster,nonRL,category:mld
 09027657-bc9a-4702-88c1-e5b3534ad188,Increasing Ambition,nonRL,category:tutor
 aa5e9269-b1db-4bf0-a548-24f999f60e44,Inevitable Betrayal,nonRL,category:tutor
 9cd8ca01-e8a9-47ea-8899-b016a2dcaea8,Infectious Bloodlust,nonRL,category:tutor
+dd821fca-79a0-48a9-b1cf-5a496bc04f65,Infernal Darkness,nonRL,category:mld
 68a203a3-2283-4e29-b177-b3be43f76899,Infernal Tutor,nonRL,category:tutor
 4badd4e0-e5d7-4516-b220-cea2b02c79aa,Insidious Dreams,nonRL,category:tutor
 d79755c4-3c61-4fc8-8eb7-fbdc23951748,Instrument of the Bards,nonRL,category:tutor
@@ -283,6 +286,7 @@ d1dfb359-d8f9-491e-88f7-95193b220200,Long-Term Plans,nonRL,category:tutor
 3d268e48-3004-4384-bf52-e63243fb5e02,"Magda, Brazen Outlaw",nonRL,category:tutor
 487485a6-cf79-48c0-bea9-0ec6b3ee253c,Magistrate's Scepter,nonRL,category:extra_turn
 4bdffa67-e6b3-4588-b76e-c11db6f043ca,"Magosi, the Waterveil",nonRL,category:extra_turn
+6800d01c-345d-4932-a2a4-8df0fb1902f2,Magus of the Moon,nonRL,category:mld
 ff922641-142a-4774-be3e-36a5183fce2b,Magus of the Order,nonRL,category:tutor
 736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,nonRL,game_changer_ever
 98b88734-09e2-4209-a787-9b5b345391f9,Mana Vortex,RL,category:mld
@@ -390,6 +394,7 @@ a1e691f3-a3e9-4cfa-a761-d7e020364dfa,Regenerations Restored,nonRL,category:extra
 66e42be3-5125-41b4-9efe-8a6a66899bb6,Ringsight,nonRL,category:tutor
 982f70af-077f-40df-b2fe-7c80ebcc7712,Rise of the Eldrazi,nonRL,category:extra_turn
 d4cbf380-1a05-48ea-9187-de931b00866d,Rising Waters,nonRL,category:mld
+e0587218-206e-41ed-af3c-f06b7a668e90,Ritual of Subdual,RL,category:mld
 41c765a4-a9c9-4169-a9f1-74ededeb793c,"Rocco, Cabaretti Caterer",nonRL,category:tutor
 5b1dc298-403d-484d-90dd-e1c9b73e0188,Rootless Yew,nonRL,category:tutor
 9171248e-045e-4ed4-aa06-eea3ae3d8df0,Rowan's Stalwarts,nonRL,category:tutor
@@ -453,6 +458,7 @@ c4fa89c7-f00d-42ef-bd67-407a288cd054,Step Through,nonRL,category:tutor
 59b2a90e-542f-4fb0-b290-ac79dc2892a4,Stitch in Time,nonRL,category:extra_turn
 358789f9-7d87-411d-919e-d597da665cbd,Stoneforge Mystic,nonRL,category:tutor
 b3d99ea0-d61f-4394-8913-b4057c38ff3e,Stonehewer Giant,nonRL,category:tutor
+5a51b168-02d1-4eb4-8ccc-614ab6f6cffa,Storm Cauldron,nonRL,category:mld
 782dcbc4-5a11-42f5-b8d9-4572e36d45b3,Summoner's Pact,nonRL,category:tutor
 139b0fd5-8aa7-4b36-ab5d-cbf398381c6d,Sun-Blessed Mount,nonRL,category:tutor
 fddc93a2-912e-402a-9d0e-34f778e659ea,Sunder,nonRL,category:mld
