@@ -45,6 +45,9 @@ in advance with a declared sensitivity analysis.
   the canonical copy. Claude's cloud workspace cannot reach MTGGoldfish, eBay, or TCGplayer.
 - chud does not write code. Every run step must be a copy-paste PowerShell block, and every
   script must print what it did.
+- Every PowerShell block starts with
+  `cd C:\Users\Jacobi\Documents\MTG-Game-changer-price-history-analysis`, so it works from any
+  window. chud does not keep track of the working folder.
 - Scraping must be polite: identify the client, throttle requests, cache responses, and resume
   after interruption.
 
