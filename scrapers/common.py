@@ -11,7 +11,8 @@ REPO = Path(__file__).resolve().parent.parent
 UA = ("GC-price-study/1.0 (non-commercial research; "
       "https://github.com/bapbapbapbap/MTG-Game-changer-price-history-analysis)")
 DELAY = {"www.mtggoldfish.com": 6.0, "www.pricecharting.com": 6.0, "mtgtop8.com": 6.0,
-         "api.scryfall.com": 0.2, "data.scryfall.io": 1.0}
+         "api.scryfall.com": 0.2, "data.scryfall.io": 1.0,
+         "web.archive.org": 5.0, "edhrec.com": 6.0, "json.edhrec.com": 6.0}
 
 
 def _decode(body, headers):
