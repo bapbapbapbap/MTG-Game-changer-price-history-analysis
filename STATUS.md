@@ -4,7 +4,7 @@ Claim a workstream before starting it, and update its row when you stop.
 
 | ID | Workstream | Branch | Owner | State |
 |---|---|---|---|---|
-| WS0 | eBay Product Research archive (time-sensitive) | `ws/ebay-archive` | chud + Claude instance | in progress |
+| WS0 | eBay Product Research archive (time-sensitive) | `ws/ebay-archive` | chud + Claude (ebay session) | link page + parser ready (2026-12-06); chud saves 66 pages; basket pending OP-h |
 | WS-P | Preregistration draft | `main` (PREREG.md, OPEN.md) | Claude (setup session) | skeleton up |
 | WS1 | Membership timeline from WotC announcements (no prices) | `main` | Claude (setup session) | done; reconciles to Scryfall 53; WotC-text check pending |
 | WS6 | Reprint-event table from "Collecting [Set]" articles + Scryfall release dates for ALL paper printings, tracked or not (OPEN-13 item 2; no prices) | `ws/reprints` | — | unclaimed |

@@ -12,3 +12,4 @@ in-study cards) before the prereg is frozen: date, who saw it, what was seen, an
 - standing · chud · General knowledge of the MTG market as an active player and collector. **chud: add specifics (cards whose price moves around list events you recall).**
 
 ## Since the repo was created
+- 2026-12-06 · chud · eBay Product Research summaries and charts for the 66 ever-listed Game Changers were on screen during the hand-saves; not studied · eBay Seller Hub

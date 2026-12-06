@@ -29,7 +29,7 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
 
 ## Open — in priority order
 0. ~~Goldfish → Scryfall printing map~~ done 2026-12-06: all 664 series mapped, 82% of legal paper printings tracked, OPEN-13 check passed (`prereg/coverage/goldfish_gc_ever_findings.md`). Still open: preorder points before release; one series per printing when 181 rows share printings (rule stated in findings). Re-run the map for each donor batch.
-1. **eBay volume layer: keep or drop?** It needs manual Product Research pulls. Time one card first. If kept: build the saved-page parser and decide OP-h (do category-level trend pulls first, then a random basket with the seed committed).
+1. ~~eBay volume layer: keep or drop?~~ **Kept (2026-12-06).** One hand-saved page per card: open `scrapers/ebay_links.html`, Ctrl+S / Enter / Ctrl+W per tab, then `py scrapers\ebay_parse.py`. Weekly counts decode exactly (Mabel test: 157 weeks, residual ≤ 0.17 px). Still open: OPEN-17 (search rule / title noise) and OP-h (comparison basket; same link page with `--cards`). Pre-launch weeks start leaving eBay's 3-year window on 2027-02-11.
 2. **Smallest effect of interest (OP-i):** proposal is to anchor it to the typical Goldfish buy/sell spread on out-of-study cards.
 3. **Play60:** check MTGTop8's ToS, then build the decklist scraper (crawl-delay 5).
 4. **Donor procedure as algorithms:** floor, d, strata, J ≥ 39, RL minimum (OP-g); preorder handling in the pre-window.

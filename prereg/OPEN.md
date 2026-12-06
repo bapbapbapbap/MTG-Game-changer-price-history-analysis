@@ -89,3 +89,16 @@ days in it, and whether a card's untracked paper printings are simply absent fro
 
 **OPEN-16 — RESOLVED: manual only.** eBay's User Agreement and Terapeak terms ban automated access, including LLM-driven browsers. chud saves pages by hand and a local parser reads them. Original text: eBay pull method. Manual paging or automated. eBay's terms restrict automated
 extraction, and the risk falls on chud's account.
+ *Method (2026-12-06):* one hand-saved page per card. `scrapers/ebay_links.py` builds a page of fixed search links; chud saves each as Chrome "Webpage, Single File"; `scrapers/ebay_parse.py` turns the saved "Total sold" chart back into weekly sale counts (method in `docs/ebay-volume-method.md`). Grouped OR-searches were tested and rejected: they cannot drop single cards (reprints) and shrink the volume model to ~5 units.
+
+**OPEN-17 — eBay search rule and title noise.** *Default used for the 2026-12-06 pull (Claude; chud to
+confirm):* one search per card, the exact card name in quotes (front face for double-faced cards),
+category CCG Individual Cards (183454), Sold tab, last 3 years, no other filters. Known risk: short or
+generic names also match longer names or other games (Goldfish already showed *Farewell to Arms* and
+*Necropotence Avatar*; *Intuition*, *Gamble*, *Humility* are similar). `prereg/coverage/ebay_<run>.csv`
+flags other-game and proxy/custom titles among the 50 saved top listings, without values. Options:
+(a) accept the noise as part of the lower-bound count; (b) re-pull flagged cards with exclusions
+(`-"Farewell to Arms"`), each exclusion listed here before freeze; (c) drop flagged cards from the volume
+model only. Also open: whether the weekly average sold price in the same files (all printings mixed)
+serves any prereg analysis, or stays unparsed.
+

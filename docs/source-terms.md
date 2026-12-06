@@ -23,3 +23,12 @@ Every source must be cleared here before a scraper is written for it. Record wha
 - Raw content is not used to train any model (Goldfish `ai-train=no`), and it stays local (`data/raw/`, gitignored).
 - Claude sessions see code, manifests, coverage metadata and, after the freeze, derived statistics. They do not see bulk raw page content.
 - Requests are throttled and cached, and no URL is fetched twice.
+
+## For the paper: access to marketplace sales data
+eBay owns TCGplayer (acquisition announced 2022), the largest US singles marketplace, and eBay
+itself. Both bar automated research access: TCGplayer's terms forbid scraping and combining its
+pricing with other data; eBay's User Agreement and Product Research terms forbid any automated
+means, and Product Research has no export. The volume layer is therefore hand-saved, eBay-only, and
+a lower bound. chud's position, for the paper's discussion: sales records of a public market
+square are public-interest data, and one owner closing both of the largest US venues to research
+is a barrier the paper names and condemns. chud declines to request access from eBay or TCGplayer.
