@@ -3,6 +3,7 @@
 Three steps, run in order:
 
   python scrapers/edhrec_wayback.py probe      # robots.txt + schema check on ONE out-of-study card
+  python scrapers/edhrec_wayback.py format     # when archived pages stopped carrying stats (out of study)
   python scrapers/edhrec_wayback.py cdx        # list every Wayback capture of EDHREC card pages
   python scrapers/edhrec_wayback.py coverage   # join captures to the study's cards; coverage report
 
@@ -247,6 +248,73 @@ def probe_card(f, name, edh_ok, json_ok):
 
 
 
+# ---------------------------------------------------------------- format
+FORMAT_CARDS = ["Mabel, Heir to Cragflame", "Pawpatch Formation", "Three Tree City",
+                "Season of the Burrow", "Fear of Missing Out", "Ygra, Eater of All"]
+
+
+def out_of_study(names):
+    """Names that no rule can put in either sample: never a Game Changer and not in the donor frame."""
+    with open(GC_EVER, encoding="utf-8") as fh:
+        gc = {r["card"] for r in csv.DictReader(fh)}
+    with open(FRAME, encoding="utf-8") as fh:
+        fr = {r["card"] for r in csv.DictReader(fh)}
+    return [n for n in names if n not in gc and n not in fr]
+
+
+def page_has_stats(body, name):
+    text = body.decode("utf-8", "replace")
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', text, re.S)
+    if m:
+        try:
+            card = json.loads(m.group(1))["props"]["pageProps"]["data"]["container"]["json_dict"]["card"]
+            return "num_decks" in card and "potential_decks" in card, "next_data"
+        except (KeyError, TypeError, json.JSONDecodeError):
+            return False, "next_data_without_card_stats"
+    if "self.__next_f.push" in text:
+        flat = text.replace('\\"', '"')
+        return '"potential_decks":' in flat, "streamed"
+    return False, "other"
+
+
+def cmd_format(args):
+    """For out-of-study cards, open each HTTP-200 capture from 2026-03-01 on and record whether it
+    carries the card's own stats. Prints dates and yes/no only."""
+    raw = REPO / f"data/raw/wayback/{args.pull}"
+    f = Fetcher(raw, log=say)
+    cards = out_of_study(FORMAT_CARDS)
+    dropped = sorted(set(FORMAT_CARDS) - set(cards))
+    if dropped:
+        say(f"Dropped as possibly in study: {dropped}")
+    results = []
+    for name in cards:
+        slug = slug_candidates(name)[0]
+        q = f"{CDX}?url=edhrec.com/cards/{slug}&from=20260301&to=20261206&fl=timestamp,original,statuscode"
+        st, body = f.get(q, f"format/cdx_{slug}.txt", soft=True)
+        rows = [ln.split() for ln in body.decode().splitlines() if ln.strip()] if st == 200 else []
+        rows = [r for r in rows if len(r) >= 3 and r[2] == "200"]
+        say(f"{name}: {len(rows)} captures since 2026-03-01")
+        for ts, orig, _ in rows:
+            s2, b2 = f.get(f"https://web.archive.org/web/{ts}id_/{orig}", f"format/{slug}_{ts}.bin", soft=True)
+            if s2 != 200:
+                say(f"  {ts[:8]}  HTTP {s2}")
+                continue
+            ok, kind = page_has_stats(b2, name)
+            results.append((ts[:8], ok, kind, name))
+            say(f"  {ts[:8]}  stats {'yes' if ok else 'NO '}  ({kind})")
+    yes = sorted(d for d, ok, _, _ in results if ok)
+    no = sorted(d for d, ok, _, _ in results if not ok)
+    last_yes = yes[-1] if yes else None
+    first_no_after = next((d for d in no if last_yes is None or d > last_yes), None)
+    say(f"\nLast capture with stats: {last_yes}   first capture without stats after it: {first_no_after}")
+    if last_yes and first_no_after:
+        say(f"Switch window: {last_yes} – {first_no_after}. Cutoff rule (AMENDMENT-1 A2): captures after "
+            f"{last_yes} are not counted.  Next:  coverage --pull {args.pull} --until {last_yes}")
+    elif last_yes and not no:
+        say("Every capture checked carries stats; no cutoff needed (coverage without --until).")
+    write_manifest(raw, REPO / f"data/manifests/wayback_{args.pull}.sha256")
+
+
 # ---------------------------------------------------------------- cdx
 def cmd_cdx(args):
     raw = REPO / f"data/raw/wayback/{args.pull}"
@@ -284,7 +352,7 @@ def cmd_cdx(args):
 
 
 # ---------------------------------------------------------------- coverage
-def read_captures(raw):
+def read_captures(raw, until=None):
     """{key: {slug: sorted [date]}} for main card pages with HTTP 200; plus status/type tallies."""
     caps = {k: defaultdict(list) for k in PREFIXES}
     tallies = {k: {"status": Counter(), "mime": Counter(), "subpages": 0, "rows": 0} for k in PREFIXES}
@@ -301,7 +369,7 @@ def read_captures(raw):
                 t["rows"] += 1
                 t["status"][st] += 1
                 t["mime"][mime] += 1
-                if st != "200" or len(ts) < 8:
+                if st != "200" or len(ts) < 8 or (until and ts[:8] > until):
                     continue
                 d = dt.date(int(ts[:4]), int(ts[4:6]), int(ts[6:8]))
                 if key == "top":
@@ -346,7 +414,7 @@ def cmd_coverage(args):
     raw = REPO / f"data/raw/wayback/{args.pull}"
     if not (raw / "cdx").exists():
         sys.exit(f"No CDX pages under {raw}. Run: python scrapers/edhrec_wayback.py cdx --pull {args.pull}")
-    caps, tallies, top_paths = read_captures(raw)
+    caps, tallies, top_paths = read_captures(raw, args.until)
 
     cards = []  # (name, group)
     with open(GC_EVER, encoding="utf-8") as fh:
@@ -441,7 +509,9 @@ def cmd_coverage(args):
     L = [f"# EDHREC on the Wayback Machine — coverage, pull {args.pull}", "",
          "Capture metadata only (URL, date, HTTP status, MIME type). No EDHREC value for any in-study card",
          "was read. Captures between " + FROM + " and " + TO + " (PREREG item 8 data end). Script:",
-         "`scrapers/edhrec_wayback.py coverage`. Per-card table: `" + out_csv.name + "`.", "",
+         "`scrapers/edhrec_wayback.py coverage`. Per-card table: `" + out_csv.name + "`.",
+         (f"Captures after {args.until} are not counted (format cutoff, AMENDMENT-1 A2)." if args.until
+          else "No format cutoff applied."), "",
          "Capture counts follow how often people and crawlers visit a page, which tracks popularity. Do not",
          "sort or select cards by them; they are reported to fix the measurement rule (AMENDMENT-1 A2).", "",
          "## Index rows by prefix", "", "| Prefix | Rows | HTTP status | Top MIME types | Filtered-view subpages (200) |",
@@ -516,11 +586,12 @@ def cmd_coverage(args):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("step", choices=["probe", "cdx", "coverage"])
+    ap.add_argument("step", choices=["probe", "format", "cdx", "coverage"])
     ap.add_argument("--pull", default=dt.date.today().isoformat(),
                     help="pull date folder under data/raw/wayback/ (reuse it to resume)")
+    ap.add_argument("--until", default=None, help="coverage: ignore captures after this YYYYMMDD")
     args = ap.parse_args()
-    {"probe": cmd_probe, "cdx": cmd_cdx, "coverage": cmd_coverage}[args.step](args)
+    {"probe": cmd_probe, "format": cmd_format, "cdx": cmd_cdx, "coverage": cmd_coverage}[args.step](args)
 
 
 if __name__ == "__main__":
