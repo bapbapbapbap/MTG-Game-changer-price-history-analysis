@@ -58,10 +58,10 @@ only because the rules are frozen first and the scripts apply them without anyon
      effect = 0, two-sided. **H6b:** the listed-period effect is below +Δ (one-sided non-superiority, the
      long-run form of H3). Its moderator terms join the H2 family. The launch cohort is the main source
      of data here.
-   - **H5 (volume, secondary):** eBay weekly sales counts change at addition (two-sided). Rejection
-     shows a volume response; non-rejection is reported as inconclusive, because no convention gives a
-     smallest volume effect of interest. Read jointly with the price result: price and volume up
-     together point to a demand shift.
+   - **H5 — demoted to exploratory (chud, 2026-12-06).** eBay sales volume isn't part of the price
+     question. The volume model (19d) still runs and is reported as exploratory; if it proves useful,
+     that is a finding for later work, not a preregistered test. The label H5 is kept so the numbering of
+     H6 doesn't change.
 
 ## Data description
 5. **Datasets**
@@ -69,7 +69,7 @@ only because the rules are frozen first and the scripts apply them without anyon
    |---|---|---|---|
    | MTGGoldfish | Daily paper price per printing and finish | Main outcome (§19) | Game Changers pulled 2026-12-05; donors in phase D |
    | Scryfall | Card and printing metadata (legality, Reserved List, set type, release and preview dates, promo types, prices for the donor screen) | Frame, filters, supply events | Bulk data; donor frame in phase D |
-   | eBay Product Research | Weekly sold counts per card search (3-year window) | H5 | Game Changers saved 2026-12-06; donors in phase D, before 2027-02-11 |
+   | eBay Product Research | Weekly sold counts per card search (3-year window) | Exploratory volume model (19d) | Game Changers saved 2026-12-06; donors in phase D, before 2027-02-11 |
    | MTGTop8 | Top-8 decklists, 60-card formats | Play60 control and moderator | Phase D |
    | PriceCharting | Individual dated sales, under-cap tabs only | Exploratory outlier-printing model (item 25) | Phase D, optional |
    | WotC announcements | List membership and dates | Treatment | `data/membership/timeline.csv` |
@@ -332,9 +332,9 @@ only because the rules are frozen first and the scripts apply them without anyon
     bracket updates fall inside listed windows. Their common part is absorbed by the week effects; a
     differential effect on listed cards is not, and is part of what H6 measures.
 
-    **(d) H5 volume model.** Weekly eBay sold counts per card, Poisson pseudo-maximum likelihood (Santos
+    **(d) Volume model (exploratory, formerly H5).** Weekly eBay sold counts per card, Poisson pseudo-maximum likelihood (Santos
     Silva & Tenreyro 2006) with card × stack and week × stack fixed effects, Post × Treat for additions,
-    same cards and donors as (b). eBay counts come in Monday–Sunday calendar weeks, so H5 uses that grid:
+    same cards and donors as (b). eBay counts come in Monday–Sunday calendar weeks, so this model uses that grid:
     week 0 is the calendar week containing *e*, and the lead, pre and post windows keep their lengths in
     those weeks. Cards whose 50 saved top listings include any other-game title leave the volume model,
     treated and donor alike (OPEN-17 option c: Force of Will, Gamble, Survival of the Fittest, Intuition
@@ -374,7 +374,7 @@ only because the rules are frozen first and the scripts apply them without anyon
     follow 13g.
 
 22. **Inference criteria**
-    - α = .05 two-sided for H1, H2, H4a, H5 and H6a; H3 and H6b one-sided at .05, i.e. the upper limit of
+    - α = .05 two-sided for H1, H2, H4a and H6a; H3 and H6b one-sided at .05, i.e. the upper limit of
       the 90% interval below +Δ; H4b by TOST at .05, i.e. the 90% interval inside ±Δ (OPEN-3). **[conv]**
     - Standard errors are clustered by card. Because the treated clusters are few (about 18 additions, 9
       removals, 10 in H4, about 58 in H6, by the design-stage check), p-values and intervals come from the wild cluster restricted bootstrap with
@@ -384,9 +384,8 @@ only because the rules are frozen first and the scripts apply them without anyon
       Benjamini–Hochberg at q = .05 across that family of up to 12 (Benjamini & Hochberg 1995).
     - **H3:** β_add,post < +Δ.
     - **H4a:** Treat × PostRemoval = 0 in (c). **H4b:** the same coefficient inside ±Δ.
-    - **H5:** Post × Treat = 0 in (d).
     - **H6a:** Treat × Listed = 0 in (c2). **H6b:** Treat × Listed < +Δ.
-    - H1, H3, H4, H5 and H6 ask different questions (short window, long run, reversal, volume) and are not corrected against each other. Every estimate is
+    - H1, H3, H4 and H6 ask different questions (short window, long run, reversal) and are not corrected against each other. Every estimate is
       reported with its interval whether or not it crosses a threshold.
 
 23. **Contingencies**
@@ -397,7 +396,7 @@ only because the rules are frozen first and the scripts apply them without anyon
     - A source outage or a changed endpoint during phase D: resume from cache; if a series can't be
       re-collected, it is missing under item 14.
     - A treated card-stack dropped by 13b: counted and listed, not replaced.
-    - Donor eBay pages not saved by 2027-02-11: H5 runs with the donors that have pages, and the shortfall
+    - Donor eBay pages not saved by 2027-02-11: the exploratory volume model runs with the donors that have pages, and the shortfall
       is reported.
     - A moderator with no variation: item 19(b) rule.
 
@@ -413,7 +412,6 @@ only because the rules are frozen first and the scripts apply them without anyon
     - Launch stack added to H1–H3, with its post-window extended to the day before the April event.
     - H3, H4b and H6b at Δ/2 and 2Δ.
     - H6 by cohort; H6 without the launch cohort; H6 with every paper printing as a supply event.
-    - H5 without cards whose eBay counts are approximate.
     - Rambachan & Roth (2023) relative-magnitude bounds on the pooled post effects, M̄ ∈ {0.5, 1}.
     - Placebo-permutation inference (each donor in turn as a fake treated card) where J ≥ 39.
 
@@ -429,6 +427,9 @@ only because the rules are frozen first and the scripts apply them without anyon
       descriptive.
     - Measurement check: Goldfish weekly prices vs. PriceCharting realized sales on regular printings over
       the months PriceCharting covers.
+    - Volume model (19d, formerly H5): eBay weekly sold counts at addition, read jointly with the price
+      results (price and volume up together point to a demand shift); approximate-count cards dropped as
+      a check.
     - The eBay all-MTG market series as an alternative volume control.
 
 ## References

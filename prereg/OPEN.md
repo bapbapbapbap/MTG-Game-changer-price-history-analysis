@@ -16,7 +16,7 @@ remains before the freeze is chud's: the sign-off, the knowledge log, and the OS
 | OPEN-3 α | .05 two-sided; H3 one-sided .05 | convention | PREREG 22 |
 | OPEN-4 Filtered mean | Dropped | rule (each series adds a test; the panel uses printings, not a card mean) | — |
 | OPEN-6 Candidate changes | Demand-side framing: yes. Foil × printing panel: yes (the model). Both benchmarks: yes, as RL / non-RL segment effects. Positive control: yes. Pack-odds buckets: yes, in the exploratory design-3 model. EDHREC snapshots: no (extra scrape with no analysis needing it) | rule | PREREG 19, 25 |
-| OPEN-7 Inference structure | H1 joint, H2 moderators with BH, H3 non-superiority vs. Δ, H4a residue (≠ 0) + H4b full reversal (TOST ±Δ), H5 volume (non-rejection = inconclusive), H6a/H6b listed-period effect (= 0; < +Δ), moderators of H6 in the H2 family; all moderators non-directional | rule (no convention fixes the signs) + conventions | PREREG 4, 22 |
+| OPEN-7 Inference structure | H1 joint, H2 moderators with BH, H3 non-superiority vs. Δ, H4a residue (≠ 0) + H4b full reversal (TOST ±Δ), volume model exploratory (H5 demoted by chud, 2026-12-06), H6a/H6b listed-period effect (= 0; < +Δ), moderators of H6 in the H2 family; all moderators non-directional | rule (no convention fixes the signs) + conventions | PREREG 4, 22 |
 | OPEN-8 Windows | 9-week lead window (MacKinlay 60-day gap), 52-week pre-window | convention | PREREG 13b |
 | OPEN-9 Post-period length | Ends before the next list event's lead window (one list update per stack): 17 / 6 / 42 weeks | rule + sensitivity (not cut) | PREREG 13b |
 | OPEN-10 Weekly sampling | Event-aligned 7-day weeks, median of ≥ 3 daily points | lean + sensitivity (last point) | PREREG 12 |

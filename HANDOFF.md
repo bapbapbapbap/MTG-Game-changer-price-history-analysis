@@ -26,7 +26,7 @@ Then: tag `prereg-v1`, file on OSF with the tag's commit hash.
 5. Reveal-date table (WS6) from Scryfall `preview.previewed_at`, fallbacks in codebook.
 6. MTGTop8 play data (Play60). Terms checked: no ToS found; crawl-delay 5.
 7. Reference sample for Δ (item 20), out-of-study cards only.
-8. Then phase E: positive control → placebo power check → H1–H5 → robustness → exploratory.
+8. Then phase E: positive control → placebo power check → H1–H4, H6 → robustness → exploratory.
 
 ## Pilot facts (`prereg/pilot/findings_*.md`)
 - **Goldfish:** `/price_history_component?card_uuid=…&type=paper` with the XHR header gives daily history
