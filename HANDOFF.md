@@ -54,6 +54,15 @@ Steps 5–7 (reveal dates, MTGTop8, reference sample) don't depend on the frame 
 - **Frame:** 10 of the 53 current Game Changers are on the Reserved List; 26,111 donor-eligible names before
   price rules and category exclusions (534 RL).
 
+## Notes for the next session (2026-12-06)
+- **Do step 5 before step 2.** Floor, d and strata (13f–g) need the Game Changer supply intervals, which need
+  reveal dates. Scryfall's `preview.previewed_at` is in the 2026-12-06 bulk on chud's laptop
+  (`data/raw/scryfall/2026-12-06/scryfall_default_cards.json`), so step 5 needs no new download.
+- **`data/membership/timeline.csv` line endings:** main stores it with CRLF though `.gitattributes` says LF, so
+  git shows it as modified in a fresh clone. Never `git commit -a`; stage files by name.
+- Bulk-index lookup: Scryfall's `/bulk-data` entry may lack the download key; `donor_frame.py` and
+  `pilot.py` both fall back to the entry's own `uri`.
+
 ## Working style that worked
 chud runs every script from PowerShell (Python 3.14.2) and pushes. Claude reads results from the repo.
 Every run block starts with `cd C:\Users\Jacobi\Documents\MTG-Game-changer-price-history-analysis`.
