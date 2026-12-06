@@ -77,6 +77,9 @@ days in it, and whether a card's untracked paper printings are simply absent fro
    (§6) only if they are already on the OP-b outlier list and PriceCharting has sales for them.
 4. **Check before freeze:** after the Goldfish → Scryfall map, report per card the share of its
    paper printings that are tracked. If any card loses its most-played printing, revisit.
+   *Result (2026-12-06):* 625/761 legal paper printing-finishes tracked (82%; per card 0.33–1.00,
+   median 0.85). Every card keeps a tracked ordinary printing. Details in
+   `prereg/coverage/goldfish_gc_ever_findings.md`.
 
 **OPEN-14 — Credit and venue.** OSF account and embargo; how Claude's contribution is credited.
 

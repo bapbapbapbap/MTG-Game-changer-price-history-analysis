@@ -11,4 +11,4 @@ Claim a workstream before starting it, and update its row when you stop.
 | WS7 | Archive Mota PDF (Wayback + local + SHA-256) | `ws/mota-archive` | — | unclaimed |
 | WS-F | Pilot v1 (scrapers/pilot.py): Scryfall fields, Goldfish + PriceCharting page structure, MTGTop8 robots | `main` | Claude (setup session) + chud runs it | script ready |
 | WS-S | Goldfish scraper (scrapers/goldfish.py), blind; 66 ever-listed GCs first | `main` | Claude (coverage session) + chud runs it | gc_ever pulled 2026-12-05; name-match fix (`same_card`) needs a cached re-run (`--run 2026-12-05`); findings in `prereg/coverage/goldfish_gc_ever_findings.md` |
-| WS-M | Goldfish → Scryfall printing map (scrapers/map_scryfall.py), metadata only, reads the pilot's local Scryfall bulk | `main` | Claude (coverage session) + chud runs it | script ready; tested on synthetic Scryfall data only |
+| WS-M | Goldfish → Scryfall printing map (scrapers/map_scryfall.py), metadata only, reads the pilot's local Scryfall bulk | `main` | Claude (coverage session) + chud runs it | done for gc_ever (2026-12-06); rerun per donor batch |

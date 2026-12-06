@@ -51,3 +51,42 @@ metadata columns only (card, URL, uuid, label, n_days, first, last, status). No 
 - Mapping each Goldfish printing to a Scryfall printing (set + collector number), needed for the
   memorabilia filter (OP-a), the foil moderator, and the outlier list (OP-b).
 - Preorder points before each set's release date (HANDOFF pilot facts).
+
+## Goldfish → Scryfall map (2026-12-06)
+`scrapers/map_scryfall.py`. chud ran it once on the laptop against the pilot's Scryfall bulk
+(manifest `pilot_*_2026-12-05`), which exported `scryfall_printings_gc_ever.csv` (627 printings,
+metadata only, no price fields). Claude then refined the rules and regenerated the map offline
+(`--printings`). Anyone can reproduce the committed outputs with `py scrapers\map_scryfall.py --printings`.
+
+**Every one of the 664 Goldfish series maps to a Scryfall printing.** Of the 910 rows: 748 exact
+(set + number + finish), 16 judge gifts, 7 Mystery Booster 1, 92 set-only (old sets with no number
+in the Goldfish URL, box toppers, World Championship decks by player initials), 11 number-only
+(Goldfish promo groupings such as `prerelease-cards`), 7 duplicate pages filed under another
+Goldfish set, 6 by elimination. Unresolved: 10 conflict rows, 5 ambiguous, 3 none. All but two
+are empty or MTGO-only pages. The exceptions: Arena League Enlightened Tutor (Goldfish number 9
+matches nothing in Scryfall), and a second Secret Lair page for Notion Thief whose printing is
+already tracked through another page.
+
+Goldfish/Scryfall differences the rules handle (each stated in the script):
+- Goldfish omits features its set implies (Secret Lair is not labeled borderless). Features rank
+  candidates; they don't veto a unique set + number + finish match.
+- Goldfish omits (F) on foil-only products (From the Vault, Expeditions, Inventions, box toppers).
+  A single-finish printing may stand in when no strict finish fits.
+- Prerelease and stamped promos share Goldfish's base number (NEO 13); Scryfall files them as 13s/13p.
+- The List: Goldfish `1852` = Scryfall `C18-52`.
+- **Scryfall has folded Mystery Booster 1 into The List** (`plst`, dated 2019-11-07). Goldfish keeps
+  `mystery-booster/…` and `the-list/…` pages for what Scryfall holds as one printing. Both are
+  mapped to it and flagged as duplicates. Whether they are physically distinct products is not
+  settled here.
+- Goldfish has phantom `-foil` pages for sets that had no foils (Tempest, Mirage). They are empty
+  and map as duplicates of the nonfoil printing.
+- 181 rows share a printing with another row. The panel builder must pick one series per printing
+  (exact tier first, then the page with data).
+
+**Coverage, memorabilia excluded (OP-a):** Goldfish tracks 625 of 761 paper printing-finishes
+(82%). The minimum per card is Bolas's Citadel at 0.33; the median is 0.85. Untracked: Secret Lair
+(50 incl. Countdown), Final Fantasy: Through the Ages 12, Mystery Booster 2 9, Mystical Archive 6,
+The Zeta Set 6, Multiverse Legends 6, plus scattered promos (`scryfall_untracked_gc_ever.csv`).
+**OPEN-13 check passed:** every card keeps at least one tracked ordinary printing (expansion, core,
+masters, commander, eternal, draft innovation, and so on). 21 cards rely on a single ordinary set
+type, mostly Reserved List and single-set cards.

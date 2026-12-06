@@ -1,67 +1,67 @@
-card,paper_printing_finishes,tracked_by_goldfish,share_tracked
-Ad Nauseam,8,4,0.500
-Ancient Tomb,21,13,0.619
-Aura Shards,9,3,0.333
-Biorhythm,7,4,0.571
-Bolas's Citadel,12,2,0.167
+card,paper_printing_finishes_excl_memorabilia,tracked_by_goldfish,share_tracked
+Ad Nauseam,8,7,0.875
+Ancient Tomb,19,15,0.789
+Aura Shards,9,6,0.667
+Biorhythm,7,5,0.714
+Bolas's Citadel,12,5,0.417
 "Braids, Cabal Minion",7,7,1.000
-Chrome Mox,20,10,0.500
-Coalition Victory,5,4,0.800
-Consecrated Sphinx,17,10,0.588
-Crop Rotation,24,10,0.417
-Cyclonic Rift,25,17,0.680
-Deflecting Swat,10,6,0.600
-Demonic Tutor,33,13,0.394
-Drannith Magistrate,9,6,0.667
-Enlightened Tutor,16,11,0.688
-Expropriate,6,2,0.333
-Farewell,26,18,0.692
-Field of the Dead,12,5,0.417
-Fierce Guardianship,12,5,0.417
-Food Chain,11,6,0.545
-Force of Will,23,13,0.565
-Gaea's Cradle,5,2,0.400
-Gamble,17,12,0.706
+Chrome Mox,18,14,0.778
+Coalition Victory,5,5,1.000
+Consecrated Sphinx,17,14,0.824
+Crop Rotation,24,17,0.708
+Cyclonic Rift,25,21,0.840
+Deflecting Swat,9,8,0.889
+Demonic Tutor,28,24,0.857
+Drannith Magistrate,9,7,0.778
+Enlightened Tutor,14,13,0.929
+Expropriate,6,6,1.000
+Farewell,25,19,0.760
+Field of the Dead,12,8,0.667
+Fierce Guardianship,12,9,0.750
+Food Chain,10,10,1.000
+Force of Will,19,18,0.947
+Gaea's Cradle,2,2,1.000
+Gamble,17,16,0.941
 Gifts Ungiven,14,14,1.000
 Glacial Chasm,2,2,1.000
 Grand Arbiter Augustin IV,13,11,0.846
-Grim Monolith,4,4,1.000
+Grim Monolith,2,2,1.000
 Humility,1,1,1.000
-Imperial Seal,7,6,0.857
-Intuition,2,1,0.500
-Jeska's Will,13,6,0.462
-"Jin-Gitaxias, Core Augur",12,7,0.583
-"Kinnan, Bonder Prodigy",10,7,0.700
+Imperial Seal,7,7,1.000
+Intuition,2,2,1.000
+Jeska's Will,12,9,0.750
+"Jin-Gitaxias, Core Augur",12,10,0.833
+"Kinnan, Bonder Prodigy",10,8,0.800
 Lion's Eye Diamond,1,1,1.000
-"Lutri, the Spellchaser",12,6,0.500
-Mana Vault,23,15,0.652
-Mishra's Workshop,2,1,0.500
+"Lutri, the Spellchaser",12,10,0.833
+Mana Vault,19,15,0.789
+Mishra's Workshop,1,1,1.000
 Mox Diamond,2,2,1.000
-Mystical Tutor,18,15,0.833
-"Narset, Parter of Veils",17,6,0.353
-Natural Order,13,4,0.308
-Necropotence,18,12,0.667
-Notion Thief,11,6,0.545
-Opposition Agent,11,4,0.364
-Orcish Bowmasters,12,7,0.583
+Mystical Tutor,17,17,1.000
+"Narset, Parter of Veils",17,12,0.706
+Natural Order,13,11,0.846
+Necropotence,15,15,1.000
+Notion Thief,11,9,0.818
+Opposition Agent,11,7,0.636
+Orcish Bowmasters,10,9,0.900
 Panoptic Mirror,5,2,0.400
-Rhystic Study,17,10,0.588
-Seedborn Muse,15,14,0.933
+Rhystic Study,16,14,0.875
+Seedborn Muse,15,15,1.000
 Serra's Sanctum,1,1,1.000
-Smothering Tithe,21,14,0.667
-Survival of the Fittest,3,2,0.667
-Sway of the Stars,4,2,0.500
-Teferi's Protection,21,7,0.333
-"Tergrid, God of Fright // Tergrid's Lantern",6,5,0.833
-Thassa's Oracle,11,6,0.545
-The One Ring,17,10,0.588
-The Tabernacle at Pendrell Vale,2,1,0.500
-Trinisphere,12,6,0.500
+Smothering Tithe,21,19,0.905
+Survival of the Fittest,2,2,1.000
+Sway of the Stars,4,3,0.750
+Teferi's Protection,21,14,0.667
+"Tergrid, God of Fright // Tergrid's Lantern",5,5,1.000
+Thassa's Oracle,11,8,0.727
+The One Ring,17,14,0.824
+The Tabernacle at Pendrell Vale,1,1,1.000
+Trinisphere,12,7,0.583
 Trouble in Pairs,4,4,1.000
-Underworld Breach,18,8,0.444
-"Urza, Lord High Artificer",21,15,0.714
-Vampiric Tutor,24,16,0.667
-"Vorinclex, Voice of Hunger",15,7,0.467
-"Winota, Joiner of Forces",11,6,0.545
-Worldly Tutor,11,10,0.909
-"Yuriko, the Tiger's Shadow",14,5,0.357
+Underworld Breach,18,12,0.667
+"Urza, Lord High Artificer",19,16,0.842
+Vampiric Tutor,21,20,0.952
+"Vorinclex, Voice of Hunger",15,10,0.667
+"Winota, Joiner of Forces",11,7,0.636
+Worldly Tutor,11,11,1.000
+"Yuriko, the Tiger's Shadow",13,9,0.692
