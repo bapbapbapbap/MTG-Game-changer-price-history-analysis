@@ -133,9 +133,29 @@ def download_bulk(tag):
         idx_bytes = r.read()
     (raw / "scryfall_bulk_index.json").write_bytes(idx_bytes)
     entry = next(b for b in json.loads(idx_bytes)["data"] if b.get("type") == "default_cards")
+
+    def find_download(obj):  # same lookup as pilot.py: the link's key name has varied
+        for k, v in obj.items():
+            if "download" in k and isinstance(v, str) and v.startswith("http"):
+                return v
+        return None
+
+    uri = find_download(entry)
+    if uri is None and isinstance(entry.get("uri"), str):
+        time.sleep(1.0)
+        req = urllib.request.Request(entry["uri"], headers={"User-Agent": UA, "Accept": "application/json"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            meta_bytes = r.read()
+        (raw / "scryfall_bulk_default_cards_meta.json").write_bytes(meta_bytes)
+        meta = json.loads(meta_bytes)
+        uri = find_download(meta)
+        entry = {**entry, **meta}
+    if uri is None:
+        print(f"  No download link in the bulk entry. Keys seen: {sorted(entry.keys())}. Tell Claude.")
+        sys.exit(4)
     print(f"  Scryfall default_cards updated_at {entry.get('updated_at')}; downloading (~500 MB) ...")
     time.sleep(1.0)
-    req = urllib.request.Request(entry["download_uri"], headers={"User-Agent": UA, "Accept": "*/*"})
+    req = urllib.request.Request(uri, headers={"User-Agent": UA, "Accept": "*/*"})
     n, t0 = 0, time.time()
     with urllib.request.urlopen(req, timeout=300) as r, open(path.with_suffix(".part"), "wb") as f:
         while chunk := r.read(1 << 20):
