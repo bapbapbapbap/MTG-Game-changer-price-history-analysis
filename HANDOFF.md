@@ -62,9 +62,9 @@ Steps 5–7 (reveal dates, MTGTop8, reference sample) don't depend on the frame 
   price rules and category exclusions (534 RL).
 
 ## Notes for the next session (2026-12-06)
-- **Do step 5 before step 2.** Floor, d and strata (13f–g) need the Game Changer supply intervals, which need
-  reveal dates. Scryfall's `preview.previewed_at` is in the 2026-12-06 bulk on chud's laptop
-  (`data/raw/scryfall/2026-12-06/scryfall_default_cards.json`), so step 5 needs no new download.
+- **Next: step 2 (floor, d, strata, 13f–g).** Step 5 is done; take supply intervals from
+  `prereg/coverage/reveal_events_2026-12-06.csv` (`definition` = `primary` for the main run, `every_printing` for the
+  13b sensitivity). Don't recompute reveal dates elsewhere.
 - **`data/membership/timeline.csv` line endings:** main stores it with CRLF though `.gitattributes` says LF, so
   git shows it as modified in a fresh clone. Never `git commit -a`; stage files by name.
 - Bulk-index lookup: Scryfall's `/bulk-data` entry may lack the download key; `donor_frame.py` and
