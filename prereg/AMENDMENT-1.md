@@ -1,15 +1,17 @@
 # Amendment 1 — EDHREC Commander play (exploratory, specified before outcomes)
 
-**Status: DRAFT, not filed.** Fields marked ⟨probe⟩ or ⟨coverage⟩ are filled from
-`scrapers/edhrec_wayback.py` output (metadata only, plus one out-of-study card) before filing.
+**Status: DRAFT, not filed.** Fields marked ⟨format⟩ or ⟨coverage⟩ are filled from
+`scrapers/edhrec_wayback.py` output (capture metadata, plus page content of out-of-study cards only)
+before filing.
 Filing = commit on `main`, git tag `amend-1`, and an OSF update linked to https://osf.io/2mucp.
-Target: filed by **2026-12-13**, before the 2026-12-14 Commander update (A6).
+Target: filed before phase E (first look at prices) and before anyone reads an EDHREC value for an
+in-study card.
 
 Frozen plan: `prereg/PREREG.md` at tag `prereg-v1` (commit d19d24b1a42b8c00f54f224856320a56b4b59c72).
 
 ## A0. What this amendment changes, and what it doesn't
-- **Adds** one data source (EDHREC card statistics: archived through the Wayback Machine, and live
-  captures from 2026-12-12 on) and the exploratory analyses A3–A6 that use it.
+- **Adds** one data source (EDHREC card statistics, archived through the Wayback Machine) and the
+  exploratory analyses A3–A5 that use it.
 - **Changes nothing in prereg-v1:** hypotheses H1–H6, the inference family and α, windows (13b), the
   donor frame, its draw seed and the common-support rules (13e–g), models 19(a)–(e), weights,
   robustness (24) and contingencies (23) are untouched. EDHREC values enter no confirmatory model,
@@ -33,13 +35,22 @@ first list event, which makes a pre/post series feasible.
 - **Source.** EDHREC card pages count Commander decklists that include the card ("decks") and decks
   that could include it ("potential decks": color identity and the date the card was first previewed;
   EDHREC FAQ). Stats are pooled over decks from the past two years (EDHREC's default window). Field
-  locations: ⟨probe: JSON path of decks and potential decks in archived HTML and JSON captures⟩.
-- **Inclusion** I_cd = decks ÷ potential decks for card *c* in the capture on day *d*. A day with
-  both an HTML and a JSON capture uses the JSON one; several captures in one day use the last.
+  location (probe, 2026-12-06, out-of-study cards Mabel, Heir to Cragflame and Pawpatch Formation,
+  archived captures from 2024-10 to 2026-08): the page's `__NEXT_DATA__` JSON at
+  `props.pageProps.data.container.json_dict.card`, fields `num_decks` and `potential_decks`. (EDHREC's
+  own `inclusion` field there is the deck count, not a rate.) The Wayback index holds no captures of
+  `json.edhrec.com` for either card, so only HTML captures are used.
+- **Format cutoff [rule].** EDHREC later moved its pages to a streamed format whose HTML carries no
+  deck statistics (live page, 2026-12-06). S = the date of the last archived capture that carries the
+  card's own stats among the out-of-study check cards (`edhrec_wayback.py format`). Captures after S
+  are not counted in coverage or measurement. A capture before S that lacks the stats is missing.
+  Result: ⟨format: S = …⟩.
+- **Inclusion** I_cd = num_decks ÷ potential_decks for card *c* in the capture on day *d*; several
+  captures in one day use the last.
 - **Weekly series** on each stack's week grid (PREREG 12): I_ct = the inclusion of the latest
   HTTP-200 capture on or before the week's last day, if that capture is at most **G** days old;
   otherwise the week is missing. No interpolation.
-- **G rule [rule].** G = the smallest value in {14, 28, 56, 91} days at which at least 70% of the
+- **G rule [rule].** Counting only captures up to S, G = the smallest value in {14, 28, 56, 91} days at which at least 70% of the
   treated Game Changer card-events **and** at least 70% of donor-frame card-events in the primary
   stacks (April 2025, October 2025, February 2026) have at least one covered week in the nominal
   pre-window and one in the nominal post-window. Computed from capture dates only by
@@ -50,6 +61,9 @@ first list event, which makes a pre/post series feasible.
   on I are therefore attenuated and lagged versions of the change in deckbuilding, and are read as
   lower bounds on that change. No flow is backed out of the stock (deck counts also lose decks that
   age out, which captures cannot separate).
+- **Potential decks grow for new cards.** They count only decks built after the card was first
+  previewed, so they rise for a recent card; donors (first printed before 2024-02-01) are past that.
+  Card fixed effects absorb level differences.
 - **Missingness tracks popularity.** Wayback captures popular pages more often. The coverage report
   gives the rates by group; the paper reports them, and the sensitivity in A3 restricts to
   card-stacks with at least 80% of weeks covered.
@@ -69,8 +83,8 @@ the coefficient on Treat × Listed.
 Inference as PREREG 22 (card clusters, wild cluster restricted bootstrap, Webb weights, 9,999 reps).
 Every coefficient is reported with its 95% interval; no hypothesis test is claimed. A card-stack with
 a zero-deck week leaves the log specification and stays in the percentage-point one.
-Sensitivities: inclusion in percentage points; G at the next candidate; JSON captures only; card-stacks
-with ≥ 80% of weeks covered.
+Sensitivities: inclusion in percentage points; G at the next candidate; card-stacks with ≥ 80% of
+weeks covered.
 
 ## A4. Reading the first stage with the price results (descriptive)
 Declared now so the reading is not chosen after the fact. "Down/up" = 95% interval of the A3 Post (or
@@ -89,41 +103,25 @@ matching price estimate from 19(b) / 19(c2).
 For each primary stack: mean pre-window log inclusion of treated card-stacks vs. clean donors, and
 the standardized difference. Not used to select or weight anything.
 
-## A6. Prospective captures around the 2026-12-14 Commander update (exploratory)
-A separate event, outside prereg-v1's calendar (data end 2026-12-05, PREREG 8). It does not change
-how 13b treats the update.
-- **Card list:** the 66 ever-listed Game Changers; a **reference sample** of 200 donor-frame cards,
-  drawn by `scrapers/edhrec_capture.py` with seed = SHA-256("AMENDMENT-1 A6 EDHREC reference sample|"
-  + SHA-256 of `prereg/coverage/donor_frame_2026-12-06.csv`), committed as
-  `prereg/coverage/edhrec_reference_sample.csv` (194 non-RL, 6 RL); and every card whose Game
-  Changer status changes on 2026-12-14, added on the day.
-- **Schedule:** a baseline capture on 2026-12-12 or 12-13; an event-day capture on 2026-12-14 as soon
-  as possible after the announcement; then weekly on Mondays through 2027-03-15 (13 weeks). A missed
-  capture is missing; no backfill. Live captures are each card's server-rendered page at
-  edhrec.com/cards/<slug> (`scrapers/edhrec_capture.py`; robots.txt allows `/cards/`), raw files sealed
-  with a manifest as in CLAUDE.md §2. json.edhrec.com refused the study's client (HTTP 403 on
-  robots.txt, 2026-12-06) and is not requested live.
-- **Baseline for cards added on the day:** their first 2026-12-14 capture (EDHREC's two-year pool
-  makes a same-day capture almost entirely pre-announcement decks); the latest Wayback capture before
-  the event is reported alongside.
-- **Analysis:** for each card whose status changed, the change in log inclusion from baseline to each
-  week w = 1…13, and its percentile among the same change for the 200 reference cards; reported per
-  card and as the median across changed cards. Unchanged listed Game Changers are reported as a second
-  comparison. No test is claimed.
-- If the update changes no Game Changer status, the captures are kept and reported as coverage, and no
-  event analysis is run.
+## A6. Prospective captures around the 2026-12-14 Commander update — not run
+Drafted, then dropped before filing. EDHREC's live card pages no longer carry deck statistics in their
+HTML (probe, 2026-12-06: no `potential_decks` in the page); the browser loads them from
+json.edhrec.com, which refuses the study's client (HTTP 403 on robots.txt). The study does not
+disguise its client, so no live capture is possible. Wayback captures made after S carry no stats
+either (A2). The reference sample drawn for A6 (`prereg/coverage/edhrec_reference_sample.csv`) is
+kept as a record and used for nothing.
 
 ## A7. Contingencies
 - Archived pages carry no deck statistics (client-side rendering, no JSON capture) or the G rule finds
   no qualifying value: A3–A5 are not run; the paper reports the coverage and why.
-- edhrec.com refuses the study's client, its robots.txt disallows `/cards/`, or its terms forbid
-  collection: no live capture; A6 dropped. The study never disguises its client to get past a refusal. Wayback captures are then read only through the Wayback Machine's own interfaces.
+- EDHREC's terms, once checked, forbid this use of archived pages: A3–A5 are not run and the paper
+  says why. The study never disguises its client to get past a refusal.
 - Wayback rate limits (HTTP 429): the scripts stop and resume from cache; a series that can't be
   completed is missing under A2.
 
 ## A8. Knowledge at filing
-- Claude sessions: capture metadata only (dates, counts, statuses), and EDHREC values for Mabel, Heir to
-  Cragflame (out of study). No EDHREC value for any in-study card.
+- Claude sessions: capture metadata only (dates, counts, statuses), and EDHREC values for two
+  out-of-study cards (Mabel, Heir to Cragflame; Pawpatch Formation). No EDHREC value for any in-study card.
 - chud: ⟨chud: any EDHREC inclusion numbers you remember for in-study cards, from play or from checking
   the Wayback captures on 2026-12-06 — also added to `prereg/knowledge-log.md`⟩.
 
