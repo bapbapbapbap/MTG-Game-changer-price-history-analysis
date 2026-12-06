@@ -75,6 +75,9 @@ NEAR = {
     "mld": re.compile(r"[^.]*\b(lands|plains|islands|swamps|mountains|forests)\b[^.]*", I),
 }
 NEAR_MLD_VERB = re.compile(r"\b(destroy|sacrifice|exile|return|untap|tapped|tap)\b", I)
+# Second MLD net (added 2026-12-06): the definition's "change what mana lands produce" clause has no
+# action verb (e.g. "Nonbasic lands are Mountains."), so the net above misses it.
+NEAR_MLD_MANA = re.compile(r"[^.]*\blands?\b[^.]*\b(produces?|tapped for mana|(are|is) (an? )?(plains|islands?|swamps?|mountains?|forests?))\b[^.]*", I)
 
 
 def clause(text, start, end):
@@ -116,6 +119,10 @@ def near_misses(faces, strict):
             for m in NEAR["mld"].finditer(t):
                 if NEAR_MLD_VERB.search(m.group(0)):
                     out["mld"].append(clause(t, m.start(), m.end()))
+            for m in NEAR_MLD_MANA.finditer(t):
+                cl = clause(t, m.start(), m.end())
+                if cl not in out["mld"]:
+                    out["mld"].append(cl)
     return out
 
 
