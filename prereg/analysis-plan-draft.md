@@ -1,4 +1,8 @@
-# Analysis plan — working draft (not adopted)
+# Analysis plan — working draft (superseded)
+
+> **Superseded 2026-12-06 by `prereg/PREREG.md`,** which settles every OP item below and changes some
+> of them (one-sided H3, six removal post weeks, booster/precon supply events, card-equal weights).
+> Kept as the record of how the model was reached.
 
 Written Dec 5 2026 to collect the model discussion in one place. Parts move into `PREREG.md` once
 chud signs off on them. Items marked **[OP-x]** are operational definitions still open (list at the end).

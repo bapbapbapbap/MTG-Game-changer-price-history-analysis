@@ -13,5 +13,6 @@
   - 7 cards added at launch and removed Oct 21 2025: Expropriate, Jin-Gitaxias, Vorinclex, Urza, Yuriko, Kinnan, Winota.
   - 2 cards added Apr 22 and removed Oct 21: Food Chain, Deflecting Swat.
   - Sway of the Stars was unbanned onto the list, so it's excluded.
+  - **Correction (2026-12-06):** Trouble in Pairs and Trinisphere were also added at launch and removed (Apr 22 2025), so they are reversal candidates too. Whether each card enters H4 is decided by the window rules in `prereg/PREREG.md` 13b/13d.
 - **Primary organic events:** Apr 22 2025 (18 adds, 2 removes), Oct 21 2025 (10 removes), Feb 9 2026 (1 add).
 - **Ever-listed cards to scrape:** 65 (+ Lutri as a descriptive comparison).

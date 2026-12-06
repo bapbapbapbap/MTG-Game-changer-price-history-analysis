@@ -1,121 +1,63 @@
 # Open decisions
 
-Everything here has to be settled before the prereg is frozen. Each item lists the options, a
-lean where one exists, and the grounds for it. chud decides.
-
 **How items get settled (chud, 2026-12-06):** Claude resolves each item by a stated rule, a cited
 convention, or the lean plus a declared sensitivity analysis, and records which. chud signs off on
 the whole set once, before the freeze. Items go to chud individually only when they need his own
 accounts, money, or player knowledge that no convention covers.
 
-**OPEN-1 — Donors "priced mainly by Commander demand."** Several Game Changers (Gaea's Cradle,
-Force of Will) are also played in Legacy/Vintage. If donors exclude cards with constructed play,
-the counterfactual no longer matches the treated cards. *Lean:* don't exclude on this. Measure
-pre-Feb-2025 constructed play (e.g. MTGTop8 decklist share) and match or stratify on it.
+**State (2026-12-06):** every analysis decision is settled and written into `prereg/PREREG.md`. What
+remains before the freeze is chud's: the sign-off, the knowledge log, and the OSF account (bottom).
 
-**OPEN-2 — Feb 11 2025 launch.** It is in the main analysis, or it is reported separately. The
-launch bundled the list with brackets, and nothing separates the two shocks. *Lean:* report it
-separately. The primary analysis uses the later updates.
+## Settled — for chud's single sign-off
+| Item | Decision | Basis | Where |
+|---|---|---|---|
+| OPEN-1 Commander-demand rule for donors | No exclusion on constructed play; Play60 as control and moderator | lean + sensitivity (drop Play60) | PREREG 13e, 19 |
+| OPEN-2 Launch event | Out of H1–H3; supplies H4's addition side; exploratory stack | lean + sensitivity (launch added to H1–H3) | PREREG 11, 24 |
+| OPEN-3 α | .05 two-sided; H3 one-sided .05 | convention | PREREG 22 |
+| OPEN-4 Filtered mean | Dropped | rule (each series adds a test; the panel uses printings, not a card mean) | — |
+| OPEN-6 Candidate changes | Demand-side framing: yes. Foil × printing panel: yes (the model). Both benchmarks: yes, as RL / non-RL segment effects. Positive control: yes. Pack-odds buckets: yes, in the exploratory design-3 model. EDHREC snapshots: no (extra scrape with no analysis needing it) | rule | PREREG 19, 25 |
+| OPEN-7 Inference structure | H1 joint, H2 moderators with BH, H3 non-superiority vs. Δ, H4a residue (≠ 0) + H4b full reversal (TOST ±Δ), H5 volume (non-rejection = inconclusive); all moderators non-directional | rule (no convention fixes the signs) + conventions | PREREG 4, 22 |
+| OPEN-8 Windows | 9-week lead window (MacKinlay 60-day gap), 52-week pre-window | convention | PREREG 13b |
+| OPEN-9 Post-period length | Ends before the next list event's lead window (one list update per stack): 17 / 6 / 42 weeks | rule + sensitivity (not cut) | PREREG 13b |
+| OPEN-10 Weekly sampling | Event-aligned 7-day weeks, median of ≥ 3 daily points | lean + sensitivity (last point) | PREREG 12 |
+| OPEN-11 d | Largest 104-week drawdown among treated cards before 2024-12-10, outside supply intervals | rule (pre-treatment data only) | PREREG 13g |
+| OPEN-12 Strata | Segment × quintiles of treated pre-price | convention (Cochran 1968) | PREREG 13g |
+| OPEN-13 Missing data | As proposed 2026-12-05: untracked printings absent, no imputation; ≥ 1 week pre and post | rule + sensitivity (≥ 80% weeks) | PREREG 14 |
+| OPEN-17 eBay search rule | Kept as pulled; cards with any other-game title leave the volume model; average sold price not parsed | rule | PREREG 9, 19d |
+| OP-b Outlier printings | serialized, judge gift, masterpiece | rule + sensitivity (plain printings only) | PREREG 13c |
+| OP-c Weekly price | = OPEN-10 | | |
+| OP-d Play60 smoothing | Trailing 4 weeks | lean + sensitivity (8 weeks) | PREREG 12 |
+| OP-e Reprint censoring | Supply interval [reveal − 63 d, release + 30 d]; booster / precon products | lean + sensitivity (every printing) | PREREG 13b |
+| OP-f Max post length | = OPEN-9 | | |
+| OP-g RL donor minimum | J ≥ 39 per segment | rule | PREREG 13g |
+| OP-h eBay comparison set | Donors' own pages; all-MTG series exploratory | settled 2026-12-06 | PREREG 19d, 25 |
+| OP-i Smallest effect of interest | Median half bid–ask spread on an out-of-study reference sample | convention (Roll 1984) + Δ/2, 2Δ | PREREG 20 |
+| Weights (new) | 1 / printings per card-stack | lean + sensitivity (unweighted; Wing et al. 2024) | PREREG 16 |
+| Spillover / substitutes (new) | Bracket-restricted categories (extra turns, non-land tutors, mass land denial) leave the donor frame | rule (same announcements treated them) | PREREG 13e |
+| Inference method (new) | Wild cluster restricted bootstrap, Webb weights | convention (few treated clusters) | PREREG 22 |
+| Credit (OPEN-14, part) | Claude disclosed in methods/acknowledgments, not an author | convention (COPE 2023) | PREREG 2 |
 
-**OPEN-3 — α.** *Lean:* .05 two-sided, the convention. The J ≥ 39 sizing already assumes it.
+Changes from the working draft worth reading at sign-off:
+- **H3 is one-sided** (non-superiority), because "no clear positive effect" only bounds the effect from
+  above. A two-sided equivalence test would also require ruling out a large negative effect.
+- **Removals get 6 post weeks.** The 2026-02-09 update cuts the October stack short under the
+  one-update-per-stack rule. The sensitivity run lets it run to the data end.
+- **Secret Lair and similar printings don't censor windows** in the primary run (no documented supply
+  effect); they do in the sensitivity run. The design-stage check behind this used release dates only.
+- **H4 is split in two.** A non-significant net change can't show a full reversal, so H4b tests
+  equivalence within ±Δ, and H4a tests for a lasting residue.
+- **The reversal set has two more candidates** than the membership README listed: Trouble in Pairs and
+  Trinisphere were added at launch and removed in April.
 
-**OPEN-4 — Filtered mean.** Keep it as an extra series or drop it. *Lean:* drop it. Each extra
-series adds another test.
+## Resolved earlier
+- **OPEN-5:** TCGplayer excluded (its ToS forbid scraping and combining its data).
+- **OPEN-15:** Python 3.14.2, git 2.52 on Windows.
+- **OPEN-16:** eBay manual only; one hand-saved page per card (`docs/ebay-volume-method.md`).
+- **OP-a:** legal-printing filter = exclude Scryfall `set_type == "memorabilia"`.
 
-**OPEN-5 — RESOLVED: TCGplayer excluded** (its ToS forbid scraping and combining its data). Original text: TCGplayer history depth. A metadata-only feasibility check: earliest date only, no
-values. It decides whether TCGplayer can be a pre/post source.
-
-**OPEN-6 — Candidate changes in design.md.** Adopt or reject each one: demand-side framing;
-odds-keyed buckets; printing-level foil × non-foil panel; EDHREC Wayback covariate; both
-event-study benchmarks; positive control. *Lean:* adopt all of them except EDHREC, which is an
-extra scrape that has to earn its place.
-
-**OPEN-7 — Inference structure (revised; full proposal in `analysis-plan-draft.md` §3–4, chud deferred the model choice to Claude, pending formal sign-off).** A prereg can hold many tests. What it has to fix in
-advance is every test and how multiplicity is handled. chud hypothesizes that the effect is
-multivariate (heterogeneous), so the natural structure is one joint model with prespecified
-moderators instead of dozens of separate tests:
-- **Confirmatory:** a joint (omnibus) test that Game Changer status matters at all, plus the
-  prespecified moderator terms, with FDR (Benjamini–Hochberg) across that named family.
-- **"No clear positive effect":** a null result can't confirm this. It needs an equivalence test
-  (TOST) against a smallest effect of interest set in advance.
-- **Estimation:** every estimate is reported with its interval, whether or not it passes a
-  threshold.
-- **Needs from chud:** which moderators, and a predicted direction for each (or "non-directional").
-
-**OPEN-8 — Event-study windows.** Estimation length, gap, pre-event window, and event window.
-*Lean:* the MacKinlay convention from design.md (a 60-day gap and [−30, −1] pre-window), fixed
-now.
-
-**OPEN-9 — Synthetic control post-period length.** It must end before any later list event.
-
-**OPEN-10 — Weekly sampling.** Which weekday, and whether to take the last observation or the
-weekly median.
-
-**OPEN-11 — "Drawdown not caused by a reprint" (for d).** Needs an algorithm: a reprint
-announced within X days of the drawdown window excludes it.
-
-**OPEN-12 — Strata for the donor sample.** The number of price bins and how they are cut (e.g.
-quantiles of the Game Changers' pre-period median).
-
-**OPEN-13 — Missing data / gaps / delisted printings.** Interpolate, drop, or set a minimum
-coverage threshold. *Facts from the gc_ever run (`prereg/coverage/goldfish_gc_ever_findings.md`):*
-(a) ~80 paper printings have no Goldfish series at all (Secret Lair, Mystical Archive, MB2, LTR,
-MUL, The List…); (b) 20 series stop before the first event (Goldfish stopped tracking FTV/EXP/
-Invocations/Inventions on 2018-01-09); (c) density ranges from 0.476 to 1, with 3 series below 0.5.
-The rule has to say whether a printing needs data across the whole window or a minimum share of
-days in it, and whether a card's untracked paper printings are simply absent from its panel.
-*Proposed (Claude, 2026-12-05; chud deferred; pending sign-off):*
-1. **Outcome scope.** The panel's outcome is the price of paper printings that have a Goldfish
-   series. Printings without one are absent from the panel. The same rule applies to treated
-   cards and donors. The paper states the scope and lists the excluded printings per card. No
-   imputation, and no other source is mixed into the panel (a sale-level series and Goldfish's
-   market price move differently in time; printing FE absorb levels, not dynamics).
-2. **Collector product enters as supply events, not as missing outcomes.** A collector printing
-   threatens identification only if its release (or announcement) lands near a list event and
-   moves the tracked printings. That needs its date, not its price. Scryfall gives a release date
-   for every paper printing, tracked or not, so the reprint-event table (WS6) is built from all
-   Scryfall paper printings, including Secret Lair, The List, and MB2.
-3. **Collector-driven price change as a channel.** If Game Changer status itself draws collector
-   buying, the resulting price change is part of the effect, not a confound. Goldfish does track
-   many collector-leaning treatments (borderless, extended, showcase, etched, Japanese), so the
-   panel still sees collector-leaning printings. Untracked printings go to the sale-level model
-   (§6) only if they are already on the OP-b outlier list and PriceCharting has sales for them.
-4. **Check before freeze:** after the Goldfish → Scryfall map, report per card the share of its
-   paper printings that are tracked. If any card loses its most-played printing, revisit.
-   *Result (2026-12-06):* 625/761 legal paper printing-finishes tracked (82%; per card 0.33–1.00,
-   median 0.85). Every card keeps a tracked ordinary printing. Details in
-   `prereg/coverage/goldfish_gc_ever_findings.md`.
-
-**OPEN-14 — Credit and venue.** OSF account and embargo; how Claude's contribution is credited.
-
-**OPEN-15 — RESOLVED:** Python 3.14.2, git 2.52 on Windows. Original text: Laptop. Python version on the laptop (`py --version` in PowerShell).
-
-**OP-a — RESOLVED by pilot (2026-12-05).** Scryfall `set_type == "memorabilia"` marks every CE, IE, WCD (wc97–wc04) and 30A printing and none of the ordinary contrast printings (lea, usg). The legal-printing filter is: exclude `set_type == "memorabilia"`. Border color alone fails, because CE and IE are black-bordered.
-
-**OPEN-16 — RESOLVED: manual only.** eBay's User Agreement and Terapeak terms ban automated access, including LLM-driven browsers. chud saves pages by hand and a local parser reads them. Original text: eBay pull method. Manual paging or automated. eBay's terms restrict automated
-extraction, and the risk falls on chud's account.
- *Method (2026-12-06):* one hand-saved page per card. `scrapers/ebay_links.py` builds a page of fixed search links; chud saves each as Chrome "Webpage, Single File"; `scrapers/ebay_parse.py` turns the saved "Total sold" chart back into weekly sale counts (method in `docs/ebay-volume-method.md`). Grouped OR-searches were tested and rejected: they cannot drop single cards (reprints) and shrink the volume model to ~5 units.
-
-**OPEN-17 — eBay search rule and title noise.** *Default used for the 2026-12-06 pull (Claude; chud to
-confirm):* one search per card, the exact card name in quotes (front face for double-faced cards),
-category CCG Individual Cards (183454), Sold tab, last 3 years, no other filters. Known risk: short or
-generic names also match longer names or other games (Goldfish already showed *Farewell to Arms* and
-*Necropotence Avatar*; *Intuition*, *Gamble*, *Humility* are similar). `prereg/coverage/ebay_<run>.csv`
-flags other-game and proxy/custom titles among the 50 saved top listings, without values. Options:
-(a) accept the noise as part of the lower-bound count; (b) re-pull flagged cards with exclusions
-(`-"Farewell to Arms"`), each exclusion listed here before freeze; (c) drop flagged cards from the volume
-model only. Also open: whether the weekly average sold price in the same files (all printings mixed)
-serves any prereg analysis, or stays unparsed.
-
-**OP-h — SETTLED by Claude (2026-12-06), for chud's single sign-off.** Comparison set for the eBay
-volume model, in two layers. (1) *Market series:* one search, `MTG OR "Magic the Gathering"` in CCG
-Individual Cards, same 3-year range as the Game Changer pull; enters the volume model as the
-market control, the volume analog of the Reserved List index. (2) *Card-level controls:* the eBay
-pull for the price-study donors, drawn by the donor algorithms (OPEN-1, OPEN-11, OPEN-12, OP-g)
-with the seed committed before the draw, saved with `ebay_links.py --cards` before 2027-02-11. The
-volume and price models then share one counterfactual. Grouped OR-searches by cohort are not
-pulled: cohort series are sums of the per-card series in code (they differ only by lot listings
-naming several cards, counted once vs. per card). *Also pulled (exploratory, ban benchmark):* the
-Sept 2024 Commander bans, Mana Crypt, Jeweled Lotus, Dockside Extortionist, Nadu, Winged Wisdom, to
-compare a hard ban with Game Changer status ("soft ban", knowledge log 2026-12-06).
-
+## Still open — chud's, before the freeze
+1. **Sign-off** on the table above and on `PREREG.md` as a whole.
+2. **Knowledge log:** add cards whose price moves around list events you remember
+   (`prereg/knowledge-log.md`, the "standing" line).
+3. **OSF:** make an account (free; an ORCID is optional and also free). Default: the registration is
+   public at filing, no embargo. Say so at sign-off if you want an embargo instead.

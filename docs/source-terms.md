@@ -13,7 +13,7 @@ Every source must be cleared here before a scraper is written for it. Record wha
 | eBay Marketplace Insights API | — | Limited release, approval only, 90-day history. | Not usable |
 | TCGplayer | — | The ToS bans crawling/scraping without permission; the API terms forbid combining its pricing with other data. | **Excluded** |
 | Scryfall | — | Official API and bulk data. | OK |
-| MTGTop8 | TODO | TODO | pending |
+| MTGTop8 | 2026-12-05: `Crawl-delay: 5`; only `/compare` disallowed; decklist pages allowed. | 2026-12-06 (Claude, web): no terms-of-use page found. The site's privacy policy has no clause on reuse, automated access, or scraping; it notes that card information is copyrighted by Wizards of the Coast. | **OK to collect** at the crawl-delay with an honest UA. Publish only derived play measures with attribution; decklists stay local. |
 
 ## Conduct rules that follow from these
 - **Nothing from Goldfish or PriceCharting is ever committed to the public repo**: no raw pages, no extracted price series, no derived per-card price tables. That covers both Goldfish's no-redistribution clause and PriceCharting's no-third-party-software clause.

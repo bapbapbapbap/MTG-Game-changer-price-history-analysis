@@ -4,11 +4,11 @@ Claim a workstream before starting it, and update its row when you stop.
 
 | ID | Workstream | Branch | Owner | State |
 |---|---|---|---|---|
-| WS0 | eBay Product Research archive (time-sensitive) | `ws/ebay-archive` | chud + Claude (ebay session) | link page + parser ready (2026-12-06); chud saves 66 pages; basket pending OP-h |
-| WS-P | Preregistration draft | `main` (PREREG.md, OPEN.md) | Claude (setup session) | skeleton up |
+| WS0 | eBay Product Research archive (time-sensitive) | `ws/ebay-archive` | chud + Claude (ebay session) | Game Changers done (66 + 5 extra, 2026-12-06); donors after freeze, before 2027-02-11 |
+| WS-P | Preregistration draft | `main` (PREREG.md, OPEN.md, codebook.md) | Claude (prereg session) | full draft 2026-12-06; awaiting chud's sign-off, knowledge log, OSF |
 | WS1 | Membership timeline from WotC announcements (no prices) | `main` | Claude (setup session) | done; reconciles to Scryfall 53; WotC-text check pending |
 | WS6 | Reprint-event table from "Collecting [Set]" articles + Scryfall release dates for ALL paper printings, tracked or not (OPEN-13 item 2; no prices) | `ws/reprints` | — | unclaimed |
 | WS7 | Archive Mota PDF (Wayback + local + SHA-256) | `ws/mota-archive` | — | unclaimed |
 | WS-F | Pilot v1 (scrapers/pilot.py): Scryfall fields, Goldfish + PriceCharting page structure, MTGTop8 robots | `main` | Claude (setup session) + chud runs it | script ready |
-| WS-S | Goldfish scraper (scrapers/goldfish.py), blind; 66 ever-listed GCs first | `main` | Claude (coverage session) + chud runs it | gc_ever pulled 2026-12-05; name-match fix (`same_card`) needs a cached re-run (`--run 2026-12-05`); findings in `prereg/coverage/goldfish_gc_ever_findings.md` |
+| WS-S | Goldfish scraper (scrapers/goldfish.py), blind; 66 ever-listed GCs first | `main` | Claude (coverage session) + chud runs it | gc_ever pulled 2026-12-05; `same_card` fix applied; findings in `prereg/coverage/goldfish_gc_ever_findings.md` |
 | WS-M | Goldfish → Scryfall printing map (scrapers/map_scryfall.py), metadata only, reads the pilot's local Scryfall bulk | `main` | Claude (coverage session) + chud runs it | done for gc_ever (2026-12-06); rerun per donor batch |
