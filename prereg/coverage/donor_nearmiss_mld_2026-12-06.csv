@@ -1,0 +1,309 @@
+oracle_id,card,clause
+6ae3c3a2-bd17-4fea-ae27-9d2d1eaf8cc0,Acid Rain,Destroy all Forests.
+92c9b2fd-95d6-4937-aee2-67b4bb8ca29d,Aerial Surveyor,"Flying Whenever this Vehicle attacks, if defending player controls more lands than you, search your library for a basic Plains card, put it onto the battlefield tapped, then shuffle."
+37162c6e-ac31-4386-9d1e-76aa66070b35,Angelic Favor,"If you control a Plains, you may tap an untapped creature you control rather than pay this spell's mana cost."
+6f1bfe50-b61a-4fdd-963c-40d59117bdf4,Animist's Awakening,"Spell mastery — If there are two or more instant and/or sorcery cards in your graveyard, untap those lands."
+ceef2d5a-77ea-4e56-9806-fd1a2d5be400,Archon of Emeria,Nonbasic lands your opponents control enter tapped.
+b57f06e4-da97-4473-9fbf-f66e9129502a,Argothian Elder,{T}: Untap two target lands.
+c5acf2a5-40f4-433d-a74d-1cb56c521464,Arid Mesa,"{T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Plains card, put it onto the battlefield, then shuffle."
+dad0b69f-ef33-475b-aebc-3a3ca880feb1,Artillery Blast,"Domain — Artillery Blast deals X damage to target tapped creature, where X is 1 plus the number of basic land types among lands you control."
+a349e526-882c-454f-ba79-ad17340f8153,Avalanche,Destroy X target snow lands.
+5563427d-ffdc-4bea-ad7d-1605894b8a6c,Awakening,"At the beginning of each upkeep, untap all creatures and lands."
+02c60b8b-f665-4279-a00f-ae03991df4a6,Azusa's Many Journeys // Likeness of the Seeker,"Whenever this creature becomes blocked, untap up to three lands you control."
+05c2dec2-d2f7-4036-b91f-4fccba10a8bb,Back to Basics,Nonbasic lands don't untap during their controllers' untap steps.
+0a1d817d-dce8-4e83-a380-909f7c9eee46,Bant Panorama,"{1}, {T}, Sacrifice this land: Search your library for a basic Forest, Plains, or Island card, put it onto the battlefield tapped, then shuffle."
+49d44e89-b94e-43f7-a996-f50651df9264,Barbarian Outcast,"When you control no Swamps, sacrifice this creature."
+d9ecb346-7745-4106-a3e1-c467a3b91ec7,Barrel Down Sokenzan,Sweep — Return any number of Mountains you control to their owner's hand.
+44661108-d72f-4d02-9303-7e4b0ecf7e9c,Bear Umbra,"Enchant creature Enchanted creature gets +2/+2 and has ""Whenever this creature attacks, untap all lands you control."
+90194ff1-db61-463f-b5a3-15cd85311d0e,Beledros Witherbloom,""" Pay 10 life: Untap all lands you control."
+43cee9b6-9853-4337-869a-45540c9db10f,Betrayal of Flesh,Entwine—Sacrifice three lands.
+7af3876e-5297-46e6-936e-6c8344f4b6ac,Biolume Egg // Biolume Serpent,Sacrifice two Islands: This creature can't be blocked this turn.
+5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d,Blackcleave Cliffs,This land enters tapped unless you control two or fewer other lands.
+66fa2326-1b5d-41fb-b919-83bf9f383577,Blooming Marsh,This land enters tapped unless you control two or fewer other lands.
+8574f57a-768d-42a0-ac8c-cc0a1de181e0,Bog Down,Kicker—Sacrifice two lands. | (You may sacrifice two lands in addition to any other costs as you cast this spell.
+9a9877b5-9f75-4c83-b11b-f006aecb075b,Bog Serpent,"When you control no Swamps, sacrifice this creature."
+54831951-2cd3-41bb-8326-6cfce48feb34,Boggart Arsonists,") {2}{R}, Sacrifice this creature: Destroy target Scarecrow or Plains."
+3a51485b-31b2-4fa5-824a-a919f9d28ca8,Boil,Destroy all Islands.
+7421b711-81a4-4042-b024-f55bf9ff203f,Boiling Seas,Destroy all Islands.
+c010d833-1873-4132-b4ff-8d78b3d7c2d7,Bontu's Last Reckoning,Lands you control don't untap during your next untap step.
+f6dae324-cc79-4093-8cce-667015c1de6d,Boreas Charger,"Search your library for a number of Plains cards equal to the difference, reveal those cards, put one of them onto the battlefield tapped and the rest into your hand, then shuffle."
+d965e8c2-34b1-42eb-9647-59951d9fc06b,Bortuk Bonerattle,Return that card to the battlefield if its mana value is less than or equal to the number of basic land types among lands you control.
+88f8f683-738e-48f3-afff-c8f73f1033a2,Botanical Sanctum,This land enters tapped unless you control two or fewer other lands.
+e6acafb7-856f-4125-a908-a620635b8ba3,Boundless Realms,"Search your library for up to X basic land cards, where X is the number of lands you control, put them onto the battlefield tapped, then shuffle."
+bd002797-a545-4bee-88bf-b878436e7cca,Brokers Hideout,"When you do, search your library for a basic Forest, Plains, or Island card, put it onto the battlefield tapped, then shuffle and you gain 1 life."
+4ed04ece-64d2-41a4-bf36-b993cbbf2aac,Bull Elephant,"When this creature enters, sacrifice it unless you return two Forests you control to their owner's hand."
+3a3cec13-4766-40d2-88e0-41bcdd5249e9,Burning of Xinye,"You destroy four lands you control, then target opponent destroys four lands they control."
+65424bea-fd53-4f85-9757-0b91a6d40ba4,Cabaretti Courtyard,"When you do, search your library for a basic Mountain, Forest, or Plains card, put it onto the battlefield tapped, then shuffle and you gain 1 life."
+c7c7bffa-442d-4ba5-b778-ad394c192f27,Candelabra of Tawnos,"{X}, {T}: Untap X target lands."
+dcb7e046-f01b-497c-88e5-57794eb30ce5,Canopy Vista,) This land enters tapped unless you control two or more basic lands.
+ac8cf699-f67b-44da-bb79-eb95cfc0026d,Cartographer's Hawk,"Flying When this creature deals combat damage to a player who controls more lands than you, return it to its owner's hand. | If you do, you may search your library for a Plains card, put it onto the battlefield tapped, then shuffle."
+f8f4fc60-725d-46d8-8e8f-e68e00d20589,Castle Ardenvale,This land enters tapped unless you control a Plains.
+1e4146d2-cfa0-4f5e-9761-3c83519b90c3,Cave of the Frost Dragon,"If you control two or more other lands, this land enters tapped."
+cd76e1a4-d6ff-419a-a881-1b77eb6ae581,Charge Across the Araba,Sweep — Return any number of Plains you control to their owner's hand.
+78b364b7-d180-484c-a1d9-9d7a4e8abb57,Chimeric Idol,{0}: Tap all lands you control.
+057fa60b-10b0-4612-be0d-157076c82241,Choke,Islands don't untap during their controllers' untap steps.
+dfac0258-e148-4d7d-8ded-fc2466d9caa6,Cinder Glade,) This land enters tapped unless you control two or more basic lands.
+d7faa3c8-46cf-46b2-bfa4-89000307cf18,Clifftop Retreat,This land enters tapped unless you control a Mountain or a Plains.
+adc1f3b4-cce7-42c9-a208-dbab1d1924f5,Cloud of Faeries,"Flying When this creature enters, untap up to two lands."
+e49771ab-cabb-4a5f-aef3-a0ac8147e6bf,Coffin Puppets,Sacrifice two lands: Return this card from your graveyard to the battlefield.
+2d899466-b1eb-4901-b626-1f2fb09b786d,Concealed Courtyard,This land enters tapped unless you control two or fewer other lands.
+efab5a30-74ee-4959-b7cd-2a5d25d18327,Copper-Leaf Angel,"Flying {T}, Sacrifice X lands: Put X +1/+1 counters on this creature."
+a05f641c-15c9-43dc-ae0d-1ea372fd33d5,Copperline Gorge,This land enters tapped unless you control two or fewer other lands.
+0c6f343a-0088-477a-a6b5-256783ad0c27,Corrupted Roots,"Enchant Forest or Plains Whenever enchanted land becomes tapped, its controller loses 2 life."
+97428d25-d850-4a98-8852-9440e06a9091,Cosmic Larva,"Trample At the beginning of your upkeep, sacrifice this creature unless you sacrifice two lands."
+77c14618-ced1-4a46-a7fd-06cb2f7f38ff,Cryoclasm,Destroy target Plains or Island.
+6fde4790-4186-4786-aa1a-b6a53bfadc1c,Curse of Marit Lage,"When this enchantment enters, tap all Islands. | Islands don't untap during their controllers' untap steps."
+88929373-b2c8-4a81-a809-fed87fd5b0d7,Dandân,"When you control no Islands, sacrifice this creature."
+a2b48695-f7d7-42ce-a8a0-2a723428542a,Darkslick Shores,This land enters tapped unless you control two or fewer other lands.
+f6d24565-5b32-4eff-b2e0-6e2c25516ff0,Deathcap Glade,This land enters tapped unless you control two or more other lands.
+d4e3440d-4e34-40d7-8a42-c673225c0332,Deep Gnome Terramancer,"Flash Mold Earth — Whenever one or more lands enter under an opponent's control without being played, you may search your library for a Plains card, put it onto the battlefield tapped, then shuffle."
+f451b8f0-1ff5-4e8d-9f30-9352d83ed687,Den of the Bugbear,"If you control two or more other lands, this land enters tapped."
+f0ec8681-da50-466b-8cdd-1dc710deccd9,Deserted Beach,This land enters tapped unless you control two or more other lands.
+5eb6626a-1e0a-438e-9e95-a1e86be6489d,Devastating Summons,"As an additional cost to cast this spell, sacrifice X lands."
+dd8538e6-cd5f-4a88-aff5-eb5e76ce8ddb,Dreamroot Cascade,This land enters tapped unless you control two or more other lands.
+ecb2fd58-b880-4d9e-93cb-c4d2b28233c9,Duergar Hedge-Mage,"When this creature enters, if you control two or more Mountains, you may destroy target artifact. | When this creature enters, if you control two or more Plains, you may destroy target enchantment."
+74ed0bd3-ac31-41a4-8220-d8e7c8c1c437,Dwarven Mine,) This land enters tapped unless you control three or more other Mountains.
+9f9cdbc2-d2f2-4390-8506-350fabf3f89a,Early Frost,Tap up to three target lands.
+42d86827-6459-42fc-86b6-6eb055604c36,Edge of Autumn,"If you control four or fewer lands, search your library for a basic land card, put it onto the battlefield tapped, then shuffle."
+473da1b6-232b-4428-a66d-30262246b47a,Emeria Shepherd,"If that land is a Plains, you may return that nonland permanent card to the battlefield instead."
+cc999cf2-c99b-4911-8c52-6cc4a99fcc7b,"Emeria, the Sky Ruin","At the beginning of your upkeep, if you control seven or more Plains, you may return target creature card from your graveyard to the battlefield."
+ca945c1e-efa3-4bb2-bf5a-379b93409855,Endless Horizons,"When this enchantment enters, search your library for any number of Plains cards, exile them, then shuffle."
+a3d4ed7c-c586-4581-96dc-977636d27583,Engulf the Shore,Return to their owners' hands all creatures with toughness less than or equal to the number of Islands you control.
+df197279-ddb2-4237-8bb1-8df41d3bed9e,Ensnare,You may return two Islands you control to their owner's hand rather than pay this spell's mana cost.
+6b9cd3d0-4316-4945-b960-12f51052d260,Esper Panorama,"{1}, {T}, Sacrifice this land: Search your library for a basic Plains, Island, or Swamp card, put it onto the battlefield tapped, then shuffle."
+0e7b9caf-8285-4386-98bc-9a809827f447,Exhaustion,Creatures and lands target opponent controls don't untap during their next untap step.
+e13edf92-cdba-4c24-b81b-088b1554fde6,Eye of Singularity,"When this enchantment enters, destroy each permanent with the same name as another permanent, except for basic lands."
+0c85b8f7-0bd0-4680-9ec5-d4b110460a54,Fabled Passage,"Then if you control four or more lands, untap that land."
+495e52e6-4c2b-4574-9474-eadbdcc8b4ac,Farseek,"Search your library for a Plains, Island, Swamp, or Mountain card, put it onto the battlefield tapped, then shuffle."
+ee042d57-dfca-4639-aa3f-7c7c9336ff57,Fathom Seer,Morph—Return two Islands you control to their owner's hand.
+78497c54-7179-41b7-9454-7b915fd96cd5,Fiery Gambit,"If you win three or more flips, draw nine cards and untap all lands you control."
+755bd5d8-67f1-4f24-a4e8-d98edf2f2e03,Finale of Revelation,"If X is 10 or more, instead shuffle your graveyard into your library, draw X cards, untap up to five lands, and you have no maximum hand size for the rest of the game."
+9dd7f27a-e862-47d7-9158-034cf4d353b8,Fireblast,You may sacrifice two Mountains rather than pay this spell's mana cost.
+8f262a8b-2553-45c9-b37f-218a5547fcff,Firecat Blitz,"Flashback—{R}{R}, Sacrifice X Mountains."
+f73979bb-91a5-4388-b70b-0cd7a4e14291,Flagstones of Trokair,"When Flagstones of Trokair is put into a graveyard from the battlefield, you may search your library for a Plains card, put it onto the battlefield tapped, then shuffle."
+c281f436-8c77-48f7-b31c-d40cd7f9ed6a,Flashfires,Destroy all Plains.
+9043d8d5-b38a-406f-a44c-49f579c644f0,Flood Plain,"{T}, Sacrifice this land: Search your library for a Plains or Island card, put it onto the battlefield, then shuffle."
+01fd889f-1839-44b9-b936-0e62c8f8a730,Flooded Shoreline,"{U}{U}, Return two Islands you control to their owner's hand: Return target creature to its owner's hand."
+f3c7af78-a77d-4134-82a2-a5ce84285a84,Flooded Strand,"{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Island card, put it onto the battlefield, then shuffle."
+a3947473-0f57-4937-bb1c-f20969144415,Floodwater Dam,"{X}{X}{1}, {T}: Tap X target lands."
+16e015b2-f8a3-4b1a-80be-58a8f5fb5e8c,Frantic Search,Untap up to three lands.
+32452ccf-88c7-41d6-93e5-15d31f29726d,Frozen Aether,"Artifacts, creatures, and lands your opponents control enter tapped."
+5aadbd03-c459-4893-aa1b-efcf193faa1b,Gaea's Balance,"As an additional cost to cast this spell, sacrifice five lands."
+186b4def-4fff-4a2b-bcbf-5318b0ac5fa9,Garruk Wildspeaker,+1: Untap two target lands.
+5cd35d18-115b-4d7c-8d05-3d4c8303f46e,Genju of the Fields,"When enchanted Plains is put into a graveyard, you may return this card from your graveyard to your hand."
+ad0070db-6454-41cb-861f-8f5b8fc2a3b8,Ghostly Flicker,"Exile two target artifacts, creatures, and/or lands you control, then return those cards to the battlefield under your control."
+44a10a63-be9c-4f1d-aad6-b5337112bda5,Giant Shark,"When you control no Islands, sacrifice this creature."
+0bd5cce9-364f-4d0d-85cb-1a0e09b4f015,Gilt-Leaf Archdruid,Tap seven untapped Druids you control: Gain control of all lands target player controls.
+fa98c367-0312-49c6-abef-72e5ead4cc7d,Gingerbread Cabin,) This land enters tapped unless you control three or more other Forests.
+027dd013-baa7-4111-b3c9-f4d1414e9c45,Glacial Fortress,This land enters tapped unless you control a Plains or an Island.
+f2c8814b-581b-483b-a7ae-d3d7b962aec1,Gorilla Pack,"When you control no Forests, sacrifice this creature."
+e80bd454-8bc5-4921-90cf-6ad28a27a88b,Grasslands,"{T}, Sacrifice this land: Search your library for a Forest or Plains card, put it onto the battlefield, then shuffle."
+c43ce30a-0346-479d-8dbc-56c3872ff82a,Great Whale,"When this creature enters, untap up to seven lands."
+53029460-50a0-4934-8fa9-0271517cd5d0,"Grolnok, the Omnivore",You may play lands and cast spells from among cards you own in exile with croak counters on them.
+18ba355d-a25f-4a5d-b734-11739b0b86af,Guardian of the Great Door,"As an additional cost to cast this spell, tap four untapped artifacts, creatures, and/or lands you control."
+98a60a97-3a43-4544-8ea3-40d0bad79caf,Gulf Squid,"When this creature enters, tap all lands target player controls."
+16d8ee99-8ec8-429f-9ba7-818a74b6f910,Gush,You may return two Islands you control to their owner's hand rather than pay this spell's mana cost.
+3da9fecc-064a-44e6-b88e-4b10194e367e,Hall of Gemstone,"Until end of turn, lands tapped for mana produce mana of the chosen color instead of any other color."
+087c8c0e-a91c-4e3c-8387-9312db01f343,Hall of Storm Giants,"If you control two or more other lands, this land enters tapped."
+e2a37967-4212-4553-9f77-bcb613405807,Haunted Ridge,This land enters tapped unless you control two or more other lands.
+af4d3489-6bba-4538-928c-50c9a7073813,Hazoret's Undying Fury,Lands you control don't untap during your next untap step.
+8818bbf8-58ec-4070-a81a-c7ce248057ab,Hew the Entwood,Sacrifice any number of lands.
+d17163d4-dd43-4de6-b7cf-576448160b7f,Hive of the Eye Tyrant,"If you control two or more other lands, this land enters tapped."
+d2aaf485-8c74-4a27-b80b-f600c20d8b9c,"Hokori, Dust Drinker",Lands don't untap during their controllers' untap steps.
+6f377da9-7d7b-4407-8846-75a12b4dd72d,Hope Tender,"{1}, {T}, Exert this creature: Untap two target lands."
+e9bc324e-c200-45ef-8b9b-52a61d0f7374,Hunting Wilds,"If this spell was kicked, untap all Forests put onto the battlefield this way."
+6742c4b9-8fa6-439f-844d-04a09fa20c45,"Ib Halfheart, Goblin Tactician",Sacrifice two Mountains: Create two 1/1 red Goblin creature tokens.
+01590ff3-34fa-47aa-b5da-f0b8c1b031c6,Icebreaker Kraken,Return three snow lands you control to their owner's hand: Return this creature to its owner's hand.
+23d349a0-e441-40b8-b634-13e61440a7c8,Idyllic Grange,) This land enters tapped unless you control three or more other Plains.
+9edaadc9-6bbd-4727-9884-1c6b13c778bb,Ignition Team,"This creature enters with X +1/+1 counters on it, where X is the number of tapped lands on the battlefield."
+2f33aced-c737-4b3c-ba25-aff7b340c2d7,Infernal Denizen,"At the beginning of your upkeep, sacrifice two Swamps."
+b8c8cde9-34db-4185-86f5-4289969880c5,Infernal Harvest,"As an additional cost to cast this spell, return X Swamps you control to their owner's hand."
+3f17c60e-923a-4392-9da8-87d9ded009b7,Inspiring Vantage,This land enters tapped unless you control two or fewer other lands.
+c877a430-75bc-45ac-b11d-2365d11ed341,Invasion of Lorwyn // Winnowing Forces,") When this Siege enters, destroy target non-Elf creature an opponent controls with power X or less, where X is the number of lands you control."
+bb217f12-532f-4833-a27a-99e290aa47d0,Island Fish Jasconius,"When you control no Islands, sacrifice this creature."
+7e5d9efe-48a9-434b-bb09-056e0e09cc9a,Isolated Chapel,This land enters tapped unless you control a Plains or a Swamp.
+cddf2e46-79dc-4d6f-bb67-db55d966e8e2,Jeweled Spirit,Flying Sacrifice two lands: This creature gains protection from artifacts or from the color of your choice until end of turn.
+fbf074b2-d650-43b2-b8b8-d7a778dfd27e,Jokulmorder,"When this creature enters, sacrifice it unless you sacrifice five lands."
+984e763c-5a83-4231-8ec4-1be76846479a,"Karametra, God of Harvests","Whenever you cast a creature spell, you may search your library for a Forest or Plains card, put it onto the battlefield tapped, then shuffle."
+d4e875d9-2245-470d-aa2f-1dfe66ce2d15,Karoo,"When this land enters, sacrifice it unless you return an untapped Plains you control to its owner's hand."
+121f6c96-2911-4ee3-b14e-d3b143eb14c3,Kazandu Stomper,") When this creature enters, return up to two lands you control to their owner's hand."
+49b9a3ac-d245-431a-bf40-64d1b8dc2b91,Keeper of the Accord,"At the beginning of each opponent's end step, if that player controls more lands than you, you may search your library for a basic Plains card, put it onto the battlefield tapped, then shuffle."
+67cf6ba1-55ad-4008-ba1f-96c363a96b16,Kefnet's Last Word,Lands you control don't untap during your next untap step.
+d32f973e-38db-4f74-aec6-258d25c1fb7d,Keldon Arsonist,"{1}, Sacrifice two lands: Destroy target land."
+b0a96e47-91da-43ee-93dd-f866721029c6,Khalni Gem,"When this artifact enters, return two lands you control to their owner's hand."
+81fdd1c4-d43b-4f8b-8712-7c2bf45a3e0b,Kismet,"Artifacts, creatures, and lands your opponents control enter tapped."
+8b370db5-dfb9-4ea0-9017-bae3e767b041,Kjeldoran Outpost,"If this land would enter, sacrifice a Plains instead."
+393e5331-4456-4ba3-b410-bb630bb053db,Knight of the Reliquary,"{T}, Sacrifice a Forest or Plains: Search your library for a land card, put it onto the battlefield, then shuffle."
+a5f537f6-3254-45a3-a4e7-d4d4fd7a972d,Kor Cartographer,"When this creature enters, you may search your library for a Plains card, put it onto the battlefield tapped, then shuffle."
+ea845951-0158-4646-acd9-3b0b28da40b1,Krosan Restorer,Threshold — {T}: Untap up to three target lands.
+d9a10971-f32b-4978-952d-fed0a5bc9e36,Krosan Verge,"{2}, {T}, Sacrifice this land: Search your library for a Forest card and a Plains card, put them onto the battlefield tapped, then shuffle."
+49e3ac82-7c22-4dec-b61a-b581148c0419,Kukemssa Serpent,"When you control no Islands, sacrifice this creature."
+126e9140-2c05-4c00-8b01-5653456c736a,Lair of the Hydra,"If you control two or more other lands, this land enters tapped."
+f15761cf-2ac5-4458-957c-15badb1dda50,Landslide,Sacrifice any number of Mountains.
+98d790c0-985f-44a4-b247-0951beea7637,Lashknife,"If you control a Plains, you may tap an untapped creature you control rather than pay this spell's mana cost."
+a9cdfb6c-6087-4b0d-b8a5-175f3546b23a,Lavaball Trap,Destroy two target lands.
+aa91d092-7f4a-4e4d-85db-e200692f3d9d,Lay Down Arms,Exile target creature with mana value less than or equal to the number of Plains you control.
+d8c49932-9b4f-4cb0-a7e9-4b7eb12203ee,Leviathan,"At the beginning of your upkeep, you may sacrifice two Islands. | This creature can't attack unless you sacrifice two Islands."
+24f1f0e9-8c9b-4f32-95ec-7af883bbeef4,Ley Weaver,) {T}: Untap two target lands.
+b8cadeee-36b7-4a61-91ff-7d6c7c780464,Llanowar Druid,"{T}, Sacrifice this creature: Untap all Forests."
+134d5b82-7940-4b33-a922-7f9d1f403e50,Lotus Field,"When this land enters, sacrifice two lands."
+01fc5bb3-ebd7-4ab4-8aef-2ece1e1d9b7c,Lotus Vale,"If this land would enter, sacrifice two untapped lands instead."
+861f0b1c-3b37-4d38-9232-e42565247076,Loxodon Gatekeeper,"Artifacts, creatures, and lands your opponents control enter tapped."
+cc6a83c7-e645-4a53-9550-be79b42cd851,Loyal Warhound,"Vigilance When this creature enters, if an opponent controls more lands than you, search your library for a basic Plains card, put it onto the battlefield tapped, then shuffle."
+f5af6d60-decd-4e04-8841-da2d3000a405,Magma Burst,Kicker—Sacrifice two lands. | (You may sacrifice two lands in addition to any other costs as you cast this spell.
+ed450f48-e69d-48d7-82cc-79cf89b2a1fb,Magus of the Balance,"{4}{W}, {T}, Sacrifice this creature: Each player chooses a number of lands they control equal to the number of lands controlled by the player who controls the fewest, then sacrifices the rest."
+30e58e88-ac99-4d32-b2fe-6d6cb6288af3,Magus of the Candelabra,"{X}, {T}: Untap X target lands."
+f32c5530-6692-4d47-8789-c73da23fd5b7,Magus of the Will,"{2}{B}, {T}, Exile this creature: Until end of turn, you may play lands and cast spells from your graveyard."
+14c1adf8-950b-4f64-9c84-956a623448f4,Malicious Advice,"Tap X target artifacts, creatures, and/or lands."
+6faa6b62-d516-415c-8029-223c3f18f8af,Mana Seism,"Sacrifice any number of lands, then add that much {C}."
+48207d1c-448a-4e1b-974a-642dfea75933,Mana Short,Tap all lands target player controls and that player loses all unspent mana.
+8e082c95-cdc4-4f29-9915-05f83298f14d,Mana Vapors,Lands target player controls don't untap during their next untap step.
+98b88734-09e2-4209-a787-9b5b345391f9,Mana Vortex,"When there are no lands on the battlefield, sacrifice this enchantment."
+82909ff4-f6f7-44f1-bbd0-6e54afa5ee6d,Mana Web,"Whenever a land an opponent controls is tapped for mana, tap all lands that player controls that could produce any type of mana that land could produce."
+d5129531-e4b6-454e-9c67-dae925c8f2ee,Manta Ray,"When you control no Islands, sacrifice this creature."
+3fdee2ab-7ec6-4fc6-ad99-f04571f94583,Marjhan,"When you control no Islands, sacrifice this creature."
+dab520d0-20b4-4273-ba6b-eb07f85ea433,Marsh Flats,"{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Swamp card, put it onto the battlefield, then shuffle."
+886382dc-5284-4b84-ad8c-8d8463d42fa0,Martyr's Soul,") When this creature enters, if you control no tapped lands, put two +1/+1 counters on it."
+69556f6c-c05b-4902-bac7-012f0ed81b75,Merchant Ship,"When you control no Islands, sacrifice this creature."
+6b1552f2-df64-485a-8509-b1916edf19cf,Mishra's Helix,"{X}, {T}: Tap X target lands."
+d1946f91-0653-4647-b3de-95d78b9597c4,Mistbind Clique,") When a Faerie is championed with this creature, tap all lands target player controls."
+1c2117d5-4600-489c-be5b-dc0ed69b30ca,Mogg Alarm,You may sacrifice two Mountains rather than pay this spell's mana cost.
+7ce9513e-50f3-4d36-889b-b180a8a16252,Mold Demon,"When this creature enters, sacrifice it unless you sacrifice two Swamps."
+a86e7de8-8448-406c-b162-22c62bdc3813,Monsoon,"At the beginning of each player's end step, tap all untapped Islands that player controls and this enchantment deals X damage to the player, where X is the number of Islands tapped this way."
+4b8bf64b-4800-45ff-81c6-2857f34999b5,"Multani, Yavimaya's Avatar","{1}{G}, Return two lands you control to their owner's hand: Return this card from your graveyard to your hand."
+17b60106-a4c7-410a-8ac3-ec8e74e29a7c,Mystic Sanctuary,) This land enters tapped unless you control three or more other Islands.
+888e711a-1251-4704-8ef1-b4b98ec54b5a,Nahiri's Lithoforming,Sacrifice X lands. | Lands you control enter tapped this turn.
+fb5ec55d-4a35-432a-be6e-c295f1b2e603,Naked Singularity,") If tapped for mana, Plains produce {R}, Islands produce {G}, Swamps produce {W}, Mountains produce {U}, and Forests produce {B} instead of any other type."
+3871cad2-e793-4c41-ac79-f84cbc2634a5,Nantuko Shaman,"When this creature enters, if you control no tapped lands, draw a card."
+9837287b-d821-4655-8f01-93fc6c7f0ecc,Nature's Will,"Whenever one or more creatures you control deal combat damage to a player, tap all lands that player controls and untap all lands you control."
+71e28800-c42c-48c0-95e5-0296be54a4e8,Naya Panorama,"{1}, {T}, Sacrifice this land: Search your library for a basic Mountain, Forest, or Plains card, put it onto the battlefield tapped, then shuffle."
+3e734759-d43a-4bbe-baff-26d866ff0923,Nightmare Incursion,"Search target player's library for up to X cards, where X is the number of Swamps you control, and exile them."
+ac905661-37c4-495a-ac76-96032c23a144,"Nissa, Genesis Mage",+2: Untap up to two target creatures and up to two target lands.
+fdb96b5c-ecac-4db3-8b9a-24f824149f91,"Nissa, Steward of Elements",−6: Untap up to two target lands you control.
+35754a21-9fba-4370-a254-292918a777ba,"Nissa, Vastwood Seer // Nissa, Sage Animist","Whenever a land you control enters, if you control seven or more lands, exile Nissa, then return her to the battlefield transformed under her owner's control. | −7: Untap up to six target lands."
+468f9b8e-4423-4131-8611-d34b0aa3d96f,"Nissa, Worldwaker",+1: Untap up to four target Forests.
+16069935-4aeb-481f-98f2-46387775540f,Noggle Hedge-Mage,"When this creature enters, if you control two or more Islands, you may tap two target permanents."
+1c6d4322-1588-4fc2-a60a-5b5e724638c5,"Numot, the Devastator","If you do, destroy up to two target lands."
+dc31a6f8-6228-4a25-b937-5d8d78514333,Obscura Storefront,"When you do, search your library for a basic Plains, Island, or Swamp card, put it onto the battlefield tapped, then shuffle and you gain 1 life."
+b5e0aa12-920d-4700-a287-5ca24933abb1,Oketra's Last Mercy,Lands you control don't untap during your next untap step.
+5935e9b3-b9b9-413c-ba17-103f5792131a,Omen of Fire,Return all Islands to their owners' hands.
+8b8d4ae0-0d18-4f06-a883-0edff494d06b,Orcish Settlers,"{X}{X}{R}, {T}, Sacrifice this creature: Destroy X target lands."
+61eacaab-625b-499c-8602-f37ad5dda138,Orim's Cure,"If you control a Plains, you may tap an untapped creature you control rather than pay this spell's mana cost."
+709d2f10-1585-48c3-9058-ddd5f62f0452,Overgrown Farmland,This land enters tapped unless you control two or more other lands.
+e5818ab3-8c37-4063-9e9d-cbe4ae0bba14,Overlaid Terrain,"As this enchantment enters, sacrifice all lands you control."
+98026d30-a29f-4590-968f-b1b36926a275,Ovinomancer,"When this creature enters, sacrifice it unless you return three basic lands you control to their owner's hand."
+0023888e-7bec-43e0-8dee-d1a4eb94b372,Palinchron,"Flying When this creature enters, untap up to seven lands."
+cad0f865-62e0-47ba-84ae-8e97cb52bbd1,Pallimud,Pallimud's power is equal to the number of tapped lands the chosen player controls.
+e1788b54-4cd9-459f-b2c9-06773e68e9e3,Pardic Miner,Sacrifice this creature: Target player can't play lands this turn.
+e245f2f6-2b5b-41bc-88b3-5b41ca813c5e,Patron of the Orochi,) {T}: Untap all Forests and all green creatures.
+b7ae125c-955b-4cfd-9aeb-e6572c0d4d3d,Pearl Lake Ancient,) Return three lands you control to their owner's hand: Return this creature to its owner's hand.
+0bd67481-6bd9-48d6-92bd-8933b5ea1eae,Peregrine Drake,"Flying When this creature enters, untap up to five lands."
+ef2e711f-7362-4eed-8f91-f3d653e7f434,Petradon,"When this creature enters, exile two target lands."
+131acf69-fa5c-4ce7-9e39-2677af4f8907,Piracy,"Until end of turn, you may tap lands you don't control for mana."
+c6b3f924-806d-47d3-b044-72b48470196c,Pirate Ship,"When you control no Islands, sacrifice this creature."
+a7be1624-04cc-4ed5-8b05-63b633893dee,Planar Overlay,Return those lands to their owners' hands.
+e04f151a-66bb-4bc3-a625-91cd23cb1b18,Plow Through Reito,Sweep — Return any number of Plains you control to their owner's hand.
+55fe5ec3-1c81-4e9d-9e4c-f68ce6d7c2de,Pore Over the Pages,"Draw three cards, untap up to two lands, then discard a card."
+39412e6d-2837-4729-abf9-e64a5ba87e40,Power Sink,"If that player doesn't, they tap all lands with mana abilities they control and lose all unspent mana."
+5330e24a-8568-446e-840a-594cd08bd1bc,Prairie Stream,) This land enters tapped unless you control two or more basic lands.
+ac285479-46c2-49f3-a7ff-31affe23c21f,Pretender's Claim,"Enchant creature Whenever enchanted creature becomes blocked, tap all lands defending player controls."
+fb711b7d-bd7f-48e3-a6de-a12f94ef55d2,Priest of the Haunted Edge,"{T}, Sacrifice this creature: Target creature gets -X/-X until end of turn, where X is the number of snow lands you control."
+f4170db0-3adf-4744-b0ec-e889c713bb93,Primeval Force,"When this creature enters, sacrifice it unless you sacrifice three Forests."
+58e0cc31-7f7c-4cea-9453-d377a039da36,Psychic Allergy,"At the beginning of your upkeep, destroy this enchantment unless you sacrifice two Islands."
+d403d1f3-5a92-4f4c-aff2-cff6a0b3b1ec,Pulverize,You may sacrifice two Mountains rather than pay this spell's mana cost.
+ce5e52c9-4cb1-42aa-8403-bcd143d68704,Quarum Trench Gnomes,"{T}: If target Plains is tapped for mana, it produces colorless mana instead of white mana."
+fbf0bde7-cb13-402b-b3ab-81c787ce4827,"Radha, Coalition Warlord","Domain — Whenever Radha becomes tapped, another target creature you control gets +X/+X until end of turn, where X is the number of basic land types among lands you control."
+1d9b8859-14e3-4bbe-ad92-916b25a37b31,Raiding Party,"For each creature tapped this way, that player chooses up to two Plains. | Then destroy all Plains that weren't chosen this way by any player."
+aa77980d-0434-40f0-990f-1c8c50610174,Rain of Filth,"Until end of turn, lands you control gain ""Sacrifice this land: Add {B}."
+1219e330-01ac-405a-b75a-dd4298598167,Rain of Salt,Destroy two target lands.
+2731c237-eda1-4b74-a294-502d574f4435,Ramosian Rally,"If you control a Plains, you may tap an untapped creature you control rather than pay this spell's mana cost."
+6a180f07-7afa-4605-9c58-4521a5f3fcc1,Rathi Dragon,") When this creature enters, sacrifice it unless you sacrifice two Mountains."
+94f6c407-e665-4032-be13-a01e40c1f306,Razorverge Thicket,This land enters tapped unless you control two or fewer other lands.
+2c6f9fdb-ee27-4cd8-9d4d-1ea8b2830f73,Reality Twist,") If tapped for mana, Plains produce {R}, Swamps produce {G}, Mountains produce {W}, and Forests produce {B} instead of any other type."
+cac993d5-28a1-48b6-9c2f-f216cb5f521d,Reduce // Rubble,) Up to three target lands don't untap during their controller's next untap step.
+35ae7b25-6d0f-49f8-a40d-dd2cf88e6f44,"Reidane, God of the Worthy // Valkmira, Protector's Shield","Flying, vigilance Snow lands your opponents control enter tapped."
+436b5989-9b8c-4e03-a82e-046837c891ca,Reign of Chaos,Choose one — • Destroy target Plains and target white creature.
+27177cb0-1670-488e-82be-4610da5a7de3,Reprocess,"Sacrifice any number of artifacts, creatures, and/or lands."
+4faa5a70-ac0c-4a29-8bec-218a35a29fdf,Reset,Untap all lands you control.
+6082f66e-3641-4b09-bb04-86bf29ee1c6f,Return of the Nightstalkers,Then destroy all Swamps you control.
+bb27bfdf-fe8d-45bd-ad62-8118dce06eda,Rewind,Untap up to four lands.
+01c729d7-9b80-479d-8d30-ae47c76c2c50,Rhonas's Last Stand,Lands you control don't untap during your next untap step.
+d4cbf380-1a05-48ea-9187-de931b00866d,Rising Waters,Lands don't untap during their controllers' untap steps.
+185c70c1-8403-4ae5-b45d-3679d4ee092a,Rockfall Vale,This land enters tapped unless you control two or more other lands.
+ff35e480-8ea2-47bb-bb2a-24cefe9c2139,Ronom Serpent,"When you control no snow lands, sacrifice this creature."
+2f4abc5e-5aad-455e-b1ec-137d7ac4a10c,Root Maze,Artifacts and lands enter tapped.
+685a7f67-6809-4386-990f-c52d1846a584,Rude Awakening,Choose one — • Untap all lands you control.
+2e7e19c2-5399-433d-9653-d956f11838f5,Rumbling Crescendo,"{R}, Sacrifice this enchantment: Destroy up to X target lands, where X is the number of verse counters on this enchantment."
+42c77495-5cdb-4140-827c-b1e017640c3d,Sandstone Deadfall,"{T}, Sacrifice two lands and this artifact: Destroy target attacking creature."
+c235015e-a7a9-4f8d-bf4a-cf68b3847f83,Scapeshift,Sacrifice any number of lands.
+3c7ea603-c985-4107-806b-a467b5fcca36,Scholar of New Horizons,"If an opponent controls more lands than you, you may put that card onto the battlefield tapped."
+21e3895b-f6b6-48af-9161-71b422818004,Scholarship Sponsor,"When this creature enters, each player who controls fewer lands than the player who controls the most lands searches their library for a number of basic land cards less than or equal to the difference, puts those cards onto the battlefield tapped, then shuffles."
+fd1ce3e0-9c2d-48b6-9a14-4e71921cdfa4,Scorched Earth,Destroy X target lands.
+6ee68855-c8c5-422b-88da-163c09a96416,Scorched Ruins,"If this land would enter, sacrifice two untapped lands instead."
+57308fc8-8915-4211-a5fd-9363caea9ab9,Scourge of Fleets,"When this creature enters, return each creature your opponents control with toughness X or less to its owner's hand, where X is the number of Islands you control."
+0f96c48f-aceb-4554-8b06-cca162151a64,Scouting Hawk,"Flying Keen Sight — When this creature enters, if an opponent controls more lands than you, search your library for a basic Plains card, put it onto the battlefield tapped, then shuffle."
+44d1029f-604e-44d6-89f6-bd18344f5d79,Sea Drake,"Flying When this creature enters, return two target lands you control to their owner's hand."
+c16495fc-784d-4bac-9a68-ed437008df73,Sea Serpent,"When you control no Islands, sacrifice this creature."
+9e7a240d-dc33-47ac-9f17-77fab4c1c340,Seachrome Coast,This land enters tapped unless you control two or fewer other lands.
+13745b92-1e30-4075-9733-5d00da11408c,Seasinger,"When you control no Islands, sacrifice this creature."
+1f1c369a-3209-405b-9880-0e10b86e5698,Selkie Hedge-Mage,"When this creature enters, if you control two or more Islands, you may return target tapped creature to its owner's hand."
+683e7135-de54-49c8-a978-4f84628a6a91,Serendib Djinn,"When you control no lands, sacrifice this creature."
+c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6,Shattered Sanctum,This land enters tapped unless you control two or more other lands.
+5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8,Shipwreck Marsh,This land enters tapped unless you control two or more other lands.
+5ba1595a-6578-459d-96fe-fdfb84ac34d5,Silt Crawler,"When this creature enters, tap all lands you control."
+b1d43244-38b3-498d-8522-9b4011998a66,Sink into Takenuma,Sweep — Return any number of Swamps you control to their owner's hand.
+e02164ba-34f8-4a5f-a05b-dd3ef3f8ceae,Sivvi's Valor,"If you control a Plains, you may tap an untapped creature you control rather than pay this spell's mana cost."
+8c85887d-5935-46ec-a075-dc9f5133bb96,Skeleton Ship,"When you control no Islands, sacrifice Skeleton Ship."
+cbcf6924-3e97-4940-867a-3cedd4052c9f,Skirk Volcanist,Morph—Sacrifice two Mountains.
+ded349de-0599-4744-ad3e-aec95caf9f99,Skizzik Surger,Haste Echo—Sacrifice two lands.
+aa1152cb-255f-43fa-81f5-430304ce4d98,Slipstream Serpent,"When you control no Islands, sacrifice this creature."
+390f1b56-264e-4336-83be-dc1fe79bfdcf,Smoldering Marsh,) This land enters tapped unless you control two or more basic lands.
+ac914d98-221e-426c-8a50-342896b15f9e,Snap,Untap up to two lands.
+0f7a7348-3081-4fbb-9386-719a4ae7fa57,Solar Tide,Entwine—Sacrifice two lands.
+1f612df3-53b6-4317-9d63-1f903ee3f0c4,Soldevi Sage,"{T}, Sacrifice two lands: Draw three cards, then discard one of them."
+03e1cdd5-b687-4dc0-967e-244b70f5ed15,Soratami Mirror-Mage,"Flying {3}, Return three lands you control to their owner's hand: Return target creature to its owner's hand."
+7b4ff283-ab2d-4eb2-8bd3-7398e4da0e95,Soratami Seer,"Flying {4}, Return two lands you control to their owner's hand: Discard all the cards in your hand, then draw that many cards."
+6b7fb630-79eb-4337-a698-626e585a495f,Space Marine Scout,"First strike, vigilance Concealed Position — When this creature enters, if an opponent controls more lands than you, you may search your library for a Plains card, put it onto the battlefield tapped, then shuffle."
+bb9bb65e-504f-4edd-8d47-d0efa03e7d17,Spectral Deluge,"Return each creature your opponents control with toughness X or less to its owner's hand, where X is the number of Islands you control."
+eb0d8093-5f93-4b25-9384-08f9731bfb28,Spirebluff Canal,This land enters tapped unless you control two or fewer other lands.
+14062abe-14df-4dbe-ad7b-530e5f6c4988,Stench of Evil,Destroy all Plains.
+42820e09-f817-4485-a96a-ac2b0b798269,Stoic Farmer,"If an opponent controls more lands than you, put it onto the battlefield tapped."
+4722105b-0085-4bb8-bca1-9de0d3eb5600,Stormcarved Coast,This land enters tapped unless you control two or more other lands.
+5ad0b405-cca4-475e-985c-4d7e3599d87e,Sundown Pass,This land enters tapped unless you control two or more other lands.
+cd2c90ac-2b04-461c-92f3-939871b6b6a3,Sunken Hollow,) This land enters tapped unless you control two or more basic lands.
+402ec768-76fb-474e-ae74-babc90d833c4,Sunpetal Grove,This land enters tapped unless you control a Forest or a Plains.
+9633730d-c41f-4597-b806-55ce2dd848e9,Surveyor's Scope,"{T}, Exile this artifact: Search your library for up to X basic land cards, where X is the number of players who control at least two more lands than you."
+d0901053-6de0-46d0-9ee3-8d40510236c1,Sword of Feast and Famine,"Whenever equipped creature deals combat damage to a player, that player discards a card and you untap all lands you control."
+0e68ee36-9649-490a-8483-fc8bdc23f161,Tectonic Instability,"Whenever a land enters, tap all lands its controller controls."
+f2f165b6-ef0a-42ad-9352-ba68be8248b0,"Teferi, Hero of Dominaria","At the beginning of the next end step, untap up to two lands."
+422a76e1-97a2-4a90-b07d-f487a2d8c236,Thalia and The Gitrog Monster,Creatures and nonbasic lands your opponents control enter tapped.
+13be47e4-9da2-4f9e-baf0-db96f7777ccb,"Thalia, Heretic Cathar",First strike Creatures and nonbasic lands your opponents control enter tapped.
+adbc8970-1bbc-4f30-9a2e-eebaf074eae6,Thelonite Druid,"{1}{G}, {T}, Sacrifice a creature: Forests you control become 2/3 creatures until end of turn."
+926ce6a2-7bdd-4380-ac65-bc902ba0c284,Thran Portal,This land enters tapped unless you control two or fewer other lands.
+615a149a-2869-4b18-bbbe-9ec1825049d7,Thwart,You may return three Islands you control to their owner's hand rather than pay this spell's mana cost.
+cac55e46-b730-4569-b92c-a4b5922fc20c,Time Spiral,You untap up to six lands.
+f002be6a-e459-49c4-b765-062e30107439,Tomb of Urami,"{2}{B}{B}, {T}, Sacrifice all lands you control: Create Urami, a legendary 5/5 black Demon Spirit creature token with flying."
+48f78611-13a7-4b5b-a52a-317ecf658ea3,Torpid Moloch,) Sacrifice three lands: This creature loses defender until end of turn.
+bc6ee33a-4245-4edb-a6b3-0bdcc2883fbc,Torrent of Stone,Splice onto Arcane—Sacrifice two Mountains.
+8ed57194-7508-4aef-9373-64f7e80612d8,Treachery,"Enchant creature When this Aura enters, untap up to five lands."
+601d9bc3-ca75-43de-beea-ab3f0a49f543,Troublesome Spirit,"Flying At the beginning of your end step, tap all lands you control."
+ef2b1565-7b02-4cab-9031-beb1701ee929,Tsunami,Destroy all Islands.
+e38b8ecb-e7ae-474d-b6a4-29cc1aa8ccd9,Unwind,Untap up to three lands.
+fb4d99c2-daec-430a-9ca2-5a178a96618b,Urza's Sylex,"{2}{W}{W}, {T}, Exile Urza's Sylex: Each player chooses six lands they control."
+93da1e63-54d6-4b05-af91-f13e7e111176,"Uyo, Silent Prophet","Flying {2}, Return two lands you control to their owner's hand: Copy target instant or sorcery spell."
+fddac567-c42c-453b-9c82-c3140b374a06,Vedalken Shackles,"{2}, {T}: Gain control of target creature with power less than or equal to the number of Islands you control for as long as this artifact remains tapped."
+f6daa28f-e5ce-440c-8dc2-b36f59ae0d4f,Vodalian Knights,"When you control no Islands, sacrifice this creature."
+4c15889e-3172-413b-b805-a2b7ad05f636,Volcanic Eruption,Destroy X target Mountains.
+562f7f99-ee67-4a14-b5e2-1a4ae710726d,Wake of Destruction,Destroy target land and all other lands with the same name as that land.
+0ec36301-6282-49d4-85ea-6a46708e2f60,Walk the Aeons,Buyback—Sacrifice three Islands. | (You may sacrifice three Islands in addition to any other costs as you cast this spell.
+ba4e4afb-24bb-47de-aba8-89d21b11d45c,War's Toll,"Whenever an opponent taps a land for mana, tap all lands that player controls."
+ee2c8714-6e85-4eb5-9bd6-057b6abfb136,Warlord's Elite,"As an additional cost to cast this spell, tap two untapped artifacts, creatures, and/or lands you control."
+6f856f99-4cb4-479d-958d-964220965ed6,Wilderness Reclamation,"At the beginning of your end step, untap all lands you control."
+29737a60-3ebd-40d9-b935-c4f54b90d45d,Windswept Heath,"{T}, Pay 1 life, Sacrifice this land: Search your library for a Forest or Plains card, put it onto the battlefield, then shuffle."
+a4a6f95e-856c-4eb5-82ba-b2406be22b23,Wintermoon Mesa,"{2}, {T}, Sacrifice this land: Tap two target lands."
+6c8f276e-4e7b-4974-ab02-9356cc0ffb2b,Witch's Cottage,) This land enters tapped unless you control three or more other Swamps.
+2b6da458-e075-4696-a74f-c8846e0cc370,Wood Elemental,"As this creature enters, sacrifice any number of untapped Forests."
+09e84398-7782-48d0-8411-9055d253395c,Woodland Guidance,"If you win, untap all Forests you control."
+9638ec0c-c8bf-4aa5-a7ca-8677e4b9f241,Worms of the Earth,"At the beginning of each upkeep, any player may sacrifice two lands of their choice or have this enchantment deal 5 damage to that player."
+23270e4a-a222-4ffb-a946-d0e20d665187,"Zacama, Primal Calamity","Reach, vigilance, trample When Zacama enters, if you cast it, untap all lands you control."
+1402c792-6e2f-4a85-8a0c-8db3c8ce5f1f,"Zar Ojanen, Scion of Efrava","Domain — Whenever Zar Ojanen becomes tapped, put a +1/+1 counter on each creature you control with toughness less than the number of basic land types among lands you control."

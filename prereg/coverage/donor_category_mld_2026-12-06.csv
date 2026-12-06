@@ -1,0 +1,40 @@
+oracle_id,card,patterns,matched_clause
+f953afdf-96f7-4851-994c-1617e8f5e5c9,Ajani Vengeant,MLD1,Destroy all lands target player controls.
+16fe1f04-9bbf-43a3-ab14-395fdf4a3a43,Akki Blizzard-Herder,MLD2,each player sacrifices a land of their choice.
+c9ed8b01-959a-47d6-891e-0abbdccf6e4f,Armageddon,MLD1,Destroy all lands.
+4362efe4-339d-40e1-bd72-3cc9e41bf93f,Bend or Break,MLD1,Destroy all lands in the chosen piles.
+514fdac0-95f4-4034-b891-283fe0fb6da6,Boom // Bust,MLD1,Destroy all lands.
+ed68160e-5e3d-44f2-ac7a-3749fda10119,Catastrophe,MLD1,Destroy all lands or all creatures.
+a7df5dc0-2564-4288-bc53-59affd896f79,Catch // Release,MLD2,"Each player sacrifices an artifact, a creature, an enchantment, a land, and a planeswalker of their choice."
+2088e791-9ce5-4e97-a4ce-f51adaa3f42b,Cyclone Summoner,MLD5,"return all permanents to their owners' hands except for Giants, Wizards, and lands."
+6679b462-3c90-418c-8727-acd1a61d988b,Decree of Annihilation,MLD1;MLD5,"destroy all lands. | Exile all artifacts, creatures, and lands from the battlefield, all cards from all graveyards, and all cards from all hands."
+87f82107-eaba-484a-800d-e61a0cc5e1f2,Desolation Angel,MLD1,destroy all lands you control. | destroy all lands instead.
+b0967525-554b-41eb-b639-75fe36e0fe57,Destructive Force,MLD2,Each player sacrifices five lands of their choice.
+18994c4c-9b5d-4b58-a5c3-646fbc92f9c7,Devastating Dreams,MLD2,Each player sacrifices X lands of their choice.
+052838cb-dcf0-46f5-82b1-c3ed863b42b7,Devastation,MLD1,Destroy all creatures and lands.
+650ed75c-20b0-45b8-a4d4-813e0369aaf1,Elesh Norn // The Argent Etchings,MLD1,"Destroy all other permanents except for artifacts, lands, and Phyrexians."
+5f815e69-fdd6-4186-9317-25f5c7e0b08e,Elspeth Tirel,MLD1,Destroy all other permanents except for lands and tokens.
+0cdc86c4-8c68-4ba6-8165-511f32156a4c,Ember Swallower,MLD2,each player sacrifices three lands of their choice.
+264cb7f6-6d36-4e58-87f4-83ccaa998a32,Epicenter,MLD2,Each player sacrifices all lands they control instead if there are seven or more cards in your graveyard.
+341803d9-fd29-4721-81bf-ae9b7f1c01d2,Fall of the Thran,MLD1,Destroy all lands.
+3e229329-65e4-4240-959a-b97b26908c0e,From the Ashes,MLD1,Destroy all nonbasic lands.
+9fc74fc9-bb02-4d9e-bb8e-f44f219d8946,Hurloon Shaman,MLD2,each player sacrifices a land of their choice.
+cf0799f3-ef64-4fcc-924a-5265e52c9727,Impending Disaster,MLD1,destroy all lands.
+7bdfe368-353c-4f8d-851f-05b7ea9f905d,Jokulhaups,MLD1,"Destroy all artifacts, creatures, and lands."
+d5e02fa5-827e-414b-acb5-932de4bb3ee3,Keldon Firebombers,MLD2,each player sacrifices all lands they control except for three.
+fe6ff20b-5e4d-44d5-b011-c6e512169294,Mungha Wurm,MLD4,can't untap more than one land during your untap step.
+aba1d01e-c340-47a3-8432-9d8c4a5cdfe0,Myojin of Infinite Rage,MLD1,Destroy all lands.
+47496941-8007-45a0-a981-76c683cbddc1,Obliterate,MLD1,"Destroy all artifacts, creatures, and lands."
+265236d1-d96c-4424-835e-a0fe91c41170,Ravages of War,MLD1,Destroy all lands.
+bbcd2045-cf51-4346-a561-ebae8ffdc181,Razing Snidd,MLD2,each player sacrifices a land of their choice.
+90646d77-9b35-4f87-94ee-255c9f150456,Realm Razer,MLD5,exile all lands.
+59dbc873-72d9-4e7b-9442-2c7b8e8523e1,Ruination,MLD1,Destroy all nonbasic lands.
+78541a40-c27a-49c0-aa3e-5a48b97065f0,Scourglass,MLD1,Destroy all permanents except for artifacts and lands.
+fddc93a2-912e-402a-9d0e-34f778e659ea,Sunder,MLD5,Return all lands to their owners' hands.
+4a3c6d0e-6d77-4434-95f4-737879de026f,Tectonic Break,MLD2,Each player sacrifices X lands of their choice.
+bb9e1d12-ebcc-4a8a-baef-9f69638a51cd,Thoughts of Ruin,MLD2,Each player sacrifices a land of their choice for each card in your hand.
+0fa0f562-e66f-4630-890a-9a4ae24fd6c0,Tremble,MLD2,Each player sacrifices a land of their choice.
+5b8b1f03-9e2e-40f2-97e0-c9fb8d780d56,Wave of Vitriol,MLD2,"Each player sacrifices all artifacts, enchantments, and nonbasic lands they control."
+0da68ca2-07fd-4359-95a9-fb2f815e6ed0,Wildfire,MLD2,Each player sacrifices four lands of their choice.
+1dcbd583-3388-4b34-a7cd-131648aa6abd,Winter Orb,MLD4,can't untap more than one land during their untap steps.
+634ec9d3-24c9-4090-a087-2624b6d5bf5b,Yawning Fissure,MLD2,Each opponent sacrifices a land of their choice.
