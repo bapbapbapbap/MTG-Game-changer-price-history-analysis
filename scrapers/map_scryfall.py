@@ -44,6 +44,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import REPO, iter_bulk  # noqa: E402
 
 CLAIMS = ("exact", "set_only", "cn_only")
+LISTS = ("finishes", "games", "promo_types", "frame_effects")
+BOOLS = ("digital", "full_art", "oversized", "variation", "reserved")
 KEEP = ["id", "name", "set", "set_name", "set_type", "collector_number", "released_at", "lang",
         "finishes", "games", "digital", "promo_types", "frame", "frame_effects", "border_color",
         "full_art", "oversized", "variation", "reserved"]
@@ -146,29 +148,47 @@ def main():
     ap.add_argument("--tag", default="gc_ever")
     ap.add_argument("--run", default="2026-12-05", help="run id of the Goldfish coverage file")
     ap.add_argument("--bulk", default="", help="Scryfall default_cards file (default: newest pilot copy)")
+    ap.add_argument("--printings", action="store_true", help="re-match from scryfall_printings_<tag>.csv instead of the bulk file")
     a = ap.parse_args()
 
     cov_path = REPO / "prereg" / "coverage" / f"goldfish_{a.tag}_{a.run}.csv"
     bulk = Path(a.bulk) if a.bulk else latest_bulk()
-    if not cov_path.exists() or bulk is None or not bulk.exists():
+    if not cov_path.exists() or (not a.printings and (bulk is None or not bulk.exists())):
         print(f"Missing input. Coverage: {cov_path} ({cov_path.exists()}). Bulk: {bulk}.")
         sys.exit(1)
     rows = list(csv.DictReader(open(cov_path, encoding="utf-8")))
     names = {r["card"] for r in rows}
     fronts = {n.split(" // ")[0]: n for n in names}
-    print(f"Mapping {len(rows)} Goldfish rows for {len(names)} cards to Scryfall ({bulk.name}). Metadata only.")
+    src = f"scryfall_printings_{a.tag}.csv" if a.printings else bulk.name
+    print(f"Mapping {len(rows)} Goldfish rows for {len(names)} cards to Scryfall ({src}). Metadata only.")
 
     prints = defaultdict(list)
-    for obj in iter_bulk(bulk):
-        n = obj.get("name", "")
-        card = n if n in names else fronts.get(n.split(" // ")[0])
-        if card:
-            prints[card].append({k: obj.get(k) for k in KEEP})   # prices never copied
-        del obj
+    out = REPO / "prereg" / "coverage"
+    pr_path = out / f"scryfall_printings_{a.tag}.csv"
+    if a.printings:                       # offline re-match from an earlier export (no bulk needed)
+        for r in csv.DictReader(open(pr_path, encoding="utf-8")):
+            c = {k: r[k] for k in KEEP}
+            for k in LISTS:
+                c[k] = r[k].split("|") if r[k] else []
+            for k in BOOLS:
+                c[k] = r[k] == "True"
+            prints[r["card"]].append(c)
+    else:
+        for obj in iter_bulk(bulk):
+            n = obj.get("name", "")
+            card = n if n in names else fronts.get(n.split(" // ")[0])
+            if card:
+                prints[card].append({k: obj.get(k) for k in KEEP})   # prices never copied
+            del obj
+        with open(pr_path, "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(["card"] + KEEP)
+            for card in sorted(prints):
+                for c in sorted(prints[card], key=lambda c: (c["set"], c["collector_number"])):
+                    w.writerow([card] + ["|".join(c[k] or []) if k in LISTS else c[k] for k in KEEP])
     print(f"  Scryfall printings found: {sum(len(v) for v in prints.values())} "
           f"(cards with none: {sorted(names - set(prints)) or 'none'})")
 
-    out = REPO / "prereg" / "coverage"
     claimed = defaultdict(list)     # (scryfall id, finish) -> Goldfish rows
     stats = Counter()
     with open(out / f"scryfall_map_{a.tag}.csv", "w", newline="", encoding="utf-8") as f:
@@ -242,7 +262,7 @@ def main():
     print(f"Scryfall paper printing-finishes with no Goldfish series: "
           f"{stats['untracked_empty_page'] + stats['untracked_no_page_matched']} "
           f"(Goldfish page empty: {stats['untracked_empty_page']}, no page matched: {stats['untracked_no_page_matched']})")
-    print(f"\nCommit: prereg/coverage/scryfall_map_{a.tag}.csv, scryfall_untracked_{a.tag}.csv, scryfall_cards_{a.tag}.csv")
+    print(f"\nCommit: prereg/coverage/scryfall_*_{a.tag}.csv (map, untracked, cards, printings)")
 
 
 if __name__ == "__main__":
