@@ -26,3 +26,8 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   "The List-style" printings have no documented supply effect, but the operative rule is the `set_type` list, and
   Scryfall types The List (`plst`) as `masters`, which is on it. The rule is applied as written: `plst` printings
   are primary supply events (they are also in Set, Collector and Play Boosters). The paper notes the mismatch.
+- **Clarification, no change · 2026-12-06 · how "the set's Collecting article" (tier 3) is identified.** A set ×
+  release-date group gets an article date when a Wizards "Collecting [X]" article names its product, by Scryfall set
+  code or by product name (Commander decks are covered in the parent set's article). "What's Inside" articles don't
+  count. Only primary groups released from 2023-10-01 with no `previewed_at` were checked; see
+  `data/supply/README.md` for the list and the groups left at tier 4.
