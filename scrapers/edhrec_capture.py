@@ -7,7 +7,7 @@ Card list: the 66 ever-listed Game Changers, the A6 reference sample (drawn once
 donor frame and written to prereg/coverage/edhrec_reference_sample.csv), and any --add names, which
 are appended to prereg/coverage/edhrec_capture_added.csv so later captures keep them.
 
-Each card's EDHREC JSON is saved under data/raw/edhrec/<YYYY-MM-DD>/ (gitignored) and hashed into
+Each card's EDHREC page (edhrec.com/cards/<slug>, server-rendered HTML) is saved under data/raw/edhrec/<YYYY-MM-DD>/ (gitignored) and hashed into
 data/manifests/edhrec_<YYYY-MM-DD>.sha256. Nothing is parsed and no value is printed: only HTTP status
 and byte counts. robots.txt is checked first; a disallowed path is skipped.
 """
@@ -86,7 +86,7 @@ def main():
 
     raw = REPO / f"data/raw/edhrec/{args.date}"
     f = Fetcher(raw, log=say)
-    st, body = f.get("https://json.edhrec.com/robots.txt", "robots_json_edhrec.txt")
+    st, body = f.get("https://edhrec.com/robots.txt", "robots_edhrec.txt")
     rp = urllib.robotparser.RobotFileParser()
     rp.parse(body.decode("utf-8", "replace").splitlines() if st == 200 else [])
 
@@ -95,11 +95,11 @@ def main():
         for i, name in enumerate(cards, 1):
             got = False
             for slug in slug_candidates(name):
-                url = f"https://json.edhrec.com/pages/cards/{slug}.json"
+                url = f"https://edhrec.com/cards/{slug}"
                 if st == 200 and not rp.can_fetch("GC-price-study", url):
                     say(f"  robots.txt disallows {url}; stopping")
                     raise SystemExit(3)
-                s, b = f.get(url, f"cards/{slug}.json", accept="application/json")
+                s, b = f.get(url, f"cards/{slug}.html", accept="text/html")
                 if s == 200:
                     got = True
                     say(f"  [{i}/{len(cards)}] {name}: HTTP 200, {len(b):,} bytes")

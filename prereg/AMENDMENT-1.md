@@ -99,8 +99,10 @@ how 13b treats the update.
   Changer status changes on 2026-12-14, added on the day.
 - **Schedule:** a baseline capture on 2026-12-12 or 12-13; an event-day capture on 2026-12-14 as soon
   as possible after the announcement; then weekly on Mondays through 2027-03-15 (13 weeks). A missed
-  capture is missing; no backfill. Live captures are EDHREC's JSON for each card
-  (`scrapers/edhrec_capture.py`), raw files sealed with a manifest as in CLAUDE.md §2.
+  capture is missing; no backfill. Live captures are each card's server-rendered page at
+  edhrec.com/cards/<slug> (`scrapers/edhrec_capture.py`; robots.txt allows `/cards/`), raw files sealed
+  with a manifest as in CLAUDE.md §2. json.edhrec.com refused the study's client (HTTP 403 on
+  robots.txt, 2026-12-06) and is not requested live.
 - **Baseline for cards added on the day:** their first 2026-12-14 capture (EDHREC's two-year pool
   makes a same-day capture almost entirely pre-announcement decks); the latest Wayback capture before
   the event is reported alongside.
@@ -114,8 +116,8 @@ how 13b treats the update.
 ## A7. Contingencies
 - Archived pages carry no deck statistics (client-side rendering, no JSON capture) or the G rule finds
   no qualifying value: A3–A5 are not run; the paper reports the coverage and why.
-- EDHREC's robots.txt disallows the JSON path, or its terms forbid collection: no live capture; A6
-  dropped. Wayback captures are then read only through the Wayback Machine's own interfaces.
+- edhrec.com refuses the study's client, its robots.txt disallows `/cards/`, or its terms forbid
+  collection: no live capture; A6 dropped. The study never disguises its client to get past a refusal. Wayback captures are then read only through the Wayback Machine's own interfaces.
 - Wayback rate limits (HTTP 429): the scripts stop and resume from cache; a series that can't be
   completed is missing under A2.
 

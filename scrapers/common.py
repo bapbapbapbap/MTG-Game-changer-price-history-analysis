@@ -32,8 +32,9 @@ class Fetcher:
         self._last = {}
         self.n_net = 0
 
-    def get(self, url, relname, accept="*/*", extra=None):
-        """Return (status, body). Cached 200 responses are reused (resume after interruption)."""
+    def get(self, url, relname, accept="*/*", extra=None, soft=False):
+        """Return (status, body). Cached 200 responses are reused (resume after interruption).
+        soft=True returns a 403/429/503 to the caller instead of stopping the run."""
         url = urllib.parse.quote(url, safe=":/?&=%#+,;@'~")
         path = self.raw / relname
         if path.exists():
@@ -55,7 +56,7 @@ class Fetcher:
             return None, b""
         self._last[host] = time.time()
         self.n_net += 1
-        if status in (403, 429, 503):
+        if status in (403, 429, 503) and not soft:
             self.log(f"    HTTP {status} from {host}. Stopping politely; rerun later to resume.")
             raise SystemExit(2)
         if status == 200:

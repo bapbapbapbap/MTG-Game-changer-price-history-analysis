@@ -130,8 +130,11 @@ def describe_body(body, label):
 
 
 def robots_ok(fetcher, host, path, outname):
-    status, body = fetcher.get(f"https://{host}/robots.txt", f"probe/{outname}")
+    status, body = fetcher.get(f"https://{host}/robots.txt", f"probe/{outname}", soft=True)
     say(f"\nrobots.txt for {host}: HTTP {status}")
+    if status in (403, 429, 503):
+        say(f"  -> {host} refuses this client (HTTP {status}); treated as disallowed, not retried")
+        return False
     if status != 200:
         say("  (no robots.txt served; treating as allowed)")
         return True
@@ -183,7 +186,7 @@ def cmd_probe(args):
         if s3 == 200:
             describe_body(b3, "live json")
     if edh_ok:
-        s4, b4 = f.get(f"https://edhrec.com/cards/{slug}", f"probe/live_html_{slug}.html")
+        s4, b4 = f.get(f"https://edhrec.com/cards/{slug}", f"probe/live_html_{slug}.html", soft=True)
         say(f"  edhrec.com/cards/{slug}: HTTP {s4}")
         if s4 == 200:
             describe_body(b4, "live html")
