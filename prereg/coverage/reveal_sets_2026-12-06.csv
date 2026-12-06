@@ -1101,7 +1101,7 @@ pip,Fallout,commander,2024-03-08,1068,53,2024-02-16,2024-02-16,,2,541,525,1
 pw24,Wizards Play Network 2024,promo,2024-04-01,1,0,,2024-06-28,,4,1,1,0
 sld,Secret Lair Drop,box,2024-04-08,64,9,2024-02-24,2019-11-26,,2,54,48,0
 big,The Big Score,expansion,2024-04-19,95,49,2024-02-25,2024-02-25,,2,9,9,1
-otc,Outlaws of Thunder Junction Commander,commander,2024-04-19,342,0,,,,4,261,261,1
+otc,Outlaws of Thunder Junction Commander,commander,2024-04-19,342,0,,,2024-03-26,3,261,261,1
 otj,Outlaws of Thunder Junction,expansion,2024-04-19,374,177,2024-02-25,2024-02-25,,2,34,30,1
 otp,Breaking News,masterpiece,2024-04-19,80,4,2024-03-26,2024-03-26,,2,78,74,0
 plg24,Love Your LGS 2024,promo,2024-04-19,2,2,2024-04-22,2024-04-22,,2,2,0,0
@@ -1305,12 +1305,12 @@ tla,Avatar: The Last Airbender,expansion,2025-11-21,394,161,2025-06-20,2025-06-2
 tle,Avatar: The Last Airbender Eternal,eternal,2025-11-21,317,93,2025-08-14,2025-08-14,,2,111,67,1
 pmei,Media and Collaboration Promos,promo,2025-11-27,1,0,,2020-10-23,,4,1,1,0
 sld,Secret Lair Drop,box,2025-12-01,49,10,2025-09-27,2019-11-26,,2,45,36,0
-fic,Final Fantasy Commander,commander,2025-12-05,42,0,,2025-02-17,,4,7,7,1
+fic,Final Fantasy Commander,commander,2025-12-05,42,0,,2025-02-17,2025-09-26,3,7,7,1
 pw25,Wizards Play Network 2025,promo,2025-12-12,1,0,,,,4,1,1,0
 pw26,Wizards Play Network 2026,promo,2026-01-01,3,2,2026-02-18,2026-02-16,,2,1,1,0
 pmei,Media and Collaboration Promos,promo,2026-01-15,1,0,,2020-10-23,,4,1,1,0
 pmei,Media and Collaboration Promos,promo,2026-01-22,1,0,,2020-10-23,,4,1,1,0
-ecc,Lorwyn Eclipsed Commander,commander,2026-01-23,176,0,,,,4,128,128,1
+ecc,Lorwyn Eclipsed Commander,commander,2026-01-23,176,0,,,2026-01-05,3,128,128,1
 ecl,Lorwyn Eclipsed,expansion,2026-01-23,408,12,2025-09-26,2025-09-26,,2,39,39,1
 pbig,The Big Score Promos,promo,2026-01-23,4,0,,,,4,2,2,0
 pecl,Lorwyn Eclipsed Promos,promo,2026-01-23,80,0,,,,4,6,6,0
@@ -1327,8 +1327,8 @@ sld,Secret Lair Drop,box,2026-02-23,37,15,2026-02-23,2019-11-26,,2,35,21,0
 pmei,Media and Collaboration Promos,promo,2026-02-26,1,0,,2020-10-23,,4,1,1,0
 sld,Secret Lair Drop,box,2026-03-02,28,0,,2019-11-26,,4,24,24,0
 pza,Teenage Mutant Ninja Turtles Source Material,masterpiece,2026-03-06,20,0,,,,4,19,19,0
-tmc,Teenage Mutant Ninja Turtles Eternal,eternal,2026-03-06,132,0,,,,4,41,41,1
-tmt,Teenage Mutant Ninja Turtles,expansion,2026-03-06,320,0,,,,4,26,26,1
+tmc,Teenage Mutant Ninja Turtles Eternal,eternal,2026-03-06,132,0,,,2026-02-17,3,41,41,1
+tmt,Teenage Mutant Ninja Turtles,expansion,2026-03-06,320,0,,,2026-02-17,3,26,26,1
 pmei,Media and Collaboration Promos,promo,2026-03-27,1,0,,2020-10-23,,4,1,1,0
 sld,Secret Lair Drop,box,2026-04-01,10,10,2026-03-26,2019-11-26,,2,10,0,0
 slp,Secret Lair Promo,promo,2026-04-04,2,0,,2023-11-16,,4,1,1,0
@@ -1382,7 +1382,7 @@ slz,The Zeta Set,box,2026-09-02,380,363,2026-08-24,2026-08-24,,2,359,17,0
 sld,Secret Lair Drop,box,2026-09-14,35,0,,2019-11-26,,4,29,29,0
 plst,The List,masters,2026-09-28,77,0,,2024-08-02,,4,66,66,1
 sld,Secret Lair Drop,box,2026-09-28,19,0,,2019-11-26,,4,19,19,0
-fdc,Foundations Commander,commander,2026-10-02,316,0,,2024-10-29,,4,284,284,1
+fdc,Foundations Commander,commander,2026-10-02,316,0,,2024-10-29,2026-09-08,3,284,284,1
 fra,Reality Fracture,expansion,2026-10-02,452,81,2026-08-31,2026-08-31,,2,44,42,1
 frc,Reality Fracture Commander,commander,2026-10-02,103,22,2026-09-16,2026-09-16,,2,63,58,1
 pbig,The Big Score Promos,promo,2026-10-02,16,0,,,,4,1,1,0
@@ -1413,7 +1413,7 @@ sld,Secret Lair Drop,box,2026-11-30,22,14,2026-11-18,2019-11-26,,2,10,5,0
 slp,Secret Lair Promo,promo,2026-12-04,1,0,,2023-11-16,,4,1,1,0
 pw26,Wizards Play Network 2026,promo,2026-12-11,1,0,,2026-02-16,,4,1,1,0
 pw27,Wizards Play Network 2027,promo,2027-02-01,1,0,,,,4,1,1,0
-nac,Nauctis: The Sunken Realm Commander,commander,2027-02-05,4,0,,,,4,2,2,1
+nac,Nauctis: The Sunken Realm Commander,commander,2027-02-05,4,0,,,2026-11-13,3,2,2,1
 pf27,MagicFest 2027,promo,2027-02-26,1,0,,,,4,1,1,0
 pw27,Wizards Play Network 2027,promo,2027-03-05,1,0,,,,4,1,1,0
 mdd,Marvel: Darkhold Destiny,expansion,2027-04-09,12,12,2026-10-09,2026-10-09,,2,5,0,1
