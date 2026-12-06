@@ -1,664 +1,1420 @@
-set,set_name,set_type,first_released_at,last_released_at,bulk_objects,bulk_objects_with_previewed_at,set_earliest_previewed_at,ws6_article_date,fallback_tier_if_no_own_date,in_scope_printings,primary
-lea,Limited Edition Alpha,core,1993-08-05,1993-08-05,295,0,,,4,276,1
-leb,Limited Edition Beta,core,1993-10-04,1993-10-04,302,0,,,4,283,1
-2ed,Unlimited Edition,core,1993-12-01,1993-12-01,302,0,,,4,283,1
-ced,Collectors' Edition,memorabilia,1993-12-10,1993-12-10,302,0,,,4,283,0
-cei,Intl. Collectors' Edition,memorabilia,1993-12-10,1993-12-10,302,0,,,4,283,0
-arn,Arabian Nights,expansion,1993-12-17,1993-12-17,92,0,,,4,86,1
-atq,Antiquities,expansion,1994-03-04,1994-03-04,102,0,,,4,100,1
-3ed,Revised Edition,core,1994-04-11,1994-04-11,306,0,,,4,297,1
-fbb,Foreign Black Border,core,1994-04-11,1994-04-11,307,0,,,4,298,1
-leg,Legends,expansion,1994-06-01,1994-06-01,310,0,,,4,302,1
-sum,Summer Magic / Edgar,core,1994-06-21,1994-06-21,306,0,,,4,297,1
-pdrc,Dragon Con,promo,1994-07-15,1994-07-15,1,0,,,4,1,0
-drk,The Dark,expansion,1994-08-01,1994-08-01,122,0,,,4,120,1
-fem,Fallen Empires,expansion,1994-11-01,1994-11-01,187,0,,,4,187,1
-phpr,HarperPrism Book Promos,promo,1994-11-01,1995-03-01,5,0,,,4,4,0
-4bb,Fourth Edition Foreign Black Border,core,1995-04-01,1995-04-01,378,0,,,4,369,1
-4ed,Fourth Edition,core,1995-04-01,1995-04-01,380,0,,,4,371,1
-ice,Ice Age,expansion,1995-06-03,1995-06-03,383,0,,,4,376,1
-bchr,Chronicles Foreign Black Border,masters,1995-07-01,1995-07-01,125,0,,,4,123,1
-chr,Chronicles,masters,1995-07-01,1995-07-01,125,0,,,4,123,1
-pmei,Media and Collaboration Promos,promo,1995-07-01,2026-10-31,119,7,2020-10-23,,2,87,0
-o90p,Oversized 90's Promos,memorabilia,1995-08-01,1999-06-19,10,0,,,4,7,0
-ren,Renaissance,masters,1995-08-01,1995-08-01,122,0,,,4,118,1
-rin,Rinascimento,masters,1995-08-01,1995-08-01,69,0,,,4,67,1
-hml,Homelands,expansion,1995-10-01,1995-10-01,140,0,,,4,138,1
-ptc,Pro Tour Collector Set,memorabilia,1996-05-01,1996-05-01,308,0,,,4,297,0
-all,Alliances,expansion,1996-06-10,1996-06-10,199,0,,,4,197,1
-plgm,DCI Legend Membership,promo,1996-07-01,1996-07-01,2,0,,,4,2,0
-rqs,Rivals Quick Start Set,box,1996-07-01,1996-07-01,65,0,,,4,65,0
-parl,Arena League 1996,promo,1996-08-02,1996-08-02,7,0,,,4,7,0
-pred,Redemption Program,promo,1996-10-01,1996-10-01,1,0,,,4,1,0
-mir,Mirage,expansion,1996-10-08,1996-10-08,353,0,,,4,347,1
-mgb,Multiverse Gift Box,box,1996-11-01,1996-11-01,10,0,,,4,10,0
-itp,Introductory Two-Player Set,starter,1996-12-31,1996-12-31,67,0,,,4,67,1
-vis,Visions,expansion,1997-02-03,1997-02-03,167,0,,,4,165,1
-5ed,Fifth Edition,core,1997-03-24,1997-03-24,460,0,,,4,455,1
-por,Portal,starter,1997-05-01,1997-05-01,257,0,,,4,251,1
-olep,Oversized League Prizes,memorabilia,1997-05-30,1999-05-30,83,0,,,4,75,0
-wth,Weatherlight,expansion,1997-06-09,1997-06-09,167,0,,,4,163,1
-wc97,World Championship Decks 1997,memorabilia,1997-08-13,1997-08-13,131,0,,,4,120,0
-ptmp,Tempest Promos,promo,1997-10-01,1997-10-01,1,0,,,4,1,0
-tmp,Tempest,expansion,1997-10-14,1997-10-14,350,0,,,4,349,1
-jgp,Judge Gift Cards 1998,promo,1998-01-01,1998-01-01,3,0,,,4,3,0
-psth,Stronghold Promos,promo,1998-02-01,1998-02-01,1,0,,,4,1,0
-sth,Stronghold,expansion,1998-03-02,1998-03-02,143,0,,,4,141,1
-pexo,Exodus Promos,promo,1998-06-01,1998-06-01,1,0,,,4,1,0
-exo,Exodus,expansion,1998-06-15,1998-06-15,143,0,,,4,140,1
-p02,Portal Second Age,starter,1998-06-24,1998-06-24,165,0,,,4,161,1
-ugl,Unglued,funny,1998-08-11,1998-08-11,88,0,,,4,5,0
-wc98,World Championship Decks 1998,memorabilia,1998-08-12,1998-08-12,117,0,,,4,104,0
-palp,Asia Pacific Land Program,promo,1998-09-01,1998-09-01,15,0,,,4,15,0
-pusg,Urza's Saga Promos,promo,1998-09-26,1998-09-26,1,0,,,4,1,0
-usg,Urza's Saga,expansion,1998-10-12,1998-10-12,357,0,,,4,348,1
-ath,Anthologies,box,1998-11-01,1998-11-01,85,0,,,4,82,0
-g99,Judge Gift Cards 1999,promo,1999-01-01,1999-01-01,1,0,,,4,1,0
-pal99,Arena League 1999,promo,1999-01-01,1999-01-01,10,0,,,4,10,0
-psus,Junior Super Series,promo,1999-01-01,2008-01-01,18,0,,,4,17,0
-pulg,Urza's Legacy Promos,promo,1999-02-06,1999-02-06,2,0,,,4,2,0
-ulg,Urza's Legacy,expansion,1999-02-15,1999-02-15,143,0,,,4,139,1
-6ed,Classic Sixth Edition,core,1999-04-21,1999-04-21,351,0,,,4,340,1
-pptk,Portal Three Kingdoms Promos,promo,1999-04-29,1999-07-04,2,0,,,4,2,0
-ptk,Portal Three Kingdoms,starter,1999-05-01,1999-05-01,180,0,,,4,175,1
-puds,Urza's Destiny Promos,promo,1999-05-29,1999-05-29,1,0,,,4,1,0
-uds,Urza's Destiny,expansion,1999-06-07,1999-06-07,143,0,,,4,139,1
-s99,Starter 1999,starter,1999-07-01,1999-07-01,173,0,,,4,168,1
-pgru,Guru,promo,1999-07-12,1999-07-12,5,0,,,4,5,0
-pwor,World Championship Promos,promo,1999-08-04,2020-02-14,2,0,,,4,2,0
-wc99,World Championship Decks 1999,memorabilia,1999-08-04,1999-08-04,111,0,,,4,99,0
-pwos,Wizards of the Coast Online Store,promo,1999-09-04,1999-09-04,1,0,,,4,1,0
-pmmq,Mercadian Masques Promos,promo,1999-09-25,1999-09-25,1,0,,,4,1,0
-mmq,Mercadian Masques,expansion,1999-10-04,1999-10-04,350,0,,,4,332,1
-brb,Battle Royale Box Set,box,1999-11-12,1999-11-12,136,0,,,4,135,0
-fnm,Friday Night Magic 2000,promo,2000-01-01,2000-01-01,11,0,,,4,11,0
-g00,Judge Gift Cards 2000,promo,2000-01-01,2000-01-01,2,0,,,4,2,0
-pal00,Arena League 2000,promo,2000-01-01,2000-01-01,11,0,,,4,11,0
-pelp,European Land Program,promo,2000-02-05,2000-02-05,15,0,,,4,15,0
-nem,Nemesis,expansion,2000-02-14,2000-02-14,143,0,,,4,130,1
-s00,Starter 2000,starter,2000-04-01,2000-04-01,20,0,,,4,20,1
-ppcy,Prophecy Promos,promo,2000-05-27,2000-05-27,1,0,,,4,1,0
-pcy,Prophecy,expansion,2000-06-05,2000-06-05,144,0,,,4,141,1
-wc00,World Championship Decks 2000,memorabilia,2000-08-02,2000-08-02,117,0,,,4,101,0
-pinv,Invasion Promos,promo,2000-09-23,2000-09-23,1,0,,,4,1,0
-btd,Beatdown Box Set,box,2000-10-01,2000-10-01,90,0,,,4,90,0
-inv,Invasion,expansion,2000-10-02,2000-10-02,354,0,,,4,349,1
-f01,Friday Night Magic 2001,promo,2001-01-01,2001-01-01,7,0,,,4,7,0
-g01,Judge Gift Cards 2001,promo,2001-01-01,2001-01-01,2,0,,,4,2,0
-mpr,Magic Player Rewards 2001,promo,2001-01-01,2001-01-01,8,0,,,4,1,0
-pal01,Arena League 2001,promo,2001-01-01,2001-01-01,12,0,,,4,12,0
-ppls,Planeshift Promos,promo,2001-01-27,2001-01-27,1,0,,,4,1,0
-pls,Planeshift,expansion,2001-02-05,2001-02-05,146,0,,,4,142,1
-7ed,Seventh Edition,core,2001-04-11,2001-04-11,708,0,,,4,700,1
-papc,Apocalypse Promos,promo,2001-05-26,2001-05-26,1,0,,,4,1,0
-apc,Apocalypse,expansion,2001-06-04,2001-06-04,143,0,,,4,141,1
-wc01,World Championship Decks 2001,memorabilia,2001-08-08,2001-08-08,138,0,,,4,127,0
-pody,Odyssey Promos,promo,2001-09-22,2001-09-22,1,0,,,4,1,0
-ody,Odyssey,expansion,2001-10-01,2001-10-01,353,0,,,4,345,1
-dkm,Deckmasters,box,2001-12-01,2001-12-01,58,0,,,4,57,0
-f02,Friday Night Magic 2002,promo,2002-01-01,2002-01-01,12,0,,,4,12,0
-g02,Judge Gift Cards 2002,promo,2002-01-01,2002-01-01,2,0,,,4,2,0
-pal02,Arena League 2002,promo,2002-01-01,2002-01-01,5,0,,,4,5,0
-ptor,Torment Promos,promo,2002-01-26,2002-01-26,3,0,,,4,3,0
-tor,Torment,expansion,2002-02-04,2002-02-04,143,0,,,4,141,1
-pjud,Judgment Promos,promo,2002-05-18,2002-05-18,1,0,,,4,1,0
-jud,Judgment,expansion,2002-05-27,2002-05-27,143,0,,,4,140,1
-jp1,Hobby Japan Promos,promo,2002-07-01,2002-07-01,5,0,,,4,5,0
-pons,Onslaught Promos,promo,2002-09-28,2002-09-28,1,0,,,4,1,0
-ons,Onslaught,expansion,2002-10-07,2002-10-07,351,0,,,4,343,1
-wc02,World Championship Decks 2002,memorabilia,2002-12-01,2002-12-01,153,0,,,4,141,0
-f03,Friday Night Magic 2003,promo,2003-01-01,2003-01-01,13,0,,,4,13,0
-g03,Judge Gift Cards 2003,promo,2003-01-01,2003-01-01,3,0,,,4,3,0
-p03,Magic Player Rewards 2003,promo,2003-01-01,2003-01-01,7,0,,,4,1,0
-pal03,Arena League 2003,promo,2003-01-01,2003-01-01,8,0,,,4,8,0
-pjjt,Japan Junior Tournament,promo,2003-01-01,2008-07-01,12,0,,,4,12,0
-plgn,Legions Promos,promo,2003-01-25,2003-01-25,1,0,,,4,1,0
-lgn,Legions,expansion,2003-02-03,2003-02-03,145,0,,,4,143,1
-pscg,Scourge Promos,promo,2003-05-17,2003-05-17,1,0,,,4,1,0
-scg,Scourge,expansion,2003-05-26,2003-05-26,143,0,,,4,137,1
-p8ed,Eighth Edition Promos,promo,2003-07-26,2003-07-26,1,0,,,4,1,0
-8ed,Eighth Edition,core,2003-07-28,2003-07-28,711,0,,,4,698,1
-wc03,World Championship Decks 2003,memorabilia,2003-08-06,2003-08-06,142,0,,,4,128,0
-pmrd,Mirrodin Promos,promo,2003-09-20,2003-09-20,1,0,,,4,1,0
-mrd,Mirrodin,expansion,2003-10-02,2003-10-02,306,0,,,4,302,1
-f04,Friday Night Magic 2004,promo,2004-01-01,2004-01-01,12,0,,,4,12,0
-g04,Judge Gift Cards 2004,promo,2004-01-01,2004-01-01,6,0,,,4,3,0
-p04,Magic Player Rewards 2004,promo,2004-01-01,2004-01-01,6,0,,,4,1,0
-pal04,Arena League 2004,promo,2004-01-01,2004-01-01,14,0,,,4,8,0
-pdst,Darksteel Promos,promo,2004-01-24,2004-01-24,1,0,,,4,1,0
-dst,Darksteel,expansion,2004-02-06,2004-02-06,165,0,,,4,162,1
-p5dn,Fifth Dawn Promos,promo,2004-05-22,2004-05-22,1,0,,,4,1,0
-5dn,Fifth Dawn,expansion,2004-06-04,2004-06-04,165,0,,,4,159,1
-ovnt,Vintage Championship,memorabilia,2004-08-19,2022-11-26,35,0,,,4,6,0
-wc04,World Championship Decks 2004,memorabilia,2004-09-01,2004-09-01,103,0,,,4,92,0
-pchk,Champions of Kamigawa Promos,promo,2004-09-18,2004-09-18,1,0,,,4,1,0
-chk,Champions of Kamigawa,expansion,2004-10-01,2004-10-01,307,0,,,4,299,1
-unh,Unhinged,funny,2004-11-19,2004-11-19,168,0,,,4,5,0
-f05,Friday Night Magic 2005,promo,2005-01-01,2005-01-01,12,0,,,4,12,0
-g05,Judge Gift Cards 2005,promo,2005-01-01,2005-01-01,4,0,,,4,4,0
-p05,Magic Player Rewards 2005,promo,2005-01-01,2005-01-01,6,0,,,4,6,0
-pal05,Arena League 2005,promo,2005-01-01,2005-01-01,8,0,,,4,8,0
-pjse,Junior Series Europe,promo,2005-01-01,2008-01-01,8,0,,,4,8,0
-pbok,Betrayers of Kamigawa Promos,promo,2005-01-22,2005-02-04,2,0,,,4,2,0
-bok,Betrayers of Kamigawa,expansion,2005-02-04,2005-02-04,165,0,,,4,161,1
-psok,Saviors of Kamigawa Promos,promo,2005-05-21,2005-06-03,2,0,,,4,2,0
-sok,Saviors of Kamigawa,expansion,2005-06-03,2005-06-03,165,0,,,4,160,1
-9ed,Ninth Edition,core,2005-07-29,2005-07-29,710,0,,,4,701,1
-p9ed,Ninth Edition Promos,promo,2005-07-29,2005-09-24,2,0,,,4,2,0
-psal,Salvat 2005,box,2005-08-22,2005-08-22,720,0,,,4,707,0
-prav,Ravnica: City of Guilds Promos,promo,2005-09-24,2005-10-07,2,0,,,4,2,0
-pmps,Magic Premiere Shop 2005,promo,2005-10-07,2005-10-07,20,0,,,4,20,0
-rav,Ravnica: City of Guilds,expansion,2005-10-07,2005-10-07,306,0,,,4,288,1
-p2hg,Two-Headed Giant Tournament,promo,2005-12-09,2005-12-09,1,0,,,4,1,0
-f06,Friday Night Magic 2006,promo,2006-01-01,2006-01-01,12,0,,,4,12,0
-g06,Judge Gift Cards 2006,promo,2006-01-01,2006-01-01,4,0,,,4,4,0
-p06,Magic Player Rewards 2006,promo,2006-01-01,2006-01-01,7,0,,,4,7,0
-pal06,Arena League 2006,promo,2006-01-01,2006-01-01,9,0,,,4,9,0
-phuk,Hachette UK,box,2006-01-01,2006-01-01,60,0,,,4,59,0
-pjas,Junior APAC Series,promo,2006-01-01,2008-01-01,6,0,,,4,6,0
-pmps06,Magic Premiere Shop 2006,promo,2006-01-01,2006-01-01,5,0,,,4,5,0
-pgpt,Guildpact Promos,promo,2006-01-21,2006-02-03,2,0,,,4,2,0
-gpt,Guildpact,expansion,2006-02-03,2006-02-03,167,0,,,4,165,1
-pcmp,Champs and States,promo,2006-03-18,2008-03-29,12,0,,,4,12,0
-pdis,Dissension Promos,promo,2006-04-22,2006-05-05,2,0,,,4,2,0
-dis,Dissension,expansion,2006-05-05,2006-05-05,180,0,,,4,174,1
-pcsp,Coldsnap Promos,promo,2006-07-08,2006-07-08,2,0,,,4,1,0
-csp,Coldsnap,expansion,2006-07-21,2006-07-21,155,0,,,4,151,1
-cst,Coldsnap Theme Decks,box,2006-07-21,2006-07-21,62,0,,,4,62,0
-ptsp,Time Spiral Promos,promo,2006-09-23,2007-08-01,3,0,,,4,3,0
-tsb,Time Spiral Timeshifted,expansion,2006-10-06,2006-10-06,121,0,,,4,118,1
-tsp,Time Spiral,expansion,2006-10-06,2006-10-06,301,0,,,4,295,1
-ppro,Pro Tour Promos,promo,2006-10-20,2022-03-31,18,0,,,4,14,0
-dci,DCI Promos,promo,2006-10-31,2011-07-30,80,0,,,4,69,0
-f07,Friday Night Magic 2007,promo,2007-01-01,2007-01-01,12,0,,,4,12,0
-g07,Judge Gift Cards 2007,promo,2007-01-01,2007-01-01,5,0,,,4,5,0
-p07,Magic Player Rewards 2007,promo,2007-01-01,2007-01-01,7,0,,,4,7,0
-pmps07,Magic Premiere Shop 2007,promo,2007-01-01,2007-01-01,5,0,,,4,5,0
-pplc,Planar Chaos Promos,promo,2007-01-20,2007-02-02,2,0,,,4,2,0
-plc,Planar Chaos,expansion,2007-02-02,2007-02-02,165,0,,,4,160,1
-pgpx,Grand Prix Promos,promo,2007-02-24,2018-06-14,20,0,,,4,17,0
-pfut,Future Sight Promos,promo,2007-04-21,2007-05-04,2,0,,,4,2,0
-fut,Future Sight,expansion,2007-05-04,2007-05-04,180,0,,,4,173,1
-10e,Tenth Edition,core,2007-07-13,2007-07-13,510,0,,,4,506,1
-p10e,Tenth Edition Promos,promo,2007-07-13,2007-07-13,3,0,,,4,3,0
-plrw,Lorwyn Promos,promo,2007-09-27,2008-08-01,3,0,,,4,3,0
-lrw,Lorwyn,expansion,2007-10-12,2007-10-12,301,0,,,4,291,1
-dd1,Duel Decks: Elves vs. Goblins,duel_deck,2007-11-16,2007-11-16,62,0,,,4,59,1
-f08,Friday Night Magic 2008,promo,2008-01-01,2008-01-01,12,0,,,4,12,0
-g08,Judge Gift Cards 2008,promo,2008-01-01,2008-01-01,5,0,,,4,5,0
-p08,Magic Player Rewards 2008,promo,2008-01-01,2008-01-01,7,0,,,4,7,0
-pmps08,Magic Premiere Shop 2008,promo,2008-01-01,2008-01-01,6,0,,,4,6,0
-pmor,Morningtide Promos,promo,2008-01-19,2008-02-01,2,0,,,4,2,0
-mor,Morningtide,expansion,2008-02-01,2008-02-01,150,0,,,4,145,1
-p15a,15th Anniversary Cards,promo,2008-04-01,2008-04-01,2,0,,,4,2,0
-pshm,Shadowmoor Promos,promo,2008-04-19,2008-05-02,2,0,,,4,2,0
-shm,Shadowmoor,expansion,2008-05-02,2008-05-02,302,0,,,4,301,1
-peve,Eventide Promos,promo,2008-07-12,2008-07-25,2,0,,,4,2,0
-eve,Eventide,expansion,2008-07-25,2008-07-25,180,0,,,4,180,1
-drb,From the Vault: Dragons,from_the_vault,2008-08-29,2008-08-29,15,0,,,4,14,0
-ala,Shards of Alara,expansion,2008-10-03,2022-04-29,250,0,,,4,239,1
-p09,Magic Player Rewards 2009,promo,2008-10-03,2009-10-02,13,0,,,4,13,0
-dd2,Duel Decks: Jace vs. Chandra,duel_deck,2008-11-07,2008-11-07,64,0,,,4,64,1
-f09,Friday Night Magic 2009,promo,2009-01-01,2009-01-01,12,0,,,4,12,0
-g09,Judge Gift Cards 2009,promo,2009-01-01,2009-01-01,10,0,,,4,10,0
-pdtp,Duels of the Planeswalkers 2009 Promos,promo,2009-01-01,2009-01-01,1,0,,,4,1,0
-pmps09,Magic Premiere Shop 2009,promo,2009-01-01,2009-01-01,5,0,,,4,5,0
-purl,URL/Convention Promos,promo,2009-01-01,2025-10-10,18,1,2025-06-08,,2,11,0
-pcon,Conflux Promos,promo,2009-01-31,2009-02-06,2,0,,,4,2,0
-con,Conflux,expansion,2009-02-06,2009-02-06,145,0,,,4,143,1
-ddc,Duel Decks: Divine vs. Demonic,duel_deck,2009-04-10,2009-04-10,62,0,,,4,62,1
-parb,Alara Reborn Promos,promo,2009-04-25,2010-08-01,3,0,,,4,3,0
-arb,Alara Reborn,expansion,2009-04-30,2009-04-30,145,0,,,4,142,1
-pm10,Magic 2010 Promos,promo,2009-07-16,2009-07-16,3,0,,,4,3,0
-m10,Magic 2010,core,2009-07-17,2009-07-17,249,0,,,4,244,1
-pala,Shards of Alara Promos,promo,2009-08-01,2009-08-01,2,0,,,4,1,0
-v09,From the Vault: Exiled,from_the_vault,2009-08-28,2009-08-28,15,0,,,4,12,0
-hop,Planechase,planechase,2009-09-04,2009-09-04,169,0,,,4,167,1
-pzen,Zendikar Promos,promo,2009-10-02,2010-06-01,5,0,,,4,5,0
-zen,Zendikar,expansion,2009-10-02,2009-10-02,269,0,,,4,262,1
-ddd,Duel Decks: Garruk vs. Liliana,duel_deck,2009-10-30,2009-10-30,63,0,,,4,62,1
-h09,Premium Deck Series: Slivers,premium_deck,2009-11-20,2009-11-20,41,0,,,4,38,0
-f10,Friday Night Magic 2010,promo,2010-01-01,2010-01-01,12,0,,,4,12,0
-g10,Judge Gift Cards 2010,promo,2010-01-01,2010-01-01,8,0,,,4,8,0
-p10,Magic Player Rewards 2010,promo,2010-01-01,2010-10-01,13,0,,,4,12,0
-pm11,Magic 2011 Promos,promo,2010-01-01,2011-08-01,6,0,,,4,6,0
-pmps10,Magic Premiere Shop 2010,promo,2010-01-01,2010-01-01,5,0,,,4,5,0
-pwwk,Worldwake Promos,promo,2010-02-05,2012-08-01,6,0,,,4,6,0
-wwk,Worldwake,expansion,2010-02-05,2010-02-05,145,0,,,4,142,1
-dde,Duel Decks: Phyrexia vs. the Coalition,duel_deck,2010-03-19,2010-03-19,71,0,,,4,71,1
-proe,Rise of the Eldrazi Promos,promo,2010-04-23,2010-07-30,4,0,,,4,3,0
-roe,Rise of the Eldrazi,expansion,2010-04-23,2010-04-23,248,0,,,4,245,1
-dpa,Duels of the Planeswalkers,box,2010-06-04,2010-06-04,113,0,,,4,113,0
-arc,Archenemy,archenemy,2010-06-18,2010-06-18,150,0,,,4,145,1
-m11,Magic 2011,core,2010-07-16,2010-07-16,249,0,,,4,242,1
-v10,From the Vault: Relics,from_the_vault,2010-08-27,2010-08-27,15,0,,,4,14,0
-ddf,Duel Decks: Elspeth vs. Tezzeret,duel_deck,2010-09-03,2010-09-03,79,0,,,4,76,1
-psom,Scars of Mirrodin Promos,promo,2010-09-30,2012-02-01,4,0,,,4,4,0
-som,Scars of Mirrodin,expansion,2010-10-01,2010-10-01,249,0,,,4,247,1
-pd2,Premium Deck Series: Fire and Lightning,premium_deck,2010-11-19,2010-11-19,34,0,,,4,34,0
-f11,Friday Night Magic 2011,promo,2011-01-01,2011-01-01,12,0,,,4,11,0
-g11,Judge Gift Cards 2011,promo,2011-01-01,2011-01-01,8,0,,,4,6,0
-p11,Magic Player Rewards 2011,promo,2011-01-01,2011-02-04,7,0,,,4,7,0
-pdp12,Duels of the Planeswalkers 2012 Promos,promo,2011-01-01,2011-01-01,3,0,,,4,3,0
-pmps11,Magic Premiere Shop 2011,promo,2011-01-01,2011-01-01,5,0,,,4,5,0
-ps11,Salvat 2011,box,2011-01-01,2011-01-01,224,0,,,4,224,0
-pmbs,Mirrodin Besieged Promos,promo,2011-02-03,2011-02-03,4,0,,,4,4,0
-mbs,Mirrodin Besieged,expansion,2011-02-04,2011-02-04,155,0,,,4,151,1
-ddg,Duel Decks: Knights vs. Dragons,duel_deck,2011-04-01,2011-04-01,81,0,,,4,81,1
-pnph,New Phyrexia Promos,promo,2011-05-12,2011-05-12,4,0,,,4,4,0
-nph,New Phyrexia,expansion,2011-05-13,2011-05-13,175,0,,,4,172,1
-cmd,Commander 2011,commander,2011-06-17,2011-06-17,318,0,,,4,313,1
-ocmd,Commander 2011 Oversized,memorabilia,2011-06-17,2011-06-17,15,0,,,4,15,0
-pcmd,Commander 2011 Launch Party,memorabilia,2011-06-17,2011-06-17,5,0,,,4,5,0
-pm12,Magic 2012 Promos,promo,2011-07-14,2011-07-14,3,0,,,4,3,0
-m12,Magic 2012,core,2011-07-15,2011-07-15,249,0,,,4,244,1
-olgc,Legacy Championship,memorabilia,2011-08-06,2023-12-08,27,0,,,4,26,0
-v11,From the Vault: Legends,from_the_vault,2011-08-26,2011-08-26,15,0,,,4,14,0
-ddh,Duel Decks: Ajani vs. Nicol Bolas,duel_deck,2011-09-02,2011-09-02,80,0,,,4,79,1
-pisd,Innistrad Promos,promo,2011-09-24,2011-09-24,5,0,,,4,5,0
-isd,Innistrad,expansion,2011-09-30,2011-09-30,264,0,,,4,262,1
-pw11,Wizards Play Network 2011,promo,2011-09-30,2011-09-30,3,0,,,4,3,0
-pd3,Premium Deck Series: Graveborn,premium_deck,2011-11-18,2011-11-18,30,0,,,4,28,0
-f12,Friday Night Magic 2012,promo,2012-01-01,2012-01-01,13,0,,,4,12,0
-j12,Judge Gift Cards 2012,promo,2012-01-01,2012-01-01,9,0,,,4,7,0
-pdp13,Duels of the Planeswalkers 2013 Promos,promo,2012-01-01,2012-01-01,3,0,,,4,3,0
-pw12,Wizards Play Network 2012,promo,2012-01-01,2012-01-01,3,0,,,4,3,0
-pdka,Dark Ascension Promos,promo,2012-01-28,2012-01-28,5,0,,,4,5,0
-pidw,IDW Comics Inserts,promo,2012-02-01,2014-03-19,17,0,,,4,16,0
-dka,Dark Ascension,expansion,2012-02-03,2012-02-03,158,0,,,4,156,1
-ddi,Duel Decks: Venser vs. Koth,duel_deck,2012-03-30,2012-03-30,77,0,,,4,77,1
-pavr,Avacyn Restored Promos,promo,2012-04-28,2013-02-01,6,0,,,4,6,0
-phel,Open the Helvault,memorabilia,2012-04-28,2012-04-28,6,0,,,4,4,0
-avr,Avacyn Restored,expansion,2012-05-04,2012-05-04,244,0,,,4,242,1
-pc2,Planechase 2012,planechase,2012-06-01,2012-06-01,156,0,,,4,151,1
-pm13,Magic 2013 Promos,promo,2012-07-12,2013-08-01,6,0,,,4,5,0
-m13,Magic 2013,core,2012-07-13,2012-07-13,249,0,,,4,247,1
-v12,From the Vault: Realms,from_the_vault,2012-08-31,2012-08-31,15,0,,,4,15,0
-ddj,Duel Decks: Izzet vs. Golgari,duel_deck,2012-09-07,2012-09-07,90,0,,,4,90,1
-prtr,Return to Ravnica Promos,promo,2012-10-05,2012-10-05,10,0,,,4,10,0
-rtr,Return to Ravnica,expansion,2012-10-05,2012-10-05,274,0,,,4,270,1
-cm1,Commander's Arsenal,arsenal,2012-11-02,2012-11-02,18,0,,,4,18,0
-ocm1,Commander's Arsenal Oversized,memorabilia,2012-11-02,2012-11-02,10,0,,,4,8,0
-f13,Friday Night Magic 2013,promo,2013-01-01,2013-01-01,12,0,,,4,12,0
-j13,Judge Gift Cards 2013,promo,2013-01-01,2013-01-01,9,0,,,4,6,0
-pdp14,Duels of the Planeswalkers 2014 Promos,promo,2013-01-01,2013-01-01,3,0,,,4,3,0
-pgtc,Gatecrash Promos,promo,2013-01-26,2014-02-01,10,0,,,4,10,0
-gtc,Gatecrash,expansion,2013-02-01,2013-02-01,249,0,,,4,247,1
-ddk,Duel Decks: Sorin vs. Tibalt,duel_deck,2013-03-15,2013-03-15,80,0,,,4,79,1
-wmc,World Magic Cup Qualifiers,promo,2013-04-06,2017-09-09,5,0,,,4,5,0
-pdgm,Dragon's Maze Promos,promo,2013-04-27,2013-04-27,6,0,,,4,6,0
-dgm,Dragon's Maze,expansion,2013-05-03,2013-05-03,156,0,,,4,155,1
-mma,Modern Masters,masters,2013-06-07,2013-06-07,229,0,,,4,222,1
-pm14,Magic 2014 Promos,promo,2013-07-18,2014-08-01,6,0,,,4,6,0
-psdc,San Diego Comic-Con 2013,promo,2013-07-18,2013-07-18,5,0,,,4,4,0
-m14,Magic 2014,core,2013-07-19,2013-07-19,249,0,,,4,244,1
-v13,From the Vault: Twenty,from_the_vault,2013-08-23,2013-08-23,20,0,,,4,19,0
-ddl,Duel Decks: Heroes vs. Monsters,duel_deck,2013-09-06,2013-09-06,81,0,,,4,81,1
-pths,Theros Promos,promo,2013-09-21,2013-09-21,10,0,,,4,9,0
-ths,Theros,expansion,2013-09-27,2013-09-27,249,0,,,4,246,1
-c13,Commander 2013,commander,2013-11-01,2013-11-01,356,0,,,4,356,1
-oc13,Commander 2013 Oversized,memorabilia,2013-11-01,2013-11-01,15,0,,,4,15,0
-f14,Friday Night Magic 2014,promo,2014-01-01,2014-01-01,12,0,,,4,12,0
-j14,Judge Gift Cards 2014,promo,2014-01-01,2014-01-01,14,0,,,4,14,0
-pbng,Born of the Gods Promos,promo,2014-02-01,2014-02-01,9,0,,,4,9,0
-bng,Born of the Gods,expansion,2014-02-07,2014-02-07,165,0,,,4,164,1
-ddm,Duel Decks: Jace vs. Vraska,duel_deck,2014-03-14,2014-03-14,88,0,,,4,87,1
-pjou,Journey into Nyx Promos,promo,2014-04-26,2014-04-26,10,0,,,4,10,0
-jou,Journey into Nyx,expansion,2014-05-02,2014-05-02,165,0,,,4,163,1
-md1,Modern Event Deck 2014,box,2014-05-30,2014-05-30,26,0,,,4,26,0
-cns,Conspiracy,draft_innovation,2014-06-06,2014-06-06,210,0,,,4,193,1
-pcns,Conspiracy Promos,promo,2014-06-06,2014-06-06,1,0,,,4,1,0
-ps14,San Diego Comic-Con 2014,promo,2014-07-08,2014-07-08,6,0,,,4,5,0
-pdp15,Duels of the Planeswalkers 2015 Promos,promo,2014-07-09,2014-07-09,2,0,,,4,2,0
-pm15,Magic 2015 Promos,promo,2014-07-17,2020-09-25,14,0,,,4,14,0
-cp1,Magic 2015 Clash Pack,starter,2014-07-18,2014-07-18,6,0,,,4,5,1
-m15,Magic 2015,core,2014-07-18,2014-07-18,284,0,,,4,278,1
-v14,From the Vault: Annihilation,from_the_vault,2014-08-22,2014-08-22,15,0,,,4,11,0
-ddn,Duel Decks: Speed vs. Cunning,duel_deck,2014-09-05,2014-09-05,82,0,,,4,81,1
-ktk,Khans of Tarkir,expansion,2014-09-26,2014-09-26,293,0,,,4,268,1
-pktk,Khans of Tarkir Promos,promo,2014-09-26,2020-09-25,56,0,,,4,56,0
-c14,Commander 2014,commander,2014-11-07,2014-11-07,337,0,,,4,336,1
-oc14,Commander 2014 Oversized,memorabilia,2014-11-07,2014-11-07,5,0,,,4,5,0
-dvd,Duel Decks Anthology: Divine vs. Demonic,duel_deck,2014-12-05,2014-12-05,62,0,,,4,62,1
-evg,Duel Decks Anthology: Elves vs. Goblins,duel_deck,2014-12-05,2014-12-05,62,0,,,4,59,1
-gvl,Duel Decks Anthology: Garruk vs. Liliana,duel_deck,2014-12-05,2014-12-05,63,0,,,4,62,1
-jvc,Duel Decks Anthology: Jace vs. Chandra,duel_deck,2014-12-05,2014-12-05,62,0,,,4,62,1
-f15,Friday Night Magic 2015,promo,2015-01-01,2015-01-01,12,0,,,4,12,0
-j15,Judge Gift Cards 2015,promo,2015-01-01,2015-01-01,8,0,,,4,6,0
-ugin,Ugin's Fate,promo,2015-01-17,2015-01-17,26,0,,,4,26,0
-cp2,Fate Reforged Clash Pack,starter,2015-01-23,2015-01-23,6,0,,,4,6,1
-frf,Fate Reforged,expansion,2015-01-23,2015-01-23,191,0,,,4,189,1
-pfrf,Fate Reforged Promos,promo,2015-01-23,2020-07-04,43,0,,,4,43,0
-ddo,Duel Decks: Elspeth vs. Kiora,duel_deck,2015-02-27,2015-02-27,67,0,,,4,65,1
-dtk,Dragons of Tarkir,expansion,2015-03-27,2015-03-27,264,0,,,4,261,1
-pdtk,Dragons of Tarkir Promos,promo,2015-03-27,2021-02-05,51,0,,,4,49,0
-ptkdf,Tarkir Dragonfury,promo,2015-04-03,2015-04-03,4,0,,,4,4,0
-mm2,Modern Masters 2015,masters,2015-05-22,2015-05-22,249,0,,,4,241,1
-ps15,San Diego Comic-Con 2015,promo,2015-07-09,2015-07-09,5,0,,,4,5,0
-cp3,Magic Origins Clash Pack,starter,2015-07-17,2015-07-17,6,0,,,4,6,1
-ori,Magic Origins,core,2015-07-17,2015-07-17,288,0,,,4,283,1
-pori,Magic Origins Promos,promo,2015-07-17,2020-07-04,54,0,,,4,50,0
-v15,From the Vault: Angels,from_the_vault,2015-08-21,2015-08-21,15,0,,,4,14,0
-ddp,Duel Decks: Zendikar vs. Eldrazi,duel_deck,2015-08-28,2015-08-28,80,0,,,4,74,1
-bfz,Battle for Zendikar,expansion,2015-10-02,2015-10-02,299,0,,,4,294,1
-exp,Zendikar Expeditions,masterpiece,2015-10-02,2016-01-22,45,0,,,4,44,0
-pbfz,Battle for Zendikar Promos,promo,2015-10-02,2021-08-06,90,0,,,4,85,0
-pss1,BFZ Standard Series,promo,2015-10-02,2015-10-02,5,0,,,4,5,0
-c15,Commander 2015,commander,2015-11-13,2015-11-13,342,1,2016-10-25,,2,341,1
-oc15,Commander 2015 Oversized,memorabilia,2015-11-13,2015-11-13,5,0,,,4,5,0
-f16,Friday Night Magic 2016,promo,2016-01-01,2016-04-15,12,0,,,4,12,0
-j16,Judge Gift Cards 2016,promo,2016-01-01,2016-01-01,8,0,,,4,5,0
-ogw,Oath of the Gatewatch,expansion,2016-01-22,2016-01-22,187,0,,,4,185,1
-pogw,Oath of the Gatewatch Promos,promo,2016-01-22,2016-01-22,65,0,,,4,63,0
-ddq,Duel Decks: Blessed vs. Cursed,duel_deck,2016-02-26,2016-02-26,80,0,,,4,76,1
-psoi,Shadows over Innistrad Promos,promo,2016-04-08,2016-04-08,90,0,,,4,86,0
-soi,Shadows over Innistrad,expansion,2016-04-08,2016-04-08,302,0,,,4,293,1
-w16,Welcome Deck 2016,starter,2016-04-08,2016-04-08,16,0,,,4,16,1
-ema,Eternal Masters,masters,2016-06-10,2016-06-10,249,0,,,4,240,1
-emn,Eldritch Moon,expansion,2016-07-22,2016-07-22,208,0,,,4,206,1
-pemn,Eldritch Moon Promos,promo,2016-07-22,2020-07-04,77,0,,,4,73,0
-v16,From the Vault: Lore,from_the_vault,2016-08-19,2016-08-19,16,0,,,4,11,0
-cn2,Conspiracy: Take the Crown,draft_innovation,2016-08-26,2016-08-26,222,0,,,4,205,1
-ddr,Duel Decks: Nissa vs. Ob Nixilis,duel_deck,2016-09-02,2016-09-02,76,0,,,4,70,1
-kld,Kaladesh,expansion,2016-09-30,2016-09-30,278,0,,,4,272,1
-mps,Kaladesh Inventions,masterpiece,2016-09-30,2016-09-30,54,0,,,4,50,0
-pkld,Kaladesh Promos,promo,2016-09-30,2020-09-25,83,0,,,4,81,0
-ps16,San Diego Comic-Con 2016,promo,2016-10-01,2016-10-01,5,0,,,4,5,0
-c16,Commander 2016,commander,2016-11-11,2016-11-11,351,1,2016-10-25,,2,347,1
-oc16,Commander 2016 Oversized,memorabilia,2016-11-11,2016-11-11,5,0,,,4,5,0
-pca,Planechase Anthology,planechase,2016-11-25,2016-11-25,156,0,,,4,151,1
-f17,Friday Night Magic 2017,promo,2017-01-01,2017-01-01,12,0,,,4,9,0
-j17,Judge Gift Cards 2017,promo,2017-01-01,2017-01-01,9,0,,,4,7,0
-aer,Aether Revolt,expansion,2017-01-20,2017-01-20,197,0,,,4,189,1
-paer,Aether Revolt Promos,promo,2017-01-20,2021-02-05,65,0,,,4,57,0
-mm3,Modern Masters 2017,masters,2017-03-17,2017-03-17,249,0,,,4,240,1
-dds,Duel Decks: Mind vs. Might,duel_deck,2017-03-31,2017-03-31,65,0,,,4,62,1
-w17,Welcome Deck 2017,starter,2017-04-15,2017-04-15,30,0,,,4,30,1
-akh,Amonkhet,expansion,2017-04-28,2017-04-28,287,0,,,4,284,1
-mp2,Amonkhet Invocations,masterpiece,2017-04-28,2017-04-28,54,0,,,4,47,0
-pakh,Amonkhet Promos,promo,2017-04-28,2020-07-04,77,0,,,4,77,0
-cma,Commander Anthology,commander,2017-06-09,2017-06-09,320,0,,,4,318,1
-e01,Archenemy: Nicol Bolas,archenemy,2017-06-16,2017-06-16,106,0,,,4,106,1
-hou,Hour of Devastation,expansion,2017-07-14,2017-07-14,209,0,,,4,202,1
-phou,Hour of Devastation Promos,promo,2017-07-14,2021-08-06,62,0,,,4,58,0
-ps17,San Diego Comic-Con 2017,promo,2017-07-20,2017-07-20,6,0,,,4,6,0
-c17,Commander 2017,commander,2017-08-25,2017-08-25,309,0,,,4,306,1
-oc17,Commander 2017 Oversized,memorabilia,2017-08-25,2017-08-25,4,0,,,4,4,0
-pss2,XLN Standard Showdown,promo,2017-09-29,2017-09-29,5,0,,,4,5,0
-pxln,Ixalan Promos,promo,2017-09-29,2017-09-29,120,0,,,4,119,0
-xln,Ixalan,expansion,2017-09-29,2017-09-29,289,0,,,4,284,1
-g17,2017 Gift Pack,box,2017-10-20,2017-10-20,5,0,,,4,5,0
-ddt,Duel Decks: Merfolk vs. Goblins,duel_deck,2017-10-24,2017-10-24,63,0,,,4,63,1
-ima,Iconic Masters,masters,2017-11-17,2017-11-17,249,0,,,4,243,1
-e02,Explorers of Ixalan,box,2017-11-24,2017-11-24,48,0,,,4,46,0
-pxtc,XLN Treasure Chest,promo,2017-11-24,2017-11-24,10,0,,,4,10,0
-v17,From the Vault: Transform,from_the_vault,2017-11-24,2017-11-24,16,0,,,4,15,0
-ust,Unstable,funny,2017-12-08,2017-12-08,268,0,,,4,6,0
-j18,Judge Gift Cards 2018,promo,2018-01-01,2018-01-01,8,0,,,4,7,0
-prix,Rivals of Ixalan Promos,promo,2018-01-19,2018-03-01,98,0,,,4,95,0
-rix,Rivals of Ixalan,expansion,2018-01-19,2018-01-19,205,0,,,4,196,1
-pnat,Nationals Promos,promo,2018-01-25,2018-01-25,1,0,,,4,1,0
-a25,Masters 25,masters,2018-03-16,2018-03-16,249,0,,,4,235,1
-ddu,Duel Decks: Elves vs. Inventors,duel_deck,2018-04-06,2018-04-06,76,0,,,4,72,1
-dom,Dominaria,expansion,2018-04-27,2018-04-27,280,0,,,4,274,1
-pdom,Dominaria Promos,promo,2018-04-27,2018-04-27,118,0,,,4,116,0
-bbd,Battlebond,draft_innovation,2018-06-08,2018-06-08,256,0,,,4,253,1
-cm2,Commander Anthology Volume II,commander,2018-06-08,2018-06-08,312,0,,,4,311,1
-pbbd,Battlebond Promos,promo,2018-06-08,2018-06-08,22,0,,,4,22,0
-ss1,Signature Spellbook: Jace,spellbook,2018-06-15,2018-06-15,8,0,,,4,8,0
-gs1,Global Series Jiang Yanggu & Mu Yanling,duel_deck,2018-06-22,2018-06-22,41,0,,,4,38,1
-pm19,Core Set 2019 Promos,promo,2018-07-01,2020-09-25,95,0,,,4,91,0
-m19,Core Set 2019,core,2018-07-13,2018-07-13,314,0,,,4,309,1
-pss3,M19 Standard Showdown,promo,2018-07-13,2018-07-13,5,0,,,4,5,0
-ps18,San Diego Comic-Con 2018,promo,2018-07-19,2018-07-19,5,0,,,4,5,0
-c18,Commander 2018,commander,2018-08-10,2018-08-10,307,0,,,4,307,1
-oc18,Commander 2018 Oversized,memorabilia,2018-08-10,2018-08-10,4,0,,,4,4,0
-grn,Guilds of Ravnica,expansion,2018-10-05,2018-10-05,273,0,,,4,268,1
-med,Mythic Edition,masterpiece,2018-10-05,2019-05-03,24,0,,,4,21,0
-pgrn,Guilds of Ravnica Promos,promo,2018-10-05,2021-02-05,84,0,,,4,82,0
-gk1,GRN Guild Kit,box,2018-11-02,2018-11-02,127,0,,,4,125,0
-prwk,GRN Ravnica Weekend,promo,2018-11-09,2018-11-09,10,0,,,4,10,0
-g18,M19 Gift Pack,box,2018-11-16,2018-11-16,5,0,,,4,5,0
-gnt,Game Night,box,2018-11-16,2018-11-16,68,0,,,4,68,0
-puma,Ultimate Box Topper,masterpiece,2018-12-07,2018-12-07,40,0,,,4,36,0
-uma,Ultimate Masters,masters,2018-12-07,2018-12-07,254,0,,,4,243,1
-pf19,MagicFest 2019,promo,2019-01-01,2019-01-01,7,0,,,4,7,0
-prna,Ravnica Allegiance Promos,promo,2019-01-25,2021-12-08,81,7,2018-12-11,,2,79,0
-rna,Ravnica Allegiance,expansion,2019-01-25,2019-01-25,273,172,2018-12-11,,2,269,1
-gk2,RNA Guild Kit,box,2019-02-15,2019-02-15,133,0,,,4,130,0
-prw2,RNA Ravnica Weekend,promo,2019-02-16,2019-02-16,10,10,2018-12-17,,2,10,0
-j19,Judge Gift Cards 2019,promo,2019-04-10,2019-04-10,8,0,,,4,8,0
-pwar,War of the Spark Promos,promo,2019-05-03,2021-04-01,176,6,2019-04-01,,2,173,0
-war,War of the Spark,expansion,2019-05-03,2019-05-03,311,269,2019-03-31,,2,306,1
-mh1,Modern Horizons,draft_innovation,2019-06-14,2019-06-14,255,195,2019-02-28,,2,247,1
-pmh1,Modern Horizons Promos,promo,2019-06-14,2021-08-25,2,0,,,4,2,0
-ss2,Signature Spellbook: Gideon,spellbook,2019-06-28,2019-06-28,8,0,,,4,8,0
-m20,Core Set 2020,core,2019-07-12,2019-07-12,345,191,2019-06-11,,2,334,1
-pm20,Core Set 2020 Promos,promo,2019-07-12,2020-12-01,144,0,,,4,138,0
-ppp1,M20 Promo Packs,promo,2019-07-12,2019-07-12,5,0,,,4,5,0
-ps19,San Diego Comic-Con 2019,promo,2019-07-18,2019-07-18,5,5,2019-06-26,,2,5,0
-c19,Commander 2019,commander,2019-08-23,2019-08-23,302,158,2019-08-01,,2,300,1
-oc19,Commander 2019 Oversized,memorabilia,2019-08-23,2019-08-23,4,0,,,4,4,0
-pwcs,Planeswalker Championship Promos,promo,2019-10-01,2025-10-18,46,0,,,4,34,0
-eld,Throne of Eldraine,expansion,2019-10-04,2019-10-04,397,295,2019-07-22,,2,393,1
-peld,Throne of Eldraine Promos,promo,2019-10-04,2021-02-01,138,0,,,4,136,0
-plst,The List,masters,2019-11-07,2026-10-19,5742,8,2024-08-02,,2,5415,1
-gn2,Game Night 2019,box,2019-11-15,2019-11-15,64,0,,,4,64,0
-sld,Secret Lair Drop,box,2019-12-03,2026-11-30,2913,429,2019-11-26,,2,2597,0
-j20,Judge Gift Cards 2020,promo,2020-01-01,2020-01-01,10,0,,,4,3,0
-pf20,MagicFest 2020,promo,2020-01-01,2020-01-01,6,0,,,4,6,0
-pthb,Theros Beyond Death Promos,promo,2020-01-24,2021-10-01,137,0,,,4,131,0
-thb,Theros Beyond Death,expansion,2020-01-24,2020-01-24,358,237,2019-12-11,,2,347,1
-und,Unsanctioned,funny,2020-02-29,2020-02-29,96,27,2020-01-28,,2,10,0
-c20,Commander 2020,commander,2020-04-17,2020-04-17,322,95,2020-04-02,,2,320,1
-oc20,Commander 2020 Oversized,memorabilia,2020-04-17,2020-04-17,5,0,,,4,5,0
-iko,Ikoria: Lair of Behemoths,expansion,2020-04-24,2020-04-24,389,257,2020-04-02,,2,378,1
-piko,Ikoria: Lair of Behemoths Promos,promo,2020-04-24,2021-10-01,137,0,,,4,129,0
-plg20,Love Your LGS 2020,promo,2020-05-18,2020-05-18,2,2,2020-05-18,,2,2,0
-slu,Secret Lair: Ultimate Edition,box,2020-06-12,2021-03-05,16,5,2020-12-03,,2,16,0
-ss3,Signature Spellbook: Chandra,spellbook,2020-06-26,2020-06-26,8,0,,,4,8,0
-m21,Core Set 2021,core,2020-07-03,2020-07-03,397,365,2020-06-04,,2,371,1
-pm21,Core Set 2021 Promos,promo,2020-07-03,2021-10-01,137,0,,,4,127,0
-jmp,Jumpstart,draft_innovation,2020-07-17,2020-07-17,496,384,2020-06-17,,2,495,1
-2xm,Double Masters,masters,2020-08-07,2020-08-07,384,260,2020-05-21,,2,364,1
-pznr,Zendikar Rising Promos,promo,2020-09-25,2021-10-01,153,0,,,4,151,0
-znc,Zendikar Rising Commander,commander,2020-09-25,2020-09-25,142,8,2020-09-09,,2,141,1
-zne,Zendikar Rising Expeditions,masterpiece,2020-09-25,2020-09-25,30,23,2020-09-01,,2,30,0
-znr,Zendikar Rising,expansion,2020-09-25,2020-09-25,392,353,2020-08-26,,2,389,1
-cmr,Commander Legends,draft_innovation,2020-11-20,2020-11-20,718,416,2020-08-22,,2,708,1
-cc1,Commander Collection: Green,arsenal,2020-12-04,2020-12-04,8,8,2020-08-22,,2,8,0
-pj21,Judge Gift Cards 2021,promo,2021-01-01,2021-12-01,10,0,,,4,10,0
-plg21,Love Your LGS 2021,promo,2021-01-01,2021-12-18,11,0,,,4,11,0
-pl21,Year of the Ox 2021,promo,2021-01-25,2021-12-06,6,0,,,4,5,0
-pkhm,Kaldheim Promos,promo,2021-01-29,2023-09-01,158,2,2021-02-13,,2,142,0
-khc,Kaldheim Commander,commander,2021-02-05,2021-02-05,119,4,2020-12-17,,2,119,1
-khm,Kaldheim,expansion,2021-02-05,2023-02-03,407,370,2020-12-15,,2,386,1
-tsr,Time Spiral Remastered,masters,2021-03-19,2021-03-19,411,366,2020-09-01,,2,397,1
-c21,Commander 2021,commander,2021-04-23,2021-04-23,409,42,2021-03-25,,2,409,1
-oc21,Commander 2021 Display Commanders,memorabilia,2021-04-23,2021-04-23,5,0,,,4,5,0
-pstx,Strixhaven: School of Mages Promos,promo,2021-04-23,2021-04-23,164,0,,,4,154,0
-sta,Strixhaven Mystical Archive,masterpiece,2021-04-23,2021-04-23,126,46,2021-03-25,,2,120,0
-stx,Strixhaven: School of Mages,expansion,2021-04-23,2021-04-23,383,300,2021-03-22,,2,371,1
-pmh2,Modern Horizons 2 Promos,promo,2021-05-06,2024-02-09,86,0,,,4,80,0
-h1r,Modern Horizons 1 Timeshifts,draft_innovation,2021-06-18,2021-06-18,40,25,2021-05-20,,2,36,1
-mh2,Modern Horizons 2,draft_innovation,2021-06-18,2021-06-18,492,390,2021-05-07,,2,471,1
-pw21,Wizards Play Network 2021,promo,2021-06-18,2021-06-18,6,0,,,4,6,0
-afc,Forgotten Realms Commander,commander,2021-07-23,2021-07-23,331,35,2021-07-02,,2,331,1
-afr,Adventures in the Forgotten Realms,expansion,2021-07-23,2021-07-23,402,315,2021-06-11,,2,389,1
-oafc,Forgotten Realms Commander Display Commanders,memorabilia,2021-07-23,2021-07-23,4,0,,,4,4,0
-pafr,Adventures in the Forgotten Realms Promos,promo,2021-07-23,2021-07-23,241,0,,,4,223,0
-mic,Midnight Hunt Commander,commander,2021-09-24,2021-09-24,187,18,2021-09-02,,2,187,1
-mid,Innistrad: Midnight Hunt,expansion,2021-09-24,2021-09-24,392,276,2021-08-05,,2,390,1
-omic,Midnight Hunt Commander Display Commanders,memorabilia,2021-09-24,2021-09-24,2,0,,,4,2,0
-pmid,Innistrad: Midnight Hunt Promos,promo,2021-09-24,2024-08-13,155,0,,,4,155,0
-q06,Pioneer Challenger Decks 2021,box,2021-10-15,2021-10-15,10,0,,,4,10,0
-ovoc,Crimson Vow Commander Display Commanders,memorabilia,2021-11-19,2021-11-19,2,0,,,4,2,0
-pvow,Innistrad: Crimson Vow Promos,promo,2021-11-19,2025-02-14,121,0,,,4,118,0
-voc,Crimson Vow Commander,commander,2021-11-19,2021-11-19,188,20,2021-10-28,,2,188,1
-vow,Innistrad: Crimson Vow,expansion,2021-11-19,2021-11-19,412,370,2021-10-28,,2,407,1
-p22,Judge Gift Cards 2022,promo,2022-01-01,2022-10-01,10,4,2022-03-30,,2,10,0
-cc2,Commander Collection: Black,arsenal,2022-01-28,2022-01-28,9,0,,,4,8,0
-dbl,Innistrad: Double Feature,draft_innovation,2022-01-28,2022-01-28,535,3,2021-10-31,,2,531,1
-nec,Neon Dynasty Commander,commander,2022-02-18,2022-02-18,179,32,2022-01-27,,2,178,1
-neo,Kamigawa: Neon Dynasty,expansion,2022-02-18,2023-02-03,515,375,2021-12-17,,2,503,1
-pneo,Kamigawa: Neon Dynasty Promos,promo,2022-02-18,2024-01-01,148,0,,,4,142,0
-pl22,Year of the Tiger 2022,promo,2022-02-25,2022-02-25,5,0,,,4,5,0
-slx,Universes Within,masters,2022-03-03,2025-04-25,30,30,2022-03-03,,2,30,1
-pw22,Wizards Play Network 2022,promo,2022-03-05,2022-04-29,6,1,2022-11-05,,2,6,0
-gdy,Game Day Promos,promo,2022-04-08,2022-11-18,9,5,2022-04-08,,2,9,0
-ncc,New Capenna Commander,commander,2022-04-29,2022-04-29,447,75,2022-04-08,,2,447,1
-pncc,New Capenna Commander Promos,promo,2022-04-29,2022-04-29,75,0,,,4,75,0
-psnc,Streets of New Capenna Promos,promo,2022-04-29,2024-09-08,161,0,,,4,157,0
-snc,Streets of New Capenna,expansion,2022-04-29,2023-02-03,469,251,2022-03-28,,2,458,1
-clb,Commander Legends: Battle for Baldur's Gate,draft_innovation,2022-06-10,2022-06-10,936,439,2022-05-10,,2,933,1
-pclb,Battle for Baldur's Gate Promos,promo,2022-06-10,2023-11-17,104,0,,,4,103,0
-plg22,Love Your LGS 2022,promo,2022-07-01,2022-11-18,2,1,2022-05-12,,2,2,0
-2x2,Double Masters 2022,masters,2022-07-08,2022-07-08,579,498,2022-05-12,,2,559,1
-sch,Store Championships,promo,2022-07-09,2026-10-09,56,19,2022-05-12,,2,44,0
-psvc,Summer Vacation Promos 2022,promo,2022-08-01,2022-08-01,3,0,,,4,3,0
-p30a,30th Anniversary Play Promos,promo,2022-09-02,2022-09-02,30,0,,,4,29,0
-dmc,Dominaria United Commander,commander,2022-09-09,2022-09-09,240,70,2022-07-21,,2,238,1
-dmu,Dominaria United,expansion,2022-09-09,2023-02-03,436,286,2022-07-21,,2,425,1
-pdmu,Dominaria United Promos,promo,2022-09-09,2023-09-01,161,0,,,4,155,0
-prcq,Regional Championship Qualifiers 2022,promo,2022-10-01,2023-02-25,3,1,2022-07-28,,2,3,0
-40k,"Warhammer 40,000 Commander",commander,2022-10-07,2022-10-07,617,178,2022-05-12,,2,616,1
-sunf,Unfinity Sticker Sheets,funny,2022-10-07,2022-10-07,48,0,,,4,48,0
-unf,Unfinity,funny,2022-10-07,2022-10-07,639,202,2021-11-29,,2,359,0
-gn3,Game Night: Free-for-All,box,2022-10-14,2022-10-14,135,0,,,4,134,0
-p30m,30th Anniversary Misc Promos,promo,2022-10-28,2023-08-03,5,0,,,4,4,0
-slc,Secret Lair Countdown,box,2022-11-01,2026-11-02,145,0,,,4,125,0
-bot,Transformers,eternal,2022-11-18,2022-11-18,29,29,2022-09-30,,2,29,1
-brc,The Brothers' War Commander,commander,2022-11-18,2022-11-18,209,15,2022-10-28,,2,209,1
-bro,The Brothers' War,expansion,2022-11-18,2022-11-18,387,229,2022-10-28,,2,380,1
-brr,The Brothers' War Retro Artifacts,masterpiece,2022-11-18,2022-11-18,189,12,2022-10-30,,2,183,0
-pbro,The Brothers' War Promos,promo,2022-11-18,2022-11-18,171,0,,,4,163,0
-pewk,Eternal Weekend,promo,2022-11-26,2026-10-29,10,2,2024-10-25,,2,9,0
-30a,30th Anniversary Edition,memorabilia,2022-11-28,2022-11-28,594,0,,,4,564,0
-j22,Jumpstart 2022,draft_innovation,2022-12-02,2022-12-02,835,5,2022-11-12,,2,831,1
-scd,Starter Commander Decks,commander,2022-12-02,2022-12-02,352,0,,,4,352,1
-p23,Judge Gift Cards 2023,promo,2023-01-01,2023-01-01,10,1,2022-12-10,,2,10,0
-pw23,Wizards Play Network 2023,promo,2023-01-01,2023-11-17,11,1,2023-01-15,,2,11,0
-pr23,Regional Championship Qualifiers 2023,promo,2023-01-07,2023-05-20,3,0,,,4,3,0
-dmr,Dominaria Remastered,masters,2023-01-13,2023-01-13,457,0,,,4,443,1
-one,Phyrexia: All Will Be One,expansion,2023-02-03,2023-02-10,479,374,2022-12-13,,2,476,1
-onc,Phyrexia: All Will Be One Commander,commander,2023-02-10,2023-02-10,174,52,2023-01-18,,2,174,1
-pl23,Year of the Rabbit 2023,promo,2023-02-10,2023-11-17,6,0,,,4,5,0
-pone,Phyrexia: All Will Be One Promos,promo,2023-02-10,2023-02-10,160,0,,,4,158,0
-slp,Secret Lair Promo,promo,2023-02-19,2026-12-04,58,13,2023-11-16,,2,41,0
-p30h,30th Anniversary History Promos,promo,2023-03-21,2023-03-21,10,0,,,4,10,0
-moc,March of the Machine Commander,commander,2023-04-21,2023-04-21,450,115,2023-02-19,,2,398,1
-mom,March of the Machine,expansion,2023-04-21,2023-04-21,387,188,2023-02-19,,2,380,1
-mul,Multiverse Legends,masterpiece,2023-04-21,2023-04-21,260,2,2023-02-19,,2,260,0
-pmom,March of the Machine Promos,promo,2023-04-21,2023-04-21,134,0,,,4,127,0
-mat,March of the Machine: The Aftermath,expansion,2023-05-12,2023-05-12,230,4,2023-02-19,,2,221,1
-ltc,Tales of Middle-earth Commander,commander,2023-06-23,2023-11-03,591,17,2023-03-14,,2,580,1
-ltr,The Lord of the Rings: Tales of Middle-earth,draft_innovation,2023-06-23,2023-11-03,854,228,2023-03-13,,2,847,1
-pltr,Tales of Middle-earth Promos,promo,2023-06-23,2023-06-23,86,0,,,4,84,0
-pf23,MagicFest 2023,promo,2023-07-01,2023-10-13,4,0,,,4,4,0
-cmm,Commander Masters,masters,2023-08-04,2023-08-04,1067,479,2023-02-21,,2,1027,1
-p30t,30th Anniversary Celebration Tokyo,promo,2023-09-01,2023-09-01,2,0,,,4,2,0
-pmda,Magic × Duel Masters Promos,promo,2023-09-08,2023-09-29,4,0,,,4,4,0
-ptsr,Time Spiral Remastered Promos,promo,2023-09-08,2024-02-09,3,0,,,4,3,0
-pwoe,Wilds of Eldraine Promos,promo,2023-09-08,2023-09-08,160,0,,,4,156,0
-woc,Wilds of Eldraine Commander,commander,2023-09-08,2023-09-08,173,16,2023-08-22,,2,173,1
-woe,Wilds of Eldraine,expansion,2023-09-08,2023-09-08,381,289,2023-07-28,,2,376,1
-wot,Wilds of Eldraine: Enchanting Tales,masterpiece,2023-09-08,2023-09-08,103,60,2023-07-28,,2,97,0
-pw24,Wizards Play Network 2024,promo,2023-10-01,2024-11-08,18,2,2024-06-28,,2,15,0
-who,Doctor Who,commander,2023-10-13,2023-10-13,1178,287,2023-08-29,,2,1115,1
-lcc,The Lost Caverns of Ixalan Commander,commander,2023-11-17,2023-11-17,370,106,2023-10-24,,2,369,1
-lci,The Lost Caverns of Ixalan,expansion,2023-11-17,2023-11-17,415,251,2023-09-23,,2,412,1
-plci,The Lost Caverns of Ixalan Promos,promo,2023-11-17,2023-11-17,136,0,,,4,136,0
-pmat,March of the Machine: The Aftermath Promos,promo,2023-11-17,2024-02-09,8,0,,,4,8,0
-rex,Jurassic World Collection,eternal,2023-11-17,2023-11-17,45,5,2023-10-30,,2,43,1
-spg,Special Guests,masterpiece,2023-11-17,2026-10-02,175,48,2023-10-24,,2,149,0
-rvr,Ravnica Remastered,masters,2024-01-12,2024-01-12,531,12,2023-09-22,,2,510,1
-pl24,Year of the Dragon 2024,promo,2024-02-08,2024-02-08,7,0,,,4,5,0
-mkc,Murders at Karlov Manor Commander,commander,2024-02-09,2024-02-09,358,1,2024-01-24,,2,260,1
-mkm,Murders at Karlov Manor,expansion,2024-02-09,2024-02-09,451,231,2024-01-16,,2,23,1
-pcmr,Commander Legends Promos,promo,2024-02-09,2024-02-09,6,0,,,4,6,0
-pmkm,Murders at Karlov Manor Promos,promo,2024-02-09,2024-02-09,180,0,,,4,2,0
-pss4,MKM Standard Showdown,promo,2024-02-10,2024-02-10,5,0,,,4,5,0
-clu,Ravnica: Clue Edition,draft_innovation,2024-02-23,2024-02-23,284,43,2023-12-05,,2,232,1
-pf24,MagicFest 2024,promo,2024-02-23,2024-02-23,2,1,2024-08-09,,2,1,0
-pip,Fallout,commander,2024-03-08,2024-03-08,1068,53,2024-02-16,,2,541,1
-big,The Big Score,expansion,2024-04-19,2024-04-19,95,49,2024-02-25,,2,9,1
-otc,Outlaws of Thunder Junction Commander,commander,2024-04-19,2024-04-19,342,0,,,4,261,1
-otj,Outlaws of Thunder Junction,expansion,2024-04-19,2024-04-19,374,177,2024-02-25,,2,34,1
-otp,Breaking News,masterpiece,2024-04-19,2024-04-19,80,4,2024-03-26,,2,78,0
-plg24,Love Your LGS 2024,promo,2024-04-19,2024-11-15,7,4,2024-04-22,,2,5,0
-potj,Outlaws of Thunder Junction Promos,promo,2024-04-19,2024-04-19,160,0,,,4,14,0
-h2r,Modern Horizons 2 Timeshifts,draft_innovation,2024-06-14,2024-06-14,16,11,2024-05-21,,2,16,1
-m3c,Modern Horizons 3 Commander,commander,2024-06-14,2024-06-14,398,49,2024-04-30,,2,256,1
-mh3,Modern Horizons 3,draft_innovation,2024-06-14,2024-06-14,524,312,2024-02-24,,2,108,1
-pmh3,Modern Horizons 3 Promos,promo,2024-06-14,2026-04-24,92,0,,,4,6,0
-acr,Assassin's Creed,draft_innovation,2024-07-05,2024-07-05,309,15,2024-06-08,,2,69,1
-blb,Bloomburrow,expansion,2024-08-02,2024-08-02,397,346,2024-06-28,,2,47,1
-blc,Bloomburrow Commander,commander,2024-08-02,2024-08-02,356,128,2024-06-28,,2,275,1
-mb2,Mystery Booster 2,masters,2024-08-02,2024-08-02,385,0,,,4,236,1
-pblb,Bloomburrow Promos,promo,2024-08-02,2024-08-02,160,0,,,4,2,0
-pcbb,Cowboy Bebop,promo,2024-08-02,2025-04-04,5,0,,,4,5,0
-dsc,Duskmourn: House of Horror Commander,commander,2024-09-27,2024-09-27,373,31,2024-08-31,,2,263,1
-dsk,Duskmourn: House of Horror,expansion,2024-09-27,2024-09-27,417,341,2024-06-26,,2,23,1
-pdsk,Duskmourn: House of Horror Promos,promo,2024-09-27,2024-09-27,160,0,,,4,2,0
-pltc,Tales of Middle-earth Deluxe Commander Kit,promo,2024-10-16,2024-10-16,4,0,,,4,4,0
-fdc,Foundations Commander,commander,2024-11-15,2026-10-02,319,3,2024-10-29,,2,287,1
-fdn,Foundations,core,2024-11-15,2026-04-24,771,250,2024-06-28,,2,461,1
-j25,Foundations Jumpstart,draft_innovation,2024-11-15,2024-11-15,779,10,2024-10-26,,2,720,1
-pfdn,Foundations Promos,promo,2024-11-15,2026-04-24,106,0,,,4,34,0
-pw25,Wizards Play Network 2025,promo,2025-01-01,2025-12-12,16,0,,,4,8,0
-pspl,Spotlight Series,promo,2025-01-03,2026-10-23,15,3,2024-10-17,,2,6,0
-inr,Innistrad Remastered,masters,2025-01-24,2025-01-24,495,156,2024-10-25,,2,485,1
-pf25,MagicFest 2025,promo,2025-02-03,2025-08-18,19,3,2025-05-17,,2,13,0
-pjsc,Japan Standard Cup,promo,2025-02-09,2025-02-09,4,2,2024-12-10,,2,2,0
-dft,Aetherdrift,expansion,2025-02-14,2025-02-14,553,252,2025-01-13,,2,48,1
-drc,Aetherdrift Commander,commander,2025-02-14,2025-02-14,184,90,2025-01-23,,2,144,1
-pdft,Aetherdrift Promos,promo,2025-02-14,2025-02-14,160,0,,,4,2,0
-pl25,Year of the Snake 2025,promo,2025-02-14,2025-02-14,6,0,,,4,5,0
-plg25,Love Your LGS 2025,promo,2025-04-11,2025-06-27,2,2,2025-02-26,,2,2,0
-ptdm,Tarkir: Dragonstorm Promos,promo,2025-04-11,2025-04-11,160,0,,,4,2,0
-tdc,Tarkir: Dragonstorm Commander,commander,2025-04-11,2025-04-11,413,23,2025-02-23,,2,317,1
-tdm,Tarkir: Dragonstorm,expansion,2025-04-11,2025-04-11,426,200,2025-02-21,,2,42,1
-fca,Final Fantasy: Through the Ages,masterpiece,2025-06-13,2025-06-13,65,35,2025-02-18,,2,60,0
-fic,Final Fantasy Commander,commander,2025-06-13,2025-12-05,486,26,2025-02-17,,2,224,1
-fin,Final Fantasy,expansion,2025-06-13,2025-06-13,598,217,2025-04-02,,2,24,1
-pfin,Final Fantasy Promos,promo,2025-06-13,2025-06-13,94,0,,,4,1,0
-rfin,Final Fantasy Regional Promos,promo,2025-06-13,2025-06-13,2,2,2025-04-15,,2,2,0
-eoc,Edge of Eternities Commander,commander,2025-08-01,2025-08-01,191,179,2025-06-20,,2,142,1
-eoe,Edge of Eternities,expansion,2025-08-01,2025-08-01,400,236,2025-06-19,,2,40,1
-eos,Edge of Eternities: Stellar Sights,masterpiece,2025-08-01,2025-08-01,180,143,2025-06-20,,2,176,0
-peoe,Edge of Eternities Promos,promo,2025-08-01,2025-08-01,160,0,,,4,10,0
-mar,Marvel Universe,masterpiece,2025-09-26,2026-06-26,100,46,2025-08-29,,2,86,0
-spm,Marvel's Spider-Man,expansion,2025-09-26,2025-09-26,286,119,2025-07-23,,2,11,1
-lmar,Marvel Legends Series Inserts,promo,2025-09-30,2025-09-30,8,4,2025-08-02,,2,1,0
-tla,Avatar: The Last Airbender,expansion,2025-11-21,2025-11-21,394,161,2025-06-20,,2,19,1
-tle,Avatar: The Last Airbender Eternal,eternal,2025-11-21,2025-11-21,317,93,2025-08-14,,2,111,1
-pw26,Wizards Play Network 2026,promo,2026-01-01,2026-12-11,25,4,2026-02-16,,2,11,0
-ecc,Lorwyn Eclipsed Commander,commander,2026-01-23,2026-01-23,176,0,,,4,128,1
-ecl,Lorwyn Eclipsed,expansion,2026-01-23,2026-01-23,408,12,2025-09-26,,2,39,1
-pbig,The Big Score Promos,promo,2026-01-23,2026-10-02,30,0,,,4,3,0
-pecl,Lorwyn Eclipsed Promos,promo,2026-01-23,2026-01-23,80,0,,,4,6,0
-pl26,Year of the Horse 2026,promo,2026-02-17,2026-02-17,5,0,,,4,2,0
-pza,Teenage Mutant Ninja Turtles Source Material,masterpiece,2026-03-06,2026-03-06,20,0,,,4,19,0
-tmc,Teenage Mutant Ninja Turtles Eternal,eternal,2026-03-06,2026-03-06,132,0,,,4,41,1
-tmt,Teenage Mutant Ninja Turtles,expansion,2026-03-06,2026-03-06,320,0,,,4,26,1
-pf26,MagicFest 2026,promo,2026-04-13,2026-11-13,19,0,,,4,14,0
-psos,Secrets of Strixhaven Promos,promo,2026-04-24,2026-04-24,80,0,,,4,5,0
-soa,Secrets of Strixhaven Mystical Archive,masterpiece,2026-04-24,2026-04-24,195,24,2026-01-27,,2,150,0
-soc,Secrets of Strixhaven Commander,commander,2026-04-24,2026-04-24,426,6,2026-01-27,,2,290,1
-sos,Secrets of Strixhaven,expansion,2026-04-24,2026-04-24,368,120,2026-01-27,,2,31,1
-msc,Marvel Super Heroes Commander,commander,2026-06-26,2026-06-26,866,5,2025-12-09,,2,286,1
-msh,Marvel Super Heroes,expansion,2026-06-26,2026-06-26,453,93,2025-12-09,,2,37,1
-hob,The Hobbit,expansion,2026-08-14,2026-08-14,321,76,2026-07-20,,2,21,1
-hoc,The Hobbit Eternal,eternal,2026-08-14,2026-08-14,158,18,2026-07-20,,2,137,1
-slz,The Zeta Set,box,2026-09-02,2026-09-02,380,363,2026-08-24,,2,359,0
-fra,Reality Fracture,expansion,2026-10-02,2026-10-02,462,82,2026-08-31,,2,44,1
-frc,Reality Fracture Commander,commander,2026-10-02,2026-10-02,103,22,2026-09-16,,2,63,1
-pfra,Reality Fracture Promos,promo,2026-10-02,2026-10-02,90,0,,,4,7,0
-mbc,Mystery Booster Commander Edition,draft_innovation,2026-10-19,2026-10-19,80,0,,,4,10,1
-sds,Stardates,masterpiece,2026-11-13,2026-11-13,30,0,,,4,20,0
-trc,Star Trek Commander,commander,2026-11-13,2026-11-13,556,272,2026-05-21,,2,236,1
-trk,Star Trek,expansion,2026-11-13,2026-11-13,587,115,2026-10-21,,2,68,1
-pw27,Wizards Play Network 2027,promo,2027-02-01,2027-03-05,4,0,,,4,2,0
-nac,Nauctis: The Sunken Realm Commander,commander,2027-02-05,2027-02-05,4,0,,,4,2,1
-pf27,MagicFest 2027,promo,2027-02-26,2027-05-14,2,0,,,4,2,0
-mdd,Marvel: Darkhold Destiny,expansion,2027-04-09,2027-04-09,12,12,2026-10-09,,2,5,1
+set,set_name,set_type,released_at,bulk_objects,bulk_objects_with_previewed_at,group_earliest_previewed_at,set_earliest_previewed_at,ws6_article_date,fallback_tier_if_no_own_date,in_scope_printings,in_scope_without_own_preview,primary
+lea,Limited Edition Alpha,core,1993-08-05,295,0,,,,4,276,276,1
+leb,Limited Edition Beta,core,1993-10-04,302,0,,,,4,283,283,1
+2ed,Unlimited Edition,core,1993-12-01,302,0,,,,4,283,283,1
+ced,Collectors' Edition,memorabilia,1993-12-10,302,0,,,,4,283,283,0
+cei,Intl. Collectors' Edition,memorabilia,1993-12-10,302,0,,,,4,283,283,0
+arn,Arabian Nights,expansion,1993-12-17,92,0,,,,4,86,86,1
+atq,Antiquities,expansion,1994-03-04,102,0,,,,4,100,100,1
+3ed,Revised Edition,core,1994-04-11,306,0,,,,4,297,297,1
+fbb,Foreign Black Border,core,1994-04-11,307,0,,,,4,298,298,1
+leg,Legends,expansion,1994-06-01,310,0,,,,4,302,302,1
+sum,Summer Magic / Edgar,core,1994-06-21,306,0,,,,4,297,297,1
+pdrc,Dragon Con,promo,1994-07-15,1,0,,,,4,1,1,0
+drk,The Dark,expansion,1994-08-01,122,0,,,,4,120,120,1
+fem,Fallen Empires,expansion,1994-11-01,187,0,,,,4,187,187,1
+phpr,HarperPrism Book Promos,promo,1994-11-01,2,0,,,,4,2,2,0
+phpr,HarperPrism Book Promos,promo,1995-01-01,1,0,,,,4,1,1,0
+phpr,HarperPrism Book Promos,promo,1995-03-01,1,0,,,,4,1,1,0
+4bb,Fourth Edition Foreign Black Border,core,1995-04-01,378,0,,,,4,369,369,1
+4ed,Fourth Edition,core,1995-04-01,380,0,,,,4,371,371,1
+ice,Ice Age,expansion,1995-06-03,383,0,,,,4,376,376,1
+bchr,Chronicles Foreign Black Border,masters,1995-07-01,125,0,,,,4,123,123,1
+chr,Chronicles,masters,1995-07-01,125,0,,,,4,123,123,1
+pmei,Media and Collaboration Promos,promo,1995-07-01,1,0,,2020-10-23,,4,1,1,0
+o90p,Oversized 90's Promos,memorabilia,1995-08-01,2,0,,,,4,2,2,0
+pmei,Media and Collaboration Promos,promo,1995-08-01,1,0,,2020-10-23,,4,1,1,0
+ren,Renaissance,masters,1995-08-01,122,0,,,,4,118,118,1
+rin,Rinascimento,masters,1995-08-01,69,0,,,,4,67,67,1
+hml,Homelands,expansion,1995-10-01,140,0,,,,4,138,138,1
+ptc,Pro Tour Collector Set,memorabilia,1996-05-01,308,0,,,,4,297,297,0
+all,Alliances,expansion,1996-06-10,199,0,,,,4,197,197,1
+plgm,DCI Legend Membership,promo,1996-07-01,2,0,,,,4,2,2,0
+rqs,Rivals Quick Start Set,box,1996-07-01,65,0,,,,4,65,65,0
+o90p,Oversized 90's Promos,memorabilia,1996-08-01,1,0,,,,4,1,1,0
+parl,Arena League 1996,promo,1996-08-02,7,0,,,,4,7,7,0
+o90p,Oversized 90's Promos,memorabilia,1996-09-01,1,0,,,,4,1,1,0
+pred,Redemption Program,promo,1996-10-01,1,0,,,,4,1,1,0
+mir,Mirage,expansion,1996-10-08,353,0,,,,4,347,347,1
+mgb,Multiverse Gift Box,box,1996-11-01,10,0,,,,4,10,10,0
+pmei,Media and Collaboration Promos,promo,1996-11-01,2,0,,2020-10-23,,4,2,2,0
+pmei,Media and Collaboration Promos,promo,1996-12-01,1,0,,2020-10-23,,4,1,1,0
+itp,Introductory Two-Player Set,starter,1996-12-31,67,0,,,,4,67,67,1
+pmei,Media and Collaboration Promos,promo,1997-02-01,2,0,,2020-10-23,,4,2,2,0
+vis,Visions,expansion,1997-02-03,167,0,,,,4,165,165,1
+5ed,Fifth Edition,core,1997-03-24,460,0,,,,4,455,455,1
+pmei,Media and Collaboration Promos,promo,1997-04-19,1,0,,2020-10-23,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,1997-05-01,1,0,,2020-10-23,,4,1,1,0
+por,Portal,starter,1997-05-01,257,0,,,,4,251,251,1
+olep,Oversized League Prizes,memorabilia,1997-05-30,10,0,,,,4,10,10,0
+wth,Weatherlight,expansion,1997-06-09,167,0,,,,4,163,163,1
+olep,Oversized League Prizes,memorabilia,1997-07-18,5,0,,,,4,4,4,0
+o90p,Oversized 90's Promos,memorabilia,1997-08-01,1,0,,,,4,1,1,0
+wc97,World Championship Decks 1997,memorabilia,1997-08-13,131,0,,,,4,120,120,0
+olep,Oversized League Prizes,memorabilia,1997-09-05,5,0,,,,4,4,4,0
+ptmp,Tempest Promos,promo,1997-10-01,1,0,,,,4,1,1,0
+tmp,Tempest,expansion,1997-10-14,350,0,,,,4,349,349,1
+olep,Oversized League Prizes,memorabilia,1997-10-24,5,0,,,,4,5,5,0
+jgp,Judge Gift Cards 1998,promo,1998-01-01,3,0,,,,4,3,3,0
+o90p,Oversized 90's Promos,memorabilia,1998-01-01,1,0,,,,4,1,1,0
+olep,Oversized League Prizes,memorabilia,1998-01-02,6,0,,,,4,6,6,0
+psth,Stronghold Promos,promo,1998-02-01,1,0,,,,4,1,1,0
+olep,Oversized League Prizes,memorabilia,1998-02-25,5,0,,,,4,5,5,0
+sth,Stronghold,expansion,1998-03-02,143,0,,,,4,141,141,1
+olep,Oversized League Prizes,memorabilia,1998-04-10,5,0,,,,4,5,5,0
+olep,Oversized League Prizes,memorabilia,1998-05-29,5,0,,,,4,5,5,0
+pexo,Exodus Promos,promo,1998-06-01,1,0,,,,4,1,1,0
+exo,Exodus,expansion,1998-06-15,143,0,,,,4,140,140,1
+p02,Portal Second Age,starter,1998-06-24,165,0,,,,4,161,161,1
+ugl,Unglued,funny,1998-08-11,88,0,,,,4,5,5,0
+wc98,World Championship Decks 1998,memorabilia,1998-08-12,117,0,,,,4,104,104,0
+palp,Asia Pacific Land Program,promo,1998-09-01,15,0,,,,4,15,15,0
+olep,Oversized League Prizes,memorabilia,1998-09-04,5,0,,,,4,5,5,0
+pusg,Urza's Saga Promos,promo,1998-09-26,1,0,,,,4,1,1,0
+usg,Urza's Saga,expansion,1998-10-12,357,0,,,,4,348,348,1
+olep,Oversized League Prizes,memorabilia,1998-10-23,5,0,,,,4,4,4,0
+ath,Anthologies,box,1998-11-01,85,0,,,,4,82,82,0
+g99,Judge Gift Cards 1999,promo,1999-01-01,1,0,,,,4,1,1,0
+olep,Oversized League Prizes,memorabilia,1999-01-01,6,0,,,,4,6,6,0
+pal99,Arena League 1999,promo,1999-01-01,10,0,,,,4,10,10,0
+psus,Junior Super Series,promo,1999-01-01,2,0,,,,4,2,2,0
+pulg,Urza's Legacy Promos,promo,1999-02-06,2,0,,,,4,2,2,0
+olep,Oversized League Prizes,memorabilia,1999-02-11,6,0,,,,4,6,6,0
+ulg,Urza's Legacy,expansion,1999-02-15,143,0,,,,4,139,139,1
+olep,Oversized League Prizes,memorabilia,1999-04-02,5,0,,,,4,5,5,0
+6ed,Classic Sixth Edition,core,1999-04-21,351,0,,,,4,340,340,1
+pptk,Portal Three Kingdoms Promos,promo,1999-04-29,1,0,,,,4,1,1,0
+ptk,Portal Three Kingdoms,starter,1999-05-01,180,0,,,,4,175,175,1
+puds,Urza's Destiny Promos,promo,1999-05-29,1,0,,,,4,1,1,0
+olep,Oversized League Prizes,memorabilia,1999-05-30,5,0,,,,4,5,5,0
+uds,Urza's Destiny,expansion,1999-06-07,143,0,,,,4,139,139,1
+o90p,Oversized 90's Promos,memorabilia,1999-06-19,1,0,,,,4,1,1,0
+s99,Starter 1999,starter,1999-07-01,173,0,,,,4,168,168,1
+pptk,Portal Three Kingdoms Promos,promo,1999-07-04,1,0,,,,4,1,1,0
+pgru,Guru,promo,1999-07-12,5,0,,,,4,5,5,0
+pmei,Media and Collaboration Promos,promo,1999-08-01,1,0,,2020-10-23,,4,1,1,0
+pwor,World Championship Promos,promo,1999-08-04,1,0,,,,4,1,1,0
+wc99,World Championship Decks 1999,memorabilia,1999-08-04,111,0,,,,4,99,99,0
+pwos,Wizards of the Coast Online Store,promo,1999-09-04,1,0,,,,4,1,1,0
+pmmq,Mercadian Masques Promos,promo,1999-09-25,1,0,,,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,1999-10-01,1,0,,2020-10-23,,4,1,1,0
+mmq,Mercadian Masques,expansion,1999-10-04,350,0,,,,4,332,332,1
+brb,Battle Royale Box Set,box,1999-11-12,136,0,,,,4,135,135,0
+fnm,Friday Night Magic 2000,promo,2000-01-01,11,0,,,,4,11,11,0
+g00,Judge Gift Cards 2000,promo,2000-01-01,2,0,,,,4,2,2,0
+pal00,Arena League 2000,promo,2000-01-01,11,0,,,,4,11,11,0
+pmei,Media and Collaboration Promos,promo,2000-01-01,2,0,,2020-10-23,,4,2,2,0
+psus,Junior Super Series,promo,2000-01-01,2,0,,,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2000-02-01,2,0,,2020-10-23,,4,2,2,0
+pelp,European Land Program,promo,2000-02-05,15,0,,,,4,15,15,0
+nem,Nemesis,expansion,2000-02-14,143,0,,,,4,130,130,1
+s00,Starter 2000,starter,2000-04-01,20,0,,,,4,20,20,1
+pmei,Media and Collaboration Promos,promo,2000-05-01,1,0,,2020-10-23,,4,1,1,0
+ppcy,Prophecy Promos,promo,2000-05-27,1,0,,,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2000-06-01,2,0,,2020-10-23,,4,2,2,0
+pcy,Prophecy,expansion,2000-06-05,144,0,,,,4,141,141,1
+wc00,World Championship Decks 2000,memorabilia,2000-08-02,117,0,,,,4,101,101,0
+pinv,Invasion Promos,promo,2000-09-23,1,0,,,,4,1,1,0
+btd,Beatdown Box Set,box,2000-10-01,90,0,,,,4,90,90,0
+inv,Invasion,expansion,2000-10-02,354,0,,,,4,349,349,1
+f01,Friday Night Magic 2001,promo,2001-01-01,7,0,,,,4,7,7,0
+g01,Judge Gift Cards 2001,promo,2001-01-01,2,0,,,,4,2,2,0
+mpr,Magic Player Rewards 2001,promo,2001-01-01,8,0,,,,4,1,1,0
+pal01,Arena League 2001,promo,2001-01-01,12,0,,,,4,12,12,0
+pmei,Media and Collaboration Promos,promo,2001-01-01,1,0,,2020-10-23,,4,1,1,0
+psus,Junior Super Series,promo,2001-01-01,2,0,,,,4,2,2,0
+ppls,Planeshift Promos,promo,2001-01-27,1,0,,,,4,1,1,0
+pls,Planeshift,expansion,2001-02-05,146,0,,,,4,142,142,1
+7ed,Seventh Edition,core,2001-04-11,708,0,,,,4,700,700,1
+papc,Apocalypse Promos,promo,2001-05-26,1,0,,,,4,1,1,0
+apc,Apocalypse,expansion,2001-06-04,143,0,,,,4,141,141,1
+wc01,World Championship Decks 2001,memorabilia,2001-08-08,138,0,,,,4,127,127,0
+pmei,Media and Collaboration Promos,promo,2001-09-15,1,0,,2020-10-23,,4,1,1,0
+pody,Odyssey Promos,promo,2001-09-22,1,0,,,,4,1,1,0
+ody,Odyssey,expansion,2001-10-01,353,0,,,,4,345,345,1
+dkm,Deckmasters,box,2001-12-01,58,0,,,,4,57,57,0
+f02,Friday Night Magic 2002,promo,2002-01-01,12,0,,,,4,12,12,0
+g02,Judge Gift Cards 2002,promo,2002-01-01,2,0,,,,4,2,2,0
+pal02,Arena League 2002,promo,2002-01-01,5,0,,,,4,5,5,0
+psus,Junior Super Series,promo,2002-01-01,1,0,,,,4,1,1,0
+ptor,Torment Promos,promo,2002-01-26,3,0,,,,4,3,3,0
+tor,Torment,expansion,2002-02-04,143,0,,,,4,141,141,1
+pjud,Judgment Promos,promo,2002-05-18,1,0,,,,4,1,1,0
+jud,Judgment,expansion,2002-05-27,143,0,,,,4,140,140,1
+jp1,Hobby Japan Promos,promo,2002-07-01,5,0,,,,4,5,5,0
+pons,Onslaught Promos,promo,2002-09-28,1,0,,,,4,1,1,0
+ons,Onslaught,expansion,2002-10-07,351,0,,,,4,343,343,1
+wc02,World Championship Decks 2002,memorabilia,2002-12-01,153,0,,,,4,141,141,0
+f03,Friday Night Magic 2003,promo,2003-01-01,13,0,,,,4,13,13,0
+g03,Judge Gift Cards 2003,promo,2003-01-01,3,0,,,,4,3,3,0
+p03,Magic Player Rewards 2003,promo,2003-01-01,7,0,,,,4,1,1,0
+pal03,Arena League 2003,promo,2003-01-01,8,0,,,,4,8,8,0
+pjjt,Japan Junior Tournament,promo,2003-01-01,1,0,,,,4,1,1,0
+psus,Junior Super Series,promo,2003-01-01,2,0,,,,4,2,2,0
+plgn,Legions Promos,promo,2003-01-25,1,0,,,,4,1,1,0
+lgn,Legions,expansion,2003-02-03,145,0,,,,4,143,143,1
+pscg,Scourge Promos,promo,2003-05-17,1,0,,,,4,1,1,0
+scg,Scourge,expansion,2003-05-26,143,0,,,,4,137,137,1
+p8ed,Eighth Edition Promos,promo,2003-07-26,1,0,,,,4,1,1,0
+8ed,Eighth Edition,core,2003-07-28,711,0,,,,4,698,698,1
+wc03,World Championship Decks 2003,memorabilia,2003-08-06,142,0,,,,4,128,128,0
+pmrd,Mirrodin Promos,promo,2003-09-20,1,0,,,,4,1,1,0
+mrd,Mirrodin,expansion,2003-10-02,306,0,,,,4,302,302,1
+f04,Friday Night Magic 2004,promo,2004-01-01,12,0,,,,4,12,12,0
+g04,Judge Gift Cards 2004,promo,2004-01-01,6,0,,,,4,3,3,0
+p04,Magic Player Rewards 2004,promo,2004-01-01,6,0,,,,4,1,1,0
+pal04,Arena League 2004,promo,2004-01-01,14,0,,,,4,8,8,0
+pjjt,Japan Junior Tournament,promo,2004-01-01,1,0,,,,4,1,1,0
+pdst,Darksteel Promos,promo,2004-01-24,1,0,,,,4,1,1,0
+dst,Darksteel,expansion,2004-02-06,165,0,,,,4,162,162,1
+p5dn,Fifth Dawn Promos,promo,2004-05-22,1,0,,,,4,1,1,0
+5dn,Fifth Dawn,expansion,2004-06-04,165,0,,,,4,159,159,1
+pjjt,Japan Junior Tournament,promo,2004-07-01,1,0,,,,4,1,1,0
+ovnt,Vintage Championship,memorabilia,2004-08-19,1,0,,,,4,1,1,0
+wc04,World Championship Decks 2004,memorabilia,2004-09-01,103,0,,,,4,92,92,0
+pchk,Champions of Kamigawa Promos,promo,2004-09-18,1,0,,,,4,1,1,0
+chk,Champions of Kamigawa,expansion,2004-10-01,307,0,,,,4,299,299,1
+unh,Unhinged,funny,2004-11-19,168,0,,,,4,5,5,0
+f05,Friday Night Magic 2005,promo,2005-01-01,12,0,,,,4,12,12,0
+g05,Judge Gift Cards 2005,promo,2005-01-01,4,0,,,,4,4,4,0
+p05,Magic Player Rewards 2005,promo,2005-01-01,6,0,,,,4,6,6,0
+pal05,Arena League 2005,promo,2005-01-01,8,0,,,,4,8,8,0
+pjjt,Japan Junior Tournament,promo,2005-01-01,1,0,,,,4,1,1,0
+pjse,Junior Series Europe,promo,2005-01-01,2,0,,,,4,2,2,0
+psus,Junior Super Series,promo,2005-01-01,2,0,,,,4,2,2,0
+pbok,Betrayers of Kamigawa Promos,promo,2005-01-22,1,0,,,,4,1,1,0
+bok,Betrayers of Kamigawa,expansion,2005-02-04,165,0,,,,4,161,161,1
+pbok,Betrayers of Kamigawa Promos,promo,2005-02-04,1,0,,,,4,1,1,0
+psok,Saviors of Kamigawa Promos,promo,2005-05-21,1,0,,,,4,1,1,0
+psok,Saviors of Kamigawa Promos,promo,2005-06-03,1,0,,,,4,1,1,0
+sok,Saviors of Kamigawa,expansion,2005-06-03,165,0,,,,4,160,160,1
+pjjt,Japan Junior Tournament,promo,2005-07-01,1,0,,,,4,1,1,0
+9ed,Ninth Edition,core,2005-07-29,710,0,,,,4,701,701,1
+p9ed,Ninth Edition Promos,promo,2005-07-29,1,0,,,,4,1,1,0
+psal,Salvat 2005,box,2005-08-22,720,0,,,,4,707,707,0
+p9ed,Ninth Edition Promos,promo,2005-09-24,1,0,,,,4,1,1,0
+prav,Ravnica: City of Guilds Promos,promo,2005-09-24,1,0,,,,4,1,1,0
+pmps,Magic Premiere Shop 2005,promo,2005-10-07,20,0,,,,4,20,20,0
+prav,Ravnica: City of Guilds Promos,promo,2005-10-07,1,0,,,,4,1,1,0
+rav,Ravnica: City of Guilds,expansion,2005-10-07,306,0,,,,4,288,288,1
+p2hg,Two-Headed Giant Tournament,promo,2005-12-09,1,0,,,,4,1,1,0
+f06,Friday Night Magic 2006,promo,2006-01-01,12,0,,,,4,12,12,0
+g06,Judge Gift Cards 2006,promo,2006-01-01,4,0,,,,4,4,4,0
+p06,Magic Player Rewards 2006,promo,2006-01-01,7,0,,,,4,7,7,0
+pal06,Arena League 2006,promo,2006-01-01,9,0,,,,4,9,9,0
+phuk,Hachette UK,box,2006-01-01,60,0,,,,4,59,59,0
+pjas,Junior APAC Series,promo,2006-01-01,2,0,,,,4,2,2,0
+pjjt,Japan Junior Tournament,promo,2006-01-01,1,0,,,,4,1,1,0
+pjse,Junior Series Europe,promo,2006-01-01,2,0,,,,4,2,2,0
+pmps06,Magic Premiere Shop 2006,promo,2006-01-01,5,0,,,,4,5,5,0
+psus,Junior Super Series,promo,2006-01-01,2,0,,,,4,2,2,0
+pgpt,Guildpact Promos,promo,2006-01-21,1,0,,,,4,1,1,0
+gpt,Guildpact,expansion,2006-02-03,167,0,,,,4,165,165,1
+pgpt,Guildpact Promos,promo,2006-02-03,1,0,,,,4,1,1,0
+pcmp,Champs and States,promo,2006-03-18,2,0,,,,4,2,2,0
+pdis,Dissension Promos,promo,2006-04-22,1,0,,,,4,1,1,0
+dis,Dissension,expansion,2006-05-05,180,0,,,,4,174,174,1
+pdis,Dissension Promos,promo,2006-05-05,1,0,,,,4,1,1,0
+pcmp,Champs and States,promo,2006-06-24,2,0,,,,4,2,2,0
+pjjt,Japan Junior Tournament,promo,2006-07-01,1,0,,,,4,1,1,0
+pcsp,Coldsnap Promos,promo,2006-07-08,1,0,,,,4,1,1,0
+csp,Coldsnap,expansion,2006-07-21,155,0,,,,4,151,151,1
+cst,Coldsnap Theme Decks,box,2006-07-21,62,0,,,,4,62,62,0
+ptsp,Time Spiral Promos,promo,2006-09-23,1,0,,,,4,1,1,0
+ptsp,Time Spiral Promos,promo,2006-10-06,1,0,,,,4,1,1,0
+tsb,Time Spiral Timeshifted,expansion,2006-10-06,121,0,,,,4,118,118,1
+tsp,Time Spiral,expansion,2006-10-06,301,0,,,,4,295,295,1
+ppro,Pro Tour Promos,promo,2006-10-20,1,0,,,,4,1,1,0
+pcmp,Champs and States,promo,2006-10-21,2,0,,,,4,2,2,0
+dci,DCI Promos,promo,2006-10-31,3,0,,,,4,3,3,0
+f07,Friday Night Magic 2007,promo,2007-01-01,12,0,,,,4,12,12,0
+g07,Judge Gift Cards 2007,promo,2007-01-01,5,0,,,,4,5,5,0
+p07,Magic Player Rewards 2007,promo,2007-01-01,7,0,,,,4,7,7,0
+pjas,Junior APAC Series,promo,2007-01-01,2,0,,,,4,2,2,0
+pjjt,Japan Junior Tournament,promo,2007-01-01,1,0,,,,4,1,1,0
+pjse,Junior Series Europe,promo,2007-01-01,2,0,,,,4,2,2,0
+pmps07,Magic Premiere Shop 2007,promo,2007-01-01,5,0,,,,4,5,5,0
+psus,Junior Super Series,promo,2007-01-01,2,0,,,,4,2,2,0
+pplc,Planar Chaos Promos,promo,2007-01-20,1,0,,,,4,1,1,0
+plc,Planar Chaos,expansion,2007-02-02,165,0,,,,4,160,160,1
+pplc,Planar Chaos Promos,promo,2007-02-02,1,0,,,,4,1,1,0
+pgpx,Grand Prix Promos,promo,2007-02-24,1,0,,,,4,1,1,0
+dci,DCI Promos,promo,2007-02-28,3,0,,,,4,3,3,0
+pcmp,Champs and States,promo,2007-03-01,2,0,,,,4,2,2,0
+pfut,Future Sight Promos,promo,2007-04-21,1,0,,,,4,1,1,0
+fut,Future Sight,expansion,2007-05-04,180,0,,,,4,173,173,1
+pfut,Future Sight Promos,promo,2007-05-04,1,0,,,,4,1,1,0
+dci,DCI Promos,promo,2007-05-31,2,0,,,,4,2,2,0
+pjjt,Japan Junior Tournament,promo,2007-07-01,1,0,,,,4,1,1,0
+10e,Tenth Edition,core,2007-07-13,510,0,,,,4,506,506,1
+p10e,Tenth Edition Promos,promo,2007-07-13,3,0,,,,4,3,3,0
+ptsp,Time Spiral Promos,promo,2007-08-01,1,0,,,,4,1,1,0
+plrw,Lorwyn Promos,promo,2007-09-27,1,0,,,,4,1,1,0
+dci,DCI Promos,promo,2007-10-01,3,0,,,,4,3,3,0
+lrw,Lorwyn,expansion,2007-10-12,301,0,,,,4,291,291,1
+plrw,Lorwyn Promos,promo,2007-10-12,1,0,,,,4,1,1,0
+pcmp,Champs and States,promo,2007-10-27,2,0,,,,4,2,2,0
+dci,DCI Promos,promo,2007-11-01,1,0,,,,4,1,1,0
+dd1,Duel Decks: Elves vs. Goblins,duel_deck,2007-11-16,62,0,,,,4,59,59,1
+f08,Friday Night Magic 2008,promo,2008-01-01,12,0,,,,4,12,12,0
+g08,Judge Gift Cards 2008,promo,2008-01-01,5,0,,,,4,5,5,0
+p08,Magic Player Rewards 2008,promo,2008-01-01,7,0,,,,4,7,7,0
+pgpx,Grand Prix Promos,promo,2008-01-01,1,0,,,,4,1,1,0
+pjas,Junior APAC Series,promo,2008-01-01,2,0,,,,4,2,2,0
+pjjt,Japan Junior Tournament,promo,2008-01-01,1,0,,,,4,1,1,0
+pjse,Junior Series Europe,promo,2008-01-01,2,0,,,,4,2,2,0
+pmps08,Magic Premiere Shop 2008,promo,2008-01-01,6,0,,,,4,6,6,0
+ppro,Pro Tour Promos,promo,2008-01-01,1,0,,,,4,1,1,0
+psus,Junior Super Series,promo,2008-01-01,3,0,,,,4,3,3,0
+pmor,Morningtide Promos,promo,2008-01-19,1,0,,,,4,1,1,0
+mor,Morningtide,expansion,2008-02-01,150,0,,,,4,145,145,1
+pmor,Morningtide Promos,promo,2008-02-01,1,0,,,,4,1,1,0
+dci,DCI Promos,promo,2008-02-28,3,0,,,,4,3,3,0
+pcmp,Champs and States,promo,2008-03-29,2,0,,,,4,2,2,0
+p15a,15th Anniversary Cards,promo,2008-04-01,2,0,,,,4,2,2,0
+pjjt,Japan Junior Tournament,promo,2008-04-01,1,0,,,,4,1,1,0
+pshm,Shadowmoor Promos,promo,2008-04-19,1,0,,,,4,1,1,0
+pshm,Shadowmoor Promos,promo,2008-05-02,1,0,,,,4,1,1,0
+shm,Shadowmoor,expansion,2008-05-02,302,0,,,,4,301,301,1
+dci,DCI Promos,promo,2008-05-31,3,0,,,,4,3,3,0
+pjjt,Japan Junior Tournament,promo,2008-07-01,1,0,,,,4,1,1,0
+peve,Eventide Promos,promo,2008-07-12,1,0,,,,4,1,1,0
+eve,Eventide,expansion,2008-07-25,180,0,,,,4,180,180,1
+peve,Eventide Promos,promo,2008-07-25,1,0,,,,4,1,1,0
+plrw,Lorwyn Promos,promo,2008-08-01,1,0,,,,4,1,1,0
+dci,DCI Promos,promo,2008-08-15,2,0,,,,4,2,2,0
+drb,From the Vault: Dragons,from_the_vault,2008-08-29,15,0,,,,4,14,14,0
+ala,Shards of Alara,expansion,2008-10-03,249,0,,,,4,238,238,1
+p09,Magic Player Rewards 2009,promo,2008-10-03,1,0,,,,4,1,1,0
+dci,DCI Promos,promo,2008-10-31,2,0,,,,4,2,2,0
+dd2,Duel Decks: Jace vs. Chandra,duel_deck,2008-11-07,64,0,,,,4,64,64,1
+f09,Friday Night Magic 2009,promo,2009-01-01,12,0,,,,4,12,12,0
+g09,Judge Gift Cards 2009,promo,2009-01-01,10,0,,,,4,10,10,0
+p09,Magic Player Rewards 2009,promo,2009-01-01,9,0,,,,4,9,9,0
+pdtp,Duels of the Planeswalkers 2009 Promos,promo,2009-01-01,1,0,,,,4,1,1,0
+pgpx,Grand Prix Promos,promo,2009-01-01,1,0,,,,4,1,1,0
+pmps09,Magic Premiere Shop 2009,promo,2009-01-01,5,0,,,,4,5,5,0
+ppro,Pro Tour Promos,promo,2009-01-01,1,0,,,,4,1,1,0
+purl,URL/Convention Promos,promo,2009-01-01,1,0,,2025-06-08,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2009-01-27,1,0,,2020-10-23,,4,1,1,0
+pcon,Conflux Promos,promo,2009-01-31,1,0,,,,4,1,1,0
+con,Conflux,expansion,2009-02-06,145,0,,,,4,143,143,1
+pcon,Conflux Promos,promo,2009-02-06,1,0,,,,4,1,1,0
+dci,DCI Promos,promo,2009-02-28,2,0,,,,4,2,2,0
+ddc,Duel Decks: Divine vs. Demonic,duel_deck,2009-04-10,62,0,,,,4,62,62,1
+parb,Alara Reborn Promos,promo,2009-04-25,1,0,,,,4,1,1,0
+arb,Alara Reborn,expansion,2009-04-30,145,0,,,,4,142,142,1
+p09,Magic Player Rewards 2009,promo,2009-04-30,1,0,,,,4,1,1,0
+parb,Alara Reborn Promos,promo,2009-04-30,1,0,,,,4,1,1,0
+dci,DCI Promos,promo,2009-05-31,4,0,,,,4,4,4,0
+pm10,Magic 2010 Promos,promo,2009-07-16,3,0,,,,4,3,3,0
+m10,Magic 2010,core,2009-07-17,249,0,,,,4,244,244,1
+p09,Magic Player Rewards 2009,promo,2009-07-17,1,0,,,,4,1,1,0
+dci,DCI Promos,promo,2009-07-31,2,0,,,,4,2,2,0
+pala,Shards of Alara Promos,promo,2009-08-01,1,0,,,,4,1,1,0
+v09,From the Vault: Exiled,from_the_vault,2009-08-28,15,0,,,,4,12,12,0
+hop,Planechase,planechase,2009-09-04,169,0,,,,4,167,167,1
+p09,Magic Player Rewards 2009,promo,2009-10-02,1,0,,,,4,1,1,0
+pzen,Zendikar Promos,promo,2009-10-02,3,0,,,,4,3,3,0
+zen,Zendikar,expansion,2009-10-02,269,0,,,,4,262,262,1
+purl,URL/Convention Promos,promo,2009-10-03,1,0,,2025-06-08,,4,1,1,0
+ddd,Duel Decks: Garruk vs. Liliana,duel_deck,2009-10-30,63,0,,,,4,62,62,1
+dci,DCI Promos,promo,2009-10-31,4,0,,,,4,4,4,0
+h09,Premium Deck Series: Slivers,premium_deck,2009-11-20,41,0,,,,4,38,38,0
+f10,Friday Night Magic 2010,promo,2010-01-01,12,0,,,,4,12,12,0
+g10,Judge Gift Cards 2010,promo,2010-01-01,8,0,,,,4,8,8,0
+p10,Magic Player Rewards 2010,promo,2010-01-01,9,0,,,,4,9,9,0
+pgpx,Grand Prix Promos,promo,2010-01-01,1,0,,,,4,1,1,0
+pm11,Magic 2011 Promos,promo,2010-01-01,1,0,,,,4,1,1,0
+pmps10,Magic Premiere Shop 2010,promo,2010-01-01,5,0,,,,4,5,5,0
+ppro,Pro Tour Promos,promo,2010-01-01,1,0,,,,4,1,1,0
+pzen,Zendikar Promos,promo,2010-01-01,1,0,,,,4,1,1,0
+p10,Magic Player Rewards 2010,promo,2010-02-05,1,0,,,,4,1,1,0
+pwwk,Worldwake Promos,promo,2010-02-05,3,0,,,,4,3,3,0
+wwk,Worldwake,expansion,2010-02-05,145,0,,,,4,142,142,1
+pwwk,Worldwake Promos,promo,2010-02-10,1,0,,,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2010-02-27,1,0,,2020-10-23,,4,1,1,0
+dci,DCI Promos,promo,2010-02-28,5,0,,,,4,5,5,0
+dde,Duel Decks: Phyrexia vs. the Coalition,duel_deck,2010-03-19,71,0,,,,4,71,71,1
+purl,URL/Convention Promos,promo,2010-03-26,1,0,,2025-06-08,,4,1,1,0
+proe,Rise of the Eldrazi Promos,promo,2010-04-23,3,0,,,,4,2,2,0
+roe,Rise of the Eldrazi,expansion,2010-04-23,248,0,,,,4,245,245,1
+dci,DCI Promos,promo,2010-05-31,4,0,,,,4,4,4,0
+pzen,Zendikar Promos,promo,2010-06-01,1,0,,,,4,1,1,0
+dpa,Duels of the Planeswalkers,box,2010-06-04,113,0,,,,4,113,113,0
+arc,Archenemy,archenemy,2010-06-18,150,0,,,,4,145,145,1
+pmei,Media and Collaboration Promos,promo,2010-06-27,1,0,,2020-10-23,,4,1,1,0
+pm11,Magic 2011 Promos,promo,2010-07-15,3,0,,,,4,3,3,0
+m11,Magic 2011,core,2010-07-16,249,0,,,,4,242,242,1
+p10,Magic Player Rewards 2010,promo,2010-07-16,1,0,,,,4,1,1,0
+pm11,Magic 2011 Promos,promo,2010-07-16,1,0,,,,4,1,1,0
+proe,Rise of the Eldrazi Promos,promo,2010-07-30,1,0,,,,4,1,1,0
+pwwk,Worldwake Promos,promo,2010-07-30,1,0,,,,4,1,1,0
+dci,DCI Promos,promo,2010-07-31,5,0,,,,4,5,5,0
+parb,Alara Reborn Promos,promo,2010-08-01,1,0,,,,4,1,1,0
+v10,From the Vault: Relics,from_the_vault,2010-08-27,15,0,,,,4,14,14,0
+ddf,Duel Decks: Elspeth vs. Tezzeret,duel_deck,2010-09-03,79,0,,,,4,76,76,1
+pmei,Media and Collaboration Promos,promo,2010-09-27,1,0,,2020-10-23,,4,1,1,0
+psom,Scars of Mirrodin Promos,promo,2010-09-30,3,0,,,,4,3,3,0
+p10,Magic Player Rewards 2010,promo,2010-10-01,1,0,,,,4,1,1,0
+som,Scars of Mirrodin,expansion,2010-10-01,249,0,,,,4,247,247,1
+dci,DCI Promos,promo,2010-10-31,5,0,,,,4,5,5,0
+pd2,Premium Deck Series: Fire and Lightning,premium_deck,2010-11-19,34,0,,,,4,34,34,0
+pmei,Media and Collaboration Promos,promo,2010-11-27,1,0,,2020-10-23,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2010-12-01,1,0,,2020-10-23,,4,1,1,0
+f11,Friday Night Magic 2011,promo,2011-01-01,12,0,,,,4,11,11,0
+g11,Judge Gift Cards 2011,promo,2011-01-01,8,0,,,,4,6,6,0
+p11,Magic Player Rewards 2011,promo,2011-01-01,5,0,,,,4,5,5,0
+pdp12,Duels of the Planeswalkers 2012 Promos,promo,2011-01-01,3,0,,,,4,3,3,0
+pgpx,Grand Prix Promos,promo,2011-01-01,1,0,,,,4,1,1,0
+pmps11,Magic Premiere Shop 2011,promo,2011-01-01,5,0,,,,4,5,5,0
+ps11,Salvat 2011,box,2011-01-01,224,0,,,,4,224,224,0
+pmbs,Mirrodin Besieged Promos,promo,2011-02-03,4,0,,,,4,4,4,0
+mbs,Mirrodin Besieged,expansion,2011-02-04,155,0,,,,4,151,151,1
+p11,Magic Player Rewards 2011,promo,2011-02-04,2,0,,,,4,2,2,0
+ppro,Pro Tour Promos,promo,2011-02-10,1,0,,,,4,1,1,0
+dci,DCI Promos,promo,2011-02-28,5,0,,,,4,4,4,0
+purl,URL/Convention Promos,promo,2011-03-11,1,0,,2025-06-08,,4,1,1,0
+ddg,Duel Decks: Knights vs. Dragons,duel_deck,2011-04-01,81,0,,,,4,81,81,1
+pnph,New Phyrexia Promos,promo,2011-05-12,4,0,,,,4,4,4,0
+nph,New Phyrexia,expansion,2011-05-13,175,0,,,,4,172,172,1
+dci,DCI Promos,promo,2011-05-31,7,0,,,,4,7,7,0
+cmd,Commander 2011,commander,2011-06-17,318,0,,,,4,313,313,1
+ocmd,Commander 2011 Oversized,memorabilia,2011-06-17,15,0,,,,4,15,15,0
+pcmd,Commander 2011 Launch Party,memorabilia,2011-06-17,5,0,,,,4,5,5,0
+pmei,Media and Collaboration Promos,promo,2011-06-27,1,0,,2020-10-23,,4,1,1,0
+pm12,Magic 2012 Promos,promo,2011-07-14,3,0,,,,4,3,3,0
+dci,DCI Promos,promo,2011-07-15,2,0,,,,4,2,2,0
+m12,Magic 2012,core,2011-07-15,249,0,,,,4,244,244,1
+dci,DCI Promos,promo,2011-07-30,3,0,,,,4,3,3,0
+pm11,Magic 2011 Promos,promo,2011-08-01,1,0,,,,4,1,1,0
+olgc,Legacy Championship,memorabilia,2011-08-06,1,0,,,,4,1,1,0
+v11,From the Vault: Legends,from_the_vault,2011-08-26,15,0,,,,4,14,14,0
+ddh,Duel Decks: Ajani vs. Nicol Bolas,duel_deck,2011-09-02,80,0,,,,4,79,79,1
+pisd,Innistrad Promos,promo,2011-09-24,5,0,,,,4,5,5,0
+isd,Innistrad,expansion,2011-09-30,264,0,,,,4,262,262,1
+pw11,Wizards Play Network 2011,promo,2011-09-30,3,0,,,,4,3,3,0
+pd3,Premium Deck Series: Graveborn,premium_deck,2011-11-18,30,0,,,,4,28,28,0
+f12,Friday Night Magic 2012,promo,2012-01-01,13,0,,,,4,12,12,0
+j12,Judge Gift Cards 2012,promo,2012-01-01,9,0,,,,4,7,7,0
+pdp13,Duels of the Planeswalkers 2013 Promos,promo,2012-01-01,3,0,,,,4,3,3,0
+pgpx,Grand Prix Promos,promo,2012-01-01,2,0,,,,4,2,2,0
+pw12,Wizards Play Network 2012,promo,2012-01-01,3,0,,,,4,3,3,0
+pdka,Dark Ascension Promos,promo,2012-01-28,5,0,,,,4,5,5,0
+pidw,IDW Comics Inserts,promo,2012-02-01,1,0,,,,4,1,1,0
+psom,Scars of Mirrodin Promos,promo,2012-02-01,1,0,,,,4,1,1,0
+dka,Dark Ascension,expansion,2012-02-03,158,0,,,,4,156,156,1
+pidw,IDW Comics Inserts,promo,2012-02-29,1,0,,,,4,1,1,0
+pidw,IDW Comics Inserts,promo,2012-03-28,1,0,,,,4,1,1,0
+ddi,Duel Decks: Venser vs. Koth,duel_deck,2012-03-30,77,0,,,,4,77,77,1
+purl,URL/Convention Promos,promo,2012-04-06,1,0,,2025-06-08,,4,1,1,0
+pavr,Avacyn Restored Promos,promo,2012-04-28,5,0,,,,4,5,5,0
+phel,Open the Helvault,memorabilia,2012-04-28,6,0,,,,4,4,4,0
+avr,Avacyn Restored,expansion,2012-05-04,244,0,,,,4,242,242,1
+pidw,IDW Comics Inserts,promo,2012-05-23,1,0,,,,4,1,1,0
+pc2,Planechase 2012,planechase,2012-06-01,156,0,,,,4,151,151,1
+pidw,IDW Comics Inserts,promo,2012-06-27,1,0,,,,4,1,1,0
+pm13,Magic 2013 Promos,promo,2012-07-12,5,0,,,,4,4,4,0
+m13,Magic 2013,core,2012-07-13,249,0,,,,4,247,247,1
+pwwk,Worldwake Promos,promo,2012-08-01,1,0,,,,4,1,1,0
+pidw,IDW Comics Inserts,promo,2012-08-08,1,0,,,,4,1,1,0
+ovnt,Vintage Championship,memorabilia,2012-08-17,1,0,,,,4,1,1,0
+olgc,Legacy Championship,memorabilia,2012-08-19,1,0,,,,4,1,1,0
+v12,From the Vault: Realms,from_the_vault,2012-08-31,15,0,,,,4,15,15,0
+ddj,Duel Decks: Izzet vs. Golgari,duel_deck,2012-09-07,90,0,,,,4,90,90,1
+pidw,IDW Comics Inserts,promo,2012-09-19,1,0,,,,4,1,1,0
+prtr,Return to Ravnica Promos,promo,2012-10-05,10,0,,,,4,10,10,0
+rtr,Return to Ravnica,expansion,2012-10-05,274,0,,,,4,270,270,1
+cm1,Commander's Arsenal,arsenal,2012-11-02,18,0,,,,4,18,18,0
+ocm1,Commander's Arsenal Oversized,memorabilia,2012-11-02,10,0,,,,4,8,8,0
+pidw,IDW Comics Inserts,promo,2012-11-07,1,0,,,,4,1,1,0
+pidw,IDW Comics Inserts,promo,2012-12-05,1,0,,,,4,1,1,0
+f13,Friday Night Magic 2013,promo,2013-01-01,12,0,,,,4,12,12,0
+j13,Judge Gift Cards 2013,promo,2013-01-01,9,0,,,,4,6,6,0
+pdp14,Duels of the Planeswalkers 2014 Promos,promo,2013-01-01,3,0,,,,4,3,3,0
+pgpx,Grand Prix Promos,promo,2013-01-01,2,0,,,,4,1,1,0
+pidw,IDW Comics Inserts,promo,2013-01-14,1,0,,,,4,1,1,0
+pgtc,Gatecrash Promos,promo,2013-01-26,9,0,,,,4,9,9,0
+gtc,Gatecrash,expansion,2013-02-01,249,0,,,,4,247,247,1
+pavr,Avacyn Restored Promos,promo,2013-02-01,1,0,,,,4,1,1,0
+pidw,IDW Comics Inserts,promo,2013-02-20,1,0,,,,4,1,1,0
+ddk,Duel Decks: Sorin vs. Tibalt,duel_deck,2013-03-15,80,0,,,,4,79,79,1
+purl,URL/Convention Promos,promo,2013-03-22,1,0,,2025-06-08,,4,1,1,0
+wmc,World Magic Cup Qualifiers,promo,2013-04-06,1,0,,,,4,1,1,0
+pidw,IDW Comics Inserts,promo,2013-04-17,1,0,,,,4,1,1,0
+pdgm,Dragon's Maze Promos,promo,2013-04-27,6,0,,,,4,6,6,0
+dgm,Dragon's Maze,expansion,2013-05-03,156,0,,,,4,155,155,1
+mma,Modern Masters,masters,2013-06-07,229,0,,,,4,222,222,1
+pm14,Magic 2014 Promos,promo,2013-07-18,5,0,,,,4,5,5,0
+psdc,San Diego Comic-Con 2013,promo,2013-07-18,5,0,,,,4,4,4,0
+m14,Magic 2014,core,2013-07-19,249,0,,,,4,244,244,1
+pm13,Magic 2013 Promos,promo,2013-08-01,1,0,,,,4,1,1,0
+v13,From the Vault: Twenty,from_the_vault,2013-08-23,20,0,,,,4,19,19,0
+ddl,Duel Decks: Heroes vs. Monsters,duel_deck,2013-09-06,81,0,,,,4,81,81,1
+pths,Theros Promos,promo,2013-09-21,10,0,,,,4,9,9,0
+ths,Theros,expansion,2013-09-27,249,0,,,,4,246,246,1
+pidw,IDW Comics Inserts,promo,2013-10-09,1,0,,,,4,1,1,0
+c13,Commander 2013,commander,2013-11-01,356,0,,,,4,356,356,1
+oc13,Commander 2013 Oversized,memorabilia,2013-11-01,15,0,,,,4,15,15,0
+olgc,Legacy Championship,memorabilia,2013-11-03,1,0,,,,4,1,1,0
+pidw,IDW Comics Inserts,promo,2013-11-13,1,0,,,,4,1,1,0
+f14,Friday Night Magic 2014,promo,2014-01-01,12,0,,,,4,12,12,0
+j14,Judge Gift Cards 2014,promo,2014-01-01,14,0,,,,4,14,14,0
+pgpx,Grand Prix Promos,promo,2014-01-01,1,0,,,,4,1,1,0
+pidw,IDW Comics Inserts,promo,2014-01-15,1,0,,,,4,1,1,0
+pbng,Born of the Gods Promos,promo,2014-02-01,9,0,,,,4,9,9,0
+pgtc,Gatecrash Promos,promo,2014-02-01,1,0,,,,4,1,1,0
+bng,Born of the Gods,expansion,2014-02-07,165,0,,,,4,164,164,1
+ddm,Duel Decks: Jace vs. Vraska,duel_deck,2014-03-14,88,0,,,,4,87,87,1
+pidw,IDW Comics Inserts,promo,2014-03-19,1,0,,,,4,1,1,0
+purl,URL/Convention Promos,promo,2014-04-11,1,0,,2025-06-08,,4,1,1,0
+pjou,Journey into Nyx Promos,promo,2014-04-26,10,0,,,,4,10,10,0
+jou,Journey into Nyx,expansion,2014-05-02,165,0,,,,4,163,163,1
+md1,Modern Event Deck 2014,box,2014-05-30,26,0,,,,4,26,26,0
+cns,Conspiracy,draft_innovation,2014-06-06,210,0,,,,4,193,193,1
+pcns,Conspiracy Promos,promo,2014-06-06,1,0,,,,4,1,1,0
+ps14,San Diego Comic-Con 2014,promo,2014-07-08,6,0,,,,4,5,5,0
+pdp15,Duels of the Planeswalkers 2015 Promos,promo,2014-07-09,2,0,,,,4,2,2,0
+pm15,Magic 2015 Promos,promo,2014-07-17,12,0,,,,4,12,12,0
+cp1,Magic 2015 Clash Pack,starter,2014-07-18,6,0,,,,4,5,5,1
+m15,Magic 2015,core,2014-07-18,284,0,,,,4,278,278,1
+pm14,Magic 2014 Promos,promo,2014-08-01,1,0,,,,4,1,1,0
+wmc,World Magic Cup Qualifiers,promo,2014-08-16,1,0,,,,4,1,1,0
+v14,From the Vault: Annihilation,from_the_vault,2014-08-22,15,0,,,,4,11,11,0
+ddn,Duel Decks: Speed vs. Cunning,duel_deck,2014-09-05,82,0,,,,4,81,81,1
+ktk,Khans of Tarkir,expansion,2014-09-26,269,0,,,,4,268,268,1
+pktk,Khans of Tarkir Promos,promo,2014-09-26,54,0,,,,4,54,54,0
+olgc,Legacy Championship,memorabilia,2014-10-25,1,0,,,,4,1,1,0
+c14,Commander 2014,commander,2014-11-07,337,0,,,,4,336,336,1
+oc14,Commander 2014 Oversized,memorabilia,2014-11-07,5,0,,,,4,5,5,0
+dvd,Duel Decks Anthology: Divine vs. Demonic,duel_deck,2014-12-05,62,0,,,,4,62,62,1
+evg,Duel Decks Anthology: Elves vs. Goblins,duel_deck,2014-12-05,62,0,,,,4,59,59,1
+gvl,Duel Decks Anthology: Garruk vs. Liliana,duel_deck,2014-12-05,63,0,,,,4,62,62,1
+jvc,Duel Decks Anthology: Jace vs. Chandra,duel_deck,2014-12-05,62,0,,,,4,62,62,1
+f15,Friday Night Magic 2015,promo,2015-01-01,12,0,,,,4,12,12,0
+j15,Judge Gift Cards 2015,promo,2015-01-01,8,0,,,,4,6,6,0
+ppro,Pro Tour Promos,promo,2015-01-01,1,0,,,,4,1,1,0
+ugin,Ugin's Fate,promo,2015-01-17,26,0,,,,4,26,26,0
+cp2,Fate Reforged Clash Pack,starter,2015-01-23,6,0,,,,4,6,6,1
+frf,Fate Reforged,expansion,2015-01-23,191,0,,,,4,189,189,1
+pfrf,Fate Reforged Promos,promo,2015-01-23,39,0,,,,4,39,39,0
+purl,URL/Convention Promos,promo,2015-01-23,1,0,,2025-06-08,,4,1,1,0
+pm15,Magic 2015 Promos,promo,2015-02-01,1,0,,,,4,1,1,0
+ddo,Duel Decks: Elspeth vs. Kiora,duel_deck,2015-02-27,67,0,,,,4,65,65,1
+dtk,Dragons of Tarkir,expansion,2015-03-27,264,0,,,,4,261,261,1
+pdtk,Dragons of Tarkir Promos,promo,2015-03-27,50,0,,,,4,48,48,0
+ptkdf,Tarkir Dragonfury,promo,2015-04-03,4,0,,,,4,4,4,0
+mm2,Modern Masters 2015,masters,2015-05-22,249,0,,,,4,241,241,1
+ps15,San Diego Comic-Con 2015,promo,2015-07-09,5,0,,,,4,5,5,0
+cp3,Magic Origins Clash Pack,starter,2015-07-17,6,0,,,,4,6,6,1
+ori,Magic Origins,core,2015-07-17,288,0,,,,4,283,283,1
+pori,Magic Origins Promos,promo,2015-07-17,51,0,,,,4,48,48,0
+pfrf,Fate Reforged Promos,promo,2015-08-01,1,0,,,,4,1,1,0
+v15,From the Vault: Angels,from_the_vault,2015-08-21,15,0,,,,4,14,14,0
+olgc,Legacy Championship,memorabilia,2015-08-22,1,0,,,,4,1,1,0
+wmc,World Magic Cup Qualifiers,promo,2015-08-22,1,0,,,,4,1,1,0
+ddp,Duel Decks: Zendikar vs. Eldrazi,duel_deck,2015-08-28,80,0,,,,4,74,74,1
+bfz,Battle for Zendikar,expansion,2015-10-02,299,0,,,,4,294,294,1
+exp,Zendikar Expeditions,masterpiece,2015-10-02,25,0,,,,4,25,25,0
+pbfz,Battle for Zendikar Promos,promo,2015-10-02,79,0,,,,4,74,74,0
+pss1,BFZ Standard Series,promo,2015-10-02,5,0,,,,4,5,5,0
+c15,Commander 2015,commander,2015-11-13,342,1,2016-10-25,2016-10-25,,2,341,340,1
+oc15,Commander 2015 Oversized,memorabilia,2015-11-13,5,0,,,,4,5,5,0
+f16,Friday Night Magic 2016,promo,2016-01-01,11,0,,,,4,11,11,0
+j16,Judge Gift Cards 2016,promo,2016-01-01,8,0,,,,4,5,5,0
+pgpx,Grand Prix Promos,promo,2016-01-01,2,0,,,,4,1,1,0
+ppro,Pro Tour Promos,promo,2016-01-01,1,0,,,,4,1,1,0
+exp,Zendikar Expeditions,masterpiece,2016-01-22,20,0,,,,4,19,19,0
+ogw,Oath of the Gatewatch,expansion,2016-01-22,187,0,,,,4,185,185,1
+pogw,Oath of the Gatewatch Promos,promo,2016-01-22,65,0,,,,4,63,63,0
+pori,Magic Origins Promos,promo,2016-02-01,1,0,,,,4,1,1,0
+ddq,Duel Decks: Blessed vs. Cursed,duel_deck,2016-02-26,80,0,,,,4,76,76,1
+psoi,Shadows over Innistrad Promos,promo,2016-04-08,90,0,,,,4,86,86,0
+soi,Shadows over Innistrad,expansion,2016-04-08,302,0,,,,4,293,293,1
+w16,Welcome Deck 2016,starter,2016-04-08,16,0,,,,4,16,16,1
+f16,Friday Night Magic 2016,promo,2016-04-15,1,0,,,,4,1,1,0
+ema,Eternal Masters,masters,2016-06-10,249,0,,,,4,240,240,1
+wmc,World Magic Cup Qualifiers,promo,2016-06-18,1,0,,,,4,1,1,0
+emn,Eldritch Moon,expansion,2016-07-22,208,0,,,,4,206,206,1
+pemn,Eldritch Moon Promos,promo,2016-07-22,75,0,,,,4,72,72,0
+pbfz,Battle for Zendikar Promos,promo,2016-08-01,1,0,,,,4,1,1,0
+v16,From the Vault: Lore,from_the_vault,2016-08-19,16,0,,,,4,11,11,0
+cn2,Conspiracy: Take the Crown,draft_innovation,2016-08-26,222,0,,,,4,205,205,1
+ddr,Duel Decks: Nissa vs. Ob Nixilis,duel_deck,2016-09-02,76,0,,,,4,70,70,1
+kld,Kaladesh,expansion,2016-09-30,278,0,,,,4,272,272,1
+mps,Kaladesh Inventions,masterpiece,2016-09-30,54,0,,,,4,50,50,0
+pkld,Kaladesh Promos,promo,2016-09-30,76,0,,,,4,74,74,0
+ps16,San Diego Comic-Con 2016,promo,2016-10-01,5,0,,,,4,5,5,0
+olgc,Legacy Championship,memorabilia,2016-10-22,1,0,,,,4,1,1,0
+olgc,Legacy Championship,memorabilia,2016-10-29,1,0,,,,4,1,1,0
+c16,Commander 2016,commander,2016-11-11,351,1,2016-10-25,2016-10-25,,2,347,346,1
+oc16,Commander 2016 Oversized,memorabilia,2016-11-11,5,0,,,,4,5,5,0
+pca,Planechase Anthology,planechase,2016-11-25,156,0,,,,4,151,151,1
+f17,Friday Night Magic 2017,promo,2017-01-01,12,0,,,,4,9,9,0
+j17,Judge Gift Cards 2017,promo,2017-01-01,9,0,,,,4,7,7,0
+pgpx,Grand Prix Promos,promo,2017-01-01,1,0,,,,4,1,1,0
+aer,Aether Revolt,expansion,2017-01-20,197,0,,,,4,189,189,1
+paer,Aether Revolt Promos,promo,2017-01-20,61,0,,,,4,55,55,0
+mm3,Modern Masters 2017,masters,2017-03-17,249,0,,,,4,240,240,1
+dds,Duel Decks: Mind vs. Might,duel_deck,2017-03-31,65,0,,,,4,62,62,1
+olgc,Legacy Championship,memorabilia,2017-03-31,1,0,,,,4,1,1,0
+w17,Welcome Deck 2017,starter,2017-04-15,30,0,,,,4,30,30,1
+akh,Amonkhet,expansion,2017-04-28,287,0,,,,4,284,284,1
+mp2,Amonkhet Invocations,masterpiece,2017-04-28,54,0,,,,4,47,47,0
+pakh,Amonkhet Promos,promo,2017-04-28,75,0,,,,4,75,75,0
+cma,Commander Anthology,commander,2017-06-09,320,0,,,,4,318,318,1
+e01,Archenemy: Nicol Bolas,archenemy,2017-06-16,106,0,,,,4,106,106,1
+pakh,Amonkhet Promos,promo,2017-07-01,1,0,,,,4,1,1,0
+hou,Hour of Devastation,expansion,2017-07-14,209,0,,,,4,202,202,1
+phou,Hour of Devastation Promos,promo,2017-07-14,59,0,,,,4,55,55,0
+ps17,San Diego Comic-Con 2017,promo,2017-07-20,6,0,,,,4,6,6,0
+pkld,Kaladesh Promos,promo,2017-08-01,1,0,,,,4,1,1,0
+c17,Commander 2017,commander,2017-08-25,309,0,,,,4,306,306,1
+oc17,Commander 2017 Oversized,memorabilia,2017-08-25,4,0,,,,4,4,4,0
+wmc,World Magic Cup Qualifiers,promo,2017-09-09,1,0,,,,4,1,1,0
+pss2,XLN Standard Showdown,promo,2017-09-29,5,0,,,,4,5,5,0
+pxln,Ixalan Promos,promo,2017-09-29,120,0,,,,4,119,119,0
+xln,Ixalan,expansion,2017-09-29,289,0,,,,4,284,284,1
+olgc,Legacy Championship,memorabilia,2017-10-19,1,0,,,,4,1,1,0
+g17,2017 Gift Pack,box,2017-10-20,5,0,,,,4,5,5,0
+ddt,Duel Decks: Merfolk vs. Goblins,duel_deck,2017-10-24,63,0,,,,4,63,63,1
+ima,Iconic Masters,masters,2017-11-17,249,0,,,,4,243,243,1
+e02,Explorers of Ixalan,box,2017-11-24,48,0,,,,4,46,46,0
+pxtc,XLN Treasure Chest,promo,2017-11-24,10,0,,,,4,10,10,0
+v17,From the Vault: Transform,from_the_vault,2017-11-24,16,0,,,,4,15,15,0
+ust,Unstable,funny,2017-12-08,268,0,,,,4,6,6,0
+j18,Judge Gift Cards 2018,promo,2018-01-01,8,0,,,,4,7,7,0
+pgpx,Grand Prix Promos,promo,2018-01-01,1,0,,,,4,1,1,0
+ppro,Pro Tour Promos,promo,2018-01-01,1,0,,,,4,1,1,0
+prix,Rivals of Ixalan Promos,promo,2018-01-19,97,0,,,,4,94,94,0
+rix,Rivals of Ixalan,expansion,2018-01-19,205,0,,,,4,196,196,1
+pnat,Nationals Promos,promo,2018-01-25,1,0,,,,4,1,1,0
+prix,Rivals of Ixalan Promos,promo,2018-03-01,1,0,,,,4,1,1,0
+a25,Masters 25,masters,2018-03-16,249,0,,,,4,235,235,1
+ddu,Duel Decks: Elves vs. Inventors,duel_deck,2018-04-06,76,0,,,,4,72,72,1
+dom,Dominaria,expansion,2018-04-27,280,0,,,,4,274,274,1
+pdom,Dominaria Promos,promo,2018-04-27,118,0,,,,4,116,116,0
+olgc,Legacy Championship,memorabilia,2018-05-04,1,0,,,,4,1,1,0
+bbd,Battlebond,draft_innovation,2018-06-08,256,0,,,,4,253,253,1
+cm2,Commander Anthology Volume II,commander,2018-06-08,312,0,,,,4,311,311,1
+pbbd,Battlebond Promos,promo,2018-06-08,22,0,,,,4,22,22,0
+pgpx,Grand Prix Promos,promo,2018-06-14,5,0,,,,4,5,5,0
+ss1,Signature Spellbook: Jace,spellbook,2018-06-15,8,0,,,,4,8,8,0
+gs1,Global Series Jiang Yanggu & Mu Yanling,duel_deck,2018-06-22,41,0,,,,4,38,38,1
+pm19,Core Set 2019 Promos,promo,2018-07-01,1,0,,,,4,1,1,0
+m19,Core Set 2019,core,2018-07-13,314,0,,,,4,309,309,1
+pm19,Core Set 2019 Promos,promo,2018-07-13,93,0,,,,4,89,89,0
+pss3,M19 Standard Showdown,promo,2018-07-13,5,0,,,,4,5,5,0
+ps18,San Diego Comic-Con 2018,promo,2018-07-19,5,0,,,,4,5,5,0
+c18,Commander 2018,commander,2018-08-10,307,0,,,,4,307,307,1
+oc18,Commander 2018 Oversized,memorabilia,2018-08-10,4,0,,,,4,4,4,0
+ovnt,Vintage Championship,memorabilia,2018-08-18,1,0,,,,4,1,1,0
+olgc,Legacy Championship,memorabilia,2018-08-19,1,0,,,,4,1,1,0
+grn,Guilds of Ravnica,expansion,2018-10-05,273,0,,,,4,268,268,1
+med,Mythic Edition,masterpiece,2018-10-05,8,0,,,,4,8,8,0
+pgrn,Guilds of Ravnica Promos,promo,2018-10-05,80,0,,,,4,78,78,0
+gk1,GRN Guild Kit,box,2018-11-02,127,0,,,,4,125,125,0
+olgc,Legacy Championship,memorabilia,2018-11-04,1,0,,,,4,1,1,0
+prwk,GRN Ravnica Weekend,promo,2018-11-09,10,0,,,,4,10,10,0
+g18,M19 Gift Pack,box,2018-11-16,5,0,,,,4,5,5,0
+gnt,Game Night,box,2018-11-16,68,0,,,,4,68,68,0
+puma,Ultimate Box Topper,masterpiece,2018-12-07,40,0,,,,4,36,36,0
+uma,Ultimate Masters,masters,2018-12-07,254,0,,,,4,243,243,1
+pf19,MagicFest 2019,promo,2019-01-01,7,0,,,,4,7,7,0
+ppro,Pro Tour Promos,promo,2019-01-01,1,0,,,,4,1,1,0
+med,Mythic Edition,masterpiece,2019-01-25,8,0,,,,4,8,8,0
+prna,Ravnica Allegiance Promos,promo,2019-01-25,79,7,2018-12-11,2018-12-11,,2,77,70,0
+rna,Ravnica Allegiance,expansion,2019-01-25,273,172,2018-12-11,2018-12-11,,2,269,101,1
+gk2,RNA Guild Kit,box,2019-02-15,133,0,,,,4,130,130,0
+prw2,RNA Ravnica Weekend,promo,2019-02-16,10,10,2018-12-17,2018-12-17,,2,10,0,0
+pmei,Media and Collaboration Promos,promo,2019-04-01,1,0,,2020-10-23,,4,1,1,0
+j19,Judge Gift Cards 2019,promo,2019-04-10,8,0,,,,4,8,8,0
+med,Mythic Edition,masterpiece,2019-05-03,8,0,,,,4,5,5,0
+pwar,War of the Spark Promos,promo,2019-05-03,173,6,2019-04-01,2019-04-01,,2,170,164,0
+war,War of the Spark,expansion,2019-05-03,311,269,2019-03-31,2019-03-31,,2,306,41,1
+pmei,Media and Collaboration Promos,promo,2019-05-26,1,0,,2020-10-23,,4,1,1,0
+mh1,Modern Horizons,draft_innovation,2019-06-14,255,195,2019-02-28,2019-02-28,,2,247,59,1
+pmh1,Modern Horizons Promos,promo,2019-06-14,1,0,,,,4,1,1,0
+ss2,Signature Spellbook: Gideon,spellbook,2019-06-28,8,0,,,,4,8,8,0
+pgrn,Guilds of Ravnica Promos,promo,2019-07-01,1,0,,,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2019-07-05,1,0,,2020-10-23,,4,1,1,0
+m20,Core Set 2020,core,2019-07-12,345,191,2019-06-11,2019-06-11,,2,334,150,1
+pm20,Core Set 2020 Promos,promo,2019-07-12,143,0,,,,4,137,137,0
+ppp1,M20 Promo Packs,promo,2019-07-12,5,0,,,,4,5,5,0
+pmei,Media and Collaboration Promos,promo,2019-07-13,1,0,,2020-10-23,,4,1,1,0
+ps19,San Diego Comic-Con 2019,promo,2019-07-18,5,5,2019-06-26,2019-06-26,,2,5,0,0
+olgc,Legacy Championship,memorabilia,2019-08-18,1,0,,,,4,1,1,0
+c19,Commander 2019,commander,2019-08-23,302,158,2019-08-01,2019-08-01,,2,300,144,1
+oc19,Commander 2019 Oversized,memorabilia,2019-08-23,4,0,,,,4,4,4,0
+pwcs,Planeswalker Championship Promos,promo,2019-10-01,3,0,,,,4,3,3,0
+eld,Throne of Eldraine,expansion,2019-10-04,397,295,2019-07-22,2019-07-22,,2,393,101,1
+peld,Throne of Eldraine Promos,promo,2019-10-04,136,0,,,,4,134,134,0
+olgc,Legacy Championship,memorabilia,2019-11-03,1,0,,,,4,1,1,0
+plst,The List,masters,2019-11-07,1675,0,,2024-08-02,,4,1658,1658,1
+gn2,Game Night 2019,box,2019-11-15,64,0,,,,4,64,64,0
+pmei,Media and Collaboration Promos,promo,2019-11-15,1,0,,2020-10-23,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2019-11-26,1,0,,2020-10-23,,4,1,1,0
+sld,Secret Lair Drop,box,2019-12-03,5,0,,2019-11-26,,4,1,1,0
+sld,Secret Lair Drop,box,2019-12-04,5,0,,2019-11-26,,4,5,5,0
+sld,Secret Lair Drop,box,2019-12-05,3,0,,2019-11-26,,4,3,3,0
+sld,Secret Lair Drop,box,2019-12-06,4,0,,2019-11-26,,4,4,4,0
+sld,Secret Lair Drop,box,2019-12-07,5,5,2019-11-26,2019-11-26,,2,5,0,0
+sld,Secret Lair Drop,box,2019-12-08,3,0,,2019-11-26,,4,2,2,0
+sld,Secret Lair Drop,box,2019-12-09,7,0,,2019-11-26,,4,5,5,0
+sld,Secret Lair Drop,box,2019-12-16,15,0,,2019-11-26,,4,15,15,0
+olgc,Legacy Championship,memorabilia,2019-12-21,1,0,,,,4,1,1,0
+j20,Judge Gift Cards 2020,promo,2020-01-01,10,0,,,,4,3,3,0
+pf20,MagicFest 2020,promo,2020-01-01,6,0,,,,4,6,6,0
+ppro,Pro Tour Promos,promo,2020-01-01,1,0,,,,4,1,1,0
+pthb,Theros Beyond Death Promos,promo,2020-01-24,136,0,,,,4,130,130,0
+thb,Theros Beyond Death,expansion,2020-01-24,358,237,2019-12-11,2019-12-11,,2,347,118,1
+sld,Secret Lair Drop,box,2020-01-27,4,4,2020-01-16,2019-11-26,,2,4,0,0
+sld,Secret Lair Drop,box,2020-02-12,4,0,,2019-11-26,,4,4,4,0
+pwor,World Championship Promos,promo,2020-02-14,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2020-02-14,15,15,2020-02-14,2019-11-26,,2,15,0,0
+sld,Secret Lair Drop,box,2020-02-18,18,0,,2019-11-26,,4,18,18,0
+und,Unsanctioned,funny,2020-02-29,96,27,2020-01-28,2020-01-28,,2,10,0,0
+pmei,Media and Collaboration Promos,promo,2020-03-01,1,0,,2020-10-23,,4,1,1,0
+sld,Secret Lair Drop,box,2020-03-08,5,5,2020-02-26,2019-11-26,,2,4,0,0
+pmei,Media and Collaboration Promos,promo,2020-03-12,1,0,,2020-10-23,,4,1,1,0
+sld,Secret Lair Drop,box,2020-03-12,4,4,2020-02-28,2019-11-26,,2,4,0,0
+plst,The List,masters,2020-03-13,113,0,,2024-08-02,,4,111,111,1
+pmei,Media and Collaboration Promos,promo,2020-03-26,1,0,,2020-10-23,,4,1,1,0
+pwcs,Planeswalker Championship Promos,promo,2020-04-01,3,0,,,,4,3,3,0
+c20,Commander 2020,commander,2020-04-17,322,95,2020-04-02,2020-04-02,,2,320,227,1
+oc20,Commander 2020 Oversized,memorabilia,2020-04-17,5,0,,,,4,5,5,0
+iko,Ikoria: Lair of Behemoths,expansion,2020-04-24,388,257,2020-04-02,2020-04-02,,2,378,128,1
+piko,Ikoria: Lair of Behemoths Promos,promo,2020-04-24,136,0,,,,4,128,128,0
+peld,Throne of Eldraine Promos,promo,2020-05-15,1,0,,,,4,1,1,0
+pfrf,Fate Reforged Promos,promo,2020-05-17,1,0,,,,4,1,1,0
+plg20,Love Your LGS 2020,promo,2020-05-18,2,2,2020-05-18,2020-05-18,,2,2,0,0
+sld,Secret Lair Drop,box,2020-06-01,5,5,2020-05-25,2019-11-26,,2,5,0,0
+sld,Secret Lair Drop,box,2020-06-02,3,3,2020-05-25,2019-11-26,,2,3,0,0
+sld,Secret Lair Drop,box,2020-06-03,4,4,2020-05-25,2019-11-26,,2,4,0,0
+sld,Secret Lair Drop,box,2020-06-04,4,4,2020-05-25,2019-11-26,,2,4,0,0
+sld,Secret Lair Drop,box,2020-06-05,5,5,2020-05-25,2019-11-26,,2,5,0,0
+slu,Secret Lair: Ultimate Edition,box,2020-06-12,6,0,,2020-12-03,,4,6,6,0
+ss3,Signature Spellbook: Chandra,spellbook,2020-06-26,8,0,,,,4,8,8,0
+m21,Core Set 2021,core,2020-07-03,397,365,2020-06-04,2020-06-04,,2,371,32,1
+pm21,Core Set 2021 Promos,promo,2020-07-03,136,0,,,,4,126,126,0
+paer,Aether Revolt Promos,promo,2020-07-04,2,0,,,,4,1,1,0
+pakh,Amonkhet Promos,promo,2020-07-04,1,0,,,,4,1,1,0
+pbfz,Battle for Zendikar Promos,promo,2020-07-04,3,0,,,,4,3,3,0
+pemn,Eldritch Moon Promos,promo,2020-07-04,1,0,,,,4,1,1,0
+pfrf,Fate Reforged Promos,promo,2020-07-04,2,0,,,,4,2,2,0
+pgrn,Guilds of Ravnica Promos,promo,2020-07-04,1,0,,,,4,1,1,0
+pkld,Kaladesh Promos,promo,2020-07-04,5,0,,,,4,5,5,0
+pktk,Khans of Tarkir Promos,promo,2020-07-04,1,0,,,,4,1,1,0
+pori,Magic Origins Promos,promo,2020-07-04,1,0,,,,4,1,1,0
+pwar,War of the Spark Promos,promo,2020-07-04,1,0,,2019-04-01,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2020-07-13,1,0,,2020-10-23,,4,1,1,0
+jmp,Jumpstart,draft_innovation,2020-07-17,496,384,2020-06-17,2020-06-17,,2,495,112,1
+pmei,Media and Collaboration Promos,promo,2020-07-22,1,0,,2020-10-23,,4,1,1,0
+sld,Secret Lair Drop,box,2020-07-31,5,5,2020-04-24,2019-11-26,,2,5,0,0
+2xm,Double Masters,masters,2020-08-07,384,260,2020-05-21,2020-05-21,,2,364,123,1
+sld,Secret Lair Drop,box,2020-08-19,5,5,2020-08-17,2019-11-26,,2,5,0,0
+sld,Secret Lair Drop,box,2020-08-26,4,0,,2019-11-26,,4,4,4,0
+plst,The List,masters,2020-09-01,292,0,,2024-08-02,,4,279,279,1
+sld,Secret Lair Drop,box,2020-09-03,5,0,,2019-11-26,,4,5,5,0
+pgrn,Guilds of Ravnica Promos,promo,2020-09-25,1,0,,,,4,1,1,0
+phou,Hour of Devastation Promos,promo,2020-09-25,1,0,,,,4,1,1,0
+pkld,Kaladesh Promos,promo,2020-09-25,1,0,,,,4,1,1,0
+pktk,Khans of Tarkir Promos,promo,2020-09-25,1,0,,,,4,1,1,0
+pm15,Magic 2015 Promos,promo,2020-09-25,1,0,,,,4,1,1,0
+pm19,Core Set 2019 Promos,promo,2020-09-25,1,0,,,,4,1,1,0
+prna,Ravnica Allegiance Promos,promo,2020-09-25,1,0,,2018-12-11,,4,1,1,0
+pwar,War of the Spark Promos,promo,2020-09-25,1,0,,2019-04-01,,4,1,1,0
+pznr,Zendikar Rising Promos,promo,2020-09-25,152,0,,,,4,150,150,0
+znc,Zendikar Rising Commander,commander,2020-09-25,142,8,2020-09-09,2020-09-09,,2,141,133,1
+zne,Zendikar Rising Expeditions,masterpiece,2020-09-25,30,23,2020-09-01,2020-09-01,,2,30,7,0
+znr,Zendikar Rising,expansion,2020-09-25,392,353,2020-08-26,2020-08-26,,2,389,39,1
+sld,Secret Lair Drop,box,2020-09-30,10,3,2020-04-01,2019-11-26,,2,10,7,0
+pwcs,Planeswalker Championship Promos,promo,2020-10-01,3,0,,,,4,3,3,0
+sld,Secret Lair Drop,box,2020-10-13,12,9,2020-09-28,2019-11-26,,2,6,1,0
+olgc,Legacy Championship,memorabilia,2020-10-16,3,0,,,,4,2,2,0
+sld,Secret Lair Drop,box,2020-11-06,4,0,,2019-11-26,,4,4,4,0
+ovnt,Vintage Championship,memorabilia,2020-11-09,1,0,,,,4,1,1,0
+cmr,Commander Legends,draft_innovation,2020-11-20,718,416,2020-08-22,2020-08-22,,2,708,299,1
+pmei,Media and Collaboration Promos,promo,2020-11-25,1,1,2020-10-23,2020-10-23,,2,1,0,0
+sld,Secret Lair Drop,box,2020-11-30,32,30,2020-11-25,2019-11-26,,2,31,2,0
+pm20,Core Set 2020 Promos,promo,2020-12-01,1,0,,,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2020-12-01,1,0,,2020-10-23,,4,1,1,0
+cc1,Commander Collection: Green,arsenal,2020-12-04,8,8,2020-08-22,2020-08-22,,2,8,0,0
+ppro,Pro Tour Promos,promo,2020-12-31,1,0,,,,4,1,1,0
+pj21,Judge Gift Cards 2021,promo,2021-01-01,6,0,,,,4,6,6,0
+plg21,Love Your LGS 2021,promo,2021-01-01,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2021-01-01,1,0,,2019-11-26,,4,1,1,0
+pl21,Year of the Ox 2021,promo,2021-01-25,2,0,,,,4,1,1,0
+pkhm,Kaldheim Promos,promo,2021-01-29,1,1,2021-02-13,2021-02-13,,2,1,0,0
+peld,Throne of Eldraine Promos,promo,2021-02-01,1,0,,,,4,1,1,0
+khc,Kaldheim Commander,commander,2021-02-05,119,4,2020-12-17,2020-12-17,,2,119,115,1
+khm,Kaldheim,expansion,2021-02-05,405,368,2020-12-15,2020-12-15,,2,384,35,1
+paer,Aether Revolt Promos,promo,2021-02-05,1,0,,,,4,1,1,0
+pbfz,Battle for Zendikar Promos,promo,2021-02-05,6,0,,,,4,6,6,0
+pdtk,Dragons of Tarkir Promos,promo,2021-02-05,1,0,,,,4,1,1,0
+pgrn,Guilds of Ravnica Promos,promo,2021-02-05,1,0,,,,4,1,1,0
+pkhm,Kaldheim Promos,promo,2021-02-05,152,0,,2021-02-13,,4,136,136,0
+plst,The List,masters,2021-02-05,48,0,,2024-08-02,,4,47,47,1
+sld,Secret Lair Drop,box,2021-02-12,17,0,,2019-11-26,,4,15,15,0
+sld,Secret Lair Drop,box,2021-02-22,7,0,,2019-11-26,,4,7,7,0
+sld,Secret Lair Drop,box,2021-03-01,1,0,,2019-11-26,,4,1,1,0
+slu,Secret Lair: Ultimate Edition,box,2021-03-05,10,5,2020-12-03,2020-12-03,,2,10,5,0
+sld,Secret Lair Drop,box,2021-03-10,1,0,,2019-11-26,,4,1,1,0
+pwcs,Planeswalker Championship Promos,promo,2021-03-12,3,0,,,,4,3,3,0
+pmei,Media and Collaboration Promos,promo,2021-03-15,1,0,,2020-10-23,,4,1,1,0
+tsr,Time Spiral Remastered,masters,2021-03-19,411,366,2020-09-01,2020-09-01,,2,397,45,1
+pwar,War of the Spark Promos,promo,2021-04-01,1,0,,2019-04-01,,4,1,1,0
+c21,Commander 2021,commander,2021-04-23,409,42,2021-03-25,2021-03-25,,2,409,367,1
+oc21,Commander 2021 Display Commanders,memorabilia,2021-04-23,5,0,,,,4,5,5,0
+pstx,Strixhaven: School of Mages Promos,promo,2021-04-23,164,0,,,,4,154,154,0
+sld,Secret Lair Drop,box,2021-04-23,1,0,,2019-11-26,,4,1,1,0
+sta,Strixhaven Mystical Archive,masterpiece,2021-04-23,126,46,2021-03-25,2021-03-25,,2,120,76,0
+stx,Strixhaven: School of Mages,expansion,2021-04-23,383,300,2021-03-22,2021-03-22,,2,371,79,1
+phou,Hour of Devastation Promos,promo,2021-04-24,1,0,,,,4,1,1,0
+plst,The List,masters,2021-04-24,54,0,,2024-08-02,,4,54,54,1
+pmei,Media and Collaboration Promos,promo,2021-04-26,1,0,,2020-10-23,,4,1,1,0
+sld,Secret Lair Drop,box,2021-04-26,34,0,,2019-11-26,,4,34,34,0
+pmh2,Modern Horizons 2 Promos,promo,2021-05-06,80,0,,,,4,75,75,0
+h1r,Modern Horizons 1 Timeshifts,draft_innovation,2021-06-18,40,25,2021-05-20,2021-05-20,,2,36,13,1
+mh2,Modern Horizons 2,draft_innovation,2021-06-18,492,390,2021-05-07,2021-05-07,,2,471,99,1
+pw21,Wizards Play Network 2021,promo,2021-06-18,6,0,,,,4,6,6,0
+plst,The List,masters,2021-06-19,50,0,,2024-08-02,,4,49,49,1
+pl21,Year of the Ox 2021,promo,2021-06-21,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2021-06-21,51,2,2021-06-17,2019-11-26,,2,49,47,0
+plg21,Love Your LGS 2021,promo,2021-06-22,6,0,,,,4,6,6,0
+plg21,Love Your LGS 2021,promo,2021-07-12,3,0,,,,4,3,3,0
+sld,Secret Lair Drop,box,2021-07-12,4,0,,2019-11-26,,4,4,4,0
+afc,Forgotten Realms Commander,commander,2021-07-23,331,35,2021-07-02,2021-07-02,,2,331,296,1
+afr,Adventures in the Forgotten Realms,expansion,2021-07-23,402,315,2021-06-11,2021-06-11,,2,389,84,1
+oafc,Forgotten Realms Commander Display Commanders,memorabilia,2021-07-23,4,0,,,,4,4,4,0
+pafr,Adventures in the Forgotten Realms Promos,promo,2021-07-23,241,0,,,,4,223,223,0
+plst,The List,masters,2021-07-23,47,0,,2024-08-02,,4,45,45,1
+pbfz,Battle for Zendikar Promos,promo,2021-08-06,1,0,,,,4,1,1,0
+phou,Hour of Devastation Promos,promo,2021-08-06,1,0,,,,4,1,1,0
+pl21,Year of the Ox 2021,promo,2021-08-09,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2021-08-24,24,0,,2019-11-26,,4,24,24,0
+pmh1,Modern Horizons Promos,promo,2021-08-25,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2021-08-25,1,0,,2019-11-26,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2021-08-26,1,0,,2020-10-23,,4,1,1,0
+sld,Secret Lair Drop,box,2021-09-01,2,0,,2019-11-26,,4,2,2,0
+mic,Midnight Hunt Commander,commander,2021-09-24,187,18,2021-09-02,2021-09-02,,2,187,169,1
+mid,Innistrad: Midnight Hunt,expansion,2021-09-24,392,276,2021-08-05,2021-08-05,,2,390,115,1
+omic,Midnight Hunt Commander Display Commanders,memorabilia,2021-09-24,2,0,,,,4,2,2,0
+pmid,Innistrad: Midnight Hunt Promos,promo,2021-09-24,152,0,,,,4,152,152,0
+plst,The List,masters,2021-09-25,71,0,,2024-08-02,,4,67,67,1
+piko,Ikoria: Lair of Behemoths Promos,promo,2021-10-01,1,0,,,,4,1,1,0
+pm21,Core Set 2021 Promos,promo,2021-10-01,1,0,,,,4,1,1,0
+pthb,Theros Beyond Death Promos,promo,2021-10-01,1,0,,,,4,1,1,0
+pwcs,Planeswalker Championship Promos,promo,2021-10-01,3,0,,,,4,3,3,0
+pznr,Zendikar Rising Promos,promo,2021-10-01,1,0,,,,4,1,1,0
+pl21,Year of the Ox 2021,promo,2021-10-11,1,0,,,,4,1,1,0
+q06,Pioneer Challenger Decks 2021,box,2021-10-15,10,0,,,,4,10,10,0
+sld,Secret Lair Drop,box,2021-10-15,47,5,2021-10-14,2019-11-26,,2,42,37,0
+sld,Secret Lair Drop,box,2021-10-18,5,0,,2019-11-26,,4,4,4,0
+sld,Secret Lair Drop,box,2021-10-22,4,0,,2019-11-26,,4,4,4,0
+sld,Secret Lair Drop,box,2021-11-05,8,0,,2019-11-26,,4,8,8,0
+olgc,Legacy Championship,memorabilia,2021-11-19,1,0,,,,4,1,1,0
+ovoc,Crimson Vow Commander Display Commanders,memorabilia,2021-11-19,2,0,,,,4,2,2,0
+plst,The List,masters,2021-11-19,73,0,,2024-08-02,,4,72,72,1
+pvow,Innistrad: Crimson Vow Promos,promo,2021-11-19,114,0,,,,4,111,111,0
+voc,Crimson Vow Commander,commander,2021-11-19,188,20,2021-10-28,2021-10-28,,2,188,168,1
+vow,Innistrad: Crimson Vow,expansion,2021-11-19,412,370,2021-10-28,2021-10-28,,2,407,42,1
+olgc,Legacy Championship,memorabilia,2021-11-20,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2021-11-20,7,0,,2019-11-26,,4,5,5,0
+olgc,Legacy Championship,memorabilia,2021-11-21,1,0,,,,4,1,1,0
+ovnt,Vintage Championship,memorabilia,2021-11-27,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2021-11-28,11,0,,2019-11-26,,4,11,11,0
+plst,The List,masters,2021-11-29,82,0,,2024-08-02,,4,72,72,1
+sld,Secret Lair Drop,box,2021-11-29,46,0,,2019-11-26,,4,45,45,0
+sld,Secret Lair Drop,box,2021-11-30,4,0,,2019-11-26,,4,4,4,0
+pj21,Judge Gift Cards 2021,promo,2021-12-01,4,0,,,,4,4,4,0
+pl21,Year of the Ox 2021,promo,2021-12-06,1,0,,,,4,1,1,0
+prna,Ravnica Allegiance Promos,promo,2021-12-08,1,0,,2018-12-11,,4,1,1,0
+plg21,Love Your LGS 2021,promo,2021-12-18,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2021-12-28,1,0,,2019-11-26,,4,1,1,0
+p22,Judge Gift Cards 2022,promo,2022-01-01,5,1,2022-03-30,2022-03-30,,2,5,4,0
+sld,Secret Lair Drop,box,2022-01-04,1,1,2022-01-04,2019-11-26,,2,1,0,0
+pmei,Media and Collaboration Promos,promo,2022-01-26,1,1,2021-12-21,2020-10-23,,2,1,0,0
+cc2,Commander Collection: Black,arsenal,2022-01-28,9,0,,,,4,8,8,0
+dbl,Innistrad: Double Feature,draft_innovation,2022-01-28,535,3,2021-10-31,2021-10-31,,2,531,528,1
+sld,Secret Lair Drop,box,2022-02-01,1,0,,2019-11-26,,4,1,1,0
+sld,Secret Lair Drop,box,2022-02-09,2,0,,2019-11-26,,4,2,2,0
+nec,Neon Dynasty Commander,commander,2022-02-18,179,32,2022-01-27,2022-01-27,,2,178,146,1
+neo,Kamigawa: Neon Dynasty,expansion,2022-02-18,513,373,2021-12-17,2021-12-17,,2,501,139,1
+plst,The List,masters,2022-02-18,74,0,,2024-08-02,,4,72,72,1
+pneo,Kamigawa: Neon Dynasty Promos,promo,2022-02-18,146,0,,,,4,140,140,0
+sld,Secret Lair Drop,box,2022-02-18,49,0,,2019-11-26,,4,44,44,0
+pl22,Year of the Tiger 2022,promo,2022-02-25,5,0,,,,4,5,5,0
+sld,Secret Lair Drop,box,2022-03-01,1,0,,2019-11-26,,4,1,1,0
+slx,Universes Within,masters,2022-03-03,9,9,2022-03-03,2022-03-03,,2,9,0,1
+pw22,Wizards Play Network 2022,promo,2022-03-05,5,1,2022-11-05,2022-11-05,,2,5,4,0
+ppro,Pro Tour Promos,promo,2022-03-31,3,0,,,,4,3,3,0
+pwcs,Planeswalker Championship Promos,promo,2022-04-01,3,0,,,,4,2,2,0
+sld,Secret Lair Drop,box,2022-04-05,1,0,,2019-11-26,,4,1,1,0
+gdy,Game Day Promos,promo,2022-04-08,8,5,2022-04-08,2022-04-08,,2,8,3,0
+sld,Secret Lair Drop,box,2022-04-11,10,0,,2019-11-26,,4,10,10,0
+sld,Secret Lair Drop,box,2022-04-12,23,5,2022-04-01,2019-11-26,,2,21,18,0
+sld,Secret Lair Drop,box,2022-04-22,9,0,,2019-11-26,,4,8,8,0
+ala,Shards of Alara,expansion,2022-04-29,1,0,,,,4,1,1,1
+ncc,New Capenna Commander,commander,2022-04-29,447,75,2022-04-08,2022-04-08,,2,447,372,1
+plst,The List,masters,2022-04-29,14,0,,2024-08-02,,4,12,12,1
+pncc,New Capenna Commander Promos,promo,2022-04-29,75,0,,,,4,75,75,0
+psnc,Streets of New Capenna Promos,promo,2022-04-29,160,0,,,,4,156,156,0
+pw22,Wizards Play Network 2022,promo,2022-04-29,1,0,,2022-11-05,,4,1,1,0
+snc,Streets of New Capenna,expansion,2022-04-29,467,249,2022-03-28,2022-03-28,,2,456,214,1
+sld,Secret Lair Drop,box,2022-05-03,1,0,,2019-11-26,,4,1,1,0
+sld,Secret Lair Drop,box,2022-05-04,8,8,2022-05-02,2019-11-26,,2,7,0,0
+sld,Secret Lair Drop,box,2022-05-05,2,0,,2019-11-26,,4,2,2,0
+sld,Secret Lair Drop,box,2022-05-13,1,0,,2019-11-26,,4,1,1,0
+sld,Secret Lair Drop,box,2022-06-07,1,0,,2019-11-26,,4,1,1,0
+clb,Commander Legends: Battle for Baldur's Gate,draft_innovation,2022-06-10,936,439,2022-05-10,2022-05-10,,2,933,497,1
+pclb,Battle for Baldur's Gate Promos,promo,2022-06-10,100,0,,,,4,99,99,0
+plst,The List,masters,2022-06-10,71,0,,2024-08-02,,4,63,63,1
+sld,Secret Lair Drop,box,2022-06-13,28,0,,2019-11-26,,4,27,27,0
+sld,Secret Lair Drop,box,2022-06-14,8,0,,2019-11-26,,4,6,6,0
+pmei,Media and Collaboration Promos,promo,2022-06-24,1,0,,2020-10-23,,4,1,1,0
+plg22,Love Your LGS 2022,promo,2022-07-01,1,1,2022-05-12,2022-05-12,,2,1,0,0
+sld,Secret Lair Drop,box,2022-07-07,14,0,,2019-11-26,,4,12,12,0
+2x2,Double Masters 2022,masters,2022-07-08,579,498,2022-05-12,2022-05-12,,2,559,73,1
+sch,Store Championships,promo,2022-07-09,6,6,2022-05-12,2022-05-12,,2,6,0,0
+p22,Judge Gift Cards 2022,promo,2022-07-12,3,3,2022-07-12,2022-03-30,,2,3,0,0
+sld,Secret Lair Drop,box,2022-07-15,6,0,,2019-11-26,,4,6,6,0
+sld,Secret Lair Drop,box,2022-07-28,1,0,,2019-11-26,,4,1,1,0
+psvc,Summer Vacation Promos 2022,promo,2022-08-01,3,0,,,,4,3,3,0
+sld,Secret Lair Drop,box,2022-08-01,1,0,,2019-11-26,,4,1,1,0
+sld,Secret Lair Drop,box,2022-08-11,7,5,2022-08-10,2019-11-26,,2,5,1,0
+sld,Secret Lair Drop,box,2022-08-13,10,0,,2019-11-26,,4,10,10,0
+sld,Secret Lair Drop,box,2022-08-19,2,0,,2019-11-26,,4,2,2,0
+pmei,Media and Collaboration Promos,promo,2022-08-25,1,0,,2020-10-23,,4,1,1,0
+p30a,30th Anniversary Play Promos,promo,2022-09-02,30,0,,,,4,29,29,0
+dmc,Dominaria United Commander,commander,2022-09-09,240,70,2022-07-21,2022-07-21,,2,238,169,1
+dmu,Dominaria United,expansion,2022-09-09,434,284,2022-07-21,2022-07-21,,2,423,148,1
+pdmu,Dominaria United Promos,promo,2022-09-09,160,0,,,,4,154,154,0
+plst,The List,masters,2022-09-09,74,0,,2024-08-02,,4,70,70,1
+pwcs,Planeswalker Championship Promos,promo,2022-09-22,3,0,,,,4,3,3,0
+p22,Judge Gift Cards 2022,promo,2022-10-01,2,0,,2022-03-30,,4,2,2,0
+prcq,Regional Championship Qualifiers 2022,promo,2022-10-01,2,1,2022-07-28,2022-07-28,,2,2,1,0
+40k,"Warhammer 40,000 Commander",commander,2022-10-07,617,178,2022-05-12,2022-05-12,,2,616,439,1
+sunf,Unfinity Sticker Sheets,funny,2022-10-07,48,0,,,,4,48,48,0
+unf,Unfinity,funny,2022-10-07,639,202,2021-11-29,2021-11-29,,2,359,264,0
+pkhm,Kaldheim Promos,promo,2022-10-10,2,0,,2021-02-13,,4,2,2,0
+gn3,Game Night: Free-for-All,box,2022-10-14,135,0,,,,4,134,134,0
+sld,Secret Lair Drop,box,2022-10-21,1,0,,2019-11-26,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2022-10-25,1,1,2022-10-27,2020-10-23,,2,1,0,0
+sld,Secret Lair Drop,box,2022-10-25,1,0,,2019-11-26,,4,1,1,0
+p30m,30th Anniversary Misc Promos,promo,2022-10-28,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2022-10-28,2,0,,2019-11-26,,4,2,2,0
+sld,Secret Lair Drop,box,2022-10-30,1,0,,2019-11-26,,4,1,1,0
+sld,Secret Lair Drop,box,2022-10-31,1,0,,2019-11-26,,4,1,1,0
+slc,Secret Lair Countdown,box,2022-11-01,31,0,,,,4,29,29,0
+sld,Secret Lair Drop,box,2022-11-01,2,1,2022-11-02,2019-11-26,,2,2,1,0
+sld,Secret Lair Drop,box,2022-11-02,35,0,,2019-11-26,,4,35,35,0
+sld,Secret Lair Drop,box,2022-11-04,8,0,,2019-11-26,,4,8,8,0
+sld,Secret Lair Drop,box,2022-11-05,6,0,,2019-11-26,,4,6,6,0
+sld,Secret Lair Drop,box,2022-11-14,5,5,2022-10-01,2019-11-26,,2,5,0,0
+sld,Secret Lair Drop,box,2022-11-17,4,2,2022-11-12,2019-11-26,,2,4,2,0
+bot,Transformers,eternal,2022-11-18,29,29,2022-09-30,2022-09-30,,2,29,0,1
+brc,The Brothers' War Commander,commander,2022-11-18,209,15,2022-10-28,2022-10-28,,2,209,194,1
+bro,The Brothers' War,expansion,2022-11-18,387,229,2022-10-28,2022-10-28,,2,380,158,1
+brr,The Brothers' War Retro Artifacts,masterpiece,2022-11-18,189,12,2022-10-30,2022-10-30,,2,183,171,0
+gdy,Game Day Promos,promo,2022-11-18,1,0,,2022-04-08,,4,1,1,0
+pbro,The Brothers' War Promos,promo,2022-11-18,171,0,,,,4,163,163,0
+plg22,Love Your LGS 2022,promo,2022-11-18,1,0,,2022-05-12,,4,1,1,0
+plst,The List,masters,2022-11-18,75,0,,2024-08-02,,4,70,70,1
+pvow,Innistrad: Crimson Vow Promos,promo,2022-11-18,3,0,,,,4,3,3,0
+pkhm,Kaldheim Promos,promo,2022-11-21,1,0,,2021-02-13,,4,1,1,0
+olgc,Legacy Championship,memorabilia,2022-11-26,1,0,,,,4,1,1,0
+ovnt,Vintage Championship,memorabilia,2022-11-26,1,0,,,,4,1,1,0
+pewk,Eternal Weekend,promo,2022-11-26,2,0,,2024-10-25,,4,2,2,0
+30a,30th Anniversary Edition,memorabilia,2022-11-28,594,0,,,,4,564,564,0
+sld,Secret Lair Drop,box,2022-11-28,55,0,,2019-11-26,,4,51,51,0
+j22,Jumpstart 2022,draft_innovation,2022-12-02,835,5,2022-11-12,2022-11-12,,2,831,826,1
+scd,Starter Commander Decks,commander,2022-12-02,352,0,,,,4,352,352,1
+sld,Secret Lair Drop,box,2022-12-02,51,0,,2019-11-26,,4,48,48,0
+sld,Secret Lair Drop,box,2022-12-05,6,0,,2019-11-26,,4,5,5,0
+olgc,Legacy Championship,memorabilia,2022-12-07,1,0,,,,4,1,1,0
+olgc,Legacy Championship,memorabilia,2022-12-09,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2022-12-15,10,0,,2019-11-26,,4,8,8,0
+sld,Secret Lair Drop,box,2022-12-16,10,0,,2019-11-26,,4,9,9,0
+sld,Secret Lair Drop,box,2022-12-27,1,0,,2019-11-26,,4,1,1,0
+sld,Secret Lair Drop,box,2022-12-29,2,0,,2019-11-26,,4,2,2,0
+sld,Secret Lair Drop,box,2022-12-30,1,0,,2019-11-26,,4,1,1,0
+p23,Judge Gift Cards 2023,promo,2023-01-01,10,1,2022-12-10,2022-12-10,,2,10,9,0
+pw23,Wizards Play Network 2023,promo,2023-01-01,2,0,,2023-01-15,,4,2,2,0
+pr23,Regional Championship Qualifiers 2023,promo,2023-01-07,2,0,,,,4,2,2,0
+dmr,Dominaria Remastered,masters,2023-01-13,457,0,,,,4,443,443,1
+p30m,30th Anniversary Misc Promos,promo,2023-01-13,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2023-01-17,1,0,,2019-11-26,,4,1,1,0
+dmu,Dominaria United,expansion,2023-02-03,2,2,2022-12-13,2022-07-21,,2,2,0,1
+khm,Kaldheim,expansion,2023-02-03,2,2,2022-12-13,2020-12-15,,2,2,0,1
+neo,Kamigawa: Neon Dynasty,expansion,2023-02-03,2,2,2022-12-13,2021-12-17,,2,2,0,1
+one,Phyrexia: All Will Be One,expansion,2023-02-03,1,1,2022-12-13,2022-12-13,,2,1,0,1
+snc,Streets of New Capenna,expansion,2023-02-03,2,2,2022-12-13,2022-03-28,,2,2,0,1
+onc,Phyrexia: All Will Be One Commander,commander,2023-02-10,174,52,2023-01-18,2023-01-18,,2,174,122,1
+one,Phyrexia: All Will Be One,expansion,2023-02-10,478,373,2022-12-13,2022-12-13,,2,475,104,1
+pl23,Year of the Rabbit 2023,promo,2023-02-10,2,0,,,,4,1,1,0
+plst,The List,masters,2023-02-10,48,0,,2024-08-02,,4,47,47,1
+pone,Phyrexia: All Will Be One Promos,promo,2023-02-10,160,0,,,,4,158,158,0
+slx,Universes Within,masters,2023-02-10,8,8,2022-12-13,2022-03-03,,2,8,0,1
+sld,Secret Lair Drop,box,2023-02-17,1,1,2022-11-12,2019-11-26,,2,1,0,0
+slp,Secret Lair Promo,promo,2023-02-19,3,0,,2023-11-16,,4,3,3,0
+sld,Secret Lair Drop,box,2023-02-20,5,0,,2019-11-26,,4,3,3,0
+sld,Secret Lair Drop,box,2023-02-21,1,0,,2019-11-26,,4,1,1,0
+prcq,Regional Championship Qualifiers 2022,promo,2023-02-25,1,0,,2022-07-28,,4,1,1,0
+sch,Store Championships,promo,2023-02-25,3,3,2023-01-18,2022-05-12,,2,3,0,0
+pw23,Wizards Play Network 2023,promo,2023-03-10,1,1,2023-01-15,2023-01-15,,2,1,0,0
+p30h,30th Anniversary History Promos,promo,2023-03-21,10,0,,,,4,10,10,0
+sld,Secret Lair Drop,box,2023-03-26,7,0,,2019-11-26,,4,7,7,0
+pwcs,Planeswalker Championship Promos,promo,2023-04-01,2,0,,,,4,2,2,0
+pkhm,Kaldheim Promos,promo,2023-04-10,1,0,,2021-02-13,,4,1,1,0
+sld,Secret Lair Drop,box,2023-04-14,38,0,,2019-11-26,,4,37,37,0
+moc,March of the Machine Commander,commander,2023-04-21,450,115,2023-02-19,2023-02-19,,2,398,296,1
+mom,March of the Machine,expansion,2023-04-21,387,188,2023-02-19,2023-02-19,,2,380,196,1
+mul,Multiverse Legends,masterpiece,2023-04-21,260,2,2023-02-19,2023-02-19,,2,260,258,0
+pl23,Year of the Rabbit 2023,promo,2023-04-21,1,0,,,,4,1,1,0
+plst,The List,masters,2023-04-21,72,0,,2024-08-02,,4,68,68,1
+pmom,March of the Machine Promos,promo,2023-04-21,134,0,,,,4,127,127,0
+pvow,Innistrad: Crimson Vow Promos,promo,2023-04-21,1,0,,,,4,1,1,0
+slp,Secret Lair Promo,promo,2023-04-22,2,0,,2023-11-16,,4,1,1,0
+sld,Secret Lair Drop,box,2023-04-23,40,0,,2019-11-26,,4,35,35,0
+sld,Secret Lair Drop,box,2023-05-05,5,0,,2019-11-26,,4,4,4,0
+plst,The List,masters,2023-05-08,94,0,,2024-08-02,,4,92,92,1
+sld,Secret Lair Drop,box,2023-05-08,11,0,,2019-11-26,,4,11,11,0
+mat,March of the Machine: The Aftermath,expansion,2023-05-12,230,4,2023-02-19,2023-02-19,,2,221,217,1
+sch,Store Championships,promo,2023-05-13,3,0,,2022-05-12,,4,3,3,0
+pmei,Media and Collaboration Promos,promo,2023-05-15,1,0,,2020-10-23,,4,1,1,0
+pr23,Regional Championship Qualifiers 2023,promo,2023-05-20,1,0,,,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2023-05-25,1,1,2023-05-22,2020-10-23,,2,1,0,0
+pw23,Wizards Play Network 2023,promo,2023-05-25,1,0,,2023-01-15,,4,1,1,0
+slp,Secret Lair Promo,promo,2023-06-01,1,0,,2023-11-16,,4,1,1,0
+p30m,30th Anniversary Misc Promos,promo,2023-06-15,1,0,,,,4,1,1,0
+ltc,Tales of Middle-earth Commander,commander,2023-06-23,442,16,2023-03-14,2023-03-14,,2,436,420,1
+ltr,The Lord of the Rings: Tales of Middle-earth,draft_innovation,2023-06-23,452,209,2023-03-13,2023-03-13,,2,448,243,1
+pl23,Year of the Rabbit 2023,promo,2023-06-23,1,0,,,,4,1,1,0
+plst,The List,masters,2023-06-23,74,0,,2024-08-02,,4,72,72,1
+pltr,Tales of Middle-earth Promos,promo,2023-06-23,86,0,,,,4,84,84,0
+pf23,MagicFest 2023,promo,2023-07-01,2,0,,,,4,2,2,0
+sld,Secret Lair Drop,box,2023-07-28,1,0,,2019-11-26,,4,1,1,0
+p30m,30th Anniversary Misc Promos,promo,2023-08-03,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2023-08-03,1,0,,2019-11-26,,4,1,1,0
+cmm,Commander Masters,masters,2023-08-04,1067,479,2023-02-21,2023-02-21,,2,1027,573,1
+plst,The List,masters,2023-08-04,75,0,,2024-08-02,,4,75,75,1
+pmei,Media and Collaboration Promos,promo,2023-08-04,2,0,,2020-10-23,,4,2,2,0
+sch,Store Championships,promo,2023-08-05,2,0,,2022-05-12,,4,2,2,0
+plst,The List,masters,2023-08-10,50,0,,2024-08-02,,4,49,49,1
+sld,Secret Lair Drop,box,2023-08-10,22,0,,2019-11-26,,4,20,20,0
+sld,Secret Lair Drop,box,2023-08-25,1,0,,2019-11-26,,4,1,1,0
+sld,Secret Lair Drop,box,2023-08-28,10,1,2023-06-26,2019-11-26,,2,6,5,0
+sld,Secret Lair Drop,box,2023-08-29,37,0,,2019-11-26,,4,35,35,0
+p30t,30th Anniversary Celebration Tokyo,promo,2023-09-01,2,0,,,,4,2,2,0
+pdmu,Dominaria United Promos,promo,2023-09-01,1,0,,,,4,1,1,0
+pkhm,Kaldheim Promos,promo,2023-09-01,1,1,2023-09-02,2021-02-13,,2,1,0,0
+pw23,Wizards Play Network 2023,promo,2023-09-01,1,0,,2023-01-15,,4,1,1,0
+pwcs,Planeswalker Championship Promos,promo,2023-09-01,3,0,,,,4,3,3,0
+slp,Secret Lair Promo,promo,2023-09-03,1,0,,2023-11-16,,4,1,1,0
+pl23,Year of the Rabbit 2023,promo,2023-09-08,1,0,,,,4,1,1,0
+plst,The List,masters,2023-09-08,48,0,,2024-08-02,,4,45,45,1
+pmda,Magic × Duel Masters Promos,promo,2023-09-08,1,0,,,,4,1,1,0
+ptsr,Time Spiral Remastered Promos,promo,2023-09-08,2,0,,,,4,2,2,0
+pw23,Wizards Play Network 2023,promo,2023-09-08,3,0,,2023-01-15,,4,3,3,0
+pwoe,Wilds of Eldraine Promos,promo,2023-09-08,160,0,,,,4,156,156,0
+slx,Universes Within,masters,2023-09-08,6,6,2023-08-20,2022-03-03,,2,6,0,1
+woc,Wilds of Eldraine Commander,commander,2023-09-08,173,16,2023-08-22,2023-08-22,,2,173,157,1
+woe,Wilds of Eldraine,expansion,2023-09-08,381,289,2023-07-28,2023-07-28,,2,376,92,1
+wot,Wilds of Eldraine: Enchanting Tales,masterpiece,2023-09-08,103,60,2023-07-28,2023-07-28,,2,97,40,0
+slp,Secret Lair Promo,promo,2023-09-09,2,0,,2023-11-16,,4,2,2,0
+pmei,Media and Collaboration Promos,promo,2023-09-14,1,0,,2020-10-23,,4,1,1,0
+pmda,Magic × Duel Masters Promos,promo,2023-09-15,1,0,,,,4,1,1,0
+pw23,Wizards Play Network 2023,promo,2023-09-15,1,0,,2023-01-15,,4,1,1,0
+sld,Secret Lair Drop,box,2023-09-15,35,0,,2019-11-26,,4,31,31,0
+sld,Secret Lair Drop,box,2023-09-20,3,0,,2019-11-26,,4,2,2,0
+pf23,MagicFest 2023,promo,2023-09-22,1,0,,,,4,1,1,0
+pmda,Magic × Duel Masters Promos,promo,2023-09-22,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2023-09-22,10,2,2023-09-22,2019-11-26,,2,10,8,0
+pmda,Magic × Duel Masters Promos,promo,2023-09-29,1,0,,,,4,1,1,0
+sch,Store Championships,promo,2023-09-30,3,1,2023-07-28,2022-05-12,,2,3,2,0
+pw24,Wizards Play Network 2024,promo,2023-10-01,1,0,,2024-06-28,,4,1,1,0
+sld,Secret Lair Drop,box,2023-10-02,54,0,,2019-11-26,,4,52,52,0
+pf23,MagicFest 2023,promo,2023-10-13,1,0,,,,4,1,1,0
+who,Doctor Who,commander,2023-10-13,1178,287,2023-08-29,2023-08-29,,2,1115,850,1
+pmei,Media and Collaboration Promos,promo,2023-10-25,1,0,,2020-10-23,,4,1,1,0
+ltc,Tales of Middle-earth Commander,commander,2023-11-03,149,1,2023-09-22,2023-03-14,,2,144,143,1
+ltr,The Lord of the Rings: Tales of Middle-earth,draft_innovation,2023-11-03,402,19,2023-05-31,2023-03-13,,2,399,380,1
+pw23,Wizards Play Network 2023,promo,2023-11-03,1,0,,2023-01-15,,4,1,1,0
+sld,Secret Lair Drop,box,2023-11-03,1,0,,2019-11-26,,4,1,1,0
+sld,Secret Lair Drop,box,2023-11-06,2,0,,2019-11-26,,4,2,2,0
+slp,Secret Lair Promo,promo,2023-11-06,1,0,,2023-11-16,,4,1,1,0
+sld,Secret Lair Drop,box,2023-11-08,1,0,,2019-11-26,,4,1,1,0
+plst,The List,masters,2023-11-11,1,0,,2024-08-02,,4,1,1,1
+lcc,The Lost Caverns of Ixalan Commander,commander,2023-11-17,370,106,2023-10-24,2023-10-24,,2,369,263,1
+lci,The Lost Caverns of Ixalan,expansion,2023-11-17,415,251,2023-09-23,2023-09-23,,2,412,161,1
+olgc,Legacy Championship,memorabilia,2023-11-17,1,0,,,,4,1,1,0
+pclb,Battle for Baldur's Gate Promos,promo,2023-11-17,4,0,,,,4,4,4,0
+pewk,Eternal Weekend,promo,2023-11-17,2,0,,2024-10-25,,4,2,2,0
+pl23,Year of the Rabbit 2023,promo,2023-11-17,1,0,,,,4,1,1,0
+plci,The Lost Caverns of Ixalan Promos,promo,2023-11-17,136,0,,,,4,136,136,0
+plst,The List,masters,2023-11-17,47,0,,2024-08-02,,4,45,45,1
+pmat,March of the Machine: The Aftermath Promos,promo,2023-11-17,3,0,,,,4,3,3,0
+pw23,Wizards Play Network 2023,promo,2023-11-17,1,0,,2023-01-15,,4,1,1,0
+rex,Jurassic World Collection,eternal,2023-11-17,45,5,2023-10-30,2023-10-30,,2,43,38,1
+spg,Special Guests,masterpiece,2023-11-17,24,8,2023-10-24,2023-10-24,,2,17,9,0
+sld,Secret Lair Drop,box,2023-11-20,7,1,2023-11-13,2019-11-26,,2,6,5,0
+olgc,Legacy Championship,memorabilia,2023-11-24,1,0,,,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2023-12-01,1,0,,2020-10-23,,4,1,1,0
+sld,Secret Lair Drop,box,2023-12-01,1,0,,2019-11-26,,4,1,1,0
+sch,Store Championships,promo,2023-12-02,3,0,,2022-05-12,,4,2,2,0
+sld,Secret Lair Drop,box,2023-12-06,89,2,2023-11-20,2019-11-26,,2,83,81,0
+olgc,Legacy Championship,memorabilia,2023-12-08,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2023-12-08,6,1,2023-10-17,2019-11-26,,2,5,4,0
+sld,Secret Lair Drop,box,2023-12-11,6,2,2023-12-10,2019-11-26,,2,6,4,0
+pmei,Media and Collaboration Promos,promo,2023-12-14,1,0,,2020-10-23,,4,1,1,0
+pneo,Kamigawa: Neon Dynasty Promos,promo,2024-01-01,2,0,,,,4,2,2,0
+pw24,Wizards Play Network 2024,promo,2024-01-01,3,0,,2024-06-28,,4,3,3,0
+sld,Secret Lair Drop,box,2024-01-01,1,0,,2019-11-26,,4,1,1,0
+slp,Secret Lair Promo,promo,2024-01-06,2,0,,2023-11-16,,4,2,2,0
+rvr,Ravnica Remastered,masters,2024-01-12,531,12,2023-09-22,2023-09-22,,2,510,499,1
+slp,Secret Lair Promo,promo,2024-01-19,1,0,,2023-11-16,,4,1,1,0
+sld,Secret Lair Drop,box,2024-01-22,15,0,,2019-11-26,,4,13,13,0
+plst,The List,masters,2024-01-25,102,0,,2024-08-02,,4,58,58,1
+sld,Secret Lair Drop,box,2024-02-03,1,1,2025-02-05,2019-11-26,,2,1,0,0
+sld,Secret Lair Drop,box,2024-02-05,55,0,,2019-11-26,,4,53,53,0
+pl24,Year of the Dragon 2024,promo,2024-02-08,7,0,,,,4,5,5,0
+mkc,Murders at Karlov Manor Commander,commander,2024-02-09,358,1,2024-01-24,2024-01-24,,2,260,260,1
+mkm,Murders at Karlov Manor,expansion,2024-02-09,451,231,2024-01-16,2024-01-16,,2,23,23,1
+pcmr,Commander Legends Promos,promo,2024-02-09,6,0,,,,4,6,6,0
+plst,The List,masters,2024-02-09,33,0,,2024-08-02,,4,32,32,1
+pmat,March of the Machine: The Aftermath Promos,promo,2024-02-09,5,0,,,,4,5,5,0
+pmh2,Modern Horizons 2 Promos,promo,2024-02-09,6,0,,,,4,5,5,0
+pmkm,Murders at Karlov Manor Promos,promo,2024-02-09,180,0,,,,4,2,2,0
+ptsr,Time Spiral Remastered Promos,promo,2024-02-09,1,0,,,,4,1,1,0
+pw24,Wizards Play Network 2024,promo,2024-02-09,2,0,,2024-06-28,,4,2,2,0
+sch,Store Championships,promo,2024-02-09,3,0,,2022-05-12,,4,3,3,0
+sld,Secret Lair Drop,box,2024-02-09,1,0,,2019-11-26,,4,1,1,0
+spg,Special Guests,masterpiece,2024-02-09,10,0,,2023-10-24,,4,9,9,0
+pss4,MKM Standard Showdown,promo,2024-02-10,5,0,,,,4,5,5,0
+clu,Ravnica: Clue Edition,draft_innovation,2024-02-23,284,43,2023-12-05,2023-12-05,,2,232,231,1
+pf24,MagicFest 2024,promo,2024-02-23,1,0,,2024-08-09,,4,1,1,0
+sld,Secret Lair Drop,box,2024-02-23,11,5,2024-02-26,2019-11-26,,2,11,6,0
+slp,Secret Lair Promo,promo,2024-02-23,5,4,2023-11-16,2023-11-16,,2,5,1,0
+sld,Secret Lair Drop,box,2024-02-26,8,0,,2019-11-26,,4,8,8,0
+pip,Fallout,commander,2024-03-08,1068,53,2024-02-16,2024-02-16,,2,541,525,1
+pw24,Wizards Play Network 2024,promo,2024-04-01,1,0,,2024-06-28,,4,1,1,0
+sld,Secret Lair Drop,box,2024-04-08,64,9,2024-02-24,2019-11-26,,2,54,48,0
+big,The Big Score,expansion,2024-04-19,95,49,2024-02-25,2024-02-25,,2,9,9,1
+otc,Outlaws of Thunder Junction Commander,commander,2024-04-19,342,0,,,,4,261,261,1
+otj,Outlaws of Thunder Junction,expansion,2024-04-19,374,177,2024-02-25,2024-02-25,,2,34,30,1
+otp,Breaking News,masterpiece,2024-04-19,80,4,2024-03-26,2024-03-26,,2,78,74,0
+plg24,Love Your LGS 2024,promo,2024-04-19,2,2,2024-04-22,2024-04-22,,2,2,0,0
+potj,Outlaws of Thunder Junction Promos,promo,2024-04-19,160,0,,,,4,14,14,0
+pwcs,Planeswalker Championship Promos,promo,2024-04-19,2,0,,,,4,2,2,0
+sch,Store Championships,promo,2024-04-19,3,0,,2022-05-12,,4,3,3,0
+sld,Secret Lair Drop,box,2024-04-19,1,0,,2019-11-26,,4,1,1,0
+spg,Special Guests,masterpiece,2024-04-19,10,3,2024-03-27,2023-10-24,,2,9,7,0
+slp,Secret Lair Promo,promo,2024-04-20,2,1,2024-03-01,2023-11-16,,2,2,1,0
+pmid,Innistrad: Midnight Hunt Promos,promo,2024-04-24,1,0,,,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2024-04-26,1,0,,2020-10-23,,4,1,1,0
+pw24,Wizards Play Network 2024,promo,2024-04-26,1,0,,2024-06-28,,4,1,1,0
+pmid,Innistrad: Midnight Hunt Promos,promo,2024-05-02,1,0,,,,4,1,1,0
+slp,Secret Lair Promo,promo,2024-05-04,1,0,,2023-11-16,,4,1,1,0
+pvow,Innistrad: Crimson Vow Promos,promo,2024-05-09,2,0,,,,4,2,2,0
+sld,Secret Lair Drop,box,2024-05-13,48,11,2024-04-30,2019-11-26,,2,43,33,0
+sld,Secret Lair Drop,box,2024-06-06,2,0,,2019-11-26,,4,2,2,0
+h2r,Modern Horizons 2 Timeshifts,draft_innovation,2024-06-14,16,11,2024-05-21,2024-05-21,,2,16,5,1
+m3c,Modern Horizons 3 Commander,commander,2024-06-14,398,49,2024-04-30,2024-04-30,,2,256,252,1
+mh3,Modern Horizons 3,draft_innovation,2024-06-14,524,312,2024-02-24,2024-02-24,,2,108,78,1
+pmh3,Modern Horizons 3 Promos,promo,2024-06-14,80,0,,,,4,5,5,0
+spg,Special Guests,masterpiece,2024-06-14,15,12,2024-02-24,2023-10-24,,2,15,3,0
+sld,Secret Lair Drop,box,2024-06-20,1,0,,2019-11-26,,4,1,1,0
+sld,Secret Lair Drop,box,2024-06-24,34,3,2024-06-15,2019-11-26,,2,31,29,0
+slp,Secret Lair Promo,promo,2024-06-28,1,0,,2023-11-16,,4,1,1,0
+pw24,Wizards Play Network 2024,promo,2024-07-01,1,0,,2024-06-28,,4,1,1,0
+pwcs,Planeswalker Championship Promos,promo,2024-07-01,2,0,,,,4,2,2,0
+acr,Assassin's Creed,draft_innovation,2024-07-05,309,15,2024-06-08,2024-06-08,,2,69,61,1
+plg24,Love Your LGS 2024,promo,2024-07-05,1,1,2024-07-06,2024-04-22,,2,1,0,0
+sld,Secret Lair Drop,box,2024-07-24,6,0,,2019-11-26,,4,5,5,0
+sld,Secret Lair Drop,box,2024-07-29,45,10,2024-07-23,2019-11-26,,2,43,35,0
+slp,Secret Lair Promo,promo,2024-08-01,1,0,,2023-11-16,,4,1,1,0
+blb,Bloomburrow,expansion,2024-08-02,397,346,2024-06-28,2024-06-28,,2,47,32,1
+blc,Bloomburrow Commander,commander,2024-08-02,356,128,2024-06-28,2024-06-28,,2,275,222,1
+mb2,Mystery Booster 2,masters,2024-08-02,385,0,,,,4,236,236,1
+pblb,Bloomburrow Promos,promo,2024-08-02,160,0,,,,4,2,2,0
+pcbb,Cowboy Bebop,promo,2024-08-02,1,0,,,,4,1,1,0
+plg24,Love Your LGS 2024,promo,2024-08-02,1,0,,2024-04-22,,4,1,1,0
+plst,The List,masters,2024-08-02,1355,8,2024-08-02,2024-08-02,,2,1334,1326,1
+pw24,Wizards Play Network 2024,promo,2024-08-02,1,1,2024-06-28,2024-06-28,,2,1,0,0
+spg,Special Guests,masterpiece,2024-08-02,10,9,2024-07-09,2023-10-24,,2,9,1,0
+slp,Secret Lair Promo,promo,2024-08-03,2,2,2024-06-06,2023-11-16,,2,2,0,0
+sld,Secret Lair Drop,box,2024-08-08,1,0,,2019-11-26,,4,1,1,0
+slp,Secret Lair Promo,promo,2024-08-09,1,1,2024-08-09,2023-11-16,,2,1,0,0
+pmid,Innistrad: Midnight Hunt Promos,promo,2024-08-13,1,0,,,,4,1,1,0
+pw24,Wizards Play Network 2024,promo,2024-08-16,1,0,,2024-06-28,,4,1,1,0
+sld,Secret Lair Drop,box,2024-08-19,5,5,2024-08-09,2019-11-26,,2,5,0,0
+pmei,Media and Collaboration Promos,promo,2024-08-20,2,0,,2020-10-23,,4,2,2,0
+sch,Store Championships,promo,2024-08-24,3,0,,2022-05-12,,4,2,2,0
+sld,Secret Lair Drop,box,2024-08-25,1,0,,2019-11-26,,4,1,1,0
+sld,Secret Lair Drop,box,2024-08-27,35,18,2024-08-13,2019-11-26,,2,34,17,0
+psnc,Streets of New Capenna Promos,promo,2024-09-08,1,0,,,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2024-09-12,1,0,,2020-10-23,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2024-09-24,1,0,,2020-10-23,,4,1,1,0
+dsc,Duskmourn: House of Horror Commander,commander,2024-09-27,373,31,2024-08-31,2024-08-31,,2,263,256,1
+dsk,Duskmourn: House of Horror,expansion,2024-09-27,417,341,2024-06-26,2024-06-26,,2,23,9,1
+pcbb,Cowboy Bebop,promo,2024-09-27,1,0,,,,4,1,1,0
+pdsk,Duskmourn: House of Horror Promos,promo,2024-09-27,160,0,,,,4,2,2,0
+spg,Special Guests,masterpiece,2024-09-27,10,10,2024-06-28,2023-10-24,,2,10,0,0
+slp,Secret Lair Promo,promo,2024-09-28,1,0,,2023-11-16,,4,1,1,0
+plst,The List,masters,2024-09-30,69,0,,2024-08-02,,4,69,69,1
+sld,Secret Lair Drop,box,2024-09-30,43,6,2024-09-17,2019-11-26,,2,38,33,0
+pw24,Wizards Play Network 2024,promo,2024-10-01,1,0,,2024-06-28,,4,1,1,0
+pw24,Wizards Play Network 2024,promo,2024-10-04,1,1,2024-09-17,2024-06-28,,2,1,0,0
+pmei,Media and Collaboration Promos,promo,2024-10-10,1,0,,2020-10-23,,4,1,1,0
+pewk,Eternal Weekend,promo,2024-10-12,2,2,2024-10-25,2024-10-25,,2,1,0,0
+sch,Store Championships,promo,2024-10-12,3,3,2024-09-04,2022-05-12,,2,3,0,0
+sld,Secret Lair Drop,box,2024-10-14,5,0,,2019-11-26,,4,4,4,0
+pltc,Tales of Middle-earth Deluxe Commander Kit,promo,2024-10-16,4,0,,,,4,4,4,0
+pwcs,Planeswalker Championship Promos,promo,2024-10-16,2,0,,,,4,1,1,0
+purl,URL/Convention Promos,promo,2024-10-18,1,0,,2025-06-08,,4,1,1,0
+pw24,Wizards Play Network 2024,promo,2024-11-01,1,0,,2024-06-28,,4,1,1,0
+sld,Secret Lair Drop,box,2024-11-04,34,27,2024-10-18,2019-11-26,,2,26,6,0
+pw24,Wizards Play Network 2024,promo,2024-11-08,1,0,,2024-06-28,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2024-11-14,1,0,,2020-10-23,,4,1,1,0
+fdc,Foundations Commander,commander,2024-11-15,3,3,2024-10-29,2024-10-29,,2,3,0,1
+fdn,Foundations,core,2024-11-15,730,250,2024-06-28,2024-06-28,,2,427,326,1
+j25,Foundations Jumpstart,draft_innovation,2024-11-15,779,10,2024-10-26,2024-10-26,,2,720,718,1
+pcbb,Cowboy Bebop,promo,2024-11-15,1,0,,,,4,1,1,0
+pfdn,Foundations Promos,promo,2024-11-15,81,0,,,,4,31,31,0
+plg24,Love Your LGS 2024,promo,2024-11-15,1,1,2024-12-10,2024-04-22,,2,1,0,0
+spg,Special Guests,masterpiece,2024-11-15,10,1,2024-10-30,2023-10-24,,2,7,7,0
+slp,Secret Lair Promo,promo,2024-11-16,2,0,,2023-11-16,,4,2,2,0
+pmei,Media and Collaboration Promos,promo,2024-12-01,2,2,2024-12-10,2020-10-23,,2,1,0,0
+plst,The List,masters,2024-12-02,68,0,,2024-08-02,,4,64,64,1
+sld,Secret Lair Drop,box,2024-12-02,30,29,2024-11-27,2019-11-26,,2,27,0,0
+sld,Secret Lair Drop,box,2024-12-09,4,0,,2019-11-26,,4,4,4,0
+pmei,Media and Collaboration Promos,promo,2024-12-12,1,0,,2020-10-23,,4,1,1,0
+sld,Secret Lair Drop,box,2024-12-30,1,0,,2019-11-26,,4,1,1,0
+pw25,Wizards Play Network 2025,promo,2025-01-01,1,0,,,,4,1,1,0
+pspl,Spotlight Series,promo,2025-01-03,2,1,2024-10-17,2024-10-17,,2,1,0,0
+sld,Secret Lair Drop,box,2025-01-13,5,5,2025-01-10,2019-11-26,,2,5,0,0
+inr,Innistrad Remastered,masters,2025-01-24,495,156,2024-10-25,2024-10-25,,2,485,329,1
+pmei,Media and Collaboration Promos,promo,2025-01-25,1,0,,2020-10-23,,4,1,1,0
+sld,Secret Lair Drop,box,2025-02-02,10,0,,2019-11-26,,4,9,9,0
+pf25,MagicFest 2025,promo,2025-02-03,4,0,,2025-05-17,,4,3,3,0
+sld,Secret Lair Drop,box,2025-02-03,6,4,2025-02-05,2019-11-26,,2,6,2,0
+pcbb,Cowboy Bebop,promo,2025-02-07,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2025-02-08,1,0,,2019-11-26,,4,1,1,0
+pjsc,Japan Standard Cup,promo,2025-02-09,2,2,2024-12-10,2024-12-10,,2,2,0,0
+sld,Secret Lair Drop,box,2025-02-10,45,20,2025-02-05,2019-11-26,,2,41,24,0
+dft,Aetherdrift,expansion,2025-02-14,553,252,2025-01-13,2025-01-13,,2,48,46,1
+drc,Aetherdrift Commander,commander,2025-02-14,184,90,2025-01-23,2025-01-23,,2,144,73,1
+pdft,Aetherdrift Promos,promo,2025-02-14,160,0,,,,4,2,2,0
+pl25,Year of the Snake 2025,promo,2025-02-14,6,0,,,,4,5,5,0
+pvow,Innistrad: Crimson Vow Promos,promo,2025-02-14,1,0,,,,4,1,1,0
+spg,Special Guests,masterpiece,2025-02-14,20,2,2025-01-22,2023-10-24,,2,18,16,0
+pf25,MagicFest 2025,promo,2025-02-21,1,0,,2025-05-17,,4,1,1,0
+pw25,Wizards Play Network 2025,promo,2025-02-21,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2025-02-21,4,4,2025-02-21,2019-11-26,,2,3,0,0
+slp,Secret Lair Promo,promo,2025-02-21,5,1,2025-01-22,2023-11-16,,2,5,4,0
+pmei,Media and Collaboration Promos,promo,2025-03-07,1,0,,2020-10-23,,4,1,1,0
+sch,Store Championships,promo,2025-03-08,3,3,2025-01-22,2022-05-12,,2,3,0,0
+pspl,Spotlight Series,promo,2025-03-15,1,1,2025-01-22,2024-10-17,,2,1,0,0
+sld,Secret Lair Drop,box,2025-03-17,12,4,2025-03-17,2019-11-26,,2,11,7,0
+sld,Secret Lair Drop,box,2025-03-23,4,0,,2019-11-26,,4,4,4,0
+sld,Secret Lair Drop,box,2025-03-24,52,21,2025-03-10,2019-11-26,,2,44,25,0
+sld,Secret Lair Drop,box,2025-03-30,10,2,2025-03-31,2019-11-26,,2,10,8,0
+pwcs,Planeswalker Championship Promos,promo,2025-04-01,2,0,,,,4,2,2,0
+sch,Store Championships,promo,2025-04-01,3,0,,2022-05-12,,4,3,3,0
+sld,Secret Lair Drop,box,2025-04-01,7,0,,2019-11-26,,4,5,5,0
+pmei,Media and Collaboration Promos,promo,2025-04-02,1,0,,2020-10-23,,4,1,1,0
+pcbb,Cowboy Bebop,promo,2025-04-04,1,0,,,,4,1,1,0
+plg25,Love Your LGS 2025,promo,2025-04-11,1,1,2025-04-04,2025-02-26,,2,1,0,0
+plst,The List,masters,2025-04-11,9,0,,2024-08-02,,4,9,9,1
+pspl,Spotlight Series,promo,2025-04-11,1,1,2025-02-11,2024-10-17,,2,1,0,0
+ptdm,Tarkir: Dragonstorm Promos,promo,2025-04-11,160,0,,,,4,2,2,0
+spg,Special Guests,masterpiece,2025-04-11,15,0,,2023-10-24,,4,14,14,0
+tdc,Tarkir: Dragonstorm Commander,commander,2025-04-11,413,23,2025-02-23,2025-02-23,,2,317,317,1
+tdm,Tarkir: Dragonstorm,expansion,2025-04-11,426,200,2025-02-21,2025-02-21,,2,42,41,1
+slp,Secret Lair Promo,promo,2025-04-12,2,0,,2023-11-16,,4,1,1,0
+pw25,Wizards Play Network 2025,promo,2025-04-18,1,0,,,,4,1,1,0
+slp,Secret Lair Promo,promo,2025-04-19,1,0,,2023-11-16,,4,1,1,0
+sld,Secret Lair Drop,box,2025-04-22,4,0,,2019-11-26,,4,4,4,0
+slx,Universes Within,masters,2025-04-25,7,7,2025-01-13,2022-03-03,,2,7,0,1
+sld,Secret Lair Drop,box,2025-04-28,37,0,,2019-11-26,,4,37,37,0
+plst,The List,masters,2025-05-12,74,0,,2024-08-02,,4,67,67,1
+sld,Secret Lair Drop,box,2025-05-12,16,0,,2019-11-26,,4,12,12,0
+sld,Secret Lair Drop,box,2025-05-17,4,1,2025-05-17,2019-11-26,,2,4,3,0
+sld,Secret Lair Drop,box,2025-05-18,3,0,,2019-11-26,,4,3,3,0
+pf25,MagicFest 2025,promo,2025-05-19,3,0,,2025-05-17,,4,2,2,0
+sld,Secret Lair Drop,box,2025-05-19,4,0,,2019-11-26,,4,4,4,0
+sld,Secret Lair Drop,box,2025-05-24,1,0,,2019-11-26,,4,1,1,0
+slp,Secret Lair Promo,promo,2025-05-30,1,0,,2023-11-16,,4,1,1,0
+purl,URL/Convention Promos,promo,2025-06-06,1,1,2025-06-08,2025-06-08,,2,1,0,0
+sld,Secret Lair Drop,box,2025-06-09,39,0,,2019-11-26,,4,37,37,0
+pf25,MagicFest 2025,promo,2025-06-12,1,1,2025-05-17,2025-05-17,,2,1,0,0
+sld,Secret Lair Drop,box,2025-06-12,3,0,,2019-11-26,,4,3,3,0
+fca,Final Fantasy: Through the Ages,masterpiece,2025-06-13,65,35,2025-02-18,2025-02-18,,2,60,29,0
+fic,Final Fantasy Commander,commander,2025-06-13,444,26,2025-02-17,2025-02-17,,2,217,216,1
+fin,Final Fantasy,expansion,2025-06-13,590,217,2025-04-02,2025-04-02,,2,24,24,1
+pfin,Final Fantasy Promos,promo,2025-06-13,94,0,,,,4,1,1,0
+pw25,Wizards Play Network 2025,promo,2025-06-13,1,0,,,,4,1,1,0
+rfin,Final Fantasy Regional Promos,promo,2025-06-13,2,2,2025-04-15,2025-04-15,,2,2,0,0
+sld,Secret Lair Drop,box,2025-06-16,10,0,,2019-11-26,,4,8,8,0
+pf25,MagicFest 2025,promo,2025-06-20,2,1,2025-06-05,2025-05-17,,2,2,1,0
+pw25,Wizards Play Network 2025,promo,2025-06-20,1,0,,,,4,1,1,0
+sch,Store Championships,promo,2025-06-20,1,0,,2022-05-12,,4,1,1,0
+sld,Secret Lair Drop,box,2025-06-20,5,0,,2019-11-26,,4,5,5,0
+slp,Secret Lair Promo,promo,2025-06-20,1,0,,2023-11-16,,4,1,1,0
+plg25,Love Your LGS 2025,promo,2025-06-27,1,1,2025-02-26,2025-02-26,,2,1,0,0
+sch,Store Championships,promo,2025-06-28,2,0,,2022-05-12,,4,2,2,0
+pwcs,Planeswalker Championship Promos,promo,2025-07-01,2,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2025-07-14,29,14,2025-06-27,2019-11-26,,2,18,14,0
+pw25,Wizards Play Network 2025,promo,2025-07-25,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2025-07-25,5,0,,2019-11-26,,4,5,5,0
+sld,Secret Lair Drop,box,2025-07-28,16,0,,2019-11-26,,4,15,15,0
+sch,Store Championships,promo,2025-07-29,3,3,2025-07-29,2022-05-12,,2,2,0,0
+eoc,Edge of Eternities Commander,commander,2025-08-01,191,179,2025-06-20,2025-06-20,,2,142,0,1
+eoe,Edge of Eternities,expansion,2025-08-01,399,236,2025-06-19,2025-06-19,,2,40,2,1
+eos,Edge of Eternities: Stellar Sights,masterpiece,2025-08-01,180,143,2025-06-20,2025-06-20,,2,176,37,0
+peoe,Edge of Eternities Promos,promo,2025-08-01,160,0,,,,4,10,10,0
+pw25,Wizards Play Network 2025,promo,2025-08-01,2,0,,,,4,1,1,0
+spg,Special Guests,masterpiece,2025-08-01,10,3,2025-07-12,2023-10-24,,2,6,4,0
+pmei,Media and Collaboration Promos,promo,2025-08-15,1,0,,2020-10-23,,4,1,1,0
+pf25,MagicFest 2025,promo,2025-08-16,1,0,,2025-05-17,,4,1,1,0
+pf25,MagicFest 2025,promo,2025-08-18,4,0,,2025-05-17,,4,3,3,0
+sld,Secret Lair Drop,box,2025-08-18,4,0,,2019-11-26,,4,3,3,0
+pmei,Media and Collaboration Promos,promo,2025-08-25,1,0,,2020-10-23,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2025-08-27,1,0,,2020-10-23,,4,1,1,0
+pspl,Spotlight Series,promo,2025-08-29,1,0,,2024-10-17,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2025-09-11,1,0,,2020-10-23,,4,1,1,0
+sld,Secret Lair Drop,box,2025-09-22,39,0,,2019-11-26,,4,38,38,0
+pmei,Media and Collaboration Promos,promo,2025-09-25,1,0,,2020-10-23,,4,1,1,0
+sld,Secret Lair Drop,box,2025-09-25,5,0,,2019-11-26,,4,5,5,0
+mar,Marvel Universe,masterpiece,2025-09-26,40,30,2025-08-29,2025-08-29,,2,40,10,0
+sld,Secret Lair Drop,box,2025-09-26,5,0,,2019-11-26,,4,5,5,0
+slp,Secret Lair Promo,promo,2025-09-26,1,0,,2023-11-16,,4,1,1,0
+spm,Marvel's Spider-Man,expansion,2025-09-26,286,119,2025-07-23,2025-07-23,,2,11,11,1
+lmar,Marvel Legends Series Inserts,promo,2025-09-30,4,4,2025-08-02,2025-08-02,,2,1,0,0
+pewk,Eternal Weekend,promo,2025-10-09,2,0,,2024-10-25,,4,2,2,0
+pmei,Media and Collaboration Promos,promo,2025-10-09,1,0,,2020-10-23,,4,1,1,0
+purl,URL/Convention Promos,promo,2025-10-10,1,0,,2025-06-08,,4,1,1,0
+sld,Secret Lair Drop,box,2025-10-13,82,14,2025-09-28,2019-11-26,,2,75,65,0
+pwcs,Planeswalker Championship Promos,promo,2025-10-18,2,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2025-10-27,42,3,2025-09-26,2019-11-26,,2,30,30,0
+sld,Secret Lair Drop,box,2025-10-30,1,0,,2019-11-26,,4,1,1,0
+slc,Secret Lair Countdown,box,2025-11-03,53,0,,,,4,51,51,0
+sld,Secret Lair Drop,box,2025-11-17,27,0,,2019-11-26,,4,26,26,0
+tla,Avatar: The Last Airbender,expansion,2025-11-21,394,161,2025-06-20,2025-06-20,,2,19,16,1
+tle,Avatar: The Last Airbender Eternal,eternal,2025-11-21,317,93,2025-08-14,2025-08-14,,2,111,67,1
+pmei,Media and Collaboration Promos,promo,2025-11-27,1,0,,2020-10-23,,4,1,1,0
+sld,Secret Lair Drop,box,2025-12-01,49,10,2025-09-27,2019-11-26,,2,45,36,0
+fic,Final Fantasy Commander,commander,2025-12-05,42,0,,2025-02-17,,4,7,7,1
+pw25,Wizards Play Network 2025,promo,2025-12-12,1,0,,,,4,1,1,0
+pw26,Wizards Play Network 2026,promo,2026-01-01,3,2,2026-02-18,2026-02-16,,2,1,1,0
+pmei,Media and Collaboration Promos,promo,2026-01-15,1,0,,2020-10-23,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2026-01-22,1,0,,2020-10-23,,4,1,1,0
+ecc,Lorwyn Eclipsed Commander,commander,2026-01-23,176,0,,,,4,128,128,1
+ecl,Lorwyn Eclipsed,expansion,2026-01-23,408,12,2025-09-26,2025-09-26,,2,39,39,1
+pbig,The Big Score Promos,promo,2026-01-23,4,0,,,,4,2,2,0
+pecl,Lorwyn Eclipsed Promos,promo,2026-01-23,80,0,,,,4,6,6,0
+pfdn,Foundations Promos,promo,2026-01-23,8,0,,,,4,2,2,0
+pw26,Wizards Play Network 2026,promo,2026-01-23,2,0,,2026-02-16,,4,1,1,0
+spg,Special Guests,masterpiece,2026-01-23,20,0,,2023-10-24,,4,18,18,0
+sld,Secret Lair Drop,box,2026-01-26,22,0,,2019-11-26,,4,12,12,0
+sld,Secret Lair Drop,box,2026-02-02,5,0,,2019-11-26,,4,4,4,0
+pspl,Spotlight Series,promo,2026-02-06,1,0,,2024-10-17,,4,1,1,0
+sch,Store Championships,promo,2026-02-06,3,0,,2022-05-12,,4,1,1,0
+sld,Secret Lair Drop,box,2026-02-09,32,0,,2019-11-26,,4,31,31,0
+pl26,Year of the Horse 2026,promo,2026-02-17,5,0,,,,4,2,2,0
+sld,Secret Lair Drop,box,2026-02-23,37,15,2026-02-23,2019-11-26,,2,35,21,0
+pmei,Media and Collaboration Promos,promo,2026-02-26,1,0,,2020-10-23,,4,1,1,0
+sld,Secret Lair Drop,box,2026-03-02,28,0,,2019-11-26,,4,24,24,0
+pza,Teenage Mutant Ninja Turtles Source Material,masterpiece,2026-03-06,20,0,,,,4,19,19,0
+tmc,Teenage Mutant Ninja Turtles Eternal,eternal,2026-03-06,132,0,,,,4,41,41,1
+tmt,Teenage Mutant Ninja Turtles,expansion,2026-03-06,320,0,,,,4,26,26,1
+pmei,Media and Collaboration Promos,promo,2026-03-27,1,0,,2020-10-23,,4,1,1,0
+sld,Secret Lair Drop,box,2026-04-01,10,10,2026-03-26,2019-11-26,,2,10,0,0
+slp,Secret Lair Promo,promo,2026-04-04,2,0,,2023-11-16,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2026-04-07,1,0,,2020-10-23,,4,1,1,0
+pf26,MagicFest 2026,promo,2026-04-13,3,0,,,,4,2,2,0
+sld,Secret Lair Drop,box,2026-04-13,5,0,,2019-11-26,,4,3,3,0
+pmei,Media and Collaboration Promos,promo,2026-04-14,1,0,,2020-10-23,,4,1,1,0
+pw26,Wizards Play Network 2026,promo,2026-04-17,1,1,2026-02-17,2026-02-16,,2,1,0,0
+pmei,Media and Collaboration Promos,promo,2026-04-23,2,0,,2020-10-23,,4,2,2,0
+fdn,Foundations,core,2026-04-24,41,0,,2024-06-28,,4,34,34,1
+pfdn,Foundations Promos,promo,2026-04-24,5,0,,,,4,1,1,0
+pmh3,Modern Horizons 3 Promos,promo,2026-04-24,3,0,,,,4,1,1,0
+psos,Secrets of Strixhaven Promos,promo,2026-04-24,80,0,,,,4,5,5,0
+pw26,Wizards Play Network 2026,promo,2026-04-24,2,0,,2026-02-16,,4,1,1,0
+soa,Secrets of Strixhaven Mystical Archive,masterpiece,2026-04-24,195,24,2026-01-27,2026-01-27,,2,150,129,0
+soc,Secrets of Strixhaven Commander,commander,2026-04-24,426,6,2026-01-27,2026-01-27,,2,290,284,1
+sos,Secrets of Strixhaven,expansion,2026-04-24,368,120,2026-01-27,2026-01-27,,2,31,31,1
+spg,Special Guests,masterpiece,2026-04-24,11,0,,2023-10-24,,4,10,10,0
+sld,Secret Lair Drop,box,2026-04-27,40,0,,2019-11-26,,4,32,32,0
+pf26,MagicFest 2026,promo,2026-05-01,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2026-05-01,5,0,,2019-11-26,,4,4,4,0
+slp,Secret Lair Promo,promo,2026-05-01,1,0,,2023-11-16,,4,1,1,0
+sch,Store Championships,promo,2026-05-08,3,0,,2022-05-12,,4,1,1,0
+sld,Secret Lair Drop,box,2026-05-11,10,0,,2019-11-26,,4,9,9,0
+pmei,Media and Collaboration Promos,promo,2026-05-14,1,0,,2020-10-23,,4,1,1,0
+plst,The List,masters,2026-05-18,70,0,,2024-08-02,,4,47,47,1
+sld,Secret Lair Drop,box,2026-05-18,23,10,2026-05-06,2019-11-26,,2,19,11,0
+pf26,MagicFest 2026,promo,2026-05-22,1,0,,,,4,1,1,0
+pw26,Wizards Play Network 2026,promo,2026-06-05,1,1,2026-02-16,2026-02-16,,2,1,0,0
+pmei,Media and Collaboration Promos,promo,2026-06-10,1,1,2026-04-01,2020-10-23,,2,1,0,0
+sld,Secret Lair Drop,box,2026-06-15,51,0,,2019-11-26,,4,44,44,0
+pmei,Media and Collaboration Promos,promo,2026-06-19,2,0,,2020-10-23,,4,1,1,0
+mar,Marvel Universe,masterpiece,2026-06-26,60,16,2025-12-09,2025-08-29,,2,46,31,0
+msc,Marvel Super Heroes Commander,commander,2026-06-26,866,5,2025-12-09,2025-12-09,,2,286,286,1
+msh,Marvel Super Heroes,expansion,2026-06-26,453,93,2025-12-09,2025-12-09,,2,37,37,1
+pmei,Media and Collaboration Promos,promo,2026-07-03,1,0,,2020-10-23,,4,1,1,0
+pf26,MagicFest 2026,promo,2026-07-13,4,0,,,,4,3,3,0
+sld,Secret Lair Drop,box,2026-07-13,8,0,,2019-11-26,,4,5,5,0
+pf26,MagicFest 2026,promo,2026-07-17,1,0,,,,4,1,1,0
+sld,Secret Lair Drop,box,2026-07-17,15,0,,2019-11-26,,4,6,6,0
+sld,Secret Lair Drop,box,2026-07-20,7,0,,2019-11-26,,4,6,6,0
+sld,Secret Lair Drop,box,2026-07-27,24,0,,2019-11-26,,4,18,18,0
+plst,The List,masters,2026-08-10,61,0,,2024-08-02,,4,56,56,1
+sld,Secret Lair Drop,box,2026-08-10,18,0,,2019-11-26,,4,16,16,0
+hob,The Hobbit,expansion,2026-08-14,321,76,2026-07-20,2026-07-20,,2,21,20,1
+hoc,The Hobbit Eternal,eternal,2026-08-14,158,18,2026-07-20,2026-07-20,,2,137,119,1
+pw26,Wizards Play Network 2026,promo,2026-08-14,2,0,,2026-02-16,,4,1,1,0
+sld,Secret Lair Drop,box,2026-08-17,33,0,,2019-11-26,,4,23,23,0
+sld,Secret Lair Drop,box,2026-08-31,44,0,,2019-11-26,,4,40,40,0
+slz,The Zeta Set,box,2026-09-02,380,363,2026-08-24,2026-08-24,,2,359,17,0
+sld,Secret Lair Drop,box,2026-09-14,35,0,,2019-11-26,,4,29,29,0
+plst,The List,masters,2026-09-28,77,0,,2024-08-02,,4,66,66,1
+sld,Secret Lair Drop,box,2026-09-28,19,0,,2019-11-26,,4,19,19,0
+fdc,Foundations Commander,commander,2026-10-02,316,0,,2024-10-29,,4,284,284,1
+fra,Reality Fracture,expansion,2026-10-02,452,81,2026-08-31,2026-08-31,,2,44,42,1
+frc,Reality Fracture Commander,commander,2026-10-02,103,22,2026-09-16,2026-09-16,,2,63,58,1
+pbig,The Big Score Promos,promo,2026-10-02,16,0,,,,4,1,1,0
+pfra,Reality Fracture Promos,promo,2026-10-02,90,0,,,,4,7,7,0
+spg,Special Guests,masterpiece,2026-10-02,10,0,,2023-10-24,,4,7,7,0
+pw26,Wizards Play Network 2026,promo,2026-10-09,1,0,,2026-02-16,,4,1,1,0
+sch,Store Championships,promo,2026-10-09,3,0,,2022-05-12,,4,1,1,0
+sld,Secret Lair Drop,box,2026-10-12,50,0,,2019-11-26,,4,44,44,0
+mbc,Mystery Booster Commander Edition,draft_innovation,2026-10-19,80,0,,,,4,10,10,1
+pf26,MagicFest 2026,promo,2026-10-19,4,0,,,,4,3,3,0
+plst,The List,masters,2026-10-19,484,0,,2024-08-02,,4,378,378,1
+sld,Secret Lair Drop,box,2026-10-19,9,0,,2019-11-26,,4,9,9,0
+pspl,Spotlight Series,promo,2026-10-23,1,0,,2024-10-17,,4,1,1,0
+sld,Secret Lair Drop,box,2026-10-23,1,0,,2019-11-26,,4,1,1,0
+sld,Secret Lair Drop,box,2026-10-26,9,0,,2019-11-26,,4,9,9,0
+pewk,Eternal Weekend,promo,2026-10-29,2,0,,2024-10-25,,4,2,2,0
+pw26,Wizards Play Network 2026,promo,2026-10-30,1,0,,2026-02-16,,4,1,1,0
+pmei,Media and Collaboration Promos,promo,2026-10-31,1,0,,2020-10-23,,4,1,1,0
+slc,Secret Lair Countdown,box,2026-11-02,61,0,,,,4,45,45,0
+sld,Secret Lair Drop,box,2026-11-09,32,0,,2019-11-26,,4,28,28,0
+pf26,MagicFest 2026,promo,2026-11-13,4,0,,,,4,3,3,0
+sds,Stardates,masterpiece,2026-11-13,30,0,,,,4,20,20,0
+sld,Secret Lair Drop,box,2026-11-13,6,0,,2019-11-26,,4,5,5,0
+trc,Star Trek Commander,commander,2026-11-13,556,272,2026-05-21,2026-05-21,,2,236,90,1
+trk,Star Trek,expansion,2026-11-13,587,115,2026-10-21,2026-10-21,,2,68,68,1
+pw26,Wizards Play Network 2026,promo,2026-11-20,4,0,,2026-02-16,,4,2,2,0
+sld,Secret Lair Drop,box,2026-11-30,22,14,2026-11-18,2019-11-26,,2,10,5,0
+slp,Secret Lair Promo,promo,2026-12-04,1,0,,2023-11-16,,4,1,1,0
+pw26,Wizards Play Network 2026,promo,2026-12-11,1,0,,2026-02-16,,4,1,1,0
+pw27,Wizards Play Network 2027,promo,2027-02-01,1,0,,,,4,1,1,0
+nac,Nauctis: The Sunken Realm Commander,commander,2027-02-05,4,0,,,,4,2,2,1
+pf27,MagicFest 2027,promo,2027-02-26,1,0,,,,4,1,1,0
+pw27,Wizards Play Network 2027,promo,2027-03-05,1,0,,,,4,1,1,0
+mdd,Marvel: Darkhold Destiny,expansion,2027-04-09,12,12,2026-10-09,2026-10-09,,2,5,0,1
+pf27,MagicFest 2027,promo,2027-05-14,1,0,,,,4,1,1,0
