@@ -12,11 +12,11 @@ remains before the freeze is chud's: the sign-off, the knowledge log, and the OS
 | Item | Decision | Basis | Where |
 |---|---|---|---|
 | OPEN-1 Commander-demand rule for donors | No exclusion on constructed play; Play60 as control and moderator | lean + sensitivity (drop Play60) | PREREG 13e, 19 |
-| OPEN-2 Launch event | Out of H1–H3; supplies H4's addition side; exploratory stack | lean + sensitivity (launch added to H1–H3) | PREREG 11, 24 |
+| OPEN-2 Launch event | Main cohort of H6 (whole listing) and H4's addition side; out of H1–H3 only because its short-window horizon is 1 week. The bracket bundling is read as the label's context, not removed | rule + sensitivity (launch added to H1–H3; H6 without launch) | PREREG 11, 24 |
 | OPEN-3 α | .05 two-sided; H3 one-sided .05 | convention | PREREG 22 |
 | OPEN-4 Filtered mean | Dropped | rule (each series adds a test; the panel uses printings, not a card mean) | — |
 | OPEN-6 Candidate changes | Demand-side framing: yes. Foil × printing panel: yes (the model). Both benchmarks: yes, as RL / non-RL segment effects. Positive control: yes. Pack-odds buckets: yes, in the exploratory design-3 model. EDHREC snapshots: no (extra scrape with no analysis needing it) | rule | PREREG 19, 25 |
-| OPEN-7 Inference structure | H1 joint, H2 moderators with BH, H3 non-superiority vs. Δ, H4a residue (≠ 0) + H4b full reversal (TOST ±Δ), H5 volume (non-rejection = inconclusive); all moderators non-directional | rule (no convention fixes the signs) + conventions | PREREG 4, 22 |
+| OPEN-7 Inference structure | H1 joint, H2 moderators with BH, H3 non-superiority vs. Δ, H4a residue (≠ 0) + H4b full reversal (TOST ±Δ), H5 volume (non-rejection = inconclusive), H6a/H6b listed-period effect (= 0; < +Δ), moderators of H6 in the H2 family; all moderators non-directional | rule (no convention fixes the signs) + conventions | PREREG 4, 22 |
 | OPEN-8 Windows | 9-week lead window (MacKinlay 60-day gap), 52-week pre-window | convention | PREREG 13b |
 | OPEN-9 Post-period length | Ends before the next list event's lead window (one list update per stack): 17 / 6 / 42 weeks | rule + sensitivity (not cut) | PREREG 13b |
 | OPEN-10 Weekly sampling | Event-aligned 7-day weeks, median of ≥ 3 daily points | lean + sensitivity (last point) | PREREG 12 |
@@ -38,6 +38,9 @@ remains before the freeze is chud's: the sign-off, the knowledge log, and the OS
 | Credit (OPEN-14, part) | Claude disclosed in methods/acknowledgments, not an author | convention (COPE 2023) | PREREG 2 |
 
 Changes from the working draft worth reading at sign-off:
+- **H6 added (2026-12-06, chud):** "price history" tested over each card's whole time on the list
+  (median 84 weeks; 58 listed spells by the release-date check), not only the weeks after an
+  announcement. The launch cohort enters here as confirmatory data.
 - **H3 is one-sided** (non-superiority), because "no clear positive effect" only bounds the effect from
   above. A two-sided equivalence test would also require ruling out a large negative effect.
 - **Removals get 6 post weeks.** The 2026-02-09 update cuts the October stack short under the

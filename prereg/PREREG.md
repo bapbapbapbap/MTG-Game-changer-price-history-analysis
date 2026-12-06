@@ -52,6 +52,12 @@ only because the rules are frozen first and the scripts apply them without anyon
      predicts a lasting residue. **H4a:** net = 0, two-sided; rejection shows a residue. **H4b:** the net
      lies inside ±Δ (TOST equivalence); rejection of both one-sided nulls supports a full reversal. A
      non-rejection of H4a alone is not read as a reversal.
+   - **H6 (price history over the whole listing):** the same questions over each card's entire time on
+     the list instead of the weeks after an announcement. A card's average price across all its listed
+     weeks is compared with its pre-listing baseline, relative to donors. **H6a:** the listed-period
+     effect = 0, two-sided. **H6b:** the listed-period effect is below +Δ (one-sided non-superiority, the
+     long-run form of H3). Its moderator terms join the H2 family. The launch cohort is the main source
+     of data here.
    - **H5 (volume, secondary):** eBay weekly sales counts change at addition (two-sided). Rejection
      shows a volume response; non-rejection is reported as inconclusive, because no convention gives a
      smallest volume effect of interest. Read jointly with the price result: price and volume up
@@ -95,13 +101,19 @@ only because the rules are frozen first and the scripts apply them without anyon
 11. **Treatment** — Game Changer status, set by WotC on four dates (`data/membership/timeline.csv`):
     | Event | Changes | Role |
     |---|---|---|
-    | 2025-02-11 launch | 40 added (with the bracket system) | Not in H1–H3 (bundled with brackets) **[lean+S]**; supplies the addition side of H4; exploratory stack |
+    | 2025-02-11 launch | 40 added (with the bracket system) | Main cohort of H6; addition side of H4. Not in H1–H3: the April update's lead window opens 7 days later, so its short-window horizon is 1 week **[rule]** |
     | 2025-04-22 | 18 added, 2 removed, 5 unbanned onto the list | Primary |
     | 2025-10-21 | 10 removed | Primary |
     | 2026-02-09 | 1 added, 1 unbanned onto the list, 1 unbanned without listing | Primary |
 
+    - **The launch and the bracket system.** The list launched with the brackets, and nothing in price
+      data can separate the two. The label has no meaning outside the bracket system (it is a bracket
+      deckbuilding rule), so the launch effect is read as *the label's effect under the bracket system*,
+      not as a confound to remove. Donors exclude the categories the brackets restricted on their own
+      (13e), so the launch comparison is listed vs. unlisted cards within one bracket regime. **[rule]**
     - **Unbanned onto the list** (6 cards): the change is legality, not the label. Excluded as additions
-      in all confirmatory tests; reported descriptively. Their later *removal* from the list is a pure
+      in all confirmatory tests; reported descriptively. The only unlisted comparison card, Lutri, is a
+      single card, and no design can separate label from legality with one comparison. Their later *removal* from the list is a pure
       label change and counts as a removal (Sway of the Stars, 2025-10-21); sensitivity drops it. **[rule]**
     - **Lutri** (unbanned, not listed) vs. **Biorhythm** (unbanned, listed), same day: a one-pair
       descriptive contrast.
@@ -194,6 +206,12 @@ only because the rules are frozen first and the scripts apply them without anyon
     is the launch shock bundled with the brackets; that is a stated limitation of H4, which asks whether
     the price returns to its pre-launch baseline relative to donors.
 
+    **H6 sample (listed spells).** Every regular addition (launch, April 2025, February 2026). The
+    baseline is the addition card-stack's pre-window, and that card-stack must pass the pre-window and
+    lead-window checks of 13b. The **listed window** runs from the addition date to the earliest of: the
+    day before the card's removal lead window, the day before its first supply interval after the
+    addition, and the data end. It is not cut at other list events. Whole weeks only, at least one.
+
     **13e. Donor frame.** Scryfall card names (one row per oracle card) that are:
     - Commander-legal on the frame date and with no Commander legality change since 2023-01-01 (this
       removes Lutri and the September 2024 bans);
@@ -233,7 +251,7 @@ only because the rules are frozen first and the scripts apply them without anyon
       cells use the Goldfish pre-price after scraping.
     - *Draw:* random sample within cells, proportional to the treated card count per cell. The seed is
       the SHA-256 of the frame file, committed before the draw. First batch: 50 donors per segment.
-    - *Target:* at least 39 clean donors per segment in every primary stack, i.e. J ≥ 2/α − 1 for a
+    - *Target:* at least 39 clean donors per segment in every primary stack and every H4 / H6 cohort, i.e. J ≥ 2/α − 1 for a
       two-sided placebo-permutation test at α = .05 (design §Donor pool), applied per segment because each
       segment's market trend comes only from its own donors. **[rule]** Top-up batches are drawn in
       deficient cells until the target is met or the cell is exhausted.
@@ -303,6 +321,17 @@ only because the rules are frozen first and the scripts apply them without anyon
     PostRemoval is the net change (addition effect + removal effect), pooled across cohorts with
     card-equal weights. H4a tests it against 0; H4b tests it against ±Δ.
 
+    **(c2) H6 listed-period model.** Each addition cohort (launch, April 2025, February 2026) is its own
+    stack in calendar weeks: the addition stack's pre-window plus each treated card's listed window. The
+    addition's lead window is left out. Units: the cohort's treated cards plus the donors that are clean
+    in the addition stack; a donor's weeks after the start of its own next supply interval are dropped.
+    Fixed effects: printing × cohort and calendar week × cohort × segment; Play60_ct as in (a). The
+    coefficient on Treat × Listed, with the moderators of (b) interacted and centered the same way, is
+    the card-weighted average listed-period effect, pooled across cohorts. Cohort-specific effects and
+    the effect by months since listing are reported as estimates. Limitation: later list events and
+    bracket updates fall inside listed windows. Their common part is absorbed by the week effects; a
+    differential effect on listed cards is not, and is part of what H6 measures.
+
     **(d) H5 volume model.** Weekly eBay sold counts per card, Poisson pseudo-maximum likelihood (Santos
     Silva & Tenreyro 2006) with card × stack and week × stack fixed effects, Post × Treat for additions,
     same cards and donors as (b). eBay counts come in Monday–Sunday calendar weeks, so H5 uses that grid:
@@ -339,22 +368,25 @@ only because the rules are frozen first and the scripts apply them without anyon
     last date whose 17-week post-window ends before 2024-12-10. At each fake date, the real treated cards
     of each direction and the clean donors are run through model (b) without moderators, with
     H_add = 17 and H_rem = 6. MDE = 2.8 × the standard deviation of the placebo estimates (80% power,
-    α = .05 two-sided; Bloom 1995). **[conv]** It is reported before the main results. Donor numbers
+    α = .05 two-sided; Bloom 1995). **[conv]** For H6 the same procedure uses a 52-week placebo listed
+    window, with fake dates every 4 weeks from 2022-01-04 to the last date whose window ends before
+    2024-12-10. It is reported before the main results. Donor numbers
     follow 13g.
 
 22. **Inference criteria**
-    - α = .05 two-sided for H1, H2, H4a and H5; H3 one-sided at .05, i.e. the upper limit of the 90%
-      interval below +Δ; H4b by TOST at .05, i.e. the 90% interval inside ±Δ (OPEN-3). **[conv]**
+    - α = .05 two-sided for H1, H2, H4a, H5 and H6a; H3 and H6b one-sided at .05, i.e. the upper limit of
+      the 90% interval below +Δ; H4b by TOST at .05, i.e. the 90% interval inside ±Δ (OPEN-3). **[conv]**
     - Standard errors are clustered by card. Because the treated clusters are few (about 18 additions, 9
-      removals, 10 in H4, by the design-stage check), p-values and intervals come from the wild cluster restricted bootstrap with
+      removals, 10 in H4, about 58 in H6, by the design-stage check), p-values and intervals come from the wild cluster restricted bootstrap with
       Webb six-point weights and 9,999 replications (MacKinnon & Webb 2017; Roodman et al. 2019). **[conv]**
     - **H1:** bootstrap Wald test that all Post terms and their moderator interactions in (b) are zero.
-    - **H2:** each estimable moderator term (at most 4 × 2 directions); Benjamini–Hochberg at q = .05
-      across that family (Benjamini & Hochberg 1995).
+    - **H2:** each estimable moderator term in (b) (at most 4 × 2 directions) and in (c2) (at most 4);
+      Benjamini–Hochberg at q = .05 across that family of up to 12 (Benjamini & Hochberg 1995).
     - **H3:** β_add,post < +Δ.
     - **H4a:** Treat × PostRemoval = 0 in (c). **H4b:** the same coefficient inside ±Δ.
     - **H5:** Post × Treat = 0 in (d).
-    - H1, H3, H4 and H5 ask different questions and are not corrected against each other. Every estimate is
+    - **H6a:** Treat × Listed = 0 in (c2). **H6b:** Treat × Listed < +Δ.
+    - H1, H3, H4, H5 and H6 ask different questions (short window, long run, reversal, volume) and are not corrected against each other. Every estimate is
       reported with its interval whether or not it crosses a threshold.
 
 23. **Contingencies**
@@ -379,13 +411,14 @@ only because the rules are frozen first and the scripts apply them without anyon
     - Last-point weekly price; ≥ 80% weeks observed.
     - Sway of the Stars' removal dropped; H4 without Trouble in Pairs and Trinisphere (short listings).
     - Launch stack added to H1–H3, with its post-window extended to the day before the April event.
-    - H3 and H4b at Δ/2 and 2Δ.
+    - H3, H4b and H6b at Δ/2 and 2Δ.
+    - H6 by cohort; H6 without the launch cohort; H6 with every paper printing as a supply event.
     - H5 without cards whose eBay counts are approximate.
     - Rambachan & Roth (2023) relative-magnitude bounds on the pooled post effects, M̄ ∈ {0.5, 1}.
     - Placebo-permutation inference (each donor in turn as a fake treated card) where J ≥ 39.
 
 25. **Exploratory** (labelled as such in the paper)
-    - Launch stack (40 additions bundled with brackets); event-time paths beyond H_dir.
+    - Launch short-window stack (1-week horizon); event-time paths beyond H_dir.
     - Unban-to-list cards; the Lutri / Biorhythm pair.
     - Ban benchmark: September 2024 Commander bans (Mana Crypt, Jeweled Lotus, Dockside Extortionist,
       Nadu) vs. Game Changer status ("soft ban"), eBay volume only.

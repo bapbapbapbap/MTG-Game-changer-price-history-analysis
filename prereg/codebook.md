@@ -44,6 +44,8 @@ Applied to every card in a stack, treated or donor. A week is in a window only i
 | `pre_window` | k = −61 … −10, starting at the latest of: week −61; the first full week on or after the card's previous own status change; the first full week after the end of its latest supply interval that ends before week −9 |
 | `post_window` | k = 0 … H_c − 1, ending the day before the earliest of: next list event's lead window, the card's next status change's lead window, its next supply interval; or at data end 2026-12-05 |
 | `clean` | A card-stack that passes the 13b drop checks (and, for donors, common support 13f) |
+| `listed_window` | H6: from the addition date to the earliest of the day before the removal lead window, the day before the first supply interval after the addition, and data end; not cut at other list events |
+| `h6_cohort` | launch, Apr 2025, Feb 2026 additions: own stack of calendar weeks (addition stack's pre-window + listed windows) |
 | `h4_cohort` | launch→Oct, launch→Apr, Apr→Oct: its own stack of calendar weeks (addition stack's pre-window + removal stack's post-window), donors clean in both source stacks |
 | `supply_event` | New paper printing in `set_type` ∈ {core, expansion, masters, draft_innovation, eternal, commander, starter, duel_deck, planechase, archenemy}; same release date = one event |
 | `reveal_date` | Scryfall `preview.previewed_at` → earliest `previewed_at` in the set → WS6 article date → `released_at` − 42 days |
