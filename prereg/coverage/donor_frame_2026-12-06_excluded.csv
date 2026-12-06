@@ -1,0 +1,567 @@
+oracle_id,card,segment,reasons
+e3c85068-b4b6-40b9-a16c-5c3b2d059ec4,Academy Rector,RL,category:tutor
+f1c3d749-5cdb-4af2-967f-6413d6cb04fe,Acquire,nonRL,category:tutor
+981b0e21-e5e6-4a1e-bfde-679d56623f7f,Ad Nauseam,nonRL,game_changer_ever
+80ea63fd-691a-45ba-a4bf-862e5ec2922d,Aether Searcher,nonRL,category:tutor
+f953afdf-96f7-4851-994c-1617e8f5e5c9,Ajani Vengeant,nonRL,category:mld
+b3779fbe-7701-433b-afad-bebd6096a3c8,Ajani's Aid,nonRL,category:tutor
+271d8db6-8606-46d7-9812-75aa22fcfd8e,Alchemist's Gambit,nonRL,category:extra_turn
+88939cb3-5f61-4857-95cb-9446c6c1f1aa,Alpine Houndmaster,nonRL,category:tutor
+bc842838-1993-4480-b8fe-f9d9f2dee7a4,Alrund's Epiphany,nonRL,category:extra_turn
+607a3f5f-4a36-4077-b5cf-40ffd52fa580,Altar of Bone,RL,category:tutor
+4c80112a-8ff5-4ca4-8737-b8d499d78982,Amrou Scout,nonRL,category:tutor
+6783f559-33d7-4b13-9a91-02b821e97163,Anchor to Reality,nonRL,category:tutor
+23467047-6dba-4498-b783-1ebc4f74b8c2,Ancient Tomb,nonRL,game_changer_ever
+9e4db334-4698-4986-820f-1daf1bffda83,Angel's Herald,nonRL,category:tutor
+61f3a549-77b4-4403-afa2-a0f02603f2e6,Angrath's Fury,nonRL,category:tutor
+8fea91ee-5849-4c46-8198-fd383d9a55e8,Arachnus Spinner,nonRL,category:tutor
+5966c464-5f63-4c71-9317-e2ca79da5aba,Archmage Ascension,nonRL,category:tutor
+0fdfe986-0216-468b-aac8-bbcf588fd894,Arcum Dagsson,nonRL,category:tutor
+6a23963c-21dc-4d21-8d28-5abad7f859a1,Arena Rector,nonRL,category:tutor
+c9ed8b01-959a-47d6-891e-0abbdccf6e4f,Armageddon,nonRL,category:mld
+be14b10a-7cac-47fc-a954-685091990291,Artificer's Intuition,nonRL,category:tutor
+06d2a96c-4f4d-4a4a-ac48-6f0fbc9d0afd,Ashiok's Forerunner,nonRL,category:tutor
+1f74e26f-5cf3-4b0e-bcc6-f858599474fc,Asmoranomardicadaistinaculdacar,nonRL,category:tutor
+8da9f975-519d-455a-80c1-2b468cad79a1,Assembly Hall,nonRL,category:tutor
+8d03d050-391c-4311-8c42-4ee632d40fdc,Aura Shards,nonRL,game_changer_ever
+3c7ffc6c-88be-4127-a673-fba8c1aa5fa1,Auratouched Mage,nonRL,category:tutor
+b07bd1cd-4000-4e6b-b16b-283c76593377,Aurochs Herd,nonRL,category:tutor
+2e1deb7e-d40d-437e-b817-b66132d2d1d6,Avarax,nonRL,category:tutor
+bce30fd0-ed1e-495d-9149-6a4c81c45c7b,Axgard Armory,nonRL,category:tutor
+ff3936bb-3281-4260-84de-1f65dbfbe993,Ayara's Oathsworn,nonRL,category:tutor
+05c2dec2-d2f7-4036-b91f-4fccba10a8bb,Back to Basics,nonRL,category:mld
+9825dab8-ca1a-44ea-b1d7-77c66f00351f,Basri's Aegis,nonRL,category:tutor
+f6f39a85-28b9-49f3-ab90-2ff99169de42,Battalion Foot Soldier,nonRL,category:tutor
+85909caa-d2ad-4487-b9b7-6ac60a14b833,Beacon of Tomorrows,nonRL,category:extra_turn
+4feca1da-dcc8-440c-8933-bab91782b015,Begin the Invasion,nonRL,category:tutor
+967c509f-dbde-44ee-93fa-a01376f34b99,Behemoth's Herald,nonRL,category:tutor
+b2402ac0-8ab8-413c-bac4-9f4ba2163c58,Behold the Beyond,nonRL,category:tutor
+4362efe4-339d-40e1-bd72-3cc9e41bf93f,Bend or Break,nonRL,category:mld
+cbbe535b-12d6-4e6c-8b26-9220f06a1604,Beseech the Mirror,nonRL,category:tutor
+f21ec455-aaf6-4842-aea2-69a7fd99b80f,Bifurcate,nonRL,category:tutor
+5789520c-e4b2-44b2-b756-3f6b468dc55b,"Bilbo, Birthday Celebrant",nonRL,category:tutor
+447de961-106c-4189-83ce-ca63d487e1cd,Biorhythm,nonRL,legality_change_since_2023;game_changer_ever
+f8b9dd54-0837-47f4-ad14-7a0322d46d5f,Birthing Pod,nonRL,category:tutor
+67466d56-9f28-4bbe-ae54-6fd834581e77,Bitterheart Witch,nonRL,category:tutor
+0d16e52a-a7d0-4850-b49d-99f7978133e4,Blightspeaker,nonRL,category:tutor
+94fac5fe-97d5-4c12-a80c-8efff9d853ae,Blood Moon,nonRL,category:mld
+2659c0ea-9ae0-4be3-b9f7-5a38230815ad,Blood Speaker,nonRL,category:tutor
+6bff9d3a-a98d-4060-8409-4b81ce5aab15,Bog Glider,nonRL,category:tutor
+ad138184-ab2d-407a-9f9c-94b0675be19d,Bogbrew Witch,nonRL,category:tutor
+56508ae7-6013-4149-8935-96b8d5091baa,Boggart Harbinger,nonRL,category:tutor
+2bd111bb-ce02-414c-b5b7-e0e037d8d96b,Bolas's Citadel,nonRL,game_changer_ever
+514fdac0-95f4-4034-b891-283fe0fb6da6,Boom // Bust,nonRL,category:mld
+79eed0c6-1853-4032-9d12-aebf5e15e78c,Boonweaver Giant,nonRL,category:tutor
+d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9,"Braids, Cabal Minion",nonRL,legality_change_since_2023;game_changer_ever
+dd464a76-5f96-4e21-b7c6-4a476e7f9ce6,Brainspoil,nonRL,category:tutor
+6d194882-ca37-49bb-ac9f-a751c53850a8,Bribery,nonRL,category:tutor
+67183256-23cc-4af5-991e-d7148e942c63,Bring to Light,nonRL,category:tutor
+a9f98ad5-e8d4-4142-a19f-3368b85d1c95,Bringer of the Black Dawn,nonRL,category:tutor
+bdec14d1-1b38-4223-869e-a0ffc76b2b0c,Brutalizer Exarch,nonRL,category:tutor
+8203c621-a1a0-4865-8c9a-0d4064c86107,Buried Alive,nonRL,category:tutor
+3a3cec13-4766-40d2-88e0-41bcdd5249e9,Burning of Xinye,nonRL,category:mld
+d551fae8-6b40-4118-b9db-29d2f5dff405,Burning-Rune Demon,nonRL,category:tutor
+652bfa31-b2eb-4cba-850f-1db02a83bb35,Call the Gatewatch,nonRL,category:tutor
+2e7a9ea9-f76c-4c12-950f-c613fa16cfa8,Captain Sisay,nonRL,category:tutor
+89aa65d9-2502-40b0-90b6-b25a8e9f6155,Capture of Jingzhou,nonRL,category:extra_turn
+ed68160e-5e3d-44f2-ac7a-3749fda10119,Catastrophe,nonRL,category:mld
+f60d03ae-f45f-45b2-a0f7-108acb0a45db,Cateran Brute,nonRL,category:tutor
+a2f3139e-80f6-43fb-bdb7-d45d6eb2a652,Cateran Enforcer,nonRL,category:tutor
+938c4f2e-6dda-4ac4-b50c-40dc165b4eaa,Cateran Kidnappers,nonRL,category:tutor
+c2223cdf-419d-4153-9551-705557461664,Cateran Overlord,nonRL,category:tutor
+415e9484-0788-4c00-bb1f-19308511114b,Cateran Persuader,nonRL,category:tutor
+e7989ef3-d2a5-41c6-944c-f969d850f557,Cateran Slaver,nonRL,category:tutor
+910ff092-7c9d-49d3-a6df-497683e45bbd,Cateran Summons,nonRL,category:tutor
+324af60d-142b-4b6c-afe9-6aa36267d5ee,Chance for Glory,nonRL,category:extra_turn
+53b17c51-a216-484f-80df-3904284df0ea,Chandra's Firemaw,nonRL,category:tutor
+9f84fc91-8647-4cc8-9b57-d23a83f85ab1,Chandra's Flame Wave,nonRL,category:tutor
+894a344e-a8a7-4ddc-833d-eea41f1918d7,Chandra's Outburst,nonRL,category:tutor
+58ad45fc-b625-4484-8d49-ebc42db9040a,"Chandra, Heart of Fire",nonRL,category:tutor
+6789a170-f2c5-4fc0-8a45-2b2361e67410,Chord of Calling,nonRL,category:tutor
+ec3d4466-547c-4e02-b1b5-a156ec4637e9,Chrome Mox,nonRL,game_changer_ever
+6b8183bb-20c4-4d45-b944-508a6a874bb3,Citanul Flute,nonRL,category:tutor
+5fbd39e9-8736-4722-bb9b-6a7da8e47c84,Clarion Ultimatum,nonRL,category:tutor
+316cae8b-31b0-4b76-8b72-8122005e1b4e,Clutch of the Undercity,nonRL,category:tutor
+e9e25800-9ee7-40c9-b22d-611c7281c125,Coalition Victory,nonRL,legality_change_since_2023;game_changer_ever
+cd3d79e9-c72e-4321-bca1-54505d51331a,Conduit of Ruin,nonRL,category:tutor
+32ebb029-9f03-49c9-b9bb-cb1954e2a324,Conflux,nonRL,category:tutor
+b63dad39-4dd5-4340-953e-b05df1a3c776,Congregation at Dawn,nonRL,category:tutor
+311a449d-dc74-46e6-9a47-6a597931f736,Consecrated Sphinx,nonRL,game_changer_ever
+4013b4c2-c9ed-4d14-90f0-97214ec1fded,Contamination,nonRL,category:mld
+f39e2611-c837-4ad7-b3a8-1ee48b74777c,Corpse Connoisseur,nonRL,category:tutor
+56204530-7ab5-4610-9570-fba2673725ad,Coveted Prize,nonRL,category:tutor
+28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,nonRL,game_changer_ever
+d9353eb6-c7e7-4d85-a0c2-32b1d091881a,Cruel Tutor,nonRL,category:tutor
+b03c7c8d-8206-45cd-8ead-8f7b35c03a7a,Curse of Misfortunes,nonRL,category:tutor
+d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,Cyclonic Rift,nonRL,game_changer_ever
+79acdb37-8d52-4bc8-a7be-a7e92b6166e5,Dark Petition,nonRL,category:tutor
+dc7929cb-50a9-4662-a106-c415fc03a1a9,Dark Supplicant,nonRL,category:tutor
+ba0291ad-09ea-4fee-baa9-7778fbbb6ba7,Daru Cavalier,nonRL,category:tutor
+40abba38-533b-4f51-99e9-a2b337d65171,Deadeye Quartermaster,nonRL,category:tutor
+947835a2-a72f-44e2-a183-99dcb019d6ff,Deathbellow War Cry,nonRL,category:tutor
+6679b462-3c90-418c-8727-acd1a61d988b,Decree of Annihilation,nonRL,category:mld
+e7e1b166-9267-426d-897d-24903327b48d,Defense of the Heart,nonRL,category:tutor
+dc206e6a-e447-48d4-a91a-7c746320e2b4,Defiant Falcon,nonRL,category:tutor
+680766e2-637b-40bc-a15f-0b4dc55bd619,Defiant Vanguard,nonRL,category:tutor
+ae120613-97d6-4393-b39d-c3e6c076f5d6,Deflecting Swat,nonRL,game_changer_ever
+9f4e4d6e-bb1d-41d6-9184-3cac45197285,Demon's Herald,nonRL,category:tutor
+ae18580a-1753-4dc8-b437-8a779b1a6e4d,Demonic Bargain,nonRL,category:tutor
+53cbc12d-e182-4cde-8967-9b2664daa817,Demonic Collusion,nonRL,category:tutor
+82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,nonRL,game_changer_ever
+87f82107-eaba-484a-800d-e61a0cc5e1f2,Desolation Angel,nonRL,category:mld
+b0967525-554b-41eb-b639-75fe36e0fe57,Destructive Force,nonRL,category:mld
+18994c4c-9b5d-4b58-a5c3-646fbc92f9c7,Devastating Dreams,nonRL,category:mld
+052838cb-dcf0-46f5-82b1-c3ed863b42b7,Devastation,nonRL,category:mld
+038519b9-bca8-4b27-b5ac-2409595469d0,Diabolic Intent,nonRL,category:tutor
+dcf438a7-adc4-4658-b75a-2dd633f595a7,Diabolic Revelation,nonRL,category:tutor
+14589b6b-1814-46f9-a364-83cc15dacac2,Diabolic Tutor,nonRL,category:tutor
+6d23f074-d84c-429b-9322-adc731f54a5b,Dichotomancy,nonRL,category:tutor
+35c027cd-f754-4e41-9242-8a9d0481171c,Dimir House Guard,nonRL,category:tutor
+d215127b-5f1d-4d3c-935b-c228c9c7f874,Dimir Infiltrator,nonRL,category:tutor
+cab67380-4e1a-4210-a98b-d2a21022b4b7,Dimir Machinations,nonRL,category:tutor
+34ace274-8401-4e3c-89cd-75fe2337bf7d,Disciple of Deceit,nonRL,category:tutor
+cb7e451b-a9d2-4f50-9651-b5df34e34d99,Disciples of Gix,nonRL,category:tutor
+12c78cc4-7fbe-4639-bef7-bf959a0d6d68,Distant Memories,nonRL,category:tutor
+7de04284-dcaa-4b63-a734-fcfe2698f83c,Dizzy Spell,nonRL,category:tutor
+5d520dd4-7986-41fa-ab94-9226da751668,"Djeru, With Eyes Open",nonRL,category:tutor
+3992209a-0a28-449d-8ba5-f75e861a79b4,Domri's Nodorog,nonRL,category:tutor
+721eb5a2-d7cf-4db0-8013-ef3f596c52a5,Doomsday,nonRL,category:tutor
+be48877f-97b1-4a10-a618-cbc57515e617,Doubling Chant,nonRL,category:tutor
+6db5f1a7-4cd8-42e2-a5d8-1603206ad0cc,Dovin's Dismissal,nonRL,category:tutor
+4dfad4ec-9695-4f3a-8269-4cc00c26204c,Draconic Muralists,nonRL,category:tutor
+47e191f7-6314-4875-b5ee-57e5daf089c4,Dragon's Approach,nonRL,category:tutor
+85a38b39-5806-4df9-95cc-8d608e2b5e47,Dragon's Herald,nonRL,category:tutor
+d74c3871-018a-4450-a613-f67703bb0d72,Dragonstorm,nonRL,category:tutor
+aadd10d0-6dd0-4bdc-8d93-ff08e29a5863,Drannith Magistrate,nonRL,game_changer_ever
+6ee51134-c4ad-4101-8ce2-23dde9359cd4,Drift of Phantasms,nonRL,category:tutor
+d047a819-5196-4a16-8d67-a4edaf6fdef0,Dwarven Recruiter,nonRL,category:tutor
+0635ab65-fc1a-4e43-9e11-3a1ad3093830,Ecological Appreciation,nonRL,category:tutor
+58dde1b0-bb01-4f72-9408-21c0404c1cfd,Eerie Procession,nonRL,category:tutor
+4acb6612-54e8-428d-acb6-c7259a5ad6a8,Eladamri's Call,nonRL,category:tutor
+0f77c0c9-4dc4-489a-b547-e93287c4d1a5,Eldritch Evolution,nonRL,category:tutor
+cacbdbcf-b5d2-40b3-bd8a-93636a248d3c,Elspeth's Devotee,nonRL,category:tutor
+3f9a797b-85e7-474e-aefe-7e2ec08fc5b7,"Elspeth, Undaunted Hero",nonRL,category:tutor
+a8f5440e-5d4b-420a-8cfd-27a3c72be0d2,Elvish Clancaller,nonRL,category:tutor
+28ddc23c-5b0b-4747-9a33-6845acf27bec,Elvish Harbinger,nonRL,category:tutor
+0cdc86c4-8c68-4ba6-8165-511f32156a4c,Ember Swallower,nonRL,category:mld
+f6e75db5-b119-4401-942c-bbaeeb694761,Embermage Goblin,nonRL,category:tutor
+0eecdfb3-3b05-4051-a660-060ff6df80ef,Emergent Ultimatum,nonRL,category:tutor
+d2045055-197c-436a-9874-199db5fe1c96,Enduring Ideal,nonRL,category:tutor
+915091d5-3f58-4429-8f3a-0fd7aef87afe,Enigmatic Incarnation,nonRL,category:tutor
+c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,nonRL,game_changer_ever
+299fc083-0834-4064-8344-f895aff68867,Entomb,nonRL,category:tutor
+264cb7f6-6d36-4e58-87f4-83ccaa998a32,Epicenter,nonRL,category:mld
+82d643ef-8380-4fdc-a88d-ed205324dbd9,Ethereal Elk,nonRL,category:tutor
+3ad6e495-d0e6-4b07-8f91-fe057e173975,Ethereal Usher,nonRL,category:tutor
+30e4849e-c58c-4b65-9fb3-7aa40c944904,Evolving Door,nonRL,category:tutor
+a69265b2-0e37-4d86-866e-e4a923233b4d,Expropriate,nonRL,game_changer_ever
+10d13ff6-c4d0-4753-8939-a8a90f0e92bb,Eye of Ugin,nonRL,category:tutor
+422e1869-134f-463d-9fa1-86b66a998b3e,Fabricate,nonRL,category:tutor
+a171a01c-43f7-488a-870d-b1a9bcc501d1,Faerie Harbinger,nonRL,category:tutor
+341803d9-fd29-4721-81bf-ae9b7f1c01d2,Fall of the Thran,nonRL,category:mld
+4eb813fd-2d5a-4b02-8193-662681ef4e7d,Farewell,nonRL,game_changer_ever
+35b8fa77-4e85-418b-b335-cd1af127075c,Fauna Shaman,nonRL,category:tutor
+cae6d903-3fd6-422d-b21b-92201b78fa1b,Fervent Mastery,nonRL,category:tutor
+aa959340-c869-4caa-92c7-572bd8d23eef,Field of the Dead,nonRL,game_changer_ever
+43b8456a-3333-4936-a09c-324327619c36,Fiend Artisan,nonRL,category:tutor
+5104053a-d394-4b00-82a4-60fd9f051a6e,Fierce Empath,nonRL,category:tutor
+d09c9cba-fdd2-479b-ad5d-d05181c3e3f9,Fierce Guardianship,nonRL,game_changer_ever
+8a280ba8-6b7b-46dd-9c2b-6d0027cfff30,Fighter Class,nonRL,category:tutor
+8d0adc5c-3fdd-4e22-b783-5651f8e57b65,Final Fortune,nonRL,category:extra_turn
+a5852994-d816-4e62-8a03-254223714544,Final Parting,nonRL,category:tutor
+69872a9a-fe54-4e58-940c-89395af71acd,Finale of Devastation,nonRL,category:tutor
+bf5765e0-def0-4ddf-9cd7-083feae71660,Firemind's Foresight,nonRL,category:tutor
+d6585e30-4ca0-4701-b274-b24f3508dd97,Flamekin Harbinger,nonRL,category:tutor
+49815e6d-b9c5-4e45-949e-34d34b3543e8,Fleshwrither,nonRL,category:tutor
+5c8e5092-962e-49ef-ab82-8434e475e4e7,Food Chain,nonRL,game_changer_ever
+956381ba-6d37-4a8a-846c-bad79222dbee,Force of Will,nonRL,game_changer_ever
+d6458cf6-eb1f-448b-8205-1b5d887ff2bf,Forerunner of the Coalition,nonRL,category:tutor
+113c3024-c3bd-4c3a-8c08-3828646d9ca2,Forerunner of the Empire,nonRL,category:tutor
+56e2bdcf-d1d8-4c56-af3a-388cd42353e6,Forerunner of the Heralds,nonRL,category:tutor
+439537ca-53c1-47cb-9174-5872c3c46288,Forerunner of the Legion,nonRL,category:tutor
+47a8f3a8-253b-4df9-9cfc-ff7df65d850c,Forging the Tyrite Sword,nonRL,category:tutor
+31b27775-196b-4022-bff5-25b34290ff7f,From Beyond,nonRL,category:tutor
+6bdb251b-51fe-46cc-8b40-540d081c9419,Frostpyre Arcanist,nonRL,category:tutor
+cacda1c2-2fe8-40a3-89f3-38a835f10af3,Fugitive of the Judoon,nonRL,category:tutor
+7c427c3d-ecd8-45ef-bebd-8f10f4a311db,Gaea's Cradle,RL,game_changer_ever
+a54f0869-94c8-42af-9080-166efb9486a4,Gamble,nonRL,game_changer_ever
+7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8,"Garruk Relentless // Garruk, the Veil-Cursed",nonRL,category:tutor
+d4911e00-eed1-4c8c-8779-8a3f9406ead7,Garruk's Warsteed,nonRL,category:tutor
+8e2fbc26-5373-4fd7-8e9e-41af5bb9ff18,"Garruk, Caller of Beasts",nonRL,category:tutor
+32ea6b1c-d48e-4663-ad5c-d7f4a85450af,"Garruk, Unleashed",nonRL,category:tutor
+5a682ec5-78e6-4238-b5c2-e94b7a8f8066,Gate to the Afterlife,nonRL,category:tutor
+bbd340ce-cf06-43df-a060-be80bc46e985,Gathering Throng,nonRL,category:tutor
+b0f19cba-1339-4518-8320-d7b1dcaf2eb0,General Tazri,nonRL,category:tutor
+2445e58b-87ed-4ab2-8209-a5e1f566fba7,Giant Harbinger,nonRL,category:tutor
+7528f47d-c758-42bc-bdfe-5aca805c4126,Gideon's Battle Cry,nonRL,category:tutor
+71c5718f-580d-4993-8492-81b7a557d10c,Gideon's Resolve,nonRL,category:tutor
+58aec411-167d-4709-8560-793eaaed62c5,Gifts Ungiven,nonRL,legality_change_since_2023;game_changer_ever
+d9e1bae6-2d56-45d1-bdac-2431a18aab3e,Gigantiform,nonRL,category:tutor
+73e7a2ad-d11c-4867-b97d-f971809da778,Glacial Chasm,nonRL,game_changer_ever
+c1d6cce8-085f-42cb-8b0c-b6fbbf88b16a,Goblin Engineer,nonRL,category:tutor
+145737a7-c597-4dec-b752-207c2d0501e3,Goblin Matron,nonRL,category:tutor
+792e1072-00bf-4f63-b956-5f20cdf09f11,Goblin Recruiter,nonRL,category:tutor
+f890d51a-dc90-4179-8423-4738a72a527c,"Godo, Bandit Warlord",nonRL,category:tutor
+e32573e8-91a8-438b-966f-1c6d098d54ae,Goldmane Griffin,nonRL,category:tutor
+69428825-3c40-486d-b051-14e97a598ce6,Gonti's Aether Heart,nonRL,category:extra_turn
+1f8d4d5f-e82f-45f3-823e-1bb6b536eb18,Grand Arbiter Augustin IV,nonRL,game_changer_ever
+1f3dbc53-4075-40b8-b70d-ce74d3ff5f6d,Grand Master of Flowers,nonRL,category:tutor
+a10a4bb2-c6fa-482b-9c8b-e64cbb8424ba,Grasping Current,nonRL,category:tutor
+2c1d288a-22ea-482c-947e-f3ab04172da0,Gravebreaker Lamia,nonRL,category:tutor
+0d96b60b-a060-48ee-bb83-93f1c4a10669,Green Sun's Zenith,nonRL,category:tutor
+229d6627-1292-4ae1-8849-b0f956fa6540,Grim Monolith,RL,game_changer_ever
+e62f8d69-a559-4f13-a5c9-5fb750b4af2c,Grim Tutor,nonRL,category:tutor
+fa798a3d-7797-4795-b251-a45f0429d169,Grinning Totem,nonRL,category:tutor
+1a49ec1c-6150-4b46-b671-b7d6f4e301ae,Growth-Chamber Guardian,nonRL,category:tutor
+8ecbc87e-a63e-4afc-b5eb-2fc3dcd685f5,Grozoth,nonRL,category:tutor
+0fe01c7d-f435-44c1-82f1-0ec2c47d4704,Heliod's Pilgrim,nonRL,category:tutor
+cf032b80-00d5-42fc-9e1a-16072b5fed55,Hibernation's End,nonRL,category:tutor
+01197456-62f1-4bc0-9f2f-127f97f9b05d,"Higure, the Still Wind",nonRL,category:tutor
+18e856b5-aab7-4802-8cec-1d44dd95d9f7,Hoarding Broodlord,nonRL,category:tutor
+d36d3c93-ed24-4447-9d15-3071f5c0989b,Hoarding Dragon,nonRL,category:tutor
+d2aaf485-8c74-4a27-b80b-f600c20d8b9c,"Hokori, Dust Drinker",nonRL,category:mld
+34b4d137-780b-446c-8cdd-fd1673180971,Homing Sliver,nonRL,category:tutor
+d95d0b24-2e6f-4f61-8668-26effeaaf2fb,Howling Wolf,nonRL,category:tutor
+2e6ed3e6-d2b8-4b75-b7e1-0773da4987a1,"Huatli, Poet of Unity // Roar of the Fifth People",nonRL,category:tutor
+ed7bdb3e-5c51-4547-9266-76a791e0b2b0,Humility,RL,game_changer_ever
+9fc7aba7-eda2-4134-9c10-31ee35201b72,Ichormoon Gauntlet,nonRL,category:extra_turn
+57c9ff89-dd30-467b-bb3e-499eeea8cb94,Idyllic Tutor,nonRL,category:tutor
+1f74d046-e695-4ad9-a27c-8ff1f30d4c23,Ignite the Beacon,nonRL,category:tutor
+81d62f0a-b2ba-4e87-9003-e5472bd1101f,Illicit Shipment,nonRL,category:tutor
+cf0799f3-ef64-4fcc-924a-5265e52c9727,Impending Disaster,nonRL,category:mld
+99642419-ab24-4770-9f1c-84d2806441b5,Imperial Hellkite,nonRL,category:tutor
+4d6a1391-817a-4ddc-840d-886b138eeb3f,Imperial Recruiter,nonRL,category:tutor
+16cd0b90-f70c-4efa-b252-8de8784ef9a3,Imperial Seal,nonRL,game_changer_ever
+865e569b-6999-4a03-ad02-4bfd595d5820,Iname as One,nonRL,category:tutor
+46c7f465-304c-4c4b-a1f6-9707706dbf94,"Iname, Death Aspect",nonRL,category:tutor
+09027657-bc9a-4702-88c1-e5b3534ad188,Increasing Ambition,nonRL,category:tutor
+aa5e9269-b1db-4bf0-a548-24f999f60e44,Inevitable Betrayal,nonRL,category:tutor
+9cd8ca01-e8a9-47ea-8899-b016a2dcaea8,Infectious Bloodlust,nonRL,category:tutor
+dd821fca-79a0-48a9-b1cf-5a496bc04f65,Infernal Darkness,nonRL,category:mld
+68a203a3-2283-4e29-b177-b3be43f76899,Infernal Tutor,nonRL,category:tutor
+4badd4e0-e5d7-4516-b220-cea2b02c79aa,Insidious Dreams,nonRL,category:tutor
+d79755c4-3c61-4fc8-8eb7-fbdc23951748,Instrument of the Bards,nonRL,category:tutor
+3c9faba7-f2d3-4978-be94-020dc8003dc0,Intuition,RL,game_changer_ever
+9794e31f-e73d-4aa0-a421-dc496080c987,Invasion of Arcavios // Invocation of the Founders,nonRL,category:tutor
+21d90735-5e04-4a8c-a546-ff26d4d5998d,"Invasion of Ikoria // Zilortha, Apex of Ikoria",nonRL,category:tutor
+ba5f7f37-352a-4b9c-b648-0ba5c8d842fc,"Invasion of Theros // Ephara, Ever-Sheltering",nonRL,category:tutor
+91d4a5fe-fd6d-4b14-a63f-61b4d0ecd9c4,Inventors' Fair,nonRL,category:tutor
+9a378964-2c04-4d60-a905-c819d37ed4c3,Invert // Invent,nonRL,category:tutor
+7aa39b85-6646-4365-99c3-9de31ab0594f,Isperia the Inscrutable,nonRL,category:tutor
+59cbed39-a07e-491e-a95a-adafe19eb652,Jace's Ruse,nonRL,category:tutor
+2274c7ae-5a40-4fd4-a4ac-6f56b23034e4,"Jace, Architect of Thought",nonRL,category:tutor
+93036f4e-f553-4cc7-a747-6cd087b0994c,Jarad's Orders,nonRL,category:tutor
+0fd114c4-092b-4e28-b0dc-ef529f3bc73e,Jeska's Will,nonRL,game_changer_ever
+eb23aed0-c450-4e57-96f2-2866dceca004,"Jin-Gitaxias, Core Augur",nonRL,game_changer_ever
+7bdfe368-353c-4f8d-851f-05b7ea9f905d,Jokulhaups,nonRL,category:mld
+395a7bd6-7c2d-448e-842c-ca53256d7008,"Kaho, Minamo Historian",nonRL,category:tutor
+ba48e067-f4d9-45b2-ade1-71cf8cda418c,Kaito Shizuki,nonRL,category:tutor
+5afbd367-19c7-418f-994d-a7958fb1c4ae,Karn's Temporal Sundering,nonRL,category:extra_turn
+06425cb9-d157-4155-a727-78656df12458,"Kasmina, Enigma Sage",nonRL,category:tutor
+d5e02fa5-827e-414b-acb5-932de4bb3ee3,Keldon Firebombers,nonRL,category:mld
+10c48d19-d91f-4674-b186-477acaf08e5a,"Kellan, the Fae-Blooded // Birthright Boon",nonRL,category:tutor
+8d11aa49-d4cd-48b1-aa0f-8548fa733416,"Kinnan, Bonder Prodigy",nonRL,game_changer_ever
+a3d68848-e8cc-497c-951b-e7111f6d5142,Kithkin Harbinger,nonRL,category:tutor
+61ad3299-474a-400f-a1c1-b86024aca3e8,Knowledge Exploitation,nonRL,category:tutor
+b0f99367-4313-4bb1-a9fd-7711bc4ce40e,Kuldotha Forgemaster,nonRL,category:tutor
+94806688-329d-429d-8126-2c9187e71f54,Kyscu Drake,nonRL,category:tutor
+12c98c1e-7e02-473d-b494-ad8a0731fe82,"Lagomos, Hand of Hatred",nonRL,category:tutor
+360039a5-1cbd-4ee3-8f94-21b5348e106a,Last Chance,nonRL,category:extra_turn
+b20671e6-d740-4ef6-b408-bf8a0465c0da,Legion Conquistador,nonRL,category:tutor
+e3b40e34-edad-4838-a4d5-c167037d9ff7,Liberating Combustion,nonRL,category:tutor
+67f68a0f-bd3d-47ba-ad99-95c1a2acd170,Library of Lat-Nam,nonRL,category:tutor
+0fb26acd-891d-471d-98d8-73c6f940052b,Lifespinner,nonRL,category:tutor
+1718a442-b878-4690-b608-a013de3d79fc,"Light-Paws, Emperor's Voice",nonRL,category:tutor
+b19ff0dd-2041-461f-aa62-6dc273e4bbe5,Lighthouse Chronologist,nonRL,category:extra_turn
+a6c05941-2cfb-4dac-a7c0-ab808187eb7c,Liliana Vess,nonRL,category:tutor
+7fe67cef-38c8-4071-86df-71053818d908,Liliana's Influence,nonRL,category:tutor
+2359db1c-6029-4748-9f09-d57bb0ae92e9,Liliana's Scorn,nonRL,category:tutor
+6c3847b6-9bfb-49b5-8f1a-bdb40e6900f1,"Lin Sivvi, Defiant Hero",nonRL,category:tutor
+ee6099b0-fb1f-42f1-b862-7708c6e36d05,Lion's Eye Diamond,RL,game_changer_ever
+272ab5d5-7edb-4457-8a09-cabe2325c881,Llanowar Sentinel,nonRL,category:tutor
+d1dfb359-d8f9-491e-88f7-95193b220200,Long-Term Plans,nonRL,category:tutor
+9adf1568-248a-4a41-807e-2d7bc6f4f84d,Lost Auramancers,nonRL,category:tutor
+0efbf29c-09a0-4472-83ad-8d692c0232a5,Lost Isle Calling,nonRL,category:extra_turn
+158a6225-a246-4fd6-aa57-0df8067b4383,"Lutri, the Spellchaser",nonRL,legality_change_since_2023
+3d268e48-3004-4384-bf52-e63243fb5e02,"Magda, Brazen Outlaw",nonRL,category:tutor
+487485a6-cf79-48c0-bea9-0ec6b3ee253c,Magistrate's Scepter,nonRL,category:extra_turn
+4bdffa67-e6b3-4588-b76e-c11db6f043ca,"Magosi, the Waterveil",nonRL,category:extra_turn
+6800d01c-345d-4932-a2a4-8df0fb1902f2,Magus of the Moon,nonRL,category:mld
+ff922641-142a-4774-be3e-36a5183fce2b,Magus of the Order,nonRL,category:tutor
+736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,nonRL,game_changer_ever
+98b88734-09e2-4209-a787-9b5b345391f9,Mana Vortex,RL,category:mld
+f515c691-07be-47ea-8bc0-46221eab8b46,Mangara's Tome,RL,category:tutor
+0b40032b-711d-499f-8bb9-87855f1fce9e,Maralen of the Mornsong,nonRL,category:tutor
+a81fd70c-c2bc-4863-97a0-facde86f024c,March of Burgeoning Life,nonRL,category:tutor
+f1a16f6d-ea11-485e-8c5b-7f919a731fe0,Mask of the Mimic,nonRL,category:tutor
+6aec5b1f-cea6-4ec3-9759-e4544da8c52b,Mastermind's Acquisition,nonRL,category:tutor
+30c4914e-4d9f-453d-bf5b-48ab8e0f2ba3,Mausoleum Secrets,nonRL,category:tutor
+b6b91ea7-a22c-4835-8c62-3360b0fd3a8b,Medomai the Ageless,nonRL,category:extra_turn
+86cebe2a-95e7-4f22-99cc-e805aeaf347e,Merchant Scroll,nonRL,category:tutor
+035ee753-232f-4ba2-afbf-8d1eb162e6f8,Merrow Harbinger,nonRL,category:tutor
+d2605782-09f1-4d52-b3e7-5ec1442bd9b5,Micromancer,nonRL,category:tutor
+79b978b8-44c8-4ca8-bdd5-10490145398d,Mimeofacture,nonRL,category:tutor
+ba284fe6-bb29-455c-8321-9714a0cdc05e,Mishra's Workshop,RL,game_changer_ever
+b38adaac-3714-4348-9fec-cb2e2ad518b1,"Mishra, Artificer Prodigy",nonRL,category:tutor
+4845dc21-7534-4896-b298-4d44cd7a3b27,Moggcatcher,nonRL,category:tutor
+6202d1cf-5359-4783-846d-7f35460e42b4,"Momir Vig, Simic Visionary",nonRL,category:tutor
+89ed0598-a3ee-4d14-9a35-25e0dd80d9fb,Moon-Blessed Cleric,nonRL,category:tutor
+f3c5978a-70fa-431f-933b-b954bd0db0ea,Mox Diamond,RL,game_changer_ever
+34e1477a-c0fb-4364-bb93-04a85c0c2517,Mu Yanling,nonRL,category:extra_turn
+0826cf7d-7ccc-459b-a92f-29dc169628f8,Muddle the Mixture,nonRL,category:tutor
+b6265654-84c3-469b-9afa-f752fd64abe0,Mwonvuli Beast Tracker,nonRL,category:tutor
+aba1d01e-c340-47a3-8432-9d8c4a5cdfe0,Myojin of Infinite Rage,nonRL,category:mld
+97bb382b-16b2-44db-a2bd-de09ca90bfcc,Myr Kinsmith,nonRL,category:tutor
+b9043dcd-234f-4144-80db-1cb903c009ea,Myr Turbine,nonRL,category:tutor
+81d72511-88b4-45ec-a5a9-e722caf55577,Mystical Teachings,nonRL,category:tutor
+fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Mystical Tutor,nonRL,game_changer_ever
+14596108-a8ed-4e68-b787-d655b28bdab4,Mythos of Brokkos,nonRL,category:tutor
+d492eb9a-1f3b-4bf2-9a5d-0f4a4433f33f,"Nahiri, the Harbinger",nonRL,category:tutor
+fb5ec55d-4a35-432a-be6e-c295f1b2e603,Naked Singularity,nonRL,category:mld
+ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f,"Narset, Parter of Veils",nonRL,game_changer_ever
+8c1fe337-375a-4add-93b6-0ac39ed72b4f,Natural Order,nonRL,game_changer_ever
+a3a6c024-43de-4f5c-a1d6-c48a0c96a43b,"Nazahn, Revered Bladesmith",nonRL,category:tutor
+94a844d2-0574-45a7-b347-e0e329767c42,Necropotence,nonRL,game_changer_ever
+420c6dcf-966d-4a4c-a0ef-23037ab8b325,Neoform,nonRL,category:tutor
+3160dada-d59f-4f23-8420-ba14f9df7514,Nesting Wurm,nonRL,category:tutor
+1a6ed882-ea6c-4dc2-8614-541e4a56b43c,Netherborn Phalanx,nonRL,category:tutor
+6c1d22d4-f28e-4041-a9b6-1575e8929b61,Nexus of Fate,nonRL,category:extra_turn
+0c107664-a9fc-4684-8a1b-fa750401a6dd,"Niambi, Faithful Healer",nonRL,category:tutor
+9d52641e-b9ad-4781-a374-1d2868eb32a8,Night Dealings,nonRL,category:tutor
+113fc13a-6df9-4eed-b9d4-002a85a036a1,Nissa Revane,nonRL,category:tutor
+78c1d6fe-38e4-40c4-9252-87ff272247ad,Noble Benefactor,nonRL,category:tutor
+f8dab16e-1d50-443e-9431-8b6f1cf61c9c,Notion Thief,nonRL,game_changer_ever
+b1461f2a-2f12-49ae-8821-d934dddcb567,Notorious Throng,nonRL,category:extra_turn
+47496941-8007-45a0-a981-76c683cbddc1,Obliterate,nonRL,category:mld
+d804b0e5-785a-4e6e-9fe7-38b8add826fa,Oko's Hospitality,nonRL,category:tutor
+2ecf7771-8061-4710-ad2e-80b092ae0b4b,Open the Armory,nonRL,category:tutor
+1f438b8f-fe23-4f3b-ab2e-f6c33676c462,Opposition Agent,nonRL,game_changer_ever
+ea5103f5-27e0-4eb1-902c-7f34652d6bf3,Orcish Bowmasters,nonRL,game_changer_ever
+7d1dbe80-9ad0-41ad-8ba6-e1094f596eaf,Oriq Loremage,nonRL,category:tutor
+dbc9ea19-cf68-41d3-88a8-b5ab8df75c5a,Oswald Fiddlebender,nonRL,category:tutor
+3ee41993-9d14-43a8-bf92-433c4f3aab01,Pack Hunt,nonRL,category:tutor
+505cb78d-b292-4d16-b3f2-110164b4cc93,Panoptic Mirror,nonRL,legality_change_since_2023;game_changer_ever
+2daee7cb-6736-4aa6-9921-0371c1abe69f,Parallel Thoughts,nonRL,category:tutor
+54dd35ee-6f89-460d-9370-72bc3fa6840a,Part the Waterveil,nonRL,category:extra_turn
+d5b33c1a-6e15-4a08-b834-38b0465b0cfb,Pattern Matcher,nonRL,category:tutor
+4b8856f8-3cd1-450c-a71b-eb0026e8e179,Pattern of Rebirth,nonRL,category:tutor
+904f9e0c-cb7f-4611-8bf7-2e408e8ab237,Perplex,nonRL,category:tutor
+90f54959-2c9b-4b8a-84c9-d6893eb43553,Personal Tutor,nonRL,category:tutor
+d95e7282-b298-4410-baac-01766d6852e3,Phantom Carriage,nonRL,category:tutor
+853c6cc0-ed2b-4d65-add1-2449ade8cf68,Planar Bridge,nonRL,category:tutor
+d4b10505-2b7a-4099-aacb-ff2359b24310,Planar Portal,nonRL,category:tutor
+358cfcf3-8ad0-4877-a59a-76ee269169fb,Plea for Guidance,nonRL,category:tutor
+8b886623-5c96-48dd-a3d2-fd5865c58ff5,Plea for Power,nonRL,category:extra_turn
+6d56aeb1-0a50-46b6-abdb-cd6575a98dc3,Praetor's Grasp,nonRL,category:tutor
+cc11efa2-27ca-4745-8178-31576539512a,Priest of the Wakening Sun,nonRL,category:tutor
+350f5c0a-563f-41c5-8f7b-10f409bb4d3b,Primal Command,nonRL,category:tutor
+b543bfa2-0174-4dd8-9ee6-09b92fb44934,Prime Speaker Vannifar,nonRL,category:tutor
+27a1f42c-0b86-4609-9609-1fa9cab7e7c9,Profane Tutor,nonRL,category:tutor
+10180e2f-90c5-4d41-ba44-16b14948f923,Protean Hulk,nonRL,category:tutor
+691ba449-40e1-4976-8dab-9b1741ea37b8,Pyre of Heroes,nonRL,category:tutor
+0fa5803b-3604-46c7-9774-bf70e4a2b925,Quest for the Holy Relic,nonRL,category:tutor
+938f48a9-766e-41d3-a425-9c3a6adf675b,Quiet Speculation,nonRL,category:tutor
+75ed6946-e7b1-4bf8-a05c-62a2ba5a6c79,Ral Zarek,nonRL,category:extra_turn
+a81b7629-9db9-4351-8d0e-c45a7a6167d4,Ral's Dispersal,nonRL,category:tutor
+30255f36-2e26-4990-8b54-27f38130d45b,Ramosian Captain,nonRL,category:tutor
+05baf38c-677a-42e3-bb8c-a52a0a478984,Ramosian Commander,nonRL,category:tutor
+ddd2a87e-4020-4408-b4e6-a2120d485855,Ramosian Lieutenant,nonRL,category:tutor
+9b0a14b9-977d-4e25-a519-eaddb0f94b6a,Ramosian Sergeant,nonRL,category:tutor
+52fcc5b6-6ada-457f-be76-fa674c74b4fd,Ramosian Sky Marshal,nonRL,category:tutor
+b9c8b929-f3ee-457f-9cbc-9de18eb69dc5,Ranger of Eos,nonRL,category:tutor
+cada3481-cc2b-4412-b9b5-0436af53aad2,Ranger-Captain of Eos,nonRL,category:tutor
+acba24c1-168c-473b-96bb-1ba836c69f22,Ratcatcher,nonRL,category:tutor
+1ea0c775-fde0-4a21-b4c2-8bcec0e4f4f8,Rathi Assassin,nonRL,category:tutor
+b336d819-f299-4de3-9b23-51f83da59efb,Rathi Fiend,nonRL,category:tutor
+a24f4198-2412-4b73-8e20-4ced3a826301,Rathi Intimidator,nonRL,category:tutor
+265236d1-d96c-4424-835e-a0fe91c41170,Ravages of War,nonRL,category:mld
+0ab0be8e-d6be-411b-827f-584bb5d03766,Razaketh's Rite,nonRL,category:tutor
+136c9ecb-59b4-4ef6-bcb2-7b8d3df3ee75,"Razaketh, the Foulblooded",nonRL,category:tutor
+2c6f9fdb-ee27-4cd8-9d4d-1ea8b2830f73,Reality Twist,RL,category:mld
+90646d77-9b35-4f87-94ee-255c9f150456,Realm Razer,nonRL,category:mld
+77398866-eebb-4091-b566-7726f8194a59,"Realmbreaker, the Invasion Tree",nonRL,category:tutor
+f1ea7dc5-01cb-4780-947c-08ea9324c52f,Reckless Handling,nonRL,category:tutor
+d521a329-a53a-4962-810a-2abed80df260,Recruiter of the Guard,nonRL,category:tutor
+a1e691f3-a3e9-4cfa-a761-d7e020364dfa,Regenerations Restored,nonRL,category:extra_turn
+1f101363-c7d1-405a-b3a9-e93b46928dbf,Relic Seeker,nonRL,category:tutor
+02d0b0fd-ff73-4e26-be44-d85c743d51e4,Remembrance,nonRL,category:tutor
+40c1375b-1d15-4525-894a-16b7a0ac02b4,Renowned Weaponsmith,nonRL,category:tutor
+42a3855d-25ab-45b3-9e5d-9a0f3da35a05,Reshape,nonRL,category:tutor
+53236dd7-845a-444c-96d5-f41ed7325d8f,Rhystic Study,nonRL,game_changer_ever
+1c6da9a9-6395-460b-8150-ea46d7299dc2,Rhystic Tutor,nonRL,category:tutor
+373c6cd0-0bf7-4dab-bc18-7ecf5f015e10,Rhythmic Water Vortex,nonRL,category:tutor
+677c3616-295f-493a-8b60-1e22b0224cfa,Ring of Three Wishes,nonRL,category:tutor
+66e42be3-5125-41b4-9efe-8a6a66899bb6,Ringsight,nonRL,category:tutor
+982f70af-077f-40df-b2fe-7c80ebcc7712,Rise of the Eldrazi,nonRL,category:extra_turn
+d4cbf380-1a05-48ea-9187-de931b00866d,Rising Waters,nonRL,category:mld
+e0587218-206e-41ed-af3c-f06b7a668e90,Ritual of Subdual,RL,category:mld
+41c765a4-a9c9-4169-a9f1-74ededeb793c,"Rocco, Cabaretti Caterer",nonRL,category:tutor
+5b1dc298-403d-484d-90dd-e1c9b73e0188,Rootless Yew,nonRL,category:tutor
+9171248e-045e-4ed4-aa06-eea3ae3d8df0,Rowan's Stalwarts,nonRL,category:tutor
+59dbc873-72d9-4e7b-9442-2c7b8e8523e1,Ruination,nonRL,category:mld
+14aefe99-fb60-4f1c-a71f-7ffbe94c8b13,Rune-Scarred Demon,nonRL,category:tutor
+b8739fc4-6308-4e49-be2e-d9d92d890ee1,Runed Crown,nonRL,category:tutor
+2705a288-3b9d-4452-a320-28b86331aa09,Runeforge Champion,nonRL,category:tutor
+8ee64f9d-54c4-4a75-a8ac-6bb0a060b960,Rushed Rebirth,nonRL,category:tutor
+bdbf70da-af38-4827-9b8b-39f553ebd34a,Sage of Hours,nonRL,category:extra_turn
+5f3fe679-aff1-41b3-8d75-c78c2c0636f0,Saheeli Rai,nonRL,category:tutor
+fffdc2ac-bde4-4e4c-a5bd-0e6c6e49ad91,"Samut, the Tested",nonRL,category:tutor
+63f60dfc-2bc4-411f-ae53-504156fe0102,Sanctum of All,nonRL,category:tutor
+72cb5dcd-9b24-435c-921a-3766108374c4,Sanctum of Ugin,nonRL,category:tutor
+1d37b453-f10c-42f2-8390-626a8a8eb27c,Sarkhan Unbroken,nonRL,category:tutor
+c4f7cdb7-aef9-4ab8-995b-4e5180d47214,Sarkhan's Triumph,nonRL,category:tutor
+c2c1e44c-2a19-466f-a6d5-4cb71a940b86,"Sarkhan, Dragonsoul",nonRL,category:tutor
+8dd5b7d5-3d92-40e2-9572-bf70ae591bed,Savage Order,nonRL,category:tutor
+d5b9b75d-4bf0-4328-9bb3-7b260a0c46af,Savor the Moment,nonRL,category:extra_turn
+6dfb50d7-359b-4644-90e3-7ecdacee7c12,Scheming Symmetry,nonRL,category:tutor
+b4031540-584b-4c8a-9e4e-d68ae5cdec5b,Scion of the Ur-Dragon,nonRL,category:tutor
+ecf09f2d-a886-4ec8-8ff6-fe15d87b1375,Scrapyard Recombiner,nonRL,category:tutor
+02b5ea0b-c0a3-4213-9064-e688190fca5e,Screaming Seahawk,nonRL,category:tutor
+59e1899f-a9e8-48aa-b3fb-0b7d9fd6859c,Seahunter,nonRL,category:tutor
+fab29bc7-1f0a-4df4-b8f1-c008ce5583d2,Search for Glory,nonRL,category:tutor
+fe1b0b19-0994-4bc7-ab6c-d1419d274f40,Search the City,nonRL,category:extra_turn
+aa19bbf0-7de3-4ec3-a98b-2ac7533c6b0b,Second Chance,RL,category:extra_turn
+f42fa525-dd17-448a-b0c3-29b90db2e30e,Secret Salvage,nonRL,category:tutor
+463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,nonRL,game_changer_ever
+3ba50802-57d0-450e-9e2f-a46a09d2f6bb,Seedtime,nonRL,category:extra_turn
+8f36e058-e5fa-48f9-9996-09b77fc193b3,Self-Assembler,nonRL,category:tutor
+34187c71-6033-4058-aadc-2bc266f762be,Serra's Sanctum,RL,game_changer_ever
+cf42a7e3-71ee-40b8-a6ca-0368c746e128,Shadow-Rite Priest,nonRL,category:tutor
+595a15f0-77f3-4544-8acc-10630e12cc14,Shadowborn Apostle,nonRL,category:tutor
+c2c9dbd0-2062-4ee1-b32e-8eeacd95589c,Shared Summons,nonRL,category:tutor
+4976f08c-6f8e-42e4-9584-f04793518ddb,Shield-Wall Sentinel,nonRL,category:tutor
+16cae855-d93a-445d-9cac-dbc5a7c18cb1,Shred Memory,nonRL,category:tutor
+993a91fa-84ed-4688-9884-e03cbad6c791,Shrine Steward,nonRL,category:tutor
+3406db41-6b95-48fc-b58e-4476220fd34d,"Sidisi, Undead Vizier",nonRL,category:tutor
+4f5978a6-40c2-49df-8277-48a6d4f6f23e,Sift Through Sands,nonRL,category:tutor
+fd68ae3c-52cd-4b20-b015-bd31378d972e,Signal the Clans,nonRL,category:tutor
+fb777610-7562-4d9d-8497-62c562e6d7cb,"Sisay, Weatherlight Captain",nonRL,category:tutor
+5cf86603-cc47-4644-890a-0997c694817f,"Sivitri, Dragon Master",nonRL,category:tutor
+57889a8e-0039-45c2-a608-ab315d51aa3a,Skyship Weatherlight,nonRL,category:tutor
+4f5921c1-b932-4d6b-bb8e-01992578abdc,Skyshroud Poacher,nonRL,category:tutor
+4f437f42-1ac5-4681-9b16-4eae9f49bb22,Skyshroud Sentinel,nonRL,category:tutor
+762d864b-69bc-43ac-af2f-e18186010169,Sliver Overlord,nonRL,category:tutor
+153376c9-dffd-458c-8ce3-a4c8269bc4e9,Smothering Tithe,nonRL,game_changer_ever
+dc90b4aa-ba5e-4188-939d-b3920bd9ab0d,Smuggler Captain,nonRL,category:tutor
+f02682f0-26c0-4032-9df3-273b6a45d0a8,Solve the Equation,nonRL,category:tutor
+36f5f161-b25e-48e4-b8f9-e6c36dfefe5b,Sorin's Guide,nonRL,category:tutor
+86e13e19-45df-4d73-8600-51b7caa3e6ab,Sovereigns of Lost Alara,nonRL,category:tutor
+47a785ed-8095-4685-8daa-02c4e2b0ffcd,Spellseeker,nonRL,category:tutor
+69e1a166-02f7-43f8-b099-dbb01034370c,Sphinx Ambassador,nonRL,category:tutor
+77ae7caa-e180-4efb-9348-ab389364b186,Sphinx Summoner,nonRL,category:tutor
+6452873b-1bb2-44b3-b630-88f15962b6e8,Sphinx's Herald,nonRL,category:tutor
+00ab9841-934f-4a66-a98d-68d01661b1c9,Squadron Hawk,nonRL,category:tutor
+bf325b3a-0b28-4660-8b51-4334b59a9034,Steelshaper Apprentice,nonRL,category:tutor
+d9abda7e-6ca2-42ea-ab24-c542e57014f1,Steelshaper's Gift,nonRL,category:tutor
+c4fa89c7-f00d-42ef-bd67-407a288cd054,Step Through,nonRL,category:tutor
+2c275a85-5a15-46cd-a6e7-add63f9b853d,Sterling Grove,nonRL,category:tutor
+59b2a90e-542f-4fb0-b290-ac79dc2892a4,Stitch in Time,nonRL,category:extra_turn
+358789f9-7d87-411d-919e-d597da665cbd,Stoneforge Mystic,nonRL,category:tutor
+b3d99ea0-d61f-4394-8913-b4057c38ff3e,Stonehewer Giant,nonRL,category:tutor
+5a51b168-02d1-4eb4-8ccc-614ab6f6cffa,Storm Cauldron,nonRL,category:mld
+782dcbc4-5a11-42f5-b8d9-4572e36d45b3,Summoner's Pact,nonRL,category:tutor
+139b0fd5-8aa7-4b36-ab5d-cbf398381c6d,Sun-Blessed Mount,nonRL,category:tutor
+fddc93a2-912e-402a-9d0e-34f778e659ea,Sunder,nonRL,category:mld
+d1421070-a3cc-4af3-bf91-0f97372f4161,Sunforger,nonRL,category:tutor
+d7158101-f6ac-4d61-9570-a3adc3c8b583,Supply // Demand,nonRL,category:tutor
+119d719d-e965-45b4-9bc9-ac03211b10c2,Survival of the Fittest,RL,game_changer_ever
+c4fccdd5-5b51-46b9-9937-9167c108743d,Sway of the Stars,nonRL,legality_change_since_2023;game_changer_ever
+935e0cac-51ee-4cb7-a209-f085e0f099ed,Sylvan Tutor,nonRL,category:tutor
+dcbf8d72-3367-43e1-9a71-e674e0ed52d9,Taj-Nar Swordsmith,nonRL,category:tutor
+25187c05-ed6a-4690-b92b-89c532fdb780,Tallowisp,nonRL,category:tutor
+20591a83-7138-4876-b088-035bd3788be3,Tamiyo's Journal,nonRL,category:tutor
+4a3c6d0e-6d77-4434-95f4-737879de026f,Tectonic Break,nonRL,category:mld
+0d4ecdb1-ec90-497f-a7a4-1c68092b8757,Teferi's Protection,nonRL,game_changer_ever
+b3f6e68e-9490-4719-8d2e-d1ec22a96132,Teferi's Wavecaster,nonRL,category:tutor
+e802fb53-7cf5-46bc-8a0b-f99cf5c20f74,"Teferi, Master of Time",nonRL,category:extra_turn
+761bb894-d3f9-4248-af76-1559c502e342,"Teferi, Timebender",nonRL,category:extra_turn
+13da5255-2fc5-43a4-a44c-13a5d9ff77c3,Temporal Extortion,nonRL,category:extra_turn
+6b6ac99a-7548-4cad-9fe5-ea611618ab9e,Temporal Manipulation,nonRL,category:extra_turn
+5c58b8e6-c572-461e-893e-a8c05f20ba17,Temporal Mastery,nonRL,category:extra_turn
+c216b924-88ac-4853-9e95-0c345c09eeb6,Temporal Trespass,nonRL,category:extra_turn
+8485cfaa-1dbf-432b-b5d0-92a6aa6a329b,"Tergrid, God of Fright // Tergrid's Lantern",nonRL,game_changer_ever
+4aeafdf3-7828-4114-8c74-3bd46357caec,Tezzeret the Seeker,nonRL,category:tutor
+a660e7a0-0750-475d-a4bd-de5b37d53e97,Tezzeret's Betrayal,nonRL,category:tutor
+e22824cf-07a1-4c83-b6c4-9d8fcff3892f,"Tezzeret, Artifice Master",nonRL,category:tutor
+a9a84fbb-0972-4a3d-bdae-a3b01219b35d,"Thada Adel, Acquisitor",nonRL,category:tutor
+58b349ec-9987-4832-a8f3-8e92027ea75b,Thalia's Lancers,nonRL,category:tutor
+1de1b591-a73f-4974-b507-8c63e07a0868,Thassa's Oracle,nonRL,game_changer_ever
+5ce47fb9-4e4f-4419-af75-309d2743f5f9,The Caves of Androzani,nonRL,category:tutor
+2b5c62af-af5f-4beb-9688-19604ca46918,The Cruelty of Gix,nonRL,category:tutor
+6b3e1aaf-6909-400a-88f2-9e9fde9a0cf7,The Eleventh Hour,nonRL,category:tutor
+5611b70d-f8d1-4a8f-b9a2-a356264a7c46,The First Doctor,nonRL,category:tutor
+dbdd93d2-f2c6-43f9-93e6-2185c7df83bc,The Five Doctors,nonRL,category:tutor
+3aa83ed2-f48b-4ce6-a614-2c54ddf50538,The One Ring,nonRL,game_changer_ever
+69b409b3-fa16-4c79-8b46-215a7036ed46,The Tabernacle at Pendrell Vale,RL,game_changer_ever
+3437d504-bf62-4c27-b15f-f6330182ff7e,The World Tree,nonRL,category:tutor
+bb9e1d12-ebcc-4a8a-baef-9f69638a51cd,Thoughts of Ruin,nonRL,category:mld
+24108160-e72b-4451-b1b1-b2b3ac3ede85,Threats Undetected,nonRL,category:tutor
+b3f9da94-c822-49b8-a1fc-be82189206af,Three Dreams,nonRL,category:tutor
+f00e4df1-13fb-4514-8abb-92954068689a,Tiamat,nonRL,category:tutor
+4f2adfd0-c8ab-4bcc-ae55-cb0e798aec7f,Time of Need,nonRL,category:tutor
+3da5977a-36d4-4f32-ab9b-8b93809d818d,Time Sieve,nonRL,category:extra_turn
+72e56963-a9dd-44dc-a4d3-992b4d89dd28,Time Stretch,nonRL,category:extra_turn
+dbd6a94b-62ff-4a10-9d52-bdd90b26e425,Time Warp,nonRL,category:extra_turn
+99f8805f-6618-4838-a4e7-a3660e3b087f,Timesifter,nonRL,category:extra_turn
+d0896996-ee31-402e-b642-4e7cca4929fe,Timestream Navigator,nonRL,category:extra_turn
+46eefc72-2d9e-4389-8ae1-26d9ee472b5c,Tolaria West,nonRL,category:tutor
+382b7873-e78d-473b-8346-d92d16e8f634,Tooth and Nail,nonRL,category:tutor
+c3a1bb65-556a-4016-a06a-3894710cb190,Totem-Guide Hartebeest,nonRL,category:tutor
+dbe792f9-22be-4972-b418-99a6190c4421,Transmute Artifact,RL,category:tutor
+8aa0125c-29fe-4f31-985c-de2da3dbc602,Trapmaker's Snare,nonRL,category:tutor
+3df26058-c58d-4869-ae32-922d28c3aca2,Treasure Chest,nonRL,category:tutor
+0848bb49-5758-41d6-a3e8-0c62e1768f52,Treasure Mage,nonRL,category:tutor
+c2b51295-8820-425f-a517-55231123c7de,Tribute Mage,nonRL,category:tutor
+69d994f2-b8f6-425f-9655-977c2144d40c,Trinisphere,nonRL,game_changer_ever
+ffc95093-24a2-4616-a44a-24788e8df9c8,Trinket Mage,nonRL,category:tutor
+08afc0d7-192f-4ab6-b6a0-c4265cf5e225,Trophy Mage,nonRL,category:tutor
+51d7b287-90d5-4e3b-a82c-6b98996154e1,Trustworthy Scout,nonRL,category:tutor
+04dc2e9c-312c-4af8-950c-6a7ed859c9be,Twice Upon a Time // Unlikely Meeting,nonRL,category:extra_turn;category:tutor
+fe2afa18-54d0-4595-af27-256398793a42,Ugin's Nexus,nonRL,category:extra_turn
+d2043685-f091-444f-9c35-d238afa24d7b,Uncage the Menagerie,nonRL,category:tutor
+27e0948b-9916-473b-8d8c-a51bdfbc7457,Underworld Breach,nonRL,game_changer_ever
+134dfb35-0c32-4143-aa63-7701f406b59e,Unmarked Grave,nonRL,category:tutor
+0678beaf-564c-4e98-b45f-a544925683a1,Urborg Panther,nonRL,category:tutor
+4c6a0c30-b547-4eff-8ff4-0ca25803c076,Urza's Saga,nonRL,category:tutor
+fb4d99c2-daec-430a-9ca2-5a178a96618b,Urza's Sylex,nonRL,category:tutor
+e87906d2-db1a-4e19-b910-adb4eb339945,"Urza, Lord High Artificer",nonRL,game_changer_ever
+ededbdae-d9dc-4206-9335-d7158f2d7700,Vampiric Tutor,nonRL,game_changer_ever
+68b41a04-8cb0-4edf-b488-a219494453ae,"Varragoth, Bloodsky Sire",nonRL,category:tutor
+271b37b6-b60b-4687-bd82-ecacf3b66cb3,Vedalken Aethermage,nonRL,category:tutor
+b184d12d-41d8-4a74-99b1-8c7fced212f8,Verdant Crescendo,nonRL,category:tutor
+1440ec54-067e-479b-9196-edf84534a04e,Verdant Succession,nonRL,category:tutor
+7267ab16-2157-4b86-93ea-ca2c0fee064a,Vexing Puzzlebox,nonRL,category:tutor
+556dd333-4066-41f7-98f6-41794754de71,Vile Entomber,nonRL,category:tutor
+21bb3c03-c1c0-40ec-8df4-8d0054c3742b,Visage of Bolas,nonRL,category:tutor
+f6f927f3-dc3f-446c-aa7b-81048eb73243,Vivien on the Hunt,nonRL,category:tutor
+7256b03e-4fd5-4a0a-9b20-7b88870edfec,"Vivien, Monsters' Advocate",nonRL,category:tutor
+cb5aa38e-6a76-4c0c-be14-3c546acd353d,Vizier of the Anointed,nonRL,category:tutor
+dbf0ad03-ab31-49d2-89b1-05b45948a61f,"Vorinclex, Voice of Hunger",nonRL,game_changer_ever
+020c26ba-ed46-47c3-925c-b9f32500f503,Vraska's Scorn,nonRL,category:tutor
+c39e2046-173a-44b6-8e93-b22ede35485d,Vraska's Stoneglare,nonRL,category:tutor
+0ec36301-6282-49d4-85ea-6a46708e2f60,Walk the Aeons,nonRL,category:extra_turn
+9ab36915-b600-4970-961a-403f5da0dba1,Wanderwine Prophets,nonRL,category:extra_turn
+e376702a-f56e-4e47-aa8c-3f80384d12a9,War of the Last Alliance,nonRL,category:tutor
+26f39abe-ea0b-400d-b11c-03ee4cf50915,Wargate,nonRL,category:tutor
+574044cf-2e2f-4b5c-b4d1-cf05ba814ab2,Warrior's Oath,nonRL,category:extra_turn
+5b8b1f03-9e2e-40f2-97e0-c9fb8d780d56,Wave of Vitriol,nonRL,category:mld
+76587fa5-29eb-480f-a865-480cd39b1da7,Weird Harvest,nonRL,category:tutor
+4547625a-0caf-4ecc-a65f-0fd2cad70294,Welkin Hawk,nonRL,category:tutor
+152b91c9-cc07-4ca8-944f-9bc2242a2283,Whir of Invention,nonRL,category:tutor
+e6b27729-fea5-46c9-8624-07ba291791df,Whisper Squad,nonRL,category:tutor
+4fdde84f-4103-4209-a296-60d1bf94af65,Wild Pair,nonRL,category:tutor
+d4721c7e-1a55-42cf-99c9-9118e386f48b,Wild Research,nonRL,category:tutor
+0da68ca2-07fd-4359-95a9-fb2f815e6ed0,Wildfire,nonRL,category:mld
+02598a35-1b11-4abe-89cd-fc44c8c36c15,"Winota, Joiner of Forces",nonRL,game_changer_ever
+1dcbd583-3388-4b34-a7cd-131648aa6abd,Winter Orb,nonRL,category:mld
+7a838374-fc40-4fb6-9d38-a96f01e7038a,Wirewood Herald,nonRL,category:tutor
+81c70ae7-3c18-4c9b-8505-e4db9e0e6518,Wishclaw Talisman,nonRL,category:tutor
+5859fd59-8732-414a-8932-007980af495d,Woodland Bellower,nonRL,category:tutor
+e8863518-0bfa-49c3-8c6e-6c9116a81051,Worldly Tutor,nonRL,game_changer_ever
+17abf8c6-70b6-4877-a0f2-a87b22fb2828,Wormfang Manta,nonRL,category:extra_turn
+7e484372-a052-4df6-a6b2-2c6accccabef,Wretched Throng,nonRL,category:tutor
+c4bf4397-22e5-458d-b9d1-3f3a0a27e9e5,Yanling's Harbinger,nonRL,category:tutor
+7f4b0233-a2b0-41a2-8448-2df1f845148c,"Yisan, the Wanderer Bard",nonRL,category:tutor
+a7043fbd-1dfd-42cf-be4b-cc343d0949e5,"Yuriko, the Tiger's Shadow",nonRL,game_changer_ever
+3aeb28ac-8ed2-4a90-a631-d84361ac6acc,Zirilan of the Claw,RL,category:tutor
+d7950018-d744-48a8-81aa-0d8384703f48,Zur the Enchanter,nonRL,category:tutor

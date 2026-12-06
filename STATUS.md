@@ -12,3 +12,4 @@ Claim a workstream before starting it, and update its row when you stop.
 | WS-F | Pilot v1 (scrapers/pilot.py): Scryfall fields, Goldfish + PriceCharting page structure, MTGTop8 robots | `main` | Claude (setup session) + chud runs it | script ready |
 | WS-S | Goldfish scraper (scrapers/goldfish.py), blind; 66 ever-listed GCs first | `main` | Claude (coverage session) + chud runs it | gc_ever pulled 2026-12-05; `same_card` fix applied; findings in `prereg/coverage/goldfish_gc_ever_findings.md` |
 | WS-M | Goldfish → Scryfall printing map (scrapers/map_scryfall.py), metadata only, reads the pilot's local Scryfall bulk | `main` | Claude (coverage session) + chud runs it | done for gc_ever (2026-12-06); rerun per donor batch |
+| WS-D1 | Donor frame (PREREG 13e): Scryfall bulk → frame, category match lists, legality-change table | `ws/donor-frame` | Claude (phase-D session) + chud runs it | done 2026-12-06: 25,560 cards, seed a08f8edd…; merged |

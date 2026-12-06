@@ -1,0 +1,60 @@
+oracle_id,card,category,action,reason,date
+4e7a8817-1a66-45c3-ade9-eac79b40b89f,"Emrakul, the Promised End",extra_turn,keep,gives an opponent the extra turn as a drawback; the bracket category is extra turns for yourself,2026-12-06
+c0a18a53-d520-4795-9b3b-0f93bcf35848,Eon Frolicker,extra_turn,keep,gives an opponent the extra turn as a drawback; the bracket category is extra turns for yourself,2026-12-06
+c02fdb2e-10bb-49fc-bce0-b31b6fad8e38,Bitter Ordeal,tutor,keep,"searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor",2026-12-06
+8daed4d8-1a43-4452-85dd-51b320714489,Denying Wind,tutor,keep,"searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor",2026-12-06
+f8526509-2e14-4ac0-b1de-cf4ee7d4f875,Earwig Squad,tutor,keep,"searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor",2026-12-06
+36e937a9-e15e-4404-bcdd-c2b0943a34ad,Extract,tutor,keep,"searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor",2026-12-06
+3abd345a-69a5-486e-ada9-dd1ca0decc28,Haunting Echoes,tutor,keep,"searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor",2026-12-06
+60e59923-ecd9-457e-b772-693138e05ab2,Hide // Seek,tutor,keep,"searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor",2026-12-06
+8783a94a-d0b2-4291-a550-dbcf8e16bf4b,Jester's Cap,tutor,keep,"searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor",2026-12-06
+0c1d5e6b-f6b6-4dc6-9bc1-3cc00b78da36,Life's Finale,tutor,keep,"searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor",2026-12-06
+0f07d3d0-1f79-4d50-ab3e-f9dc5ef59482,Neverending Torment,tutor,keep,"searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor",2026-12-06
+68abaca6-a86a-46e3-b5b8-9860bb6425d2,Rootwater Thief,tutor,keep,"searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor",2026-12-06
+e3d08582-85ba-48c4-a453-4a5a385a0c3e,Sadistic Sacrament,tutor,keep,"searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor",2026-12-06
+4460962e-c9cd-4cfd-b227-4278ee636206,Supreme Inquisitor,tutor,keep,"searches another player's library only to exile or mill cards; no card reaches you, so it is disruption, not a tutor",2026-12-06
+671a8509-3b6e-499c-a744-ff8b3c2b6e6a,Head Games,tutor,keep,"picks cards from an opponent's library for that opponent's hand; disruption, no card reaches you",2026-12-06
+bcc797b9-d2e5-4fde-8d80-c890c871f344,Jester's Mask,tutor,keep,"picks cards from an opponent's library for that opponent's hand; disruption, no card reaches you",2026-12-06
+6fb45c80-0b6a-4283-a8e6-185b8e4bc756,Boldwyr Heavyweights,tutor,keep,only opponents may search; no card reaches you,2026-12-06
+c9640b04-9751-46d5-b7bf-5b8a8ecf145f,Foresight,tutor,keep,exiles cards from your own library with no way to use them (deck thinning); no card reaches you,2026-12-06
+541f13aa-a1ed-453a-b719-82daef1be607,Manipulate Fate,tutor,keep,exiles cards from your own library with no way to use them (deck thinning); no card reaches you,2026-12-06
+3cfb4977-5b6d-4220-9c54-70920b3087ed,Selective Memory,tutor,keep,exiles cards from your own library with no way to use them (deck thinning); no card reaches you,2026-12-06
+d0a493af-551e-4475-af5d-ec4e080728cb,Myr Incubator,tutor,keep,exiles artifact cards from your library to make tokens; no card reaches you,2026-12-06
+12684e95-2652-4c3c-b2c7-021b62344d77,Grim Reminder,tutor,keep,reveals a card and leaves it in the library; no card reaches you,2026-12-06
+80ea63fd-691a-45ba-a4bf-862e5ec2922d,Aether Searcher,tutor,exclude,"searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording",2026-12-06
+8fea91ee-5849-4c46-8198-fd383d9a55e8,Arachnus Spinner,tutor,exclude,"searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording",2026-12-06
+79eed0c6-1853-4032-9d12-aebf5e15e78c,Boonweaver Giant,tutor,exclude,"searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording",2026-12-06
+58ad45fc-b625-4484-8d49-ebc42db9040a,"Chandra, Heart of Fire",tutor,exclude,"searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording",2026-12-06
+dc7929cb-50a9-4662-a106-c415fc03a1a9,Dark Supplicant,tutor,exclude,"searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording",2026-12-06
+721eb5a2-d7cf-4db0-8013-ef3f596c52a5,Doomsday,tutor,exclude,"searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording",2026-12-06
+0635ab65-fc1a-4e43-9e11-3a1ad3093830,Ecological Appreciation,tutor,exclude,"searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording",2026-12-06
+5a682ec5-78e6-4238-b5c2-e94b7a8f8066,Gate to the Afterlife,tutor,exclude,"searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording",2026-12-06
+b38adaac-3714-4348-9fec-cb2e2ad518b1,"Mishra, Artificer Prodigy",tutor,exclude,"searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording",2026-12-06
+b8739fc4-6308-4e49-be2e-d9d92d890ee1,Runed Crown,tutor,exclude,"searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording",2026-12-06
+b184d12d-41d8-4a74-99b1-8c7fced212f8,Verdant Crescendo,tutor,exclude,"searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording",2026-12-06
+9794e31f-e73d-4aa0-a421-dc496080c987,Invasion of Arcavios // Invocation of the Founders,tutor,exclude,"searches your library (with other zones) for a nonland card that you get; the strict pattern misses the 'graveyard, hand, and/or library' or 'library and graveyard' wording",2026-12-06
+2088e791-9ce5-4e97-a4ce-f51adaa3f42b,Cyclone Summoner,mld,keep,"destroys or bounces all permanents except lands; lands are spared, so it is not land denial",2026-12-06
+5f815e69-fdd6-4186-9317-25f5c7e0b08e,Elspeth Tirel,mld,keep,"destroys or bounces all permanents except lands; lands are spared, so it is not land denial",2026-12-06
+78541a40-c27a-49c0-aa3e-5a48b97065f0,Scourglass,mld,keep,"destroys or bounces all permanents except lands; lands are spared, so it is not land denial",2026-12-06
+650ed75c-20b0-45b8-a4d4-813e0369aaf1,Elesh Norn // The Argent Etchings,mld,keep,"destroys or bounces all permanents except lands; lands are spared, so it is not land denial",2026-12-06
+fe6ff20b-5e4d-44d5-b011-c6e512169294,Mungha Wurm,mld,keep,restricts only its controller's untapping; denies no other player's lands,2026-12-06
+16fe1f04-9bbf-43a3-ab14-395fdf4a3a43,Akki Blizzard-Herder,mld,keep,"each player (or opponent) sacrifices one land; the WotC definition requires several lands, or four or more per player",2026-12-06
+9fc74fc9-bb02-4d9e-bb8e-f44f219d8946,Hurloon Shaman,mld,keep,"each player (or opponent) sacrifices one land; the WotC definition requires several lands, or four or more per player",2026-12-06
+bbcd2045-cf51-4346-a561-ebae8ffdc181,Razing Snidd,mld,keep,"each player (or opponent) sacrifices one land; the WotC definition requires several lands, or four or more per player",2026-12-06
+0fa0f562-e66f-4630-890a-9a4ae24fd6c0,Tremble,mld,keep,"each player (or opponent) sacrifices one land; the WotC definition requires several lands, or four or more per player",2026-12-06
+634ec9d3-24c9-4090-a087-2624b6d5bf5b,Yawning Fissure,mld,keep,"each player (or opponent) sacrifices one land; the WotC definition requires several lands, or four or more per player",2026-12-06
+a7df5dc0-2564-4288-bc53-59affd896f79,Catch // Release,mld,keep,"each player (or opponent) sacrifices one land; the WotC definition requires several lands, or four or more per player",2026-12-06
+3e229329-65e4-4240-959a-b97b26908c0e,From the Ashes,mld,keep,each destroyed land is replaced by a basic land; the WotC definition covers denial 'without replacing them',2026-12-06
+94fac5fe-97d5-4c12-a80c-8efff9d853ae,Blood Moon,mld,exclude,named as mass land denial in WotC's 'Introducing Commander Brackets Beta' (2025-02-11),2026-12-06
+05c2dec2-d2f7-4036-b91f-4fccba10a8bb,Back to Basics,mld,exclude,"keeps every nonbasic land tapped, the same scope as Blood Moon, which WotC names; definition: 'keep lands tapped'",2026-12-06
+d2aaf485-8c74-4a27-b80b-f600c20d8b9c,"Hokori, Dust Drinker",mld,exclude,lands don't untap during their controllers' untap steps; definition: 'keep lands tapped',2026-12-06
+d4cbf380-1a05-48ea-9187-de931b00866d,Rising Waters,mld,exclude,lands don't untap during their controllers' untap steps; definition: 'keep lands tapped',2026-12-06
+98b88734-09e2-4209-a787-9b5b345391f9,Mana Vortex,mld,exclude,each player sacrifices a land every upkeep; definition: 'regularly destroy' lands,2026-12-06
+fb5ec55d-4a35-432a-be6e-c295f1b2e603,Naked Singularity,mld,exclude,changes the mana every basic-typed land produces; definition: 'change what mana is produced by four or more lands per player',2026-12-06
+2c6f9fdb-ee27-4cd8-9d4d-1ea8b2830f73,Reality Twist,mld,exclude,changes the mana every basic-typed land produces; definition: 'change what mana is produced by four or more lands per player',2026-12-06
+6800d01c-345d-4932-a2a4-8df0fb1902f2,Magus of the Moon,mld,exclude,"'Nonbasic lands are Mountains', the same text as Blood Moon, which WotC names as mass land denial",2026-12-06
+4013b4c2-c9ed-4d14-90f0-97214ec1fded,Contamination,mld,exclude,every land (or every nonbasic land) produces only one kind of mana; definition: 'change what mana is produced by four or more lands per player',2026-12-06
+dd821fca-79a0-48a9-b1cf-5a496bc04f65,Infernal Darkness,mld,exclude,every land (or every nonbasic land) produces only one kind of mana; definition: 'change what mana is produced by four or more lands per player',2026-12-06
+e0587218-206e-41ed-af3c-f06b7a668e90,Ritual of Subdual,mld,exclude,every land (or every nonbasic land) produces only one kind of mana; definition: 'change what mana is produced by four or more lands per player',2026-12-06
+5a51b168-02d1-4eb4-8ccc-614ab6f6cffa,Storm Cauldron,mld,exclude,returns every land tapped for mana to its owner's hand; definition: 'regularly ... bounce lands',2026-12-06
+3a3cec13-4766-40d2-88e0-41bcdd5249e9,Burning of Xinye,mld,exclude,target opponent destroys four of their lands; definition: destroy 'four or more lands per player',2026-12-06

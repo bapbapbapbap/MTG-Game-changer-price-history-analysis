@@ -16,3 +16,7 @@ in-study cards) before the prereg is frozen: date, who saw it, what was seen, an
 
 ## Since the repo was created
 - 2026-12-06 · chud · eBay Product Research summaries and charts for the 66 ever-listed Game Changers were on screen during the hand-saves; not studied · eBay Seller Hub
+
+## Recovered after the freeze
+- 2026-12-06 · chud · Prior expectations, written after the eBay hand-saves above (pages on screen, not studied): expected the list to raise demand and prices a lot; believes prices have not uniformly jumped, and some probably fell with reprints; believes the list now works as a soft ban by convention (he no longer brews with listed cards online unless building with best-in-slot everything). · own play and observation
+  - Provenance: written by chud on 2026-12-06 before the freeze, in his local copy. A git autostash conflict kept it out of the frozen commit (d19d24b, tag `prereg-v1`). Recovered unchanged from that stash on 2026-12-06 and logged in `prereg/DEVIATIONS.md`.

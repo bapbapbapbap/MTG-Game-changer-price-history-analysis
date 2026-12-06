@@ -16,3 +16,8 @@
   - **Correction (2026-12-06):** Trouble in Pairs and Trinisphere were also added at launch and removed (Apr 22 2025), so they are reversal candidates too. Whether each card enters H4 is decided by the window rules in `prereg/PREREG.md` 13b/13d.
 - **Primary organic events:** Apr 22 2025 (18 adds, 2 removes), Oct 21 2025 (10 removes), Feb 9 2026 (1 add).
 - **Ever-listed cards to scrape:** 65 (+ Lutri as a descriptive comparison).
+
+## Commander legality changes since 2023-01-01 (`commander_legality_changes.csv`)
+Feeds the donor-frame rule "no Commander legality change since 2023-01-01" (PREREG 13e). One row per card per change, from the WotC announcement (URL in the CSV): 2024-09-23 (4 bans), 2025-04-22 (5 unbans, all onto the Game Changers list), 2026-02-09 (Biorhythm; Lutri unbanned but still banned as a companion). The Commander RC's 2023 quarterly updates (January, May, June, August) and its February 2024 update made no card changes. No Commander change in the WotC B&R posts through 2026-11-30. **A Commander update is scheduled for 2026-12-14:** add any changes from it here (and any Game Changers change to `timeline.csv`) before the donor frame is built.
+
+Only Lutri is removed from the frame by this file alone: the four 2024 bans are not Commander-legal, and the other six cards were ever on the list. `scrapers/donor_frame.py` cross-checks each row's latest status against Scryfall.

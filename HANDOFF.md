@@ -25,6 +25,11 @@ Then: tag `prereg-v1`, file on OSF with the tag's commit hash.
 
 ## After the freeze (phase D, in order)
 1. Donor frame from Scryfall bulk (13e), category-pattern match lists to `prereg/coverage/`.
+   **Done 2026-12-06.** Frame `prereg/coverage/donor_frame_2026-12-06.csv`: 25,560 cards (RL 525,
+   nonRL 25,035), from the 2026-12-06 Scryfall bulk (manifest committed). 59 category corrections with reasons
+   (`donor_category_corrections.csv`, method in `donor_category_review_2026-12-06.md`).
+   **Draw seed = SHA-256 of the frame file: `a08f8edd20534dd458171365fe5cd9eb92aa01384c950ad058cd5dc3f998dbf0`.**
+   Never rebuild this file: a new frame means a new seed and a logged deviation.
 2. Floor, ceiling, d, strata from Game Changer pre-windows (13f–g) — script, no human choice.
 3. Draw donors (seed = SHA-256 of frame file, committed first); Goldfish scrape; top up to J ≥ 39 per segment.
 4. **Donor eBay pages before 2027-02-11** (pre-launch weeks start leaving eBay's 3-year window then).
@@ -32,6 +37,15 @@ Then: tag `prereg-v1`, file on OSF with the tag's commit hash.
 6. MTGTop8 play data (Play60). Terms checked: no ToS found; crawl-delay 5.
 7. Reference sample for Δ (item 20), out-of-study cards only.
 8. Then phase E: positive control → placebo power check → H1–H4, H6 → robustness → exploratory.
+
+## Flag: the 2026-12-14 Commander update
+Add any changes to `data/membership/` once it's out (13b needs them). If it changes the Game Changers list,
+it is a "next list event" for the February 2026 stack: 13b ends a post-window the day before the next list
+event's lead window (2026-10-12), giving 35 weeks instead of the 42 computed in PREREG 13b from the timeline
+at freeze. That is the rule as written, not a deviation; the paper reports the changed horizon. Gap no rule
+covers: a Dec 14 *ban* of a framed donor (a ban is not a Game Changers status change) would need a
+DEVIATIONS entry.
+Steps 5–7 (reveal dates, MTGTop8, reference sample) don't depend on the frame and can go first.
 
 ## Pilot facts (`prereg/pilot/findings_*.md`)
 - **Goldfish:** `/price_history_component?card_uuid=…&type=paper` with the XHR header gives daily history
