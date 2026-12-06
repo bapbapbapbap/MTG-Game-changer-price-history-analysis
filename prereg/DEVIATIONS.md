@@ -16,12 +16,12 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   starts after it ends, which 13b cannot use. For a set code with one release date the two readings are identical.
   Outcomes seen: none (no prices read; found from the metadata run `reveal_dates_2026-12-06_summary.md`).
   Effect: the frozen-text date is kept per printing as `reveal_date_asfrozen` in
-  `prereg/coverage/reveal_printings_<tag>.csv`, and the summary counts how many printings differ. Pending chud's sign-off.
+  `prereg/coverage/reveal_printings_<tag>.csv`, and the summary counts how many printings differ.
 - **D3 · 2026-12-06 · reveal date capped at release.** A reveal date later than the printing's `released_at` is set to
   `released_at`. Why: a printing can't be revealed after it is on sale; 42 printings carry a `previewed_at` after
   release (mostly Secret Lair and promo printings, some by a year, which looks like a data error), and a gap over
   93 days inverts the supply interval. Outcomes seen: none. Effect: listed in the summary; flagged `reveal_capped`.
-  Pending chud's sign-off.
+ 
 - **Clarification, no change · 2026-12-06 · The List counts as a primary supply event.** 13b's basis sentence says
   "The List-style" printings have no documented supply effect, but the operative rule is the `set_type` list, and
   Scryfall types The List (`plst`) as `masters`, which is on it. The rule is applied as written: `plst` printings

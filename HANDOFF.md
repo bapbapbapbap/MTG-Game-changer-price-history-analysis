@@ -40,7 +40,7 @@ Then: tag `prereg-v1`, file on OSF with the tag's commit hash.
    this), `reveal_sets_2026-12-06.csv`, `reveal_dates_2026-12-06_summary.md`. Tier-3 article dates for 7 groups in
    `data/supply/collecting_articles.csv`. Deviations **D2** (tier 2 per set × release date) and **D3** (reveal capped
    at release), plus two clarifications (The List counts as primary; how the Collecting article is matched), are in
-   `prereg/DEVIATIONS.md`, **awaiting chud's sign-off**; merge the PR after it.
+   `prereg/DEVIATIONS.md` (fixes made under the rule, no outcomes seen; chud: these are Claude's to settle).
 6. MTGTop8 play data (Play60). Terms checked: no ToS found; crawl-delay 5.
 7. Reference sample for Δ (item 20), out-of-study cards only.
 8. Then phase E: positive control → placebo power check → H1–H4, H6 → robustness → exploratory.
@@ -70,11 +70,9 @@ Steps 5–7 (reveal dates, MTGTop8, reference sample) don't depend on the frame 
 - Bulk-index lookup: Scryfall's `/bulk-data` entry may lack the download key; `donor_frame.py` and
   `pilot.py` both fall back to the entry's own `uri`.
 
-## Hold (2026-12-06): EDHREC addendum
-chud is drafting an addendum (another chat) that adds EDHREC data. Before step 2 (floor/d/strata) or the donor draw,
-check whether it changes the frame, matching or strata. It is a post-freeze change: log it in `prereg/DEVIATIONS.md`
-(or as an OSF amendment), say whether any in-study prices were seen (EDHREC card pages show prices), and write the rule
-before pulling EDHREC data for in-study cards. The reveal-date table does not depend on it.
+## EDHREC (Amendment 1, WS-E)
+`prereg/AMENDMENT-1.md` adds an exploratory first stage only; EDHREC values enter no confirmatory step, so step 2
+and the donor draw don't wait on it. To be filed as `amend-1` + OSF update by 2026-12-13.
 
 ## Working style that worked
 chud runs every script from PowerShell (Python 3.14.2) and pushes. Claude reads results from the repo.
