@@ -12,7 +12,11 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
   and `prereg/OPEN.md` with every decision settled and its basis (rule, convention, or lean + sensitivity).
   `prereg/analysis-plan-draft.md` is superseded.
 
-## Before the freeze (chud)
+## Freeze
+- **`prereg-v1` tagged by chud 2026-12-06** on commit `d19d24b1a42b8c00f54f224856320a56b4b59c72` (tag object `c1e4fdae…`).
+- **Still blind until the OSF registration is filed** (CLAUDE.md §1). chud's ORCID: 0009-0003-3482-9888 (goes in OSF metadata; the frozen file says none yet).
+
+## Before the freeze (chud) — done except OSF filing
 1. Sign off on `prereg/OPEN.md` (table) and `prereg/PREREG.md`.
 2. Add your own lines to `prereg/knowledge-log.md`.
 3. OSF account. Default: public at filing, no embargo.
