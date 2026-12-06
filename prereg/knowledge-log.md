@@ -9,7 +9,8 @@ in-study cards) before the prereg is frozen: date, who saw it, what was seen, an
 - 2026-12-05 · chud + Claude · Directional claim: TCGplayer price-trend posts (Mar 2025) say listed cards rose after the Feb 11 launch · TCGplayer articles
 - 2026-12-05 · chud + Claude · Anecdotes of banned cards rising (Oko, Field of the Dead) · StarCityGames
 - 2026-12-05 · chud + Claude · Mota (2026) reprint effect sizes. Different data, but it shapes expectations.
-- standing · chud · General knowledge of the MTG market as an active player and collector. **chud: add specifics (cards whose price moves around list events you recall).**
+- standing · chud · General knowledge of the MTG market as an active player and collector. Price moves of specific cards around list events: **none recalled** (stated 2026-12-06).
+- within ~2 years before 2026-12-06, date not recalled · chud · Smothering Tithe at about $50, checked to see the gain on his own copy bought at about $7; not tied to any list event · personal check (printing and site not recalled)
 - standing · chud · Player position: has described Game Changers as soft-banned by convention; cut Worldly Tutor and Rhystic Study from his The Ur-Dragon and Estrid, the Masked decks, but still runs Game Changers in other decks; would like Rhystic Study banned · personal (stated 2026-12-06)
 - standing · chud · Holdings: owns in-study cards, including Rhystic Study (in trade binder); trades singles · personal (stated 2026-12-06)
 
