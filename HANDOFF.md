@@ -27,8 +27,9 @@ Then: tag `prereg-v1`, file on OSF with the tag's commit hash.
 1. Donor frame from Scryfall bulk (13e), category-pattern match lists to `prereg/coverage/`.
    **Script ready (2026-12-06): `scrapers/donor_frame.py`** (branch `ws/donor-frame`), tested on a synthetic
    bulk. Banlist changes since 2023 are in `data/membership/commander_legality_changes.csv`.
-   **Run it on or after 2026-12-15**, after the 2026-12-14 Commander update is added to `data/membership/`
-   (it stops if Scryfall shows a Game Changer the timeline lacks). Then Claude checks the match lists and
+   **Run it now (decided 2026-12-06):** the prereg fixes no frame date, and the frozen 13b rules already
+   handle a Dec 14 change for any donor (its windows end at its own status change's lead window), so waiting
+   would add a post-freeze choice. The script stops if Scryfall shows a Game Changer the timeline lacks. Then Claude checks the match lists and
    near-miss lists against the category definitions, writes `prereg/coverage/donor_category_corrections.csv`
    (plain fits/misfits only, with reasons), and chud reruns offline with `--bulk`. That frame file is
    committed; its SHA-256 is the draw seed.
@@ -41,10 +42,12 @@ Then: tag `prereg-v1`, file on OSF with the tag's commit hash.
 8. Then phase E: positive control → placebo power check → H1–H4, H6 → robustness → exploratory.
 
 ## Flag: the 2026-12-14 Commander update
-If it changes the Game Changers list, it is a "next list event" for the February 2026 stack. 13b ends a
-post-window the day before the next list event's lead window (2026-10-12), so the February stack would get
-35 weeks, not the 42 stated in PREREG 13b. Lean: run the rule as written and log the changed horizon in
-`prereg/DEVIATIONS.md`, with the note that no outcome had been seen. chud decides once the update is out.
+Add any changes to `data/membership/` once it's out (13b needs them). If it changes the Game Changers list,
+it is a "next list event" for the February 2026 stack: 13b ends a post-window the day before the next list
+event's lead window (2026-10-12), giving 35 weeks instead of the 42 computed in PREREG 13b from the timeline
+at freeze. That is the rule as written, not a deviation; the paper reports the changed horizon. Gap no rule
+covers: a Dec 14 *ban* of a framed donor (a ban is not a Game Changers status change) would need a
+DEVIATIONS entry.
 Steps 5–7 (reveal dates, MTGTop8, reference sample) don't depend on the frame and can go first.
 
 ## Pilot facts (`prereg/pilot/findings_*.md`)
