@@ -25,14 +25,11 @@ Then: tag `prereg-v1`, file on OSF with the tag's commit hash.
 
 ## After the freeze (phase D, in order)
 1. Donor frame from Scryfall bulk (13e), category-pattern match lists to `prereg/coverage/`.
-   **Script ready (2026-12-06): `scrapers/donor_frame.py`** (branch `ws/donor-frame`), tested on a synthetic
-   bulk. Banlist changes since 2023 are in `data/membership/commander_legality_changes.csv`.
-   **Run it now (decided 2026-12-06):** the prereg fixes no frame date, and the frozen 13b rules already
-   handle a Dec 14 change for any donor (its windows end at its own status change's lead window), so waiting
-   would add a post-freeze choice. The script stops if Scryfall shows a Game Changer the timeline lacks. Then Claude checks the match lists and
-   near-miss lists against the category definitions, writes `prereg/coverage/donor_category_corrections.csv`
-   (plain fits/misfits only, with reasons), and chud reruns offline with `--bulk`. That frame file is
-   committed; its SHA-256 is the draw seed.
+   **Done 2026-12-06.** Frame `prereg/coverage/donor_frame_2026-12-06.csv`: 25,560 cards (RL 525,
+   nonRL 25,035), from the 2026-12-06 Scryfall bulk (manifest committed). 59 category corrections with reasons
+   (`donor_category_corrections.csv`, method in `donor_category_review_2026-12-06.md`).
+   **Draw seed = SHA-256 of the frame file: `a08f8edd20534dd458171365fe5cd9eb92aa01384c950ad058cd5dc3f998dbf0`.**
+   Never rebuild this file: a new frame means a new seed and a logged deviation.
 2. Floor, ceiling, d, strata from Game Changer pre-windows (13f–g) — script, no human choice.
 3. Draw donors (seed = SHA-256 of frame file, committed first); Goldfish scrape; top up to J ≥ 39 per segment.
 4. **Donor eBay pages before 2027-02-11** (pre-launch weeks start leaving eBay's 3-year window then).
