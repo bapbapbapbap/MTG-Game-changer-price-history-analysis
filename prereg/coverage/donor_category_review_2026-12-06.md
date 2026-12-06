@@ -25,5 +25,9 @@ The first MLD near-miss net needed an action verb, so it could not catch the def
 A second net for mana-changing text was added to `scrapers/donor_frame.py` (review aid only; it
 excludes nothing) before the review was finished.
 
+## Rounds
+- Round 1: all extra-turn and tutor matches and near-misses; MLD matches; MLD near-misses from the first net. 53 corrections.
+- Round 2 (after the rerun with the second net): all 368 MLD near-misses. 6 more corrections. Review closed.
+
 ## Corrections
 `donor_category_corrections.csv`, one row per card, each with its reason.

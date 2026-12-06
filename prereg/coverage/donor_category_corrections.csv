@@ -52,3 +52,9 @@ d4cbf380-1a05-48ea-9187-de931b00866d,Rising Waters,mld,exclude,lands don't untap
 98b88734-09e2-4209-a787-9b5b345391f9,Mana Vortex,mld,exclude,each player sacrifices a land every upkeep; definition: 'regularly destroy' lands,2026-12-06
 fb5ec55d-4a35-432a-be6e-c295f1b2e603,Naked Singularity,mld,exclude,changes the mana every basic-typed land produces; definition: 'change what mana is produced by four or more lands per player',2026-12-06
 2c6f9fdb-ee27-4cd8-9d4d-1ea8b2830f73,Reality Twist,mld,exclude,changes the mana every basic-typed land produces; definition: 'change what mana is produced by four or more lands per player',2026-12-06
+6800d01c-345d-4932-a2a4-8df0fb1902f2,Magus of the Moon,mld,exclude,"'Nonbasic lands are Mountains', the same text as Blood Moon, which WotC names as mass land denial",2026-12-06
+4013b4c2-c9ed-4d14-90f0-97214ec1fded,Contamination,mld,exclude,every land (or every nonbasic land) produces only one kind of mana; definition: 'change what mana is produced by four or more lands per player',2026-12-06
+dd821fca-79a0-48a9-b1cf-5a496bc04f65,Infernal Darkness,mld,exclude,every land (or every nonbasic land) produces only one kind of mana; definition: 'change what mana is produced by four or more lands per player',2026-12-06
+e0587218-206e-41ed-af3c-f06b7a668e90,Ritual of Subdual,mld,exclude,every land (or every nonbasic land) produces only one kind of mana; definition: 'change what mana is produced by four or more lands per player',2026-12-06
+5a51b168-02d1-4eb4-8ccc-614ab6f6cffa,Storm Cauldron,mld,exclude,returns every land tapped for mana to its owner's hand; definition: 'regularly ... bounce lands',2026-12-06
+3a3cec13-4766-40d2-88e0-41bcdd5249e9,Burning of Xinye,mld,exclude,target opponent destroys four of their lands; definition: destroy 'four or more lands per player',2026-12-06
