@@ -24,6 +24,7 @@ Usage (PowerShell, from the repo root)
 import argparse
 import csv
 import email
+import json
 import re
 import sys
 import urllib.parse
@@ -50,9 +51,28 @@ def load_cards():
 
 
 def read_mhtml(path):
-    msg = email.message_from_binary_file(open(path, "rb"), policy=policy.default)
-    url = msg.get("Snapshot-Content-Location") or ""
-    html = next((p.get_content() for p in msg.walk() if p.get_content_type() == "text/html"), "")
+    """Return (search URL, page HTML) from a Chrome single-file save (.mhtml, or .txt with the same
+    content) or a "Webpage, Complete" save (.htm). An .htm has no URL header, so the search is
+    rebuilt from the page's own embedded queryParams."""
+    with open(path, "rb") as f:
+        head = f.read(4096)
+    if b"Snapshot-Content-Location" in head or b"MIME-Version" in head:
+        msg = email.message_from_binary_file(open(path, "rb"), policy=policy.default)
+        url = msg.get("Snapshot-Content-Location") or ""
+        html = next((p.get_content() for p in msg.walk() if p.get_content_type() == "text/html"), "")
+        return url, html
+    html = open(path, encoding="utf-8", errors="replace").read()
+    m = re.search(r'"queryParams":(\{.*?\})', html)
+    url = ""
+    if m:
+        try:
+            qp = json.loads(m.group(1))
+            keep = ["marketplace", "keywords", "dayRange", "endDate", "startDate", "categoryId",
+                    "offset", "limit", "tabName", "tz"]
+            url = "https://www.ebay.com/sh/research?" + urllib.parse.urlencode(
+                {k: qp[k] for k in keep if k in qp})
+        except ValueError:
+            pass
     return url, html
 
 
@@ -139,7 +159,7 @@ def main():
     a = ap.parse_args()
     raw = REPO / "data" / "raw" / "ebay" / a.run
     # Chrome sometimes saves the single-file page with a .txt extension; the content is the same.
-    files = sorted(p for p in raw.iterdir() if p.suffix.lower() in (".mhtml", ".mht", ".txt"))
+    files = sorted(p for p in raw.iterdir() if p.suffix.lower() in (".mhtml", ".mht", ".txt", ".htm", ".html"))
     print(f"eBay parse, run {a.run}: {len(files)} saved pages in {raw.relative_to(REPO)}")
     if not files:
         print("Nothing to do. Save the pages into that folder first.")
