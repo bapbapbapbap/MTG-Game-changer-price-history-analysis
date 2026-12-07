@@ -54,6 +54,9 @@ Then: tag `prereg-v1`, file on OSF with the tag's commit hash.
    at release), plus two clarifications (The List counts as primary; how the Collecting article is matched), are in
    `prereg/DEVIATIONS.md` (fixes made under the rule, no outcomes seen; chud: these are Claude's to settle).
 6. MTGTop8 play data (Play60). Terms checked: no ToS found; crawl-delay 5.
+   **Scraper ready 2026-12-07:** probe run (form = POST /search, 25 rows/page, rank + date per row);
+   `scrapers/mtgtop8.py cards` (numerator, run first) then `decks` (denominator, only the format-months a study card
+   needs). Play60 itself is computed in phase E from `data/derived/mtgtop8/`. Readings: DEVIATIONS 2026-12-07.
 7. Reference sample for Δ (item 20), out-of-study cards only.
 8. Then phase E: positive control → placebo power check → H1–H4, H6 → robustness → exploratory.
 
