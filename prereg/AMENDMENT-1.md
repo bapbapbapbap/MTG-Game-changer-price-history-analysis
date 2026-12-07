@@ -53,12 +53,19 @@ first list event, which makes a pre/post series feasible.
 - **Weekly series** on each stack's week grid (PREREG 12): I_ct = the inclusion of the latest
   HTTP-200 capture on or before the week's last day, if that capture is at most **G** days old;
   otherwise the week is missing. No interpolation.
-- **G rule [rule].** Counting only captures up to S, G = the smallest value in {14, 28, 56, 91} days at which at least 70% of the
-  treated Game Changer card-events **and** at least 70% of donor-frame card-events in the primary
-  stacks (April 2025, October 2025, February 2026) have at least one covered week in the nominal
-  pre-window and one in the nominal post-window. Computed from capture dates only by
-  `edhrec_wayback.py coverage`. Result: ⟨coverage: G = …⟩. If no candidate qualifies, A3–A5 are not
-  run (A7). Sensitivity: the next larger candidate.
+- **G rule [rule].** Counting only captures up to S, G = the smallest value in {14, 28, 56, 91} days
+  at which at least 70% of the treated Game Changer card-events **and** at least 70% of the **drawn
+  donors'** card-events in the primary stacks (April 2025, October 2025, February 2026) have at least
+  one covered week in the nominal pre-window and one in the nominal post-window. Computed from capture
+  dates only (`edhrec_wayback.py coverage`), after the donor draw (PREREG 13g) and before any EDHREC
+  value for an in-study card is read. If no candidate qualifies, A3–A5 are not run (A7). Sensitivity:
+  the next larger candidate.
+  *History (2026-12-07, before filing):* the draft computed this on the whole donor frame (25,560
+  cards). Coverage report `prereg/coverage/edhrec_wayback_summary_2026-12-06.md`: Game Changers
+  qualify at G = 28 or more (100% at G = 91), the frame at no candidate (37–51% at G = 91; median 3–4
+  capture-days per card; 15% never captured). The analysis uses only the drawn donors, which sit above
+  the price floor and are likely captured more often than the average frame card, so the rule now
+  checks the units the analysis uses. Changed on capture metadata only.
 - **The two-year window.** A capture's inclusion pools about two years of decks, so a change in what
   people build after an event moves it slowly: about 1/104 of the window turns over each week. Effects
   on I are therefore attenuated and lagged versions of the change in deckbuilding, and are read as

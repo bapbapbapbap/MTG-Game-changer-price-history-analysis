@@ -78,3 +78,33 @@ and the donor draw don't wait on it. To be filed as `amend-1` + OSF update by 20
 chud runs every script from PowerShell (Python 3.14.2) and pushes. Claude reads results from the repo.
 Every run block starts with `cd C:\Users\Jacobi\Documents\MTG-Game-changer-price-history-analysis`.
 Out-of-study test card for any parser: Mabel, Heir to Cragflame (BLB).
+
+## WS-E — EDHREC first stage (Amendment 1), handoff 2026-12-07
+Exploratory add-on, parallel to phase D. Changes no prereg-v1 rule; EDHREC values enter no
+confirmatory step. Draft: `prereg/AMENDMENT-1.md` (not filed). Deviation entry pending in
+`prereg/DEVIATIONS.md`.
+
+**Done (capture metadata + out-of-study cards only):**
+- Probe: archived edhrec.com card pages carry `__NEXT_DATA__` → `props.pageProps.data.container.json_dict.card`
+  `num_decks` / `potential_decks`. json.edhrec.com refuses the study's client (403); live pages carry no
+  stats → live captures (A6) dropped.
+- Format cutoff S = 2026-10-17 (EDHREC switched page format between 10-17 and 11-16).
+- Full Wayback index pulled (`data/raw/wayback/2026-12-06/`, manifest `data/manifests/wayback_2026-12-06.sha256`);
+  coverage report `prereg/coverage/edhrec_wayback_summary_2026-12-06.md` + per-card CSV.
+- Result: Game Changers well covered; donor frame thin → G rule now evaluated on the **drawn donors**.
+
+**Next, in order:**
+1. After phase D step 3 (donor draw): add a `--donors <csv>` option to `edhrec_wayback.py coverage`
+   that restricts the frame group to the drawn donors; run it (metadata only) and fill G in A2.
+2. If G qualifies: write the value-extraction step (parse `num_decks`/`potential_decks` from archived
+   pages, captures ≤ S, for treated + drawn donors only); do NOT run it until Amendment 1 is filed.
+   If G doesn't qualify: A3–A5 are not run; file the amendment anyway as a record (or log the drop in
+   DEVIATIONS), and say so in the paper.
+3. chud fills A8 (any EDHREC numbers he has seen for in-study cards, also in `prereg/knowledge-log.md`).
+4. File: merge, tag `amend-1`, OSF update linked to https://osf.io/2mucp — before phase E.
+
+**Laptop notes:** chud's working copy is on `ws/reveal-dates`, kept fast-forwarded to `origin/main`
+(`git fetch` then `git merge --ff-only origin/main`). Files can look CRLF-"modified" from the Linux
+device shell; his Windows git sees them clean — don't have him reset them. Wayback returns 503 often;
+`edhrec_wayback.py` waits and retries.
+
