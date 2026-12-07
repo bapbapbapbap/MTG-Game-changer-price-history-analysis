@@ -61,4 +61,10 @@ One entry per deviation: date · what changed · why · whether any outcome had 
      order fixed by the seed, reproducible on any machine, and top-ups continue down it. Allocation across cells is
      proportional to treated card-stacks per cell, by largest remainder. A cell with fewer eligible donors than its
      share gives what it has; top-ups handle the gap (13g).
+- **Clarifications, no change · 2026-12-07 · how `scrapers/mtgtop8.py` reads Play60 (PREREG 12, codebook `play60`)**
+  (written before the scraper's first run; play data, no prices): *top-8 decklist* = an MTGTop8 rank whose best place
+  is 1–8 (`1`, `2`, `3-4`, `5-8`); blank ranks (league 5-0 lists) and 9+ are not top-8. All MTGTop8 competition
+  levels, paper and online, main deck or sideboard. Double-faced cards are searched by front face. Each format's
+  denominator is collected only for months with a study-card top-8 deck and the months on either side: in any other
+  window every card's share in that format is 0 whatever the denominator, so Play60 is unchanged (exact).
 
