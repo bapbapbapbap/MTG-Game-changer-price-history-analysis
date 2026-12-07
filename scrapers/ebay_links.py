@@ -36,6 +36,7 @@ PAGE = """<!DOCTYPE html>
  button{font:inherit;padding:6px 14px;border:1px solid #1a56db;background:#1a56db;color:#fff;border-radius:6px;cursor:pointer}
  button.alt{background:#fff;color:#1a56db} .steps{background:#f5f7fb;border-radius:8px;padding:10px 14px;margin:12px 0}
  .steps p{margin:4px 0} code{background:#eef;padding:0 4px;border-radius:3px}
+ .url{font:12px/1.35 ui-monospace,Consolas,monospace;color:#555;word-break:break-all;user-select:all;margin:1px 0 8px}
 </style></head><body>
 <h1>eBay Product Research: __TITLE__ (__N__ searches)</h1>
 <p class="sub">Range: __START__ to __END__ (built __END__; rebuild with <code>py scrapers\\ebay_links.py</code> on another day).
@@ -99,8 +100,9 @@ def main():
                                     "dayRange": "1095", "endDate": ms(end), "startDate": ms(start),
                                     "categoryId": "183454", "offset": "0", "limit": "50",
                                     "tabName": "SOLD", "tz": "America/Chicago"})
-        items.append(f'<li><a href="https://www.ebay.com/sh/research?{html.escape(q)}" target="_blank">'
-                     f'{html.escape(c)}</a></li>')
+        url = f"https://www.ebay.com/sh/research?{q}"
+        items.append(f'<li><a href="{html.escape(url)}" target="_blank">{html.escape(c)}</a>'
+                     f'<div class="url">{html.escape(url)}</div></li>')
     out = Path(a.out)
     page = (PAGE.replace("__TITLE__", html.escape(a.title)).replace("__N__", str(len(items)))
             .replace("__KEY__", out.stem).replace("__START__", start.date().isoformat())
