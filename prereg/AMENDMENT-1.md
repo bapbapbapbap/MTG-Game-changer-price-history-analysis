@@ -44,7 +44,10 @@ first list event, which makes a pre/post series feasible.
   deck statistics (live page, 2026-12-06). S = the date of the last archived capture that carries the
   card's own stats among the out-of-study check cards (`edhrec_wayback.py format`). Captures after S
   are not counted in coverage or measurement. A capture before S that lacks the stats is missing.
-  Result: ⟨format: S = …⟩.
+  Result (2026-12-06, six out-of-study cards, 12 captures from 2026-03 on): **S = 2026-10-17**. All
+  captures up to 2026-10-17 carry the stats; the first without them is 2026-11-16 (streamed format).
+  The switch falls inside the February 2026 stack's post-window (42 weeks to 2026-11-29); its weeks
+  after S are missing by this rule, not imputed.
 - **Inclusion** I_cd = num_decks ÷ potential_decks for card *c* in the capture on day *d*; several
   captures in one day use the last.
 - **Weekly series** on each stack's week grid (PREREG 12): I_ct = the inclusion of the latest

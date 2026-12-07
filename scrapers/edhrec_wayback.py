@@ -317,6 +317,20 @@ def cmd_format(args):
 
 
 # ---------------------------------------------------------------- cdx
+def get_patient(f, url, relname, waits=(60, 120, 240, 480, 900)):
+    """Fetch; on 429/503 wait and retry (Wayback overloads often). Stops after the last wait."""
+    import time
+    for i, w in enumerate((0,) + tuple(waits)):
+        if w:
+            say(f"    Wayback busy; waiting {w} s before retry {i}/{len(waits)}")
+            time.sleep(w)
+        st, body = f.get(url, relname, soft=True)
+        if st not in (429, 503):
+            return st, body
+    say("    Wayback still busy after the last wait.")
+    raise SystemExit(2)
+
+
 def cmd_cdx(args):
     """Page through the Wayback index for each prefix. Tries the paged API (page count without a
     field list, which garbles it); falls back to resume-key paging if no page count comes back."""
@@ -326,7 +340,7 @@ def cmd_cdx(args):
     try:
         for key, prefix in PREFIXES.items():
             base = f"{CDX}?url={prefix}&matchType=prefix&from={FROM}&to={TO}"
-            status, body = f.get(base + "&showNumPages=true", f"cdx/{key}/numpages_v2.txt", soft=True)
+            status, body = get_patient(f, base + "&showNumPages=true", f"cdx/{key}/numpages_v2.txt")
             txt = body.decode("utf-8", "replace").strip() if status == 200 else ""
             if txt.isdigit():
                 n = int(txt)
@@ -334,7 +348,7 @@ def cmd_cdx(args):
                 say(f"{key} ({prefix}): {n} index pages, {done} cached; about {(n - done) * 5 / 60:.0f} min left")
                 lines = 0
                 for i in range(n):
-                    s_, b = f.get(base + f"&fl={fl}&page={i}", f"cdx/{key}/page_{i:05d}.txt")
+                    s_, b = get_patient(f, base + f"&fl={fl}&page={i}", f"cdx/{key}/page_{i:05d}.txt")
                     if s_ != 200:
                         say(f"  page {i}: HTTP {s_}; rerun later to fill it")
                         continue
@@ -348,7 +362,7 @@ def cmd_cdx(args):
                 url = base + f"&fl={fl}&limit=25000&showResumeKey=true"
                 if resume:
                     url += "&resumeKey=" + urllib.parse.quote(resume, safe="")
-                s_, b = f.get(url, f"cdx/{key}/rk_{i:05d}.txt")
+                s_, b = get_patient(f, url, f"cdx/{key}/rk_{i:05d}.txt")
                 if s_ != 200:
                     say(f"  chunk {i}: HTTP {s_}; rerun later to resume")
                     break
