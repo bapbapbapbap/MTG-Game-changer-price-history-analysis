@@ -32,9 +32,10 @@ class Fetcher:
         self._last = {}
         self.n_net = 0
 
-    def get(self, url, relname, accept="*/*", extra=None, soft=False):
+    def get(self, url, relname, accept="*/*", extra=None, soft=False, data=None):
         """Return (status, body). Cached 200 responses are reused (resume after interruption).
-        soft=True returns a 403/429/503 to the caller instead of stopping the run."""
+        soft=True returns a 403/429/503 to the caller instead of stopping the run.
+        data: a dict sends a form POST (urlencoded) instead of a GET; the cache key is still relname."""
         url = urllib.parse.quote(url, safe=":/?&=%#+,;@'~")
         path = self.raw / relname
         if path.exists():
@@ -46,7 +47,11 @@ class Fetcher:
         hdrs = {"User-Agent": UA, "Accept": accept, "Accept-Encoding": "gzip"}
         hdrs.update(extra or {})
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=hdrs), timeout=60) as r:
+            body_out = None
+            if data is not None:
+                body_out = urllib.parse.urlencode(data, doseq=True).encode()
+                hdrs["Content-Type"] = "application/x-www-form-urlencoded"
+            with urllib.request.urlopen(urllib.request.Request(url, data=body_out, headers=hdrs), timeout=60) as r:
                 body, status = _decode(r.read(), r.headers), r.status
         except urllib.error.HTTPError as e:
             body, status = _decode(e.read() or b"", e.headers), e.code
