@@ -43,7 +43,8 @@ Then: tag `prereg-v1`, file on OSF with the tag's commit hash.
    Aggregate check found no source-wide fault (`analysis/diagnose_glitch.py`). Exposure logged.
 3. Draw donors (seed = SHA-256 of frame file, committed first); Goldfish scrape; top up to J ≥ 39 per segment.
    **Script ready 2026-12-07:** `analysis/donor_draw.py` (batch 1, 50 per segment) →
-   `prereg/coverage/donor_draw_batch1_<date>.csv/.txt/.md`. Top-up step not written yet (needs the first clean count).
+   `prereg/coverage/donor_draw_batch1_<date>.csv/.txt/.md`. Top-up: `analysis/clean_donors.py` (count; `--draw` writes the next batch). Loop: scrape batch → map → count →
+   top-up → scrape … until every unit has 39 per segment or the deficient cells are exhausted.
 4. **Donor eBay pages before 2027-02-11** (pre-launch weeks start leaving eBay's 3-year window then).
 5. Reveal-date table (WS6) from Scryfall `preview.previewed_at`, fallbacks in codebook.
    **Done 2026-12-06 (commit 31620b2, branch `ws/reveal-dates`).** `scrapers/reveal_dates.py` on the 2026-12-06 bulk
