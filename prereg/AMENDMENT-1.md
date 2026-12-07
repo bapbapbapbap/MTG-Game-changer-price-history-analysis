@@ -1,8 +1,7 @@
 # Amendment 1 — EDHREC Commander play (exploratory, specified before outcomes)
 
-**Status: DRAFT, not filed.** Fields marked ⟨format⟩ or ⟨coverage⟩ are filled from
-`scrapers/edhrec_wayback.py` output (capture metadata, plus page content of out-of-study cards only)
-before filing.
+**Status: ready to file (2026-12-07).** Every field is filled; G itself is a rule evaluated after
+the donor draw (A2).
 Filing = commit on `main`, git tag `amend-1`, and an OSF update linked to https://osf.io/2mucp.
 Target: filed before phase E (first look at prices) and before anyone reads an EDHREC value for an
 in-study card. **Filed before the donor draw (phase D step 3):** the G rule below is fixed here and
@@ -147,8 +146,9 @@ kept as a record and used for nothing.
 ## A8. Knowledge at filing
 - Claude sessions: capture metadata only (dates, counts, statuses), and EDHREC values for two
   out-of-study cards (Mabel, Heir to Cragflame; Pawpatch Formation). No EDHREC value for any in-study card.
-- chud: ⟨chud: any EDHREC inclusion numbers you remember for in-study cards, from play or from checking
-  the Wayback captures on 2026-12-06 — also added to `prereg/knowledge-log.md`⟩.
+- chud (stated 2026-12-07): no EDHREC inclusion numbers or deck counts recalled for any in-study card.
+  He uses EDHREC as a deckbuilding aid, mainly its "similar cards" view, and does not build decks from
+  its templates or note its numbers. The 2026-12-06 Wayback work involved capture metadata only.
 
 ## Sources
 - EDHREC, "Frequently Asked Questions" (potential decks): https://edhrec.com/faq
