@@ -36,3 +36,29 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   capture missing when its page *names a different card*. The tagged code (6702c0c) also marked a page with no card name
   as missing; it now treats only a different name as missing, as the text says. Found on review before `extract` was
   ever run; no EDHREC value read.
+- **Clarifications, no change · 2026-12-07 · how phase D steps 2–3 read 13d, 13f and 13g** (settled by Claude from the
+  rule text, written before the scripts first ran on real data; no prices seen; `analysis/floor_strata.py`,
+  `analysis/donor_draw.py`):
+  1. *Card-stacks that set F, C and the strata* ("entering any confirmatory test"): primary card-stacks that pass every
+     13b check; H4 addition card-stacks that pass the pre-window and lead checks, when the card's removal card-stack
+     passes the event/lead overlap check and has a full post week (13d); H6 addition card-stacks that pass the
+     pre-window and lead checks and have at least one listed week. A removal card-stack that is only in H4 adds no
+     pre-price, because H4 never uses that pre-window (13d). A card-stack with no observed pre-window price can't
+     have a pre-price and is listed, not counted.
+  2. *Pre-window length (13b drop):* weeks in the window, not weeks with a price.
+  3. *Identified printings (13a):* the `map_scryfall.py` claim tiers; `ambiguous`, `*_conflict`, `none` and
+     `other_card` series are not in the panel.
+  4. *d (13g):* computed on the launch stack's week grid (the stack whose lead window sets the 2024-12-10 cutoff),
+     weeks −10 and earlier; decline = 1 − v(trough) / v(peak), peak week before trough week, both weeks eligible
+     and at most 103 weeks apart (a 104-week span); d = the largest over treated cards in (1).
+  5. *Bins (13g):* "quintiles" and "⌊n/2⌋ equal-count bins" are both built the same way: sort the treated pre-prices,
+     split into groups as equal in size as possible (larger groups first), edges at the midpoint between
+     neighbouring groups.
+  6. *Screen price "at draw time" (13g):* the 2026-12-06 Scryfall bulk (the frame's own bulk, hash-checked, one day
+     before the draw); legal paper non-foil printings = paper, not digital, not memorabilia, not oversized, finish
+     includes non-foil, with a USD price. A frame card with no such price can't pass the screen.
+  7. *Random sampling (13g):* within a cell, donors are taken in order of SHA-256(seed + oracle_id): a uniform random
+     order fixed by the seed, reproducible on any machine, and top-ups continue down it. Allocation across cells is
+     proportional to treated card-stacks per cell, by largest remainder. A cell with fewer eligible donors than its
+     share gives what it has; top-ups handle the gap (13g).
+

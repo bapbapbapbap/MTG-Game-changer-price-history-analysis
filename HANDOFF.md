@@ -31,7 +31,11 @@ Then: tag `prereg-v1`, file on OSF with the tag's commit hash.
    **Draw seed = SHA-256 of the frame file: `a08f8edd20534dd458171365fe5cd9eb92aa01384c950ad058cd5dc3f998dbf0`.**
    Never rebuild this file: a new frame means a new seed and a logged deviation.
 2. Floor, ceiling, d, strata from Game Changer pre-windows (13f–g) — script, no human choice.
+   **Script ready 2026-12-07:** `analysis/floor_strata.py` (shared rules in `analysis/panel.py`). Outputs
+   `prereg/coverage/step2_support_<run>.json/.md`. How it reads the rules: DEVIATIONS, clarifications 2026-12-07.
 3. Draw donors (seed = SHA-256 of frame file, committed first); Goldfish scrape; top up to J ≥ 39 per segment.
+   **Script ready 2026-12-07:** `analysis/donor_draw.py` (batch 1, 50 per segment) →
+   `prereg/coverage/donor_draw_batch1_<date>.csv/.txt/.md`. Top-up step not written yet (needs the first clean count).
 4. **Donor eBay pages before 2027-02-11** (pre-launch weeks start leaving eBay's 3-year window then).
 5. Reveal-date table (WS6) from Scryfall `preview.previewed_at`, fallbacks in codebook.
    **Done 2026-12-06 (commit 31620b2, branch `ws/reveal-dates`).** `scrapers/reveal_dates.py` on the 2026-12-06 bulk
