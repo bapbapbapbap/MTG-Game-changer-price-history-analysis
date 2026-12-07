@@ -6,8 +6,11 @@ Three steps, run in order:
   python scrapers/edhrec_wayback.py format     # when archived pages stopped carrying stats (out of study)
   python scrapers/edhrec_wayback.py cdx        # list every Wayback capture of EDHREC card pages
   python scrapers/edhrec_wayback.py coverage   # join captures to the study's cards; coverage report
+  python scrapers/edhrec_wayback.py coverage --until S --donors <drawn donors csv>   # G rule on the drawn donors
+  python scrapers/edhrec_wayback.py extract --until S --g G --donors <csv>   # values; only after tag amend-1
 
-Blind rule: this script never reads an EDHREC value for an in-study card. `cdx` and `coverage` use
+Blind rule: until Amendment 1 is filed (git tag `amend-1`), this script never reads an EDHREC value for
+an in-study card; `extract` refuses to run before the tag exists. `cdx` and `coverage` use
 capture metadata only (URL, date, HTTP status, MIME type). `probe` opens page content for two cards
 released after 2024-02-01 and never Game Changers, so no rule can put them in either sample (Mabel,
 Heir to Cragflame, legendary; Pawpatch Formation, not legendary), and prints their values to learn
@@ -50,6 +53,7 @@ TIMELINE = REPO / "data/membership/timeline.csv"
 EVENTS = [("2025-02-11", "launch", 1), ("2025-04-22", "apr25", 17),
           ("2025-10-21", "oct25", 6), ("2026-02-09", "feb26", 42)]
 G_CANDIDATES = [14, 28, 56, 91]               # max capture age (days) for a covered week; AMENDMENT-1 A2
+MEASURE_KEYS = ("html",)                      # A2: only edhrec.com card-page captures are measured
 
 
 def say(*a):
@@ -386,6 +390,26 @@ def cmd_cdx(args):
     say(f"\nDone. Manifest data/manifests/wayback_{args.pull}.sha256. Next: format, then coverage --until <date>")
 
 
+# ---------------------------------------------------------------- drawn donors
+def read_donors(path):
+    """[(card, segment)] from the donor-draw CSV (needs a `card` column). Every name must be in the
+    frame; the segment comes from the frame file, never from the draw file."""
+    with open(FRAME, encoding="utf-8") as fh:
+        seg = {r["card"]: r["segment"] for r in csv.DictReader(fh)}
+    path = Path(path)
+    if not path.is_absolute():
+        path = REPO / path
+    with open(path, encoding="utf-8-sig") as fh:
+        rows = list(csv.DictReader(fh))
+    if not rows or "card" not in rows[0]:
+        sys.exit(f"{path}: needs a `card` column (one row per drawn donor).")
+    names = list(dict.fromkeys(r["card"] for r in rows))
+    bad = [n for n in names if n not in seg]
+    if bad:
+        sys.exit(f"{path}: {len(bad)} names are not in the donor frame, e.g. {bad[:5]}. Stopping.")
+    return [(n, seg[n]) for n in names]
+
+
 # ---------------------------------------------------------------- coverage
 def read_captures(raw, until=None):
     """{key: {slug: sorted [date]}} for main card pages with HTTP 200; plus status/type tallies."""
@@ -462,8 +486,14 @@ def cmd_coverage(args):
     cards = []  # (name, group)
     with open(GC_EVER, encoding="utf-8") as fh:
         cards += [(r["card"], "gc_ever") for r in csv.DictReader(fh)]
-    with open(FRAME, encoding="utf-8") as fh:
-        cards += [(r["card"], f"frame_{r['segment']}") for r in csv.DictReader(fh)]
+    cmp = "donors" if args.donors else "frame"
+    if args.donors:
+        donors = read_donors(args.donors)
+        cards += [(n, f"donors_{seg}") for n, seg in donors]
+        say(f"Comparison group: {len(donors):,} drawn donors from {args.donors}")
+    else:
+        with open(FRAME, encoding="utf-8") as fh:
+            cards += [(r["card"], f"frame_{r['segment']}") for r in csv.DictReader(fh)]
 
     treated = defaultdict(set)  # card -> event dates where it is treated (PREREG 11; unban_to_gc excluded)
     with open(TIMELINE, encoding="utf-8") as fh:
@@ -479,10 +509,10 @@ def cmd_coverage(args):
     g_n = Counter()
     for name, group in cards:
         cands = slug_candidates(name)
-        match = next((s for s in cands if s in caps["html"] or s in caps["json"]), None)
+        match = next((s for s in cands if any(s in caps[k] for k in MEASURE_KEYS)), None)
         if match is None:
             unmatched[group].append(name)
-        dates = sorted(set(caps["html"].get(match, [])) | set(caps["json"].get(match, []))) if match else []
+        dates = sorted(set().union(*(caps[k].get(match, []) for k in MEASURE_KEYS))) if match else []
         row = {"card": name, "group": group, "slug": match or "",
                "n200_html": len(caps["html"].get(match, [])) if match else 0,
                "n200_json": len(caps["json"].get(match, [])) if match else 0,
@@ -506,7 +536,7 @@ def cmd_coverage(args):
                         f"{tag}_days_before": before, f"{tag}_days_after": after})
             if group == "gc_ever" and ev not in treated.get(name, set()):
                 continue  # Game Changers count only at their own treated events
-            gk = (group if group == "gc_ever" else "frame", tag)
+            gk = (group if group == "gc_ever" else cmp, tag)
             s = ev_stats[gk]
             s["pre"].append(n_pre > 0)
             s["post"].append(n_post > 0)
@@ -523,14 +553,16 @@ def cmd_coverage(args):
         out_rows.append(row)
 
     cov = REPO / "prereg/coverage"
-    out_csv = cov / f"edhrec_wayback_coverage_{args.pull}.csv"
+    sfx = "_donors" if args.donors else ""
+    out_csv = cov / f"edhrec_wayback_coverage_{args.pull}{sfx}.csv"
     with open(out_csv, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(out_rows[0].keys()), lineterminator="\n")
         w.writeheader()
         w.writerows(out_rows)
 
-    # ---- G rule (AMENDMENT-1 A2): smallest G with >= 70% of treated card-events AND of frame
+    # ---- G rule (AMENDMENT-1 A2): smallest G with >= 70% of treated card-events AND of drawn-donor
     # card-events (primary stacks: apr25, oct25, feb26) covered in both pre and post windows.
+    # Without --donors the frame stands in (the 2026-12-06 report); only the --donors run decides G.
     primary = ["apr25", "oct25", "feb26"]
 
     def share(gk, g):
@@ -539,12 +571,12 @@ def cmd_coverage(args):
     chosen = None
     for g in G_CANDIDATES:
         ok_gc = sum(g_ok[("gc_ever", t)][g] for t in primary) / max(1, sum(g_n[("gc_ever", t)] for t in primary))
-        ok_fr = sum(g_ok[("frame", t)][g] for t in primary) / max(1, sum(g_n[("frame", t)] for t in primary))
+        ok_fr = sum(g_ok[(cmp, t)][g] for t in primary) / max(1, sum(g_n[(cmp, t)] for t in primary))
         if ok_gc >= 0.70 and ok_fr >= 0.70:
             chosen = g
             break
 
-    groups = ["gc_ever", "frame_RL", "frame_nonRL"]
+    groups = ["gc_ever", f"{cmp}_RL", f"{cmp}_nonRL"]
     by_group = defaultdict(list)
     for r in out_rows:
         by_group[r["group"]].append(r)
@@ -554,7 +586,11 @@ def cmd_coverage(args):
          "was read. Captures between " + FROM + " and " + TO + " (PREREG item 8 data end). Script:",
          "`scrapers/edhrec_wayback.py coverage`. Per-card table: `" + out_csv.name + "`.",
          (f"Captures after {args.until} are not counted (format cutoff, AMENDMENT-1 A2)." if args.until
-          else "No format cutoff applied."), "",
+          else "No format cutoff applied."),
+         "Only edhrec.com card-page (HTML) captures are counted (AMENDMENT-1 A2); json.edhrec.com rows are",
+         "tallied below but not measured.",
+         (f"Comparison group: the drawn donors in `{args.donors}` (the rule's own group)." if args.donors
+          else "Comparison group: the whole donor frame (stand-in; the rule is decided on the drawn donors)."), "",
          "Capture counts follow how often people and crawlers visit a page, which tracks popularity. Do not",
          "sort or select cards by them; they are reported to fix the measurement rule (AMENDMENT-1 A2).", "",
          "## Index rows by prefix", "", "| Prefix | Rows | HTTP status | Top MIME types | Filtered-view subpages (200) |",
@@ -578,13 +614,13 @@ def cmd_coverage(args):
         rs = by_group[g]
         cells = [f"{sum(1 for r in rs if r[q] > 0) / max(1, len(rs)):.0%}" for q in quarters]
         L.append(f"| {g} | " + " | ".join(cells) + " |")
-    L += ["", "## Around each event (Game Changers at their own treated events; frame cards at every event)", "",
+    L += ["", f"## Around each event (Game Changers at their own treated events; {cmp} cards at every event)", "",
           "Nominal windows from PREREG 13b, before card-specific supply cuts: pre = days −427…−64,",
           "post = the stack horizon. 'Days before/after' = gap from the event day to the nearest capture.", "",
           "| Event | Group | Card-events | Pre capture | Post capture | Median days before | Median days after |",
           "|---|---|---|---|---|---|---|"]
     for ev, tag, h in EVENTS:
-        for gk in [("gc_ever", tag), ("frame", tag)]:
+        for gk in [("gc_ever", tag), (cmp, tag)]:
             s = ev_stats[gk]
             n = g_n[gk]
             if not n:
@@ -598,11 +634,11 @@ def cmd_coverage(args):
           "| Event | Group | " + " | ".join(f"G={g}" for g in G_CANDIDATES) + " |",
           "|---|---|" + "---|" * len(G_CANDIDATES)]
     for ev, tag, h in EVENTS:
-        for gk in [("gc_ever", tag), ("frame", tag)]:
+        for gk in [("gc_ever", tag), (cmp, tag)]:
             if g_n[gk]:
                 L.append(f"| {tag} | {gk[0]} | " + " | ".join(f"{share(gk, g):.0%}" for g in G_CANDIDATES) + " |")
     L += ["", f"**Rule result:** G = {chosen if chosen else 'none (no candidate reaches 70% for both groups)'}"
-          " — the smallest candidate at which at least 70% of treated Game Changer card-events and of frame",
+          f" — the smallest candidate at which at least 70% of treated Game Changer card-events and of {cmp}",
           "card-events in the primary stacks (April 2025, October 2025, February 2026) are covered.", ""]
     L += ["## Top Cards list pages (`edhrec.com/top/`), HTTP-200 captures by quarter", ""]
     if top_paths:
@@ -616,25 +652,173 @@ def cmd_coverage(args):
         names = unmatched.get(g, [])
         L.append(f"- {g}: {len(names):,}" + (": " + "; ".join(names[:40]) + (" …" if len(names) > 40 else "")
                                              if names else ""))
-    out_md = cov / f"edhrec_wayback_summary_{args.pull}.md"
+    out_md = cov / f"edhrec_wayback_summary_{args.pull}{sfx}.md"
     out_md.write_text("\n".join(L) + "\n", encoding="utf-8", newline="\n")
 
     say(f"Wrote {out_csv.relative_to(REPO)} ({len(out_rows):,} cards)")
     say(f"Wrote {out_md.relative_to(REPO)}")
-    say(f"G rule result: {chosen}")
+    say(f"G rule result ({'drawn donors: this decides G' if args.donors else 'frame stand-in, not the rule'}): {chosen}")
     for g in groups:
         say(f"  {g}: unmatched names {len(unmatched.get(g, []))}")
+    if args.donors and chosen:
+        say(f"Next (only after tag amend-1 exists):  extract --pull {args.pull} --until {args.until} --g {chosen} "
+            f"--donors {args.donors}")
+    elif args.donors:
+        say("No G qualifies: A3-A5 are not run (AMENDMENT-1 A7). Don't run extract.")
     say("Commit both files and push.")
+
+
+# ---------------------------------------------------------------- extract (after amend-1 only)
+def amend1_filed():
+    import subprocess
+    r = subprocess.run(["git", "-C", str(REPO), "rev-parse", "-q", "--verify", "refs/tags/amend-1"],
+                       capture_output=True, text=True)
+    return r.returncode == 0, r.stdout.strip()
+
+
+def read_capture_ts(raw, until):
+    """{slug: {date: [(timestamp, url)]}} for HTTP-200 main card pages (HTML) up to `until`."""
+    out = defaultdict(lambda: defaultdict(list))
+    files = sorted(list((raw / "cdx/html").glob("page_*.txt")) + list((raw / "cdx/html").glob("rk_*.txt")))
+    for p in files:
+        for ln in p.read_text(encoding="utf-8", errors="replace").splitlines():
+            parts = ln.split()
+            if len(parts) < 3 or parts[2] != "200" or len(parts[1]) < 14 or parts[1][:8] > until:
+                continue
+            urlkey, ts = parts[0], parts[1]
+            slug, sub = parse_urlkey(urlkey)
+            if slug is None or sub:
+                continue
+            d = dt.date(int(ts[:4]), int(ts[4:6]), int(ts[6:8]))
+            out[slug][d].append((ts, "https://edhrec.com" + urlkey.split(")", 1)[1]))
+    return out
+
+
+def card_stats(body):
+    """(num_decks, potential_decks, page card name) from an archived page, or None (AMENDMENT-1 A2)."""
+    text = body.decode("utf-8", "replace")
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', text, re.S)
+    if not m:
+        return None
+    try:
+        card = json.loads(m.group(1))["props"]["pageProps"]["data"]["container"]["json_dict"]["card"]
+        n, pot = card["num_decks"], card["potential_decks"]
+    except (KeyError, TypeError, json.JSONDecodeError):
+        return None
+    if not isinstance(n, (int, float)) or not isinstance(pot, (int, float)):
+        return None
+    return n, pot, card.get("name", "")
+
+
+def cmd_extract(args):
+    """AMENDMENT-1 A2 weekly series for the treated Game Changers and the drawn donors. For every
+    week of every stack grid from the pre-window start (k = -61) to the format cutoff S, take the
+    latest HTTP-200 capture on or before the week's last day if it is at most G days old (the last
+    capture of that day), open it, and record num_decks / potential_decks. Prints counts only."""
+    ok, sha = amend1_filed()
+    if not ok:
+        sys.exit("Tag amend-1 not found. Amendment 1 must be filed (tag + OSF update) before any EDHREC "
+                 "value for an in-study card is read. Run `git fetch --tags` if it was tagged elsewhere.")
+    if not (args.until and args.donors and args.g in G_CANDIDATES):
+        sys.exit(f"extract needs --until S, --donors <csv> and --g in {G_CANDIDATES}.")
+    raw = REPO / f"data/raw/wayback/{args.pull}"
+    if not (raw / "cdx/html").exists():
+        sys.exit(f"No CDX pages under {raw}.")
+    S = dt.date(int(args.until[:4]), int(args.until[4:6]), int(args.until[6:8]))
+    caps = read_capture_ts(raw, args.until)
+
+    units = []                                   # (card, group, event_date, tag)
+    treated = defaultdict(set)
+    with open(TIMELINE, encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            if r["change"] in ("add_launch", "add", "remove"):
+                treated[r["card"]].add(r["date"])
+    with open(GC_EVER, encoding="utf-8") as fh:
+        gcs = [r["card"] for r in csv.DictReader(fh)]
+    for name in gcs:
+        units += [(name, "gc_ever", ev, tag) for ev, tag, _ in EVENTS if ev in treated.get(name, set())]
+    donors = read_donors(args.donors)
+    for name, seg in donors:
+        units += [(name, f"donors_{seg}", ev, tag) for ev, tag, _ in EVENTS]
+    say(f"amend-1 = {sha[:12]}; S = {S}; G = {args.g}; {len(gcs)} Game Changers, {len(donors)} drawn donors, "
+        f"{len(units):,} card-stacks")
+
+    rows, need = [], {}
+    for name, group, ev, tag in units:
+        slug = next((s for s in slug_candidates(name) if s in caps), None)
+        days = sorted(caps[slug]) if slug else []
+        e = dt.date.fromisoformat(ev)
+        k = -61                                  # e - 427 days: PREREG 13b pre-window start
+        while True:
+            wk_end = e + dt.timedelta(days=7 * k + 6)
+            if wk_end > S:
+                break
+            i = bisect.bisect_right(days, wk_end)
+            day = days[i - 1] if i and (wk_end - days[i - 1]).days <= args.g else None
+            if day:
+                ts, url = max(caps[slug][day])  # last capture of that day
+                need[(slug, ts)] = url
+            rows.append({"card": name, "group": group, "event": ev, "stack": tag, "k": k,
+                         "week_end": wk_end.isoformat(), "slug": slug or "",
+                         "capture_date": day.isoformat() if day else "", "capture_ts": ts if day else ""})
+            k += 1
+    say(f"{len(rows):,} card-stack-weeks; {len(need):,} distinct captures to open "
+        f"(about {len(need) * 5 / 3600:.1f} h at Wayback's 5 s spacing; cached pages are skipped)")
+
+    pages = raw / "pages"
+    f = Fetcher(pages, log=say)
+    got = {}
+    try:
+        for j, ((slug, ts), url) in enumerate(sorted(need.items()), 1):
+            st, body = get_patient(f, f"https://web.archive.org/web/{ts}id_/{url}", f"{slug}/{ts}.html")
+            got[(slug, ts)] = card_stats(body) if st == 200 else None
+            if j % 500 == 0 or j == len(need):
+                say(f"  {j:,}/{len(need):,} opened")
+    except SystemExit:
+        say(f"\nStopped politely. Resume with the same command; opened pages are cached.")
+        raise
+    write_manifest(pages, REPO / f"data/manifests/wayback_{args.pull}_pages.sha256")
+
+    reasons = Counter()
+    for r in rows:
+        if not r["capture_ts"]:
+            r.update(num_decks="", potential_decks="", inclusion="", page_name="", status="no_capture_within_G")
+        else:
+            st = got.get((r["slug"], r["capture_ts"]))
+            if st is None:
+                r.update(num_decks="", potential_decks="", inclusion="", page_name="", status="capture_without_stats")
+            elif _slug(st[2]) not in slug_candidates(r["card"]):
+                r.update(num_decks="", potential_decks="", inclusion="", page_name=st[2], status="page_is_other_card")
+            else:
+                n, pot, pname = st
+                r.update(num_decks=n, potential_decks=pot, page_name=pname,
+                         inclusion=(n / pot) if pot else "",
+                         status="ok" if pot else "zero_potential_decks")
+        reasons[(r["group"].split("_")[0], r["status"])] += 1
+    out = REPO / "data/derived/edhrec"
+    out.mkdir(parents=True, exist_ok=True)
+    out_csv = out / f"inclusion_weekly_{args.pull}_G{args.g}.csv"
+    with open(out_csv, "w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()), lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    say(f"\nWrote {out_csv.relative_to(REPO)} (gitignored, stays on this laptop). Week status counts:")
+    for (grp, stt), n in sorted(reasons.items()):
+        say(f"  {grp:8s} {stt:24s} {n:,}")
+    say(f"Commit data/manifests/wayback_{args.pull}_pages.sha256 and push. No values were printed.")
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("step", choices=["probe", "format", "cdx", "coverage"])
+    ap.add_argument("step", choices=["probe", "format", "cdx", "coverage", "extract"])
     ap.add_argument("--pull", default=dt.date.today().isoformat(),
                     help="pull date folder under data/raw/wayback/ (reuse it to resume)")
-    ap.add_argument("--until", default=None, help="coverage: ignore captures after this YYYYMMDD")
+    ap.add_argument("--until", default=None, help="coverage/extract: ignore captures after this YYYYMMDD (S)")
+    ap.add_argument("--donors", default=None, help="coverage/extract: CSV of drawn donors (column `card`)")
+    ap.add_argument("--g", type=int, default=None, help="extract: G from the --donors coverage run")
     args = ap.parse_args()
-    {"probe": cmd_probe, "format": cmd_format, "cdx": cmd_cdx, "coverage": cmd_coverage}[args.step](args)
+    {"probe": cmd_probe, "format": cmd_format, "cdx": cmd_cdx, "coverage": cmd_coverage,
+     "extract": cmd_extract}[args.step](args)
 
 
 if __name__ == "__main__":
