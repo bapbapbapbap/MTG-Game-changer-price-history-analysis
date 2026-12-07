@@ -5,7 +5,10 @@
 before filing.
 Filing = commit on `main`, git tag `amend-1`, and an OSF update linked to https://osf.io/2mucp.
 Target: filed before phase E (first look at prices) and before anyone reads an EDHREC value for an
-in-study card.
+in-study card. **Filed before the donor draw (phase D step 3):** the G rule below is fixed here and
+evaluated on the drawn donors after the draw, from capture dates only. The extraction code
+(`scrapers/edhrec_wayback.py extract`) is part of the tagged commit and refuses to run until the tag
+`amend-1` exists.
 
 Frozen plan: `prereg/PREREG.md` at tag `prereg-v1` (commit d19d24b1a42b8c00f54f224856320a56b4b59c72).
 
@@ -38,8 +41,11 @@ first list event, which makes a pre/post series feasible.
   location (probe, 2026-12-06, out-of-study cards Mabel, Heir to Cragflame and Pawpatch Formation,
   archived captures from 2024-10 to 2026-08): the page's `__NEXT_DATA__` JSON at
   `props.pageProps.data.container.json_dict.card`, fields `num_decks` and `potential_decks`. (EDHREC's
-  own `inclusion` field there is the deck count, not a rate.) The Wayback index holds no captures of
-  `json.edhrec.com` for either card, so only HTML captures are used.
+  own `inclusion` field there is the deck count, not a rate.) **Only edhrec.com card-page (HTML)
+  captures are measured [rule].** The Wayback index also holds 410 HTTP-200 captures of
+  `json.edhrec.com` card files (366 cards; about 0.2% of card captures, index pull 2026-12-06). Their
+  layout was never checked on an out-of-study card, so they are not used, and coverage (G rule)
+  counts HTML captures only. A capture whose page names a different card (a redirect) is missing.
 - **Format cutoff [rule].** EDHREC later moved its pages to a streamed format whose HTML carries no
   deck statistics (live page, 2026-12-06). S = the date of the last archived capture that carries the
   card's own stats among the out-of-study check cards (`edhrec_wayback.py format`). Captures after S
@@ -53,6 +59,13 @@ first list event, which makes a pre/post series feasible.
 - **Weekly series** on each stack's week grid (PREREG 12): I_ct = the inclusion of the latest
   HTTP-200 capture on or before the week's last day, if that capture is at most **G** days old;
   otherwise the week is missing. No interpolation.
+- **What is extracted [rule].** Every week k = −61 (the 13b pre-window start, day −427) through the
+  last week ending on or before S, on the grid of every stack where the card is a unit: treated Game
+  Changers at their own treated events (PREREG 11; `unban_to_gc` excluded), drawn donors at all four
+  stacks. This is a superset of every window A3 uses; the card-specific supply cuts and windows of
+  13b/13d/13f are applied in the analysis, not at extraction. Only the captures that some week uses
+  are opened. Output stays on chud's laptop (`data/derived/edhrec/`, gitignored); the opened pages
+  get a manifest (`data/manifests/wayback_<pull>_pages.sha256`).
 - **G rule [rule].** Counting only captures up to S, G = the smallest value in {14, 28, 56, 91} days
   at which at least 70% of the treated Game Changer card-events **and** at least 70% of the **drawn
   donors'** card-events in the primary stacks (April 2025, October 2025, February 2026) have at least
@@ -65,7 +78,9 @@ first list event, which makes a pre/post series feasible.
   qualify at G = 28 or more (100% at G = 91), the frame at no candidate (37–51% at G = 91; median 3–4
   capture-days per card; 15% never captured). The analysis uses only the drawn donors, which sit above
   the price floor and are likely captured more often than the average frame card, so the rule now
-  checks the units the analysis uses. Changed on capture metadata only.
+  checks the units the analysis uses. Changed on capture metadata only. That report also counted the
+  `json.edhrec.com` captures; the rule's own run (`coverage --until 20261017 --donors <draw csv>`)
+  counts HTML only, as A2 now says (2026-12-07, metadata only).
 - **The two-year window.** A capture's inclusion pools about two years of decks, so a change in what
   people build after an event moves it slowly: about 1/104 of the window turns over each week. Effects
   on I are therefore attenuated and lagged versions of the change in deckbuilding, and are read as

@@ -93,15 +93,19 @@ confirmatory step. Draft: `prereg/AMENDMENT-1.md` (not filed). Deviation entry p
   coverage report `prereg/coverage/edhrec_wayback_summary_2026-12-06.md` + per-card CSV.
 - Result: Game Changers well covered; donor frame thin → G rule now evaluated on the **drawn donors**.
 
-**Next, in order:**
-1. After phase D step 3 (donor draw): add a `--donors <csv>` option to `edhrec_wayback.py coverage`
-   that restricts the frame group to the drawn donors; run it (metadata only) and fill G in A2.
-2. If G qualifies: write the value-extraction step (parse `num_decks`/`potential_decks` from archived
-   pages, captures ≤ S, for treated + drawn donors only); do NOT run it until Amendment 1 is filed.
-   If G doesn't qualify: A3–A5 are not run; file the amendment anyway as a record (or log the drop in
-   DEVIATIONS), and say so in the paper.
-3. chud fills A8 (any EDHREC numbers he has seen for in-study cards, also in `prereg/knowledge-log.md`).
-4. File: merge, tag `amend-1`, OSF update linked to https://osf.io/2mucp — before phase E.
+**Next, in order (revised 2026-12-07, branch `ws/edhrec-11`):** file first, then evaluate.
+The code for steps 2–3 is written and in the amendment's commit, so nothing waits on the draw to file.
+1. chud fills A8 (any EDHREC numbers he has seen for in-study cards; same lines in `prereg/knowledge-log.md`).
+2. File: merge, tag `amend-1`, OSF update linked to https://osf.io/2mucp.
+3. After phase D step 3 (donor draw), metadata only:
+   `python scrapers/edhrec_wayback.py coverage --pull 2026-12-06 --until 20261017 --donors <draw csv>`
+   (draw CSV needs a `card` column; segment comes from the frame). Writes `..._donors.md/.csv`; that run decides G.
+4. If G qualifies:
+   `python scrapers/edhrec_wayback.py extract --pull 2026-12-06 --until 20261017 --g <G> --donors <draw csv>`
+   (refuses without the `amend-1` tag; opens one capture per covered week; output stays in `data/derived/edhrec/`;
+   prints counts only; commit the pages manifest). Overnight run.
+   If no G qualifies: A3–A5 are not run; say so in DEVIATIONS and the paper.
+5. A3–A5 run in phase E next to the price models.
 
 **Laptop notes:** chud's working copy is on `ws/reveal-dates`, kept fast-forwarded to `origin/main`
 (`git fetch` then `git merge --ff-only origin/main`). Files can look CRLF-"modified" from the Linux
