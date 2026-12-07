@@ -32,3 +32,7 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   code or by product name (Commander decks are covered in the parent set's article). "What's Inside" articles don't
   count. Only primary groups released from 2023-10-01 with no `previewed_at` were checked; see
   `data/supply/README.md` for the list and the groups left at tier 4.
+- **Clarification, no change · 2026-12-07 · `extract` matched to AMENDMENT-1 A2 after the `amend-1` tag.** A2 makes a
+  capture missing when its page *names a different card*. The tagged code (6702c0c) also marked a page with no card name
+  as missing; it now treats only a different name as missing, as the text says. Found on review before `extract` was
+  ever run; no EDHREC value read.

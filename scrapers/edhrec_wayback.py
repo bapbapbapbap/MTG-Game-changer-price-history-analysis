@@ -787,7 +787,7 @@ def cmd_extract(args):
             st = got.get((r["slug"], r["capture_ts"]))
             if st is None:
                 r.update(num_decks="", potential_decks="", inclusion="", page_name="", status="capture_without_stats")
-            elif _slug(st[2]) not in slug_candidates(r["card"]):
+            elif st[2] and _slug(st[2]) not in slug_candidates(r["card"]):  # names a different card (A2)
                 r.update(num_decks="", potential_decks="", inclusion="", page_name=st[2], status="page_is_other_card")
             else:
                 n, pot, pname = st
