@@ -449,6 +449,14 @@ def cmd_coverage(args):
     raw = REPO / f"data/raw/wayback/{args.pull}"
     if not (raw / "cdx").exists():
         sys.exit(f"No CDX pages under {raw}. Run: python scrapers/edhrec_wayback.py cdx --pull {args.pull}")
+    for key in PREFIXES:
+        npf = raw / f"cdx/{key}/numpages_v2.txt"
+        txt = npf.read_text().strip() if npf.exists() else ""
+        if txt.isdigit():
+            gone = [i for i in range(int(txt)) if not (raw / f"cdx/{key}/page_{i:05d}.txt").exists()]
+            if gone:
+                sys.exit(f"{key}: index pages missing {gone}. Run `cdx --pull {args.pull}` again first; "
+                         "coverage needs every page (each page is an alphabetical slice of cards).")
     caps, tallies, top_paths = read_captures(raw, args.until)
 
     cards = []  # (name, group)
