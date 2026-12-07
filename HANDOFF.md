@@ -72,7 +72,7 @@ Steps 5–7 (reveal dates, MTGTop8, reference sample) don't depend on the frame 
 
 ## EDHREC (Amendment 1, WS-E)
 `prereg/AMENDMENT-1.md` adds an exploratory first stage only; EDHREC values enter no confirmatory step, so step 2
-and the donor draw don't wait on it. To be filed as `amend-1` + OSF update by 2026-12-13.
+and the donor draw don't wait on it. To be filed as `amend-1` + OSF update before phase E (target: before the draw).
 
 ## Working style that worked
 chud runs every script from PowerShell (Python 3.14.2) and pushes. Claude reads results from the repo.
@@ -97,13 +97,19 @@ confirmatory step. Draft: `prereg/AMENDMENT-1.md` (not filed). Deviation entry p
 The code for steps 2–3 is written and in the amendment's commit, so nothing waits on the draw to file.
 1. chud fills A8 (any EDHREC numbers he has seen for in-study cards; same lines in `prereg/knowledge-log.md`).
 2. File: merge, tag `amend-1`, OSF update linked to https://osf.io/2mucp.
-3. After phase D step 3 (donor draw), metadata only:
-   `python scrapers/edhrec_wayback.py coverage --pull 2026-12-06 --until 20261017 --donors <draw csv>`
-   (draw CSV needs a `card` column; segment comes from the frame). Writes `..._donors.md/.csv`; that run decides G.
-4. If G qualifies:
-   `python scrapers/edhrec_wayback.py extract --pull 2026-12-06 --until 20261017 --g <G> --donors <draw csv>`
-   (refuses without the `amend-1` tag; opens one capture per covered week; output stays in `data/derived/edhrec/`;
-   prints counts only; commit the pages manifest). Overnight run.
+3. After phase D step 3 (donor draw), metadata only (draw CSV needs a `card` column; segment comes from the frame;
+   path relative to the repo is fine). Writes `prereg/coverage/edhrec_wayback_*_donors.*`; this run decides G:
+   ```powershell
+   cd C:\Users\Jacobi\Documents\MTG-Game-changer-price-history-analysis
+   python scrapers/edhrec_wayback.py coverage --pull 2026-12-06 --until 20261017 --donors <draw csv>
+   ```
+4. If G qualifies (overnight run; refuses without the `amend-1` tag; one capture per covered week; output stays in
+   `data/derived/edhrec/`; prints counts only; commit the pages manifest it names):
+   ```powershell
+   cd C:\Users\Jacobi\Documents\MTG-Game-changer-price-history-analysis
+   git fetch --tags
+   python scrapers/edhrec_wayback.py extract --pull 2026-12-06 --until 20261017 --g <G> --donors <draw csv>
+   ```
    If no G qualifies: A3–A5 are not run; say so in DEVIATIONS and the paper.
 5. A3–A5 run in phase E next to the price models.
 

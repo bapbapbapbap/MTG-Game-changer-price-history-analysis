@@ -396,6 +396,9 @@ def read_donors(path):
     frame; the segment comes from the frame file, never from the draw file."""
     with open(FRAME, encoding="utf-8") as fh:
         seg = {r["card"]: r["segment"] for r in csv.DictReader(fh)}
+    path = Path(path)
+    if not path.is_absolute():
+        path = REPO / path
     with open(path, encoding="utf-8-sig") as fh:
         rows = list(csv.DictReader(fh))
     if not rows or "card" not in rows[0]:
