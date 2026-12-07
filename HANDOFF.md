@@ -33,6 +33,14 @@ Then: tag `prereg-v1`, file on OSF with the tag's commit hash.
 2. Floor, ceiling, d, strata from Game Changer pre-windows (13f–g) — script, no human choice.
    **Script ready 2026-12-07:** `analysis/floor_strata.py` (shared rules in `analysis/panel.py`). Outputs
    `prereg/coverage/step2_support_<run>.json/.md`. How it reads the rules: DEVIATIONS, clarifications 2026-12-07.
+   **Ran 2026-12-07 (run 2026-12-05):** 67 card-stacks; F $1.23 (Notion Thief), C $3,162.31 (The Tabernacle);
+   d = 0.999 → screen $0.00. d is the rule's maximum and is set by Imperial Seal: its Feb 2022 Portal Three Kingdoms
+   week looks like a bad high value (at the trough the two printings sit at a believable ~13:1 ratio, the peak
+   implies an impossible level). It is run as written, not corrected: the next-largest declines (Yuriko 0.959,
+   Narset 0.925: Commander Masters reprint, printings entering/leaving v) give a screen of about $0.05, so the screen
+   is close to void either way and 13f common support does the real filtering after the scrape. Paper: report d,
+   the Imperial Seal value, and that the 13g screen was weak by design (max over 59 cards and 104-week spans).
+   Aggregate check found no source-wide fault (`analysis/diagnose_glitch.py`). Exposure logged.
 3. Draw donors (seed = SHA-256 of frame file, committed first); Goldfish scrape; top up to J ≥ 39 per segment.
    **Script ready 2026-12-07:** `analysis/donor_draw.py` (batch 1, 50 per segment) →
    `prereg/coverage/donor_draw_batch1_<date>.csv/.txt/.md`. Top-up step not written yet (needs the first clean count).
