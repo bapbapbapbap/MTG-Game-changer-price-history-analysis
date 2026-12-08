@@ -112,7 +112,7 @@ confirmatory step. Draft: `prereg/AMENDMENT-1.md` (not filed). Deviation entry p
 **Next, in order (revised 2026-12-07, branch `ws/edhrec-11`):** file first, then evaluate.
 The code for steps 2–3 is written and in the amendment's commit, so nothing waits on the draw to file.
 1. ~~chud fills A8~~ done 2026-12-07: none recalled (AMENDMENT-1 A8, knowledge log).
-2. File: merge, tag `amend-1`, OSF update linked to https://osf.io/2mucp.
+2. ~~File: merge, tag `amend-1`, OSF update linked to https://osf.io/2mucp.~~ done (chud confirmed 2026-12-08).
 3. After phase D step 3 (donor draw), metadata only (draw CSV needs a `card` column; segment comes from the frame;
    path relative to the repo is fine). Writes `prereg/coverage/edhrec_wayback_*_donors.*`; this run decides G:
    ```powershell
