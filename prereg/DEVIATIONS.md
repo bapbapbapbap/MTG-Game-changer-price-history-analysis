@@ -67,4 +67,11 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   levels, paper and online, main deck or sideboard. Double-faced cards are searched by front face. Each format's
   denominator is collected only for months with a study-card top-8 deck and the months on either side: in any other
   window every card's share in that format is 0 whatever the denominator, so Play60 is unchanged (exact).
+- **Clarification, no change · 2026-12-07 · donor top-ups (13g), `analysis/clean_donors.py`** (written before any donor
+  price was scraped): units checked = primary stacks, H6 cohorts (clean in the addition stack) and H4 cohorts (clean
+  in both source stacks), each only if it has a treated card-stack. Each cell's share of the 39 is proportional to
+  treated card-stacks (the batch-1 weights), rounded up. A cell is deficient when, in a short unit, its clean donors
+  (binned by Goldfish pre-price in that unit) fall below its share. A top-up batch draws, per deficient cell, that
+  cell's batch-1 allocation from the next donors in the seeded order of the same draw cell, until the cell is
+  exhausted. Donors not yet mapped to Goldfish count as not clean.
 
