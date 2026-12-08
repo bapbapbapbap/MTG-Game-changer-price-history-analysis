@@ -8,7 +8,7 @@ Claim a workstream before starting it, and update its row when you stop.
 | WS-P | Preregistration draft | `main` (PREREG.md, OPEN.md, codebook.md) | Claude (prereg session) | frozen: tag `prereg-v1` (d19d24b), OSF https://osf.io/2mucp, 2026-12-06 |
 | WS1 | Membership timeline from WotC announcements (no prices) | `main` | Claude (setup session) | done; reconciles to Scryfall 53; WotC-text check pending |
 | WS6 | Reprint-event table from "Collecting [Set]" articles + Scryfall release dates for ALL paper printings, tracked or not (OPEN-13 item 2; no prices) | `ws/reveal-dates` | Claude (phase-D session) | folded into WS-D5: release dates from the bulk; article dates only where tier 3 is reached (data/supply/collecting_articles.csv) |
-| WS7 | Archive Mota PDF (Wayback + local + SHA-256) | `ws/mota-archive` | — | unclaimed |
+| WS7 | Archive Mota PDF (Wayback + local + SHA-256) | `ws/mota-reference` | Claude (phase-D session) + chud runs it | `scrapers/mota_archive.py` ready 2026-12-07 |
 | WS-F | Pilot v1 (scrapers/pilot.py): Scryfall fields, Goldfish + PriceCharting page structure, MTGTop8 robots | `main` | Claude (setup session) + chud runs it | script ready |
 | WS-S | Goldfish scraper (scrapers/goldfish.py), blind; 66 ever-listed GCs first | `main` | Claude (coverage session) + chud runs it | gc_ever pulled 2026-12-05; `same_card` fix applied; findings in `prereg/coverage/goldfish_gc_ever_findings.md` |
 | WS-M | Goldfish → Scryfall printing map (scrapers/map_scryfall.py), metadata only, reads the pilot's local Scryfall bulk | `main` | Claude (coverage session) + chud runs it | done for gc_ever (2026-12-06); rerun per donor batch |
