@@ -58,7 +58,7 @@ Then: tag `prereg-v1`, file on OSF with the tag's commit hash.
    **Scraper ready 2026-12-07:** probe run (form = POST /search, 25 rows/page, rank + date per row);
    `scrapers/mtgtop8.py cards` (numerator, run first) then `decks` (denominator, only the format-months a study card
    needs). Play60 itself is computed in phase E from `data/derived/mtgtop8/`. Readings: DEVIATIONS 2026-12-07.
-7. Reference sample for Δ (item 20), out-of-study cards only.
+7. Reference sample for Δ (probe ready 2026-12-07: `scrapers/reference_probe.py`, run after the donor Goldfish scrape) (item 20), out-of-study cards only.
 8. Then phase E: positive control → placebo power check → H1–H4, H6 → robustness → exploratory.
 
 ## Flag: the 2026-12-14 Commander update
