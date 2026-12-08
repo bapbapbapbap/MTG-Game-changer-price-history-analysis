@@ -129,7 +129,7 @@ Moved to `prereg/OPEN.md`.
 - MTGPrice, "The Mana Math of Tarkir: Dragonstorm" (print runs are estimates only)
 - eBay Help, "Terapeak product research" (3-year sold-data window)
 - MTGGoldfish, Gaea's Cradle printings page; PriceCharting, "Gaea's Cradle #321 Magic Judge Gift" (sales log)
-- Mota, A. (2026, March). Reprint Supply Shocks and Secondary Market Price Discovery in Magic: The Gathering [Working draft]. https://macroconvexity.github.io/arthurmota/papers/Mota%20(2026)%20-%20Reprint%20Supply%20Shocks.pdf (accessed Dec 5, 2026; archive URL: TODO)
+- Mota, A. (2026, March). Reprint Supply Shocks and Secondary Market Price Discovery in Magic: The Gathering [Working draft]. https://macroconvexity.github.io/arthurmota/papers/Mota%20(2026)%20-%20Reprint%20Supply%20Shocks.pdf (accessed Dec 5, 2026; archived Dec 7, 2026: https://web.archive.org/web/20261208000734/https://macroconvexity.github.io/arthurmota/papers/Mota%20(2026)%20-%20Reprint%20Supply%20Shocks.pdf; SHA-256 in `data/manifests/mota_2026-12-07.sha256`)
 - MacKinlay, A. C. (1997). Event Studies in Economics and Finance. Journal of Economic Literature 35(1).
 - Cengiz, Dube, Lindner & Zipperer (2019). The Effect of Minimum Wages on Low-Wage Jobs. QJE 134(3) (stacked DiD).
 - Abadie, Diamond & Hainmueller (2010). Synthetic Control Methods for Comparative Case Studies. JASA 105(490).
