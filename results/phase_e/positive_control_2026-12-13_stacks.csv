@@ -1,0 +1,293 @@
+stack,card,role,sets,fate,pre_weeks,post_weeks,n_printings
+pc:1993-06-24,Animate Dead,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-06-24,Badlands,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-06-24,Bayou,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-06-24,Blaze of Glory,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-06-24,Camouflage,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-06-24,Copy Artifact,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-06-24,Dwarven Demolition Team,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-06-24,Forcefield,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-06-24,Gauntlet of Might,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-06-24,Plateau,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-06-24,Raging River,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-06-24,Savannah,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-06-24,Scrubland,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-06-24,Taiga,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-06-24,Timetwister,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-06-24,Underground Sea,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-06-24,Wheel of Fortune,treated,lea,supply_overlaps_event_or_lead,0,7,0
+pc:1993-08-23,Animate Dead,treated,leb,supply_overlaps_event_or_lead,0,18,0
+pc:1993-08-23,Badlands,treated,leb,supply_overlaps_event_or_lead,0,18,0
+pc:1993-08-23,Bayou,treated,leb,supply_overlaps_event_or_lead,0,18,0
+pc:1993-08-23,Blaze of Glory,treated,leb,supply_overlaps_event_or_lead,0,1633,0
+pc:1993-08-23,Camouflage,treated,leb,supply_overlaps_event_or_lead,0,1633,0
+pc:1993-08-23,Copy Artifact,treated,leb,supply_overlaps_event_or_lead,0,18,0
+pc:1993-08-23,Dwarven Demolition Team,treated,leb,supply_overlaps_event_or_lead,0,503,0
+pc:1993-08-23,Forcefield,treated,leb,supply_overlaps_event_or_lead,0,1633,0
+pc:1993-08-23,Gauntlet of Might,treated,leb,supply_overlaps_event_or_lead,0,1633,0
+pc:1993-08-23,Plateau,treated,leb,supply_overlaps_event_or_lead,0,18,0
+pc:1993-08-23,Raging River,treated,leb,supply_overlaps_event_or_lead,0,1633,0
+pc:1993-08-23,Savannah,treated,leb,supply_overlaps_event_or_lead,0,18,0
+pc:1993-08-23,Scrubland,treated,leb,supply_overlaps_event_or_lead,0,18,0
+pc:1993-08-23,Taiga,treated,leb,supply_overlaps_event_or_lead,0,18,0
+pc:1993-08-23,Timetwister,treated,leb,supply_overlaps_event_or_lead,0,1633,0
+pc:1993-08-23,Underground Sea,treated,leb,supply_overlaps_event_or_lead,0,18,0
+pc:1993-08-23,Wheel of Fortune,treated,leb,supply_overlaps_event_or_lead,0,18,0
+pc:1993-10-20,Animate Dead,treated,2ed,supply_overlaps_event_or_lead,0,9,0
+pc:1993-10-20,Badlands,treated,2ed,supply_overlaps_event_or_lead,0,9,0
+pc:1993-10-20,Bayou,treated,2ed,supply_overlaps_event_or_lead,0,9,0
+pc:1993-10-20,Blaze of Glory,treated,2ed,supply_overlaps_event_or_lead,0,1624,0
+pc:1993-10-20,Camouflage,treated,2ed,supply_overlaps_event_or_lead,0,1624,0
+pc:1993-10-20,Copy Artifact,treated,2ed,supply_overlaps_event_or_lead,0,9,0
+pc:1993-10-20,Dwarven Demolition Team,treated,2ed,supply_overlaps_event_or_lead,0,494,0
+pc:1993-10-20,Forcefield,treated,2ed,supply_overlaps_event_or_lead,0,1624,0
+pc:1993-10-20,Gauntlet of Might,treated,2ed,supply_overlaps_event_or_lead,0,1624,0
+pc:1993-10-20,Plateau,treated,2ed,supply_overlaps_event_or_lead,0,9,0
+pc:1993-10-20,Raging River,treated,2ed,supply_overlaps_event_or_lead,0,1624,0
+pc:1993-10-20,Savannah,treated,2ed,supply_overlaps_event_or_lead,0,9,0
+pc:1993-10-20,Scrubland,treated,2ed,supply_overlaps_event_or_lead,0,9,0
+pc:1993-10-20,Taiga,treated,2ed,supply_overlaps_event_or_lead,0,9,0
+pc:1993-10-20,Timetwister,treated,2ed,supply_overlaps_event_or_lead,0,1624,0
+pc:1993-10-20,Underground Sea,treated,2ed,supply_overlaps_event_or_lead,0,9,0
+pc:1993-10-20,Wheel of Fortune,treated,2ed,supply_overlaps_event_or_lead,0,9,0
+pc:1993-11-05,Ali from Cairo,treated,arn,pre_window_under_9_weeks,0,1622,0
+pc:1993-11-05,Bazaar of Baghdad,treated,arn,pre_window_under_9_weeks,0,1622,0
+pc:1993-11-05,City in a Bottle,treated,arn,pre_window_under_9_weeks,0,1622,0
+pc:1993-11-05,City of Brass,treated,arn,pre_window_under_9_weeks,0,71,0
+pc:1993-11-05,Diamond Valley,treated,arn,pre_window_under_9_weeks,0,1622,0
+pc:1993-11-05,Drop of Honey,treated,arn,pre_window_under_9_weeks,0,1622,0
+pc:1993-11-05,Elephant Graveyard,treated,arn,pre_window_under_9_weeks,0,1622,0
+pc:1993-11-05,Island of Wak-Wak,treated,arn,pre_window_under_9_weeks,0,1622,0
+pc:1993-11-05,Juzám Djinn,treated,arn,pre_window_under_9_weeks,0,1622,0
+pc:1993-11-05,Old Man of the Sea,treated,arn,pre_window_under_9_weeks,0,1622,0
+pc:1994-01-21,Candelabra of Tawnos,treated,atq,pre_window_under_9_weeks,0,1611,0
+pc:1994-01-21,Strip Mine,treated,atq,pre_window_under_9_weeks,0,47,0
+pc:1994-01-21,Weakstone,treated,atq,pre_window_under_9_weeks,0,1611,0
+pc:1994-02-28,Animate Dead,treated,3ed|fbb,supply_overlaps_event_or_lead,0,1,0
+pc:1994-02-28,Badlands,treated,3ed|fbb,supply_overlaps_event_or_lead,0,1,0
+pc:1994-02-28,Bayou,treated,3ed|fbb,supply_overlaps_event_or_lead,0,1,0
+pc:1994-02-28,Copy Artifact,treated,3ed|fbb,supply_overlaps_event_or_lead,0,1,0
+pc:1994-02-28,Plateau,treated,3ed|fbb,supply_overlaps_event_or_lead,0,1,0
+pc:1994-02-28,Savannah,treated,3ed|fbb,supply_overlaps_event_or_lead,0,1,0
+pc:1994-02-28,Scrubland,treated,3ed|fbb,supply_overlaps_event_or_lead,0,1,0
+pc:1994-02-28,Taiga,treated,3ed|fbb,supply_overlaps_event_or_lead,0,1,0
+pc:1994-02-28,Underground Sea,treated,3ed|fbb,supply_overlaps_event_or_lead,0,1,0
+pc:1994-02-28,Wheel of Fortune,treated,3ed|fbb,supply_overlaps_event_or_lead,0,1,0
+pc:1994-04-20,All Hallow's Eve,treated,leg,pre_window_under_9_weeks,0,1598,0
+pc:1994-04-20,Avoid Fate,treated,leg,pre_window_under_9_weeks,0,635,0
+pc:1994-04-20,Chains of Mephistopheles,treated,leg,pre_window_under_9_weeks,0,1598,0
+pc:1994-04-20,Disharmony,treated,leg,pre_window_under_9_weeks,0,1598,0
+pc:1994-04-20,In the Eye of Chaos,treated,leg,pre_window_under_9_weeks,0,1598,0
+pc:1994-04-20,Living Plane,treated,leg,pre_window_under_9_weeks,0,1598,0
+pc:1994-04-20,Mirror Universe,treated,leg,pre_window_under_9_weeks,0,1598,0
+pc:1994-04-20,Moat,treated,leg,pre_window_under_9_weeks,0,1598,0
+pc:1994-04-20,Urborg,treated,leg,pre_window_under_9_weeks,0,1526,0
+pc:1994-05-10,Animate Dead,treated,sum,supply_overlaps_event_or_lead,0,31,0
+pc:1994-05-10,Badlands,treated,sum,supply_overlaps_event_or_lead,0,1596,0
+pc:1994-05-10,Bayou,treated,sum,supply_overlaps_event_or_lead,0,1596,0
+pc:1994-05-10,Copy Artifact,treated,sum,supply_overlaps_event_or_lead,0,1596,0
+pc:1994-05-10,Plateau,treated,sum,supply_overlaps_event_or_lead,0,1596,0
+pc:1994-05-10,Savannah,treated,sum,supply_overlaps_event_or_lead,0,1596,0
+pc:1994-05-10,Scrubland,treated,sum,supply_overlaps_event_or_lead,0,1596,0
+pc:1994-05-10,Taiga,treated,sum,supply_overlaps_event_or_lead,0,1596,0
+pc:1994-05-10,Underground Sea,treated,sum,supply_overlaps_event_or_lead,0,1596,0
+pc:1994-05-10,Wheel of Fortune,treated,sum,supply_overlaps_event_or_lead,0,1596,0
+pc:1994-06-20,Cleansing,treated,drk,pre_window_under_9_weeks,0,1590,0
+pc:1994-06-20,Sorrow's Path,treated,drk,pre_window_under_9_weeks,0,1590,0
+pc:1995-02-18,Animate Dead,treated,4bb|4ed,pre_window_under_9_weeks,0,94,0
+pc:1995-02-18,Strip Mine,treated,4bb|4ed,pre_window_under_9_weeks,0,8,0
+pc:1995-04-22,Fyndhorn Pollen,treated,ice,pre_window_under_9_weeks,0,1546,0
+pc:1995-05-20,City of Brass,treated,bchr|chr,supply_overlaps_event_or_lead,0,81,0
+pc:1995-06-20,City of Brass,treated,rin,supply_overlaps_event_or_lead,0,76,0
+pc:1995-06-20,Strip Mine,treated,ren|rin,supply_overlaps_event_or_lead,0,1538,0
+pc:1995-08-20,Koskun Falls,treated,hml,pre_window_under_9_weeks,0,1529,0
+pc:1996-04-29,Soldevi Digger,treated,all,pre_window_under_9_weeks,0,1493,0
+pc:1996-08-27,Teeka's Dragon,treated,mir,pre_window_under_9_weeks,0,1476,0
+pc:1996-12-23,Necromancy,treated,vis,pre_window_under_9_weeks,0,1221,0
+pc:1996-12-23,Squandered Resources,treated,vis,pre_window_under_9_weeks,0,1459,0
+pc:1996-12-23,Teferi's Puzzle Box,treated,vis,pre_window_under_9_weeks,0,106,0
+pc:1997-02-10,Animate Dead,treated,5ed,pre_window_under_9_weeks,0,993,0
+pc:1997-02-10,City of Brass,treated,5ed,pre_window_under_9_weeks,0,99,0
+pc:1997-04-28,Ertai's Familiar,treated,wth,pre_window_under_9_weeks,0,1441,0
+pc:1997-09-02,Lotus Petal,treated,tmp,pre_window_under_9_weeks,0,1142,0
+pc:1997-09-02,Pearl Medallion,treated,tmp,pre_window_under_9_weeks,0,881,0
+pc:1998-01-19,Hermit Druid,treated,sth,pre_window_under_9_weeks,0,1211,0
+pc:1998-01-19,Sliver Queen,treated,sth,pre_window_under_9_weeks,0,1403,0
+pc:1998-05-13,Razorclaw Bear,treated,p02,pre_window_under_9_weeks,0,1386,0
+pc:1998-08-31,Show and Tell,treated,usg,pre_window_under_9_weeks,0,923,0
+pc:1998-08-31,Yawgmoth's Will,treated,usg,pre_window_under_9_weeks,0,1371,0
+pc:1999-03-10,City of Brass,treated,6ed,pre_window_under_9_weeks,0,94,0
+pc:1999-03-10,Teferi's Puzzle Box,treated,6ed,pre_window_under_9_weeks,0,94,0
+pc:1999-03-20,Hunting Cheetah,treated,ptk,pre_window_under_9_weeks,0,1308,0
+pc:1999-03-20,"Lu Bu, Master-at-Arms",treated,ptk,pre_window_under_9_weeks,0,1342,0
+pc:1999-03-20,"Lu Meng, Wu General",treated,ptk,pre_window_under_9_weeks,0,1342,0
+pc:1999-03-20,"Lu Su, Wu Advisor",treated,ptk,pre_window_under_9_weeks,0,1342,0
+pc:1999-03-20,"Ma Chao, Western Warrior",treated,ptk,pre_window_under_9_weeks,0,1342,0
+pc:1999-03-20,Slashing Tiger,treated,ptk,pre_window_under_9_weeks,0,1342,0
+pc:1999-03-20,"Sun Quan, Lord of Wu",treated,ptk,pre_window_under_9_weeks,0,1259,0
+pc:1999-03-20,Taunting Challenge,treated,ptk,pre_window_under_9_weeks,0,1342,0
+pc:1999-03-20,"Xun Yu, Wei Advisor",treated,ptk,pre_window_under_9_weeks,0,1342,0
+pc:1999-03-20,Yellow Scarves General,treated,ptk,pre_window_under_9_weeks,0,1342,0
+pc:1999-03-20,Zodiac Snake,treated,ptk,pre_window_under_9_weeks,0,1342,0
+pc:1999-04-26,Aura Thief,treated,uds,pre_window_under_9_weeks,0,1191,0
+pc:1999-04-26,Metalworker,treated,uds,pre_window_under_9_weeks,0,1337,0
+pc:1999-04-26,Replenish,treated,uds,pre_window_under_9_weeks,0,1337,0
+pc:1999-04-26,Sigil of Sleep,treated,uds,pre_window_under_9_weeks,0,659,0
+pc:2000-04-24,Overburden,treated,pcy,pre_window_under_9_weeks,0,1285,0
+pc:2001-02-28,City of Brass,treated,7ed,pre_window_under_9_weeks,0,110,0
+pc:2001-02-28,Teferi's Puzzle Box,treated,7ed,pre_window_under_9_weeks,0,110,0
+pc:2001-08-20,Tainted Pact,treated,ody,pre_window_under_9_weeks,0,1216,0
+pc:2002-08-26,Wooded Foothills,treated,ons,pre_window_under_9_weeks,0,615,0
+pc:2003-06-16,City of Brass,treated,8ed,pre_window_under_9_weeks,0,505,0
+pc:2003-06-16,Dwarven Demolition Team,treated,8ed,pre_window_under_9_weeks,0,1121,0
+pc:2003-06-16,Teferi's Puzzle Box,treated,8ed,pre_window_under_9_weeks,0,95,0
+pc:2004-08-20,"Boseiju, Who Shelters All",treated,chk,pre_window_under_9_weeks,0,959,0
+pc:2004-08-20,Forbidden Orchard,treated,chk,pre_window_under_9_weeks,0,626,0
+pc:2005-04-22,"Reki, the History of Kamigawa",treated,sok,pre_window_under_9_weeks,0,762,0
+pc:2005-04-22,Sakashima the Impostor,treated,sok,pre_window_under_9_weeks,0,851,0
+pc:2005-06-17,Teferi's Puzzle Box,treated,9ed,pre_window_under_9_weeks,0,754,0
+pc:2005-08-26,Breath of Fury,treated,rav,pre_window_under_9_weeks,0,573,0
+pc:2005-08-26,Excruciator,treated,rav,pre_window_under_9_weeks,0,1006,0
+pc:2005-08-26,Overgrown Tomb,treated,rav,pre_window_under_9_weeks,0,356,0
+pc:2005-12-23,Gigadrowse,treated,gpt,pre_window_under_9_weeks,0,962,0
+pc:2006-03-24,Breeding Pool,treated,dis,pre_window_under_9_weeks,0,343,0
+pc:2006-08-25,Avoid Fate,treated,tsb,pre_window_under_9_weeks,0,954,0
+pc:2006-08-25,Gemstone Caverns,treated,tsp,pre_window_under_9_weeks,0,748,0
+pc:2006-12-22,Damnation,treated,plc,pre_window_under_9_weeks,0,519,0
+pc:2008-06-13,"Ashling, the Extinguisher",treated,eve,pre_window_under_9_weeks,0,860,0
+pc:2008-12-26,Vedalken Outlander,treated,con,pre_window_under_9_weeks,0,832,0
+pc:2009-08-21,Eternity Vessel,treated,zen,pre_window_under_9_weeks,0,798,0
+pc:2010-03-12,"Ulamog, the Infinite Gyre",treated,roe,pre_window_under_9_weeks,0,256,0
+pc:2010-12-24,Sword of Feast and Famine,treated,mbs,pre_window_under_9_weeks,0,491,0
+pc:2011-04-01,"Elesh Norn, Grand Cenobite",treated,nph,pre_window_under_9_weeks,0,201,0
+pc:2012-02-17,Sigil of Sleep,treated,ddi,pre_window_under_9_weeks,0,668,0
+pc:2012-06-01,Liliana of the Dark Realms,treated,m13,pre_window_under_9_weeks,0,44,0
+pc:2012-08-24,Overgrown Tomb,treated,rtr,pre_window_under_9_weeks,0,304,0
+pc:2012-12-21,Breeding Pool,treated,gtc,pre_window_under_9_weeks,0,305,0
+pc:2013-04-26,City of Brass,treated,mma,pre_window_under_9_weeks,0,468,0
+pc:2013-06-07,Liliana of the Dark Realms,treated,m14,pre_window_under_9_weeks,0,569,0
+pc:2013-08-16,Shipwreck Singer,treated,ths,pre_window_under_9_weeks,0,143,0
+pc:2013-08-16,Temple of Abandon,treated,ths,pre_window_under_9_weeks,0,320,0
+pc:2013-08-16,Voyaging Satyr,treated,ths,pre_window_under_9_weeks,0,143,0
+pc:2014-08-15,Wooded Foothills,treated,ktk,pre_window_under_9_weeks,0,488,0
+pc:2014-09-26,Pearl Medallion,treated,c14,pre_window_under_9_weeks,0,429,0
+pc:2015-04-10,"Elesh Norn, Grand Cenobite",treated,mm2,pre_window_under_9_weeks,0,121,0
+pc:2015-04-10,"Ulamog, the Infinite Gyre",treated,mm2,pre_window_under_9_weeks,0,176,0
+pc:2016-04-29,Animate Dead,treated,ema,pre_window_under_9_weeks,0,253,0
+pc:2016-07-15,Shipwreck Singer,treated,cn2,pre_window_under_9_weeks,0,157,0
+pc:2016-07-15,Show and Tell,treated,cn2,pre_window_under_9_weeks,0,405,0
+pc:2016-07-15,Voyaging Satyr,treated,cn2,pre_window_under_9_weeks,0,438,0
+pc:2016-10-25,Breath of Fury,treated,c16,pre_window_under_9_weeks,0,424,0
+pc:2016-10-25,Forbidden Orchard,treated,c16,pre_window_under_9_weeks,0,280,0
+pc:2017-02-03,Damnation,treated,mm3,pre_window_under_9_weeks,0,203,0
+pc:2017-03-17,Approach of the Second Sun,treated,akh,pre_window_under_9_weeks,0,122,0
+pc:2017-10-06,"Elesh Norn, Grand Cenobite",treated,ima,pre_window_under_9_weeks,0,93,0
+pc:2018-03-16,Academy Journeymage,treated,dom,pre_window_under_9_weeks,0,70,0
+pc:2018-06-29,"Aminatou, the Fateshifter",treated,c18,pre_window_under_9_weeks,0,198,0
+pc:2018-08-24,Overgrown Tomb,treated,grn,pre_window_under_9_weeks,0,256,0
+pc:2018-10-26,"Ulamog, the Infinite Gyre",treated,uma,pre_window_under_9_weeks,0,181,0
+pc:2019-01-02,Breeding Pool,treated,rna,pre_window_under_9_weeks,0,237,0
+pc:2019-04-11,God-Eternal Rhonas,treated,war,pre_window_under_9_weeks,0,295,0
+pc:2019-08-07,"Marisi, Breaker of the Coil",treated,c19,pre_window_under_9_weeks,0,218,0
+pc:2019-09-26,Academy Journeymage,treated,plst,pre_window_under_9_weeks,0,154,0
+pc:2019-09-26,Approach of the Second Sun,treated,plst,pre_window_under_9_weeks,0,271,0
+pc:2019-09-26,"Elesh Norn, Grand Cenobite",treated,plst,pre_window_under_9_weeks,0,271,0
+pc:2019-09-26,Lotus Petal,treated,plst,pre_window_under_9_weeks,0,238,0
+pc:2019-09-26,Shipwreck Singer,treated,plst,pre_window_under_9_weeks,0,271,0
+pc:2019-12-11,Temple of Abandon,treated,thb,pre_window_under_9_weeks,0,102,0
+pc:2020-01-31,"Reki, the History of Kamigawa",treated,plst,pre_window_under_9_weeks,0,253,0
+pc:2020-01-31,Teferi's Puzzle Box,treated,plst,pre_window_under_9_weeks,0,136,0
+pc:2020-06-12,Terror of the Peaks,treated,m21,pre_window_under_9_weeks,0,188,0
+pc:2020-07-21,Necromancy,treated,plst,pre_window_under_9_weeks,0,174,0
+pc:2020-07-28,Sword of Feast and Famine,treated,2xm,pre_window_under_9_weeks,0,117,0
+pc:2020-09-04,Risen Riptide,treated,znr,pre_window_under_9_weeks,0,222,0
+pc:2020-09-04,"Shatterskull Smashing // Shatterskull, the Hammer Pass",treated,znr,pre_window_under_9_weeks,0,222,0
+pc:2021-01-17,"Birgi, God of Storytelling // Harnfel, Horn of Bounty",treated,khm,pre_window_under_9_weeks,0,203,0
+pc:2021-03-01,Damnation,treated,tsr,pre_window_under_9_weeks,0,58,0
+pc:2021-03-04,Gemstone Caverns,treated,tsr,pre_window_under_9_weeks,0,5,0
+pc:2021-05-08,Animate Dead,treated,plst,pre_window_under_9_weeks,0,132,0
+pc:2021-05-27,"Ragavan, Nimble Pilferer",treated,mh2,pre_window_under_9_weeks,0,146,0
+pc:2021-05-27,Solitude,treated,mh2,pre_window_under_9_weeks,0,146,0
+pc:2021-06-11,Gemstone Caverns,treated,plst,supply_overlaps_event_or_lead,0,82,0
+pc:2021-06-11,Hermit Druid,treated,plst,pre_window_under_9_weeks,0,177,0
+pc:2021-10-18,Sakashima the Impostor,treated,plst,pre_window_under_9_weeks,0,164,0
+pc:2022-01-27,Temple of Abandon,treated,nec,pre_window_under_9_weeks,0,5,0
+pc:2022-03-28,Halo Fountain,treated,snc,pre_window_under_9_weeks,0,125,0
+pc:2022-04-08,"Kros, Defense Contractor",treated,ncc,pre_window_under_9_weeks,0,139,0
+pc:2022-04-29,Aura Thief,treated,plst,pre_window_under_9_weeks,0,136,0
+pc:2022-05-10,Ancient Brass Dragon,treated,clb,pre_window_under_9_weeks,0,135,0
+pc:2022-05-10,Temple of Abandon,treated,clb,supply_overlaps_event_or_lead,0,14,0
+pc:2022-05-12,Canoptek Scarab Swarm,treated,40k,pre_window_under_9_weeks,0,134,0
+pc:2022-05-12,Forbidden Orchard,treated,2x2,pre_window_under_9_weeks,0,118,0
+pc:2022-05-12,Temple of Abandon,treated,40k,supply_overlaps_event_or_lead,0,14,0
+pc:2022-06-17,"Aminatou, the Fateshifter",treated,2x2,pre_window_under_9_weeks,0,44,0
+pc:2022-06-17,Damnation,treated,2x2,pre_window_under_9_weeks,0,129,0
+pc:2022-06-17,"Ulamog, the Infinite Gyre",treated,2x2,pre_window_under_9_weeks,0,129,0
+pc:2022-06-22,City of Brass,treated,2x2,pre_window_under_9_weeks,0,95,0
+pc:2022-10-21,Temple of Abandon,treated,scd,supply_overlaps_event_or_lead,0,8,0
+pc:2022-11-01,Portal to Phyrexia,treated,bro,pre_window_under_9_weeks,0,110,0
+pc:2022-11-12,Academy Journeymage,treated,j22,pre_window_under_9_weeks,0,93,0
+pc:2022-11-12,Teferi's Puzzle Box,treated,j22,pre_window_under_9_weeks,0,108,0
+pc:2022-12-30,Sword of Feast and Famine,treated,plst,pre_window_under_9_weeks,0,66,0
+pc:2023-01-12,The Seedcore,treated,one,pre_window_under_9_weeks,0,99,0
+pc:2023-02-19,Temple of Abandon,treated,moc,supply_overlaps_event_or_lead,0,18,0
+pc:2023-02-21,Pearl Medallion,treated,cmm,pre_window_under_9_weeks,0,9,0
+pc:2023-03-13,Delighted Halfling,treated,ltr,pre_window_under_9_weeks,0,2,0
+pc:2023-03-13,Gandalf the White,treated,ltr,pre_window_under_9_weeks,0,2,0
+pc:2023-03-14,"Boseiju, Who Shelters All",treated,ltc,pre_window_under_9_weeks,0,91,0
+pc:2023-03-14,Gemstone Caverns,treated,ltc,pre_window_under_9_weeks,0,91,0
+pc:2023-03-14,"Sauron, the Lidless Eye",treated,ltr,pre_window_under_9_weeks,0,91,0
+pc:2023-03-30,Tribute to the World Tree,treated,mom,pre_window_under_9_weeks,0,88,0
+pc:2023-05-31,Delighted Halfling,treated,ltr,supply_overlaps_event_or_lead,0,79,0
+pc:2023-05-31,Gandalf the White,treated,ltr,supply_overlaps_event_or_lead,0,79,0
+pc:2023-06-23,"Aminatou, the Fateshifter",treated,plst,pre_window_under_9_weeks,0,76,0
+pc:2023-06-29,Pearl Medallion,treated,plst,supply_overlaps_event_or_lead,0,25,0
+pc:2023-07-14,"Sun Quan, Lord of Wu",treated,cmm,pre_window_under_9_weeks,0,73,0
+pc:2023-07-20,Darksteel Monolith,treated,cmm,pre_window_under_9_weeks,0,72,0
+pc:2023-08-20,"Greymond, Avacyn's Stalwart",treated,slx,pre_window_under_9_weeks,0,68,0
+pc:2023-08-29,Temple of Abandon,treated,who,pre_window_under_9_weeks,0,12,0
+pc:2023-09-22,Breeding Pool,treated,rvr,pre_window_under_9_weeks,0,1,0
+pc:2023-09-22,Overgrown Tomb,treated,rvr,pre_window_under_9_weeks,0,1,0
+pc:2023-09-22,Urborg,treated,ltc,pre_window_under_9_weeks,0,63,0
+pc:2023-09-23,The Skullspore Nexus,treated,lci,pre_window_under_9_weeks,0,63,0
+pc:2023-10-24,"Ojer Taq, Deepest Foundation // Temple of Civilization",treated,lci,pre_window_under_9_weeks,0,59,0
+pc:2023-10-30,Spitting Dilophosaurus,treated,rex,pre_window_under_9_weeks,0,58,0
+pc:2023-12-05,Breeding Pool,treated,clu,supply_overlaps_event_or_lead,0,53,0
+pc:2023-12-05,Overgrown Tomb,treated,clu,supply_overlaps_event_or_lead,0,53,0
+pc:2023-12-14,"Marisi, Breaker of the Coil",treated,plst,pre_window_under_9_weeks,0,51,0
+pc:2024-01-24,Animate Dead,treated,mkc,pre_window_under_9_weeks,4,45,0
+pc:2024-01-24,Necromancy,treated,mkc,pre_window_under_9_weeks,4,45,0
+pc:2024-01-24,Temple of Abandon,treated,mkc,supply_overlaps_event_or_lead,1,4,0
+pc:2024-02-16,Temple of Abandon,treated,pip,supply_overlaps_event_or_lead,0,1,0
+pc:2024-02-24,Pearl Medallion,treated,mh3,pre_window_under_9_weeks,8,41,0
+pc:2024-02-24,Wooded Foothills,treated,mh3,pre_window_under_9_weeks,8,41,0
+pc:2024-03-27,Terror of the Peaks,treated,otj,in,13,36,7
+pc:2024-04-30,Temple of Abandon,treated,m3c,supply_overlaps_event_or_lead,1,32,0
+pc:2024-05-21,"Ragavan, Nimble Pilferer",treated,h2r,in,21,29,6
+pc:2024-05-21,Solitude,treated,h2r,in,21,29,5
+pc:2024-06-08,Sword of Feast and Famine,treated,acr,in,23,26,8
+pc:2024-06-21,City of Brass,treated,mb2,in,25,24,16
+pc:2024-06-21,Hunting Cheetah,treated,mb2,in,25,24,1
+pc:2024-06-21,Lotus Petal,treated,mb2,in,25,24,3
+pc:2024-06-21,Show and Tell,treated,mb2,in,25,24,3
+pc:2024-06-28,Temple of Abandon,treated,blc+fdn,supply_overlaps_event_or_lead,0,23,0
+pc:2024-07-09,Liliana of the Dark Realms,treated,blc,in,28,22,5
+pc:2024-08-02,Gigadrowse,treated,plst,outside_common_support,31,18,0
+pc:2024-10-21,Forbidden Orchard,treated,plst,in,43,7,9
+pc:2024-10-21,Halo Fountain,treated,plst,in,43,7,5
+pc:2024-10-26,Academy Journeymage,treated,j25,outside_common_support,43,6,0
+pc:2025-01-07,Hermit Druid,treated,inr,no_full_post_week,52,0,0
+pc:2025-01-13,"Casal, Lurkwood Pathfinder // Casal, Pathbreaker Owlbear",treated,slx,no_full_post_week,52,0,0
+pc:2025-02-23,Temple of Abandon,treated,tdc,pre_window_under_9_weeks,0,0,0
+pc:2025-06-20,Breeding Pool,treated,eoe,in,52,8,18
+pc:2025-08-14,Taunting Challenge,treated,tle,no_full_post_week,52,0,0
+pc:2025-09-26,Overgrown Tomb,treated,ecl,no_full_post_week,52,0,0
+pc:2026-01-27,Animate Dead,treated,soc,no_full_post_week,52,0,0
+pc:2026-02-17,City of Brass,treated,tmc,in,52,41,16
+pc:2026-07-20,Delighted Halfling,treated,hoc,in,52,19,8
+pc:2026-07-24,"Sauron, the Lidless Eye",treated,hoc,in,52,19,2
+pc:2026-08-17,Approach of the Second Sun,treated,plst,in,52,15,4
+pc:2026-09-07,"Greymond, Avacyn's Stalwart",treated,plst,in,52,12,1
+pc:2026-09-07,Sigil of Sleep,treated,plst,in,52,12,3
+pc:2026-10-21,Breeding Pool,treated,trk,in,50,6,23
+pc:2026-10-21,Overgrown Tomb,treated,trk,in,25,6,21
