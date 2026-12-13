@@ -101,3 +101,38 @@ One entry per deviation: date · what changed · why · whether any outcome had 
      one. Skips are listed in `reference_draw_<run>.csv` and counted in the report.
   5. `scrapers/reference_probe.py` is superseded: it asked for `/sets/Murders+at+Karlov+Manor`, which is not
      Goldfish's address for that set, and its 2026-12-08 run saved no pages (empty manifest).
+- **Clarifications, no change · 2026-12-13 · phase E machinery and the positive control** (written before any phase E
+  script ran on real data; no outcome seen; synthetic-data checks only).
+  1. *Estimator (item 22), `analysis/estimate.py`.* CR1 cluster-robust variance (factor G/(G−1)). WCR bootstrap as
+     defined: restricted residuals, one Webb draw per card cluster, fixed effects and slopes re-estimated in every
+     replication (the week × stack × segment effects cross clusters, so each replication's residuals are re-projected;
+     done exactly and checked draw by draw against a brute-force dummy-variable bootstrap, `analysis/tests/`).
+     Two-sided p = share of |t*| ≥ |t| (symmetric); one-sided tests compare t* with t on the stated side; joint tests
+     (H1) use the bootstrap Wald statistic. Intervals by inverting the bootstrap test with one fixed set of draws: 95% from
+     the symmetric test, 90% equal-tailed from the two one-sided tests at 5% (the interval item 22 reads for H3, H4b, H6b).
+     Seed for each analysis = first 16 hex digits of SHA-256("prereg-v1:<frozen commit>:<analysis label>"); draws are
+     assigned to clusters in sorted order of card name. Fixed in advance, not tunable.
+  2. *Data window (`analysis/stacks.py`).* A week is in a window only if every model input exists for it. Goldfish
+     ends at the data end (item 8, already a 13b rule); Play60 needs its trailing window inside the MTGTop8 collection,
+     whose main run starts with events on 2023-10-01. Pre-window weeks before that are not in the window, and the 13b
+     drop rules apply as written. No confirmatory card-stack changes: the earliest pre-window (launch stack, week −61)
+     starts 2023-12-12, and its Play60 window starts 2023-11-15.
+  3. *Item 14 entry rule* reads "the post-window" as the full 13b post-window. Treated weeks past min(H, H_c) leave
+     the model (19b) but don't change which printings enter or their weight (item 16).
+  4. *Play60 denominator.* A top-8 deck that a card search found but the deck index lacks is counted in the
+     denominator: a deck containing the card is a deck. The count added is printed on every run.
+  5. *Positive control (19e), `analysis/positive_control.py`.* Candidate events: the `primary` supply events of the drawn
+     donors (phase D step 5 table, group `donor`). One stack per distinct reveal date r; every donor revealed that day
+     is treated in it, and its supply intervals with reveal date r are the exempt treatment. The treated card-stack
+     must pass every other 13b check and 13f, as a clean donor would. "The windows of 13b" are applied as written,
+     including the post-window cut at the day before the next list event's lead window, so a positive-control stack,
+     like a confirmatory one, contains no list update. "Inside the data window" is the window of reading 2 (main
+     MTGTop8 span only). Controls: the other drawn donors clean at r. The model is (b) without moderators: Lead,
+     Post (k < min(6, H_c)) and Play60; treated weeks past that are dropped. No Game Changer is in this step.
+- **Collection, no rule change · 2026-12-13 · MTGTop8 early span for the placebo power check (item 21).** Item 21's
+  placebo dates start 2023-01-03 (H6: 2022-01-04), and model (b) includes Play60. The phase D collection starts with
+  events on 2023-10-01, chosen from the launch stack's needs, so the placebo windows had no Play60 before then.
+  `scrapers/mtgtop8.py cards-early` / `decks-early` collect 2020-09-01..2023-09-30 (back to the earliest H6 placebo
+  pre-window week minus the 56-day sensitivity window), the same way, as a separate run: own cache tags, raw folder,
+  CSVs and manifests. The 2023-09/10 seam is fetched on both sides. Only the placebo power check reads it;
+  confirmatory models and the positive control use the main span (reading 2 above). Outcomes seen: none.

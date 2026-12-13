@@ -6,6 +6,8 @@ deck ids; Play60 itself is computed in phase E from the two CSVs. It never store
 
   python scrapers/mtgtop8.py cards     # (b) every study card x 6 formats, whole period  (run first, ~1-3 h)
   python scrapers/mtgtop8.py decks     # (a) every deck, only in the format-months that need it (see below)
+  python scrapers/mtgtop8.py cards-early   # the same two steps for 2020-09-01..2023-09-30, for the
+  python scrapers/mtgtop8.py decks-early   #   placebo power check only (PREREG 21; see EARLY_START)
 
 The denominator is only needed where some study card has a top-8 deck: a format-month with no study-card
 top-8 deck gives every card a share of 0 there, whatever the denominator. So `decks` reads the `cards`
@@ -40,6 +42,11 @@ BASE = "https://mtgtop8.com/search"
 FORMATS = {"ST": "Standard", "PI": "Pioneer", "MO": "Modern", "LE": "Legacy", "VI": "Vintage", "PAU": "Pauper"}
 # Earliest need: launch pre-window start (2023-12-12) minus 28 days; one extra month of margin.
 START, END = dt.date(2023, 10, 1), dt.date(2026, 12, 5)            # END = data end (PREREG 8)
+# Placebo power check (PREREG 21): H6 placebo dates start 2022-01-04; its pre-window can reach week -61
+# (2020-11-03, week ending 2020-11-09), and the 8-week Play60 sensitivity looks back 56 days from a week's
+# end (2020-09-15). The early span is collected as its own run (own cache tags, raw folder, CSVs, manifest)
+# so the 2023-10-01.. run is untouched. Confirmatory models and the positive control never read it.
+EARLY_START = dt.date(2020, 9, 1)
 PER_PAGE = 25
 RE_COUNT = re.compile(r"(\d[\d,]*)\s+decks?\s+matching", re.I)
 RE_ROW = re.compile(r"<tr\b[^>]*>(.*?)</tr>", re.S | re.I)
@@ -47,6 +54,10 @@ RE_LINK = re.compile(r"\?e=(\d+)&(?:amp;)?d=(\d+)(?:&(?:amp;)?f=(\w+))?")
 RE_CELL = re.compile(r"<td\b[^>]*>(.*?)</td>", re.S | re.I)
 RE_DATE = re.compile(r"^(\d{2})/(\d{2})/(\d{2})$")
 RUN_FILE = REPO / "data/raw/mtgtop8/{step}.run"
+
+
+def span(early):
+    return (EARLY_START, START - dt.timedelta(days=1)) if early else (START, END)
 
 
 def say(*a):
@@ -122,11 +133,12 @@ def search_all(fx, fmt, cards, a, b, tag):
     return count, rows, (count or 0) == len(uniq)
 
 
-def months():
-    m = dt.date(START.year, START.month, 1)
-    while m <= END:
+def months(early=False):
+    a, b = span(early)
+    m = dt.date(a.year, a.month, 1)
+    while m <= b:
         nxt = dt.date(m.year + (m.month == 12), m.month % 12 + 1, 1)
-        yield m, min(nxt - dt.timedelta(days=1), END)
+        yield max(m, a), min(nxt - dt.timedelta(days=1), b)
         m = nxt
 
 
@@ -139,10 +151,12 @@ def study_cards():
     return list(dict.fromkeys(names))
 
 
-def cmd_cards(fx, rid, raw):
+def cmd_cards(fx, rid, raw, early=False):
     cards = study_cards()
-    say(f"{len(cards)} cards (every Game Changer ever + drawn donors) x {len(FORMATS)} formats, {START}..{END}")
-    out = REPO / f"data/derived/mtgtop8/card_decks_{rid}.csv"
+    A, B = span(early)
+    sfx = "_early" if early else ""
+    say(f"{len(cards)} cards (every Game Changer ever + drawn donors) x {len(FORMATS)} formats, {A}..{B}")
+    out = REPO / f"data/derived/mtgtop8/card_decks{sfx}_{rid}.csv"
     out.parent.mkdir(parents=True, exist_ok=True)
     bad, n_rows, n_cards_hit = [], 0, Counter()
     with open(out, "w", encoding="utf-8", newline="") as fh:
@@ -154,8 +168,8 @@ def cmd_cards(fx, rid, raw):
             for fmt in FORMATS:
                 # Cache folder from the ASCII name: unchanged for ASCII names, a new folder for the
                 # accented ones, so the bad unfiltered pages (cards/Juz_m_Djinn/) are kept but not reused.
-                tag = f"cards/{re.sub(r'[^A-Za-z0-9]+', '_', ascii_fold(card))[:60]}/{fmt}"
-                count, rows, ok = search_all(fx, fmt, q, START, END, tag)
+                tag = f"cards{sfx}/{re.sub(r'[^A-Za-z0-9]+', '_', ascii_fold(card))[:60]}/{fmt}"
+                count, rows, ok = search_all(fx, fmt, q, A, B, tag)
                 for e, d, f, rank, day in rows:
                     w.writerow([card, fmt, e, d, rank, day.isoformat()])
                 n_rows += len(rows)
@@ -166,22 +180,34 @@ def cmd_cards(fx, rid, raw):
                 if count:
                     say(f"  {fmt}: {count} decks, {len(rows)} rows read{'' if ok else '  (MISMATCH)'}")
             fh.flush()
-    write_manifest(raw, REPO / f"data/manifests/mtgtop8_cards_{rid}.sha256")
-    L = [f"# MTGTop8 card searches ({rid})", "", f"{len(cards)} cards x {len(FORMATS)} formats, events {START}..{END}, "
+    write_manifest(raw, REPO / f"data/manifests/mtgtop8_cards{sfx}_{rid}.sha256")
+    L = [f"# MTGTop8 card searches{sfx} ({rid})", "", f"{len(cards)} cards x {len(FORMATS)} formats, events {A}..{B}, "
          "all levels, main or side. Counts only.", "", f"- Deck rows read: {n_rows:,}",
          f"- Cards with ≥ 1 deck, by format: {dict(n_cards_hit)}",
          f"- Searches where rows read ≠ site count: {len(bad)}"] + [f"  - {c} · {f} · site {n} · read {r}" for c, f, n, r in bad]
-    (REPO / f"prereg/coverage/mtgtop8_cards_{rid}.md").write_text("\n".join(L) + "\n", encoding="utf-8", newline="\n")
+    (REPO / f"prereg/coverage/mtgtop8_cards{sfx}_{rid}.md").write_text("\n".join(L) + "\n", encoding="utf-8", newline="\n")
     say(f"\nDone: {n_rows:,} card-deck rows; {len(bad)} mismatches. Network requests: {fx.n_net}.")
-    say(f"Commit prereg/coverage/mtgtop8_cards_{rid}.md and data/manifests/mtgtop8_cards_{rid}.sha256")
+    say(f"Commit prereg/coverage/mtgtop8_cards{sfx}_{rid}.md and data/manifests/mtgtop8_cards{sfx}_{rid}.sha256")
 
 
-def needed_months():
+def card_deck_files(early=False):
+    """card_decks CSVs of one span: `card_decks_<run>.csv` (main) or `card_decks_early_<run>.csv`."""
+    fs = sorted((REPO / "data/derived/mtgtop8").glob("card_decks_*.csv"))
+    return [f for f in fs if f.name.startswith("card_decks_early_") == early]
+
+
+def deck_files(early=False):
+    fs = sorted((REPO / "data/derived/mtgtop8").glob("decks_*.csv"))
+    return [f for f in fs if f.name.startswith("decks_early_") == early]
+
+
+def needed_months(early=False):
     """{format: set of month starts} with a study-card top-8 deck, plus neighbouring months."""
-    files = sorted((REPO / "data/derived/mtgtop8").glob("card_decks_*.csv"))
+    files = card_deck_files(early)
     if not files:
-        sys.exit("Run `python scrapers/mtgtop8.py cards` first: `decks` fetches only the months it needs.")
-    ms = [a for a, _ in months()]
+        sys.exit(f"Run `python scrapers/mtgtop8.py cards{'-early' if early else ''}` first: "
+                 "`decks` fetches only the months it needs.")
+    ms = [a for a, _ in months(early)]
     idx = {(m.year, m.month): i for i, m in enumerate(ms)}
     need = defaultdict(set)
     with open(files[-1], encoding="utf-8") as fh:
@@ -198,21 +224,38 @@ def needed_months():
     return need, files[-1].name
 
 
-def cmd_decks(fx, rid, raw):
-    out = REPO / f"data/derived/mtgtop8/decks_{rid}.csv"
+def cmd_decks(fx, rid, raw, early=False):
+    sfx = "_early" if early else ""
+    A, B = span(early)
+    out = REPO / f"data/derived/mtgtop8/decks{sfx}_{rid}.csv"
     out.parent.mkdir(parents=True, exist_ok=True)
     tally, bad = defaultdict(lambda: [0, 0]), []
-    need, src = needed_months()
-    total = len(list(months()))
+    need, src = needed_months(early)
+    plan = {f: [(a, b) for a, b in months(early) if a in need.get(f, ())] for f in FORMATS}
+    if early:
+        # The seam: a 28- or 56-day window can straddle 2023-09 / 2023-10, so both sides need a denominator.
+        # Always fetch 2023-09; fetch 2023-10 for any format the main run did not (a format-month with a
+        # study-card deck in 2023-09 would otherwise lose part of its denominator).
+        sep = (dt.date(2023, 9, 1), dt.date(2023, 9, 30))
+        oct_ = (START, dt.date(2023, 10, 31))
+        main_oct = set()
+        for fm in deck_files(False):
+            with open(fm, encoding="utf-8") as fh:
+                main_oct |= {r["format"] for r in csv.DictReader(fh) if r["date"].startswith("2023-10")}
+        for f in FORMATS:
+            if sep not in plan[f]:
+                plan[f].append(sep)
+            if f not in main_oct:
+                plan[f].append(oct_)
+            plan[f].sort()
+    total = len(list(months(early)))
     say(f"Denominator months needed (from {src}): " +
         ", ".join(f"{f} {len(need.get(f, ()))}/{total}" for f in FORMATS))
     with open(out, "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh, lineterminator="\n")
         w.writerow(["format", "e", "d", "rank", "date", "top8"])
         for fmt in FORMATS:
-            for a, b in months():
-                if a not in need.get(fmt, ()):
-                    continue
+            for a, b in plan[fmt]:
                 tag = f"decks/{fmt}/{a:%Y-%m}"
                 count, rows, ok = search_all(fx, fmt, "", a, b, tag)
                 seen = set()
@@ -229,28 +272,30 @@ def cmd_decks(fx, rid, raw):
                 say(f"  {fmt} {a:%Y-%m}: {count} decks, {tally[(fmt, a)][1]} top-8"
                     f"{'' if ok else '  (MISMATCH: read ' + str(len(seen)) + ')'}  (requests so far {fx.n_net})")
                 fh.flush()
-    write_manifest(raw, REPO / f"data/manifests/mtgtop8_decks_{rid}.sha256")
-    L = [f"# MTGTop8 deck index ({rid})", "", f"Every deck in the format-months that have a study-card top-8 deck "
-         f"(plus neighbours; from {src}), events {START}..{END}, all levels. "
+    write_manifest(raw, REPO / f"data/manifests/mtgtop8_decks{sfx}_{rid}.sha256")
+    L = [f"# MTGTop8 deck index{sfx} ({rid})", "", f"Every deck in the format-months that have a study-card top-8 deck "
+         f"(plus neighbours; from {src}), events {A}..{B}, all levels. "
          "Top-8 = best place 1–8 (blank ranks and 9+ are not). Counts only.", "",
          "| Format | Month | Decks | Top-8 |", "|---|---|---|---|"]
     L += [f"| {f} | {a:%Y-%m} | {n} | {t} |" for (f, a), (n, t) in sorted(tally.items())]
     L += ["", f"Searches where rows read ≠ site count: {len(bad)}"] + [f"- {f} {a:%Y-%m} · site {n} · read {r}" for f, a, n, r in bad]
-    (REPO / f"prereg/coverage/mtgtop8_decks_{rid}.md").write_text("\n".join(L) + "\n", encoding="utf-8", newline="\n")
+    (REPO / f"prereg/coverage/mtgtop8_decks{sfx}_{rid}.md").write_text("\n".join(L) + "\n", encoding="utf-8", newline="\n")
     say(f"\nDone: {sum(n for n, _ in tally.values()):,} decks, {sum(t for _, t in tally.values()):,} top-8; "
         f"{len(bad)} mismatches. Network requests: {fx.n_net}.")
-    say(f"Commit prereg/coverage/mtgtop8_decks_{rid}.md and data/manifests/mtgtop8_decks_{rid}.sha256")
+    say(f"Commit prereg/coverage/mtgtop8_decks{sfx}_{rid}.md and data/manifests/mtgtop8_decks{sfx}_{rid}.sha256")
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["cards", "decks"])
+    ap.add_argument("step", choices=["cards", "decks", "cards-early", "decks-early"])
     a = ap.parse_args()
-    rid = run_id(a.step)
-    raw = REPO / f"data/raw/mtgtop8/{a.step}_{rid}"
-    say(f"MTGTop8 {a.step}, run {rid}. Raw pages: {raw.relative_to(REPO)}")
+    step = a.step.replace("-", "_")
+    early = step.endswith("_early")
+    rid = run_id(step)
+    raw = REPO / f"data/raw/mtgtop8/{step}_{rid}"
+    say(f"MTGTop8 {a.step}, run {rid}, events {span(early)[0]}..{span(early)[1]}. Raw pages: {raw.relative_to(REPO)}")
     fx = Fetcher(raw)
-    (cmd_cards if a.step == "cards" else cmd_decks)(fx, rid, raw)
+    (cmd_cards if step.startswith("cards") else cmd_decks)(fx, rid, raw, early)
 
 
 if __name__ == "__main__":

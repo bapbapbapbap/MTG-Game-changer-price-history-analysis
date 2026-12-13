@@ -2,6 +2,18 @@
 
 Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude.ai project doc is an older snapshot.
 
+## 2026-12-13 (later): phase E started — branch `ws/phase-e`
+- `analysis/estimate.py`: weighted FE regression (printing × stack, week × stack × segment), CR1 by card, WCR bootstrap
+  (Webb, 9,999), test-inversion intervals. Exact; checked against brute force (`python analysis/tests/test_estimate.py`).
+- `analysis/stacks.py` (shared rows/windows/weights/Play60), `analysis/play60.py`.
+- **Step 1, positive control:** `python analysis/positive_control.py` (donors only). Writes `results/phase_e/positive_control_<date>.*`.
+  Not yet run on real data. Readings logged in DEVIATIONS 2026-12-13.
+- **Step 2, placebo power check: needs the MTGTop8 early span first** (fake dates back to 2023-01-03 / 2022-01-04 need
+  Play60 from 2020-09): `python scrapers/mtgtop8.py cards-early`, then `decks-early` (overnight-scale; resumable).
+  Placebo script not written yet.
+- Then H1–H4, H6 (scripts not written yet), robustness, exploratory.
+- Needs numpy on the laptop: `python -m pip install numpy`.
+
 ## 2026-12-13: data collection is complete (phase D done); next is phase E
 Everything is on `main`. Raw data lives only on chud's laptop under `data/raw/` (gitignored); each pull's SHA-256
 manifest is committed in `data/manifests/`. Check the laptop copy any time with `python scrapers/verify_data.py`.
