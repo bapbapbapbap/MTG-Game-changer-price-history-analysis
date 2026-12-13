@@ -149,3 +149,32 @@ One entry per deviation: date · what changed · why · whether any outcome had 
      each with its 95% interval.
   Labelled exploratory in the paper and reported whatever they show. They don't change the 19e verdict, and no
   confirmatory rule is changed on their basis.
+- **Exploratory addition E2 · 2026-12-13 · positive-control diagnostics, second set.** Plan committed before any code
+  for it was written or run. Outcomes seen: the 19e result and E1 (no drop in either event group; treated about +5–6%
+  above the pre-window baseline from k = −9 through 0, easing to +2% by k = +5). Why: E1 leaves four live explanations
+  for the null: the drop comes after week 5; the pre-window baseline is too low (a pre-reprint run-up); the drop is
+  concentrated in the cheapest, most substitutable printing; Goldfish listing prices lag. One analysis per explanation,
+  on the 19e sample (cards, stacks, windows, weights, Play60), with the 19e WCR bootstrap and seed rule (label given
+  per analysis) unless stated. A new scrape of more reprinted cards was considered and dropped (chud, 2026-12-13): it
+  serves only the instrument check, not the study question.
+  1. *Late drop* (`pc_e2_late`). (a) Event path, one treated indicator per week k = −9…12, treated post rows kept to
+     k < min(13, H_c); each week with its 95% interval and the number of treated card-stacks observed. (b) Release
+     windows: Lead plus three post terms for k < min(13, H_c): before the release (week ends before the treatment
+     event's `released_at`, the earliest if several), around it (week overlaps [release, release + 30 days]), after it
+     (week starts after release + 30); each with its 95% interval.
+  2. *Baseline* (`pc_e2_base`). (a) In the 19e model, Post − Lead (the effect measured against the lead weeks) with its
+     WCR test and 95% interval. (b) The 19e model plus one linear trend in k per treated card-stack; Post and Lead with
+     95% intervals.
+  3. *Cheapest printing* (`pc_e2_cheap`). Per card-stack, treated and control, the cheapest entering printing = the
+     non-foil printing (foil if the card has none) with the lowest median weekly price over its pre-window weeks; ties
+     by URL. The 19e model on cheapest-printing rows only (weight 1 per card-stack), and on the other printings
+     (weight 1 / their number); Post and Lead with 95% intervals; plus the event path of 1a on cheapest rows.
+  4. *Sales volume* (`pc_e2_volume`). eBay weekly sold counts (card level, saved donor pages) for the 19e cards, as in
+     model 19d: calendar Monday weeks, week 0 = the week containing r, lead −9…−1, and pre- and post-windows of the
+     card-stack's 19e lengths placed on that grid; the partial first bucket of each page is dropped; cards whose saved
+     listings include another game's card leave. Poisson pseudo-maximum likelihood with card × stack and week × stack
+     fixed effects, Lead and Post (k < min(6, H_c)). Inference: CR1 by card and a wild score bootstrap p-value (Kline &
+     Santos 2012; Webb weights, 9,999 draws). A supply shock predicts more sales, so this asks whether the reprint shows
+     up in volume when it doesn't in Goldfish prices.
+  All labelled exploratory and reported whatever they show. None changes the 19e verdict, and no confirmatory rule
+  changes on their basis.
