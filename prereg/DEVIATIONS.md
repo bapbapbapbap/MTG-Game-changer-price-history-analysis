@@ -81,6 +81,4 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   run's own mismatch list (counts only; no prices). It is the only accented study card. Fix: card names are sent as
   plain ASCII ("Juzam Djinn"); the corrected search caches to `cards/Juzam_Djinn/`, and the unfiltered pages stay in
   `cards/Juz_m_Djinn/` as raw (unused). Rerunning `cards` rewrites `card_decks_2026-12-07.csv` from the cache plus six
-  new searches. Side effect: the bad rows had marked every format-month as needing a denominator, so the `decks` run
-  fetched all 39 months in all six formats; the extra pages are kept as raw and the rerun keeps only the needed
-  months (rule unchanged).
+  new searches. Rerun 2026-12-13: Juzám reads 0 decks in every format (card-deck rows 580,157 → 371,725; mismatches 25 → 23, the two removed being Juzám's). The denominator still needs all 39 months in all six formats from the real study cards alone, so the `decks` run (255,971 decks, 0 mismatches) was not enlarged by the bad rows.
