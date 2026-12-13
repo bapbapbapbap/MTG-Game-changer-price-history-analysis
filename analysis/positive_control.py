@@ -45,19 +45,17 @@ def say(*a):
     print(*a, flush=True)
 
 
-def main():
-    say("Phase E step 1 — positive control (PREREG 19e). Donors only.")
-    D = S.Data(gc=False, say=say)
+def build(D):
+    """The 19e sample: candidate reveal dates, stacks, every candidate's fate, and the model rows.
+    Each treated row carries `hc` (its post horizon) and `pc_group` (A: every treatment event of the
+    card-stack has reveal tier 1-3 and a set other than plst/mb2; B: the rest; DEVIATIONS E1)."""
     drawn = set(D.donor_seg)
-
-    events = defaultdict(lambda: defaultdict(list))     # r -> card -> [(supply interval, sets)]
+    events = defaultdict(lambda: defaultdict(list))     # r -> card -> [(supply interval, sets, tier)]
     for r in P.read_csv(P.REVEAL_EVENTS):
         if r["definition"] == "primary" and r["group"] == "donor" and r["card"] in drawn:
             iv = (P.d(r["supply_start"]), P.d(r["supply_end"]))
-            events[P.d(r["reveal_date"])][r["card"]].append((iv, r["sets"]))
+            events[P.d(r["reveal_date"])][r["card"]].append((iv, r["sets"], r["reveal_tier"]))
     cand = sorted(r for r in events if r <= P.DATA_END)
-    say(f"Drawn donors: {len(drawn)}; reveal dates of their supply events on or before {P.DATA_END}: {len(cand)} "
-        f"({sum(len(events[r]) for r in cand)} card-events)")
 
     R = S.Rows()
     log, stacks = [], []
@@ -65,22 +63,25 @@ def main():
         tag = f"pc:{r.isoformat()}"
         treated = []
         for card, evs in sorted(events[r].items()):
-            exempt = [iv for iv, _ in evs]
-            sets = "+".join(sorted({s for _, s in evs}))
+            exempt = [iv for iv, _, _ in evs]
+            sets = "+".join(sorted({s for _, s, _ in evs}))
+            group = "A" if all(t in ("1", "2", "3") and not ({"plst", "mb2"} & set(s.split("+")))
+                               for _, s, t in evs) else "B"
             w, pp, why = D.clean_donor(card, r, exempt=exempt)
             rows = None
             if not why:
                 rows = D.card_stack_rows(card, r, w, keep_post=H_PC)
                 if rows is None:
                     why = "no_printing_enters"
-            log.append({"stack": tag, "card": card, "role": "treated", "sets": sets, "fate": why or "in",
+            log.append({"stack": tag, "card": card, "role": "treated", "sets": sets, "pc_group": group,
+                        "tiers": "+".join(sorted({t for _, _, t in evs})), "fate": why or "in",
                         "pre_weeks": len(w["pre"]), "post_weeks": len(w["post"]),
                         "n_printings": rows["n_printings"] if rows else 0})
             if not why:
-                treated.append((card, w, rows))
+                treated.append((card, w, rows, group))
         if not treated:
             continue
-        tcards = {c for c, _, _ in treated}
+        tcards = {c for c, *_ in treated}
         controls, why_c = [], Counter()
         for card in sorted(drawn - tcards):
             w, pp, why = D.clean_donor(card, r)
@@ -92,23 +93,32 @@ def main():
             why_c[why or "clean"] += 1
             if not why:
                 controls.append((card, rows))
-        for card, w, rows in treated:
+        for card, w, rows, group in treated:
             hc = min(H_PC, len(w["post"]))
-            R.add(tag, card, D.segment[card], rows, 1, hc=hc)
+            R.add(tag, card, D.segment[card], rows, 1, hc=hc, pc_group=group)
         for card, rows in controls:
-            R.add(tag, card, D.segment[card], rows, 0, hc=0)
+            R.add(tag, card, D.segment[card], rows, 0, hc=0, pc_group="")
         seg_ctrl = Counter(D.segment[c] for c, _ in controls)
         stacks.append({"stack": tag, "r": r.isoformat(), "next_list_event": str(P.next_event(r)),
                        "treated": sorted(tcards), "treated_segments": sorted({D.segment[c] for c in tcards}),
                        "controls_RL": seg_ctrl["RL"], "controls_nonRL": seg_ctrl["nonRL"],
                        "control_reasons": dict(why_c)})
 
+    return {"cand": cand, "stacks": stacks, "log": log, "rows": R}
+
+
+def main():
+    say("Phase E step 1 — positive control (PREREG 19e). Donors only.")
+    D = S.Data(gc=False, say=say)
+    B = build(D)
+    cand, stacks, log = B["cand"], B["stacks"], B["log"]
+    say(f"Drawn donors: {len(D.donor_seg)}; reveal dates of their supply events on or before {P.DATA_END}: {len(cand)}")
     fates = Counter(x["fate"] for x in log)
     say(f"Treated card-stacks: {fates.get('in', 0)} in, by fate {dict(fates)}; stacks formed: {len(stacks)}")
     if not stacks:
         sys.exit("No positive-control stack formed. Nothing to estimate; report this (19e).")
 
-    a = R.arrays()
+    a = B["rows"].arrays()
     k, treat = a["k"], a["treat"]
     hc = a["hc"].astype(float)
     lead = treat * ((k >= -9) & (k <= -1))
@@ -127,7 +137,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     day = S.today()
     S.write_csv(OUT / f"positive_control_{day}_stacks.csv", log,
-                ["stack", "card", "role", "sets", "fate", "pre_weeks", "post_weeks", "n_printings"])
+                ["stack", "card", "role", "sets", "tiers", "pc_group", "fate", "pre_weeks", "post_weeks", "n_printings"])
     summary = {
         "rule": "PREREG 19e (prereg-v1); readings in DEVIATIONS 2026-12-13", "run_date": day,
         "series_files": [str(x.relative_to(P.REPO).as_posix()) for x in D.series],

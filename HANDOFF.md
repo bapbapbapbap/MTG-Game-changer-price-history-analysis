@@ -12,6 +12,11 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
   pipeline that failed validation. Metadata check (no bug found): 9 of the 20 events are The List / Mystery Booster 2
   single-slot printings whose reveal date is the tier-4 fallback (release − 42 days); the synthetic run through the same
   code recovers a planted −15%. Any split or rerun from here is exploratory (chosen after seeing this) and logged first.
+- **Exploratory E1** (plan in DEVIATIONS, committed 14:47 before code): `python analysis/pc_explore.py` — split by event
+  type (A: reveal tier 1–3, not The List/MB2; B: rest) and week-by-week path k = −9…5. Exploratory; 19e verdict stands.
+- **chud, 2026-12-13:** nothing goes to OSF or a paper until every phase E run is done; the record until then is this
+  repo (public on GitHub, so pushed results are already visible) and the laptop. He wants the data tested thoroughly:
+  every added analysis follows the E1 pattern (plan committed first, labelled exploratory, reported whatever it shows).
 - **Step 2, placebo power check: needs the MTGTop8 early span first** (fake dates back to 2023-01-03 / 2022-01-04 need
   Play60 from 2020-09): `python scrapers/mtgtop8.py cards-early`, then `decks-early` (overnight-scale; resumable).
   Placebo script not written yet.
