@@ -10,7 +10,6 @@ treated rows at k >= min(6, H_c), which reproduces the 19e rows exactly):
   4. Sales volume   (pc_e2_volume): eBay weekly sold counts, PPML as model 19d, CR1 + wild score bootstrap
 Neither changes the 19e verdict. Writes results/phase_e/pc_e2_<date>.md and .json (estimates, counts; no prices).
 """
-import csv
 import datetime as dt
 import json
 import math
@@ -222,7 +221,7 @@ def main():
     (PC.OUT / f"pc_e2_{day}.md").write_text("\n".join(L) + "\n", encoding="utf-8", newline="\n")
 
     say("")
-    say(f"1b release windows: " + "; ".join(f"{nm} {r['beta']:+.3f} [{r['ci95'][0]:+.3f}, {r['ci95'][1]:+.3f}]"
+    say("1b release windows: " + "; ".join(f"{nm} {r['beta']:+.3f} [{r['ci95'][0]:+.3f}, {r['ci95'][1]:+.3f}]"
                                            for nm, r in rel_win.items() if nm != "lead"))
     say(f"2a post − lead {base_a['beta']:+.3f} [{base_a['ci95'][0]:+.3f}, {base_a['ci95'][1]:+.3f}]; "
         f"2b post with trends {base_b['post']['beta']:+.3f} [{base_b['post']['ci95'][0]:+.3f}, {base_b['post']['ci95'][1]:+.3f}]")
