@@ -14,6 +14,10 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
   code recovers a planted −15%. Any split or rerun from here is exploratory (chosen after seeing this) and logged first.
 - **Exploratory E1** (plan in DEVIATIONS, committed 14:47 before code): `python analysis/pc_explore.py` — split by event
   type (A: reveal tier 1–3, not The List/MB2; B: rest) and week-by-week path k = −9…5. Exploratory; 19e verdict stands.
+  **Ran 2026-12-13:** no drop in either group (A +0.006, 95% [−0.117, +0.146]; B +0.070; A − B p 0.59). Path: treated
+  ≈ +5–6% above the pre-window baseline from k = −9 through 0 (pre-reprint run-up relative to donors), easing to +2% by
+  k = +5; no week significant. Possible E2 (not planned yet): the same path past k = 5 (Mota's effect is through
+  release + 30, about weeks 8–10).
 - **chud, 2026-12-13:** nothing goes to OSF or a paper until every phase E run is done; the record until then is this
   repo (public on GitHub, so pushed results are already visible) and the laptop. He wants the data tested thoroughly:
   every added analysis follows the E1 pattern (plan committed first, labelled exploratory, reported whatever it shows).
