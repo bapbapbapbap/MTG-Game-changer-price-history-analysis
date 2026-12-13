@@ -75,3 +75,12 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   cell's batch-1 allocation from the next donors in the seeded order of the same draw cell, until the cell is
   exhausted. Donors not yet mapped to Goldfish count as not clean.
 - **Result, no change · 2026-12-08 · Amendment 1 G rule: no candidate qualifies, so A3–A5 are not run (AMENDMENT-1 A7).** `edhrec_wayback.py coverage --donors prereg/coverage/donor_draw_all_2026-12-08.csv` (all 124 drawn donors, batches 1–2), report `prereg/coverage/edhrec_wayback_summary_2026-12-06_donors.md`. Treated Game Changers qualify from G = 56 (100% at G = 91); the drawn donors do not reach 70% in the October 2025 (62% at G = 91) or February 2026 (60%) primary stacks at any candidate. Five donor names found no EDHREC slug in the index (Juzám Djinn, Risen Riptide, Slashing Tiger, Yellow Scarves General, Zodiac Snake); counting all five as covered would add at most about 4 points, so the result does not depend on them. Capture dates only; no EDHREC value was read. `extract` is not run. The paper reports the amendment, the rule, and this result.
+- **Collection fix, no rule change · 2026-12-13 · MTGTop8 search for accented card names (`scrapers/mtgtop8.py`).**
+  The `cards` run of 2026-12-07 searched "Juzám Djinn" with the accent; MTGTop8 dropped the filter and returned every
+  deck in each format (site counts 13,193–64,682 per format; the pages echo an empty card field). Found from the
+  run's own mismatch list (counts only; no prices). It is the only accented study card. Fix: card names are sent as
+  plain ASCII ("Juzam Djinn"); the corrected search caches to `cards/Juzam_Djinn/`, and the unfiltered pages stay in
+  `cards/Juz_m_Djinn/` as raw (unused). Rerunning `cards` rewrites `card_decks_2026-12-07.csv` from the cache plus six
+  new searches. Side effect: the bad rows had marked every format-month as needing a denominator, so the `decks` run
+  fetched all 39 months in all six formats; the extra pages are kept as raw and the rerun keeps only the needed
+  months (rule unchanged).
