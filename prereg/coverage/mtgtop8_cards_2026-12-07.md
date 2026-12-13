@@ -2,9 +2,9 @@
 
 189 cards x 6 formats, events 2023-10-01..2026-12-05, all levels, main or side. Counts only.
 
-- Deck rows read: 580,157
-- Cards with ≥ 1 deck, by format: {'PI': 28, 'MO': 41, 'LE': 86, 'VI': 76, 'PAU': 9, 'ST': 14}
-- Searches where rows read ≠ site count: 25
+- Deck rows read: 371,725
+- Cards with ≥ 1 deck, by format: {'PI': 27, 'MO': 40, 'LE': 85, 'VI': 75, 'PAU': 8, 'ST': 13}
+- Searches where rows read ≠ site count: 23
   - Drannith Magistrate · MO · site 3797 · read 3712
   - Thassa's Oracle · MO · site 1703 · read 1679
   - Underworld Breach · MO · site 2131 · read 2122
@@ -18,8 +18,6 @@
   - Damnation · MO · site 819 · read 813
   - Elesh Norn, Grand Cenobite · MO · site 712 · read 711
   - Gemstone Caverns · MO · site 6287 · read 6252
-  - Juzám Djinn · VI · site 13193 · read 8425
-  - Juzám Djinn · PAU · site 59634 · read 16875
   - Ragavan, Nimble Pilferer · MO · site 14328 · read 14298
   - Solitude · MO · site 10863 · read 10831
   - Temple of Abandon · ST · site 9 · read 8
