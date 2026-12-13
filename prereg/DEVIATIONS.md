@@ -178,3 +178,11 @@ One entry per deviation: date · what changed · why · whether any outcome had 
      up in volume when it doesn't in Goldfish prices.
   All labelled exploratory and reported whatever they show. None changes the 19e verdict, and no confirmatory rule
   changes on their basis.
+- **Exploratory addition E3 · 2026-12-13 · lead-referenced Game Changer estimates.** Plan committed before any
+  confirmatory code was written and before any Game Changer outcome was computed. Outcomes seen: 19e, E1, E2
+  (donor reprints only). Why: in E2 the reprint effect measured against the lead weeks (Post − Lead) was about three
+  times more precise than against the pre-window (se 0.019 vs 0.058), because card-level drift over the long pre-window
+  adds noise. The confirmatory reference stays the pre-window (19a–b). E3 reports alongside it, in model (b) as frozen:
+  Post_add − Lead_add and Post_rem − Lead_rem, each with its WCR test (label `e3_lead_ref`) and 95% interval, and the
+  same contrast in the main moderator-free fit used for the positive-control comparison. Exploratory; no confirmatory
+  test or rule changes on its basis, and it is reported whatever it shows.
