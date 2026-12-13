@@ -50,7 +50,8 @@ def sha(path):
 class Data:
     """Everything a phase E model reads, loaded once."""
 
-    def __init__(self, gc=True, donors=True, supply_definition="primary", play60_days=28, say=print):
+    def __init__(self, gc=True, donors=True, supply_definition="primary", play60_days=28, play60_early=False,
+                 say=print):
         st2 = json.loads(STEP2.read_text(encoding="utf-8"))
         self.F, self.C = st2["F_log"], st2["C_log"]
         self.donor_seg = {r["card"]: r["segment"] for r in P.read_csv(DRAW)}
@@ -90,10 +91,14 @@ class Data:
             else:
                 self.segment[card] = "RL" if any(self.panel[u]["reserved"] for u in us) else "nonRL"
         self.timeline = P.load_timeline()
+        # List events = every date in timeline.csv (each row is a Game Changers status change). Read from the file,
+        # so a later update (e.g. 2026-12-14) is a "next list event" for 13b as soon as it is entered there.
+        self.list_events = sorted({day for evs in self.timeline.values() for day, _ in evs})
         self.supply_definition = supply_definition
         self.supply = P.load_supply(supply_definition)
-        self.play60 = Play60(days=play60_days)
+        self.play60 = Play60(days=play60_days, early=play60_early)
         self._wk = {}
+        say(f"List events (timeline.csv): {[str(x) for x in self.list_events]}")
         say(f"Data: {len(self.panel)} panel printings of {len(self.by_card)} cards "
             f"({sum(1 for c in self.by_card if c in self.donor_seg)} donors); {len(self.daily)} with daily points; "
             f"series files {[str(f.relative_to(P.REPO)) for f in series]}; supply `{supply_definition}`; "
@@ -157,7 +162,7 @@ class Data:
         if exempt:
             sup = dict(sup)
             sup[card] = [iv for iv in sup.get(card, []) if iv not in set(exempt)]
-        nxt = P.next_event(e) if next_list == "auto" else next_list
+        nxt = self.next_list(e) if next_list == "auto" else next_list
         w = P.windows(card, e, self.timeline, sup, nxt)
         w["pre"] = [k for k in w["pre"] if self.play60.defined(P.week_days(e, k)[1])]
         if w["drop"] is None and len(w["pre"]) < P.MIN_PRE_WEEKS:
@@ -165,6 +170,21 @@ class Data:
         if w["drop"] is None and not w["post"]:
             w["drop"] = "no_full_post_week"
         return w
+
+    def next_list(self, e):
+        later = [x for x in self.list_events if x > e]
+        return min(later) if later else None
+
+    def horizon(self, e):
+        """Whole weeks from e to the stack's end: the day before the next list event's lead window, or data end."""
+        end = P.DATA_END
+        nxt = self.next_list(e)
+        if nxt:
+            end = min(end, nxt - dt.timedelta(days=P.LEAD_DAYS + 1))
+        n = 0
+        while P.week_days(e, n)[1] <= end:
+            n += 1
+        return n
 
     def clean_donor(self, card, e, **kw):
         """13b + 13f for a donor in the stack at e: (windows, pre-price, reason or '')."""

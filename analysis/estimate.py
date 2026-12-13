@@ -112,21 +112,18 @@ class Fit:
         for j in range(K):
             for k in range(j, K):
                 self.H[:, j, k] = self.H[:, k, j] = np.bincount(cl, weights=wX[:, j] * Xt[:, k], minlength=G)
-        # Cross-cluster terms: Q_hg = X_h' W_h [P(z o 1_g)]_h, P = projection on M_D1 D2, for z = u_hat (QU)
-        # and z = each column of X (QX). D1 parts vanish because printings are nested in clusters.
-        self.QU = np.zeros((G, G, K))
-        self.QX = np.zeros((G, G, K, K))
+        # Cross-cluster terms: Q_hg = X_h' W_h [P(z o 1_g)]_h, P = projection on M_D1 D2, for z = the restricted
+        # residuals. D1 parts vanish because printings are nested in clusters. Kept per stack as E_g = D2_g' W_g X_g,
+        # eU_g = D2_g' W_g u_g and Ginv; each test assembles only the q columns it needs (_mq).
+        self._fe = []
         for ix, st in stacks:
             g_loc, gi = np.unique(cl[ix], return_inverse=True)
             L = len(st.cw)
-            E = np.zeros((len(g_loc), L, K))            # E_g = D2_g' W_g X_g
+            E = np.zeros((len(g_loc), L, K))
             np.add.at(E, (gi, st.c), wX[ix])
-            eU = np.zeros((len(g_loc), L))              # D2_g' W_g u_g
+            eU = np.zeros((len(g_loc), L))
             np.add.at(eU, (gi, st.c), wu[ix])
-            GE = np.einsum("lm,gmj->glj", st.Ginv, E)
-            GU = eU @ st.Ginv.T
-            self.QU[np.ix_(g_loc, g_loc)] += np.einsum("hlk,gl->hgk", E, GU)
-            self.QX[np.ix_(g_loc, g_loc)] += np.tensordot(E, GE, axes=([1], [1])).transpose(0, 2, 1, 3)
+            self._fe.append((g_loc, E, eU, st.Ginv))
         self.cf = G / (G - 1)
         self.V = self.cf * self.Ainv @ (self.S.T @ self.S) @ self.Ainv
         self.se = np.sqrt(np.diag(self.V))
@@ -166,7 +163,7 @@ class Fit:
         M = R @ Ainv
         a = Sr @ M.T                                              # G x q
         Bm = np.einsum("qk,gkl->gql", M, self.H)                  # G x q x K
-        MQ = (self.QU + np.einsum("hgkj,j->hgk", self.QX, shift)) @ M.T   # G x G x q
+        MQ = self._mq(M, shift)                                   # G x G x q
         Vobs = self.cf * (M @ (self.S.T @ self.S) @ M.T)
         if q == 1:
             obs = float(d_hat[0] / math.sqrt(Vobs[0, 0]))
@@ -186,6 +183,15 @@ class Fit:
                 out[s:s + chunk] = np.einsum("bq,bq->b", num, np.linalg.solve(Vq, num[:, :, None])[:, :, 0])
         return obs, out
 
+    def _mq(self, M, shift):
+        """sum over k of M[q,k] Q_hg[k] for residuals u_hat + X shift: G x G x q."""
+        out = np.zeros((self.G, self.G, M.shape[0]))
+        for g_loc, E, eU, Ginv in self._fe:
+            left = np.einsum("hlk,qk->hlq", E, M)                 # E_h M'
+            right = eU + E @ shift                                # D2_g' W_g (u_hat + X shift)_g
+            out[np.ix_(g_loc, g_loc)] += np.einsum("hlq,lm,gm->hgq", left, Ginv, right, optimize=True)
+        return out
+
     def test(self, terms, r=0.0, kind="two", label="test", R=None):
         """WCR bootstrap p-value. `terms`: names (a Wald test if more than one), or pass R directly.
         kind: 'two' (symmetric), 'less' (H0: Rb >= r), 'greater' (H0: Rb <= r); Wald when q > 1."""
@@ -198,7 +204,7 @@ class Fit:
              "greater": np.mean(st >= obs)}[kind]
         return {"stat": obs, "p": float(p), "q": 1, "kind": kind}
 
-    def _invert(self, term, kind, alpha, side, label):
+    def _invert(self, term, kind, alpha, side, label, rtol=1e-6):
         """Edge of {theta: p(theta) > alpha} on `side` ('lo'/'hi'), by bracketing then bisection. `term` is a
         name or a restriction row (a linear combination of the coefficients)."""
         R = self.R_of([term]) if isinstance(term, str) else np.atleast_2d(np.asarray(term, float))
@@ -224,24 +230,24 @@ class Fit:
                 inside = mid
             else:
                 outside = mid
-            if abs(outside - inside) < 1e-6 * max(se, 1e-8):
+            if abs(outside - inside) < rtol * max(se, 1e-8):
                 break
         return (inside + outside) / 2
 
-    def ci95(self, term, label):
-        """95% interval: inversion of the symmetric two-sided WCR test."""
-        return (self._invert(term, "two", 0.05, "lo", label), self._invert(term, "two", 0.05, "hi", label))
+    def ci95(self, term, label, rtol=1e-6):
+        """95% interval: inversion of the symmetric two-sided WCR test (edges to rtol x se)."""
+        return (self._invert(term, "two", 0.05, "lo", label, rtol), self._invert(term, "two", 0.05, "hi", label, rtol))
 
     def ci90(self, term, label):
         """90% equal-tailed interval: inversion of the two one-sided WCR tests at 5% each."""
         return (self._invert(term, "greater", 0.05, "lo", label), self._invert(term, "less", 0.05, "hi", label))
 
-    def row(self, term, label, ci=("95", "90")):
+    def row(self, term, label, ci=("95", "90"), rtol=1e-6):
         b, se = self.coef(term)
         out = {"term": term, "beta": b, "se_cr1": se, "p_two": self.test([term], 0.0, "two", label)["p"],
                "clusters_with_term": self.n_clusters_with_x[term]}
         if "95" in ci:
-            out["ci95"] = self.ci95(term, label)
+            out["ci95"] = self.ci95(term, label, rtol)
         if "90" in ci:
             out["ci90"] = self.ci90(term, label)
         return out

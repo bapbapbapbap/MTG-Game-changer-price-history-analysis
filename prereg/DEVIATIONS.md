@@ -186,3 +186,33 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   Post_add − Lead_add and Post_rem − Lead_rem, each with its WCR test (label `e3_lead_ref`) and 95% interval, and the
   same contrast in the main moderator-free fit used for the positive-control comparison. Exploratory; no confirmatory
   test or rule changes on its basis, and it is reported whatever it shows.
+- **Clarifications, no change · 2026-12-13 · how `analysis/confirm.py` and `analysis/placebo_power.py` read 19a–c2, 21
+  and 22.** Written before either script ran on real data; no Game Changer outcome computed (synthetic checks only).
+  1. *List events* are the dates in `data/membership/timeline.csv`, so a Game Changers change on 2026-12-14, once
+     entered, is the "next list event" of 13b (HANDOFF flag). H_dir = the shortest stack horizon among the primary
+     stacks holding a treated card-stack of that direction in model (b); the run prints it next to the frozen 17 / 6.
+  2. *Model (a):* one indicator per direction × week from −9 to the last observed lag; pre-window weeks are the
+     reference; treated rows keep their full post-window; the lead diagnostic is the bootstrap Wald test of the nine
+     leads. Event-time interval edges are found to 0.001 × se (numerical precision only).
+  3. *Moderators (19b):* a binary moderator is estimable in a direction when each level has ≥ 2 treated cards among
+     that direction's Post rows (for foil, a card counts at a level if it has a printing at that level); a continuous
+     one when it takes ≥ 2 distinct values across treated card-stacks. Centring is the w-weighted mean over the treated
+     Post printing-weeks after the H cut. Play60 pre-window mean = mean of the weekly Play60 over pre-window weeks.
+     A treated card-stack without a pre-price (no non-foil printing observed in the pre-window) has no pre-price
+     moderator; its Post rows leave model (b), and the run counts them.
+  4. *Tests:* H1 = bootstrap Wald on every Post term and interaction in (b). H2 uses each term's two-sided WCR p;
+     Benjamini–Hochberg runs over the estimable terms of (b) and (c2) together. H3 and H6b report the one-sided p at
+     Δ/2, Δ and 2Δ (p < .05 ⇔ the 90% upper bound lies below the bound). H4b = TOST: both one-sided p < .05.
+  5. *H4 (19c):* each cohort uses the addition stack's week grid (the events are whole weeks apart); the calendar week
+     cell is week × segment. A printing enters with ≥ 1 observed pre-window week in the addition stack and ≥ 1
+     observed post-window week in the removal stack (item 14); weight 1 / entering printings (item 16). Cohorts are
+     pooled by stacking with those weights. 19c names fixed effects and the one coefficient only, so Play60 is not in
+     (c) (unlike 19a and 19c2, which name it).
+  6. *H6 (19c2):* donors' weeks run from week 0 to the cohort's longest treated listed window, cut at the day before
+     the donor's next supply interval and at data end; the lead window is left out for every unit. Cohort-specific and
+     months-since-listing estimates (month = ⌊7k / 30.4375⌋) come from the same rows without moderators.
+  7. *Placebo (21):* one fit per fake date and direction. Treated = the cards whose primary card-stack enters model (b),
+     each passing the 13b checks at the fake date; donors clean at the fake date (13b + 13f). The H6 placebo uses the H6
+     cards with a 52-week listed window, cut at the card's next supply interval and data end. A fake date with no
+     surviving treated card-stack gives no estimate and is counted. SD uses n − 1. The placebo reads the MTGTop8 early
+     span (collection entry 2026-12-13); the confirmatory models don't.

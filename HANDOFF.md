@@ -36,7 +36,14 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
 - **Step 2, placebo power check: needs the MTGTop8 early span first** (fake dates back to 2023-01-03 / 2022-01-04 need
   Play60 from 2020-09): `python scrapers/mtgtop8.py cards-early`, then `decks-early` (overnight-scale; resumable).
   Placebo script not written yet.
-- Then H1–H4, H6 (scripts not written yet), robustness, exploratory.
+- **E3** (exploratory, plan committed 15:11 before any confirmatory code): Post − Lead per direction in model (b); runs
+  inside `confirm.py`.
+- **Step 2, placebo power:** `python analysis/placebo_power.py` (written; needs `cards-early` + `decks-early` first).
+  Report before the main results.
+- **Step 3, confirmatory:** `python analysis/confirm.py` (written; ~8 min on synthetic data). **Run only after the
+  2026-12-14 Commander update is entered in `data/membership/timeline.csv`** (if it changes the list). Run order:
+  placebo, then confirm. Readings: DEVIATIONS clarifications 2026-12-13 (confirm/placebo).
+- Then robustness (item 24), exploratory (item 25): not written yet.
 - Needs numpy on the laptop: `python -m pip install numpy`.
 
 ## 2026-12-13: data collection is complete (phase D done); next is phase E
