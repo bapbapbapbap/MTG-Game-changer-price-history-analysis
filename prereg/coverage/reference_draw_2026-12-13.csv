@@ -1,0 +1,277 @@
+order,card_uuid,gf_set_code,card_num,card,subset,status
+1,019ce2f0-1551-779c-884b-ba35b7d4e893,FDN,338,Preposterous Proportions,borderless,used
+2,019ce2f0-2b92-7277-a456-b054faa1be71,TLA,334,Fire Lord Azula,borderless,no spread (-)
+3,019ce2f0-26ac-77a5-a95b-5e3e1f747836,SPE,18,"Spider-Man, Miles Morales",main_set,no spread (-)
+4,019ce2f0-2b93-7ad5-8e6a-d6f72d9cb4e7,ECL,59,Mirrorform,main_set,no spread (-)
+5,019ce2f0-298d-7639-aa91-1b04cceec0d3,TLA,355,The Legend of Kuruk,borderless,used
+6,019ce2f0-059e-7203-8e0e-f8a13e3ffc83,OTJ,327,Rush of Dread,extended_art,used
+7,019ce2f0-1b20-70c9-8290-75520936099a,DRC,19,Stridehangar Automaton,main_set,no spread (-)
+8,019e2d6d-c662-773a-8018-0f1fe08a0720,BIG,55,Nexus of Becoming,showcase,no spread (-)
+9,019f75ef-a95d-710f-bc4a-d243a929b04d,HOB,144,"Bard, King of Dale",main_set,used
+10,019ce2f0-11c8-7092-b38d-3a72c2fdc174,DSK,357,The Mindskinner,borderless,used
+11,019ce2f0-059f-7e5c-9aa3-c902dc5c9853,OTJ,358,"Obeka, Splitter of Seconds",extended_art,used
+12,019ce2f0-28b2-7b8a-8524-702a018bdc6b,ECL,27,Morningtide's Light,main_set,used
+13,019ea7c9-56c6-7de8-a2f2-b8b87958a736,MSH,427,Iron Man Armor,extended_art,no spread (-)
+14,019ebd49-405a-7394-b199-2034934f1e86,MSC,479,The Great Mound,extended_art,used
+15,019ce2f0-0ac1-7a9b-b7a8-b52f356fb146,ACR,59,"Kassandra, Eagle Bearer",main_set,used
+16,019ce2f0-0997-7d9c-8e63-d4136aab456c,M3C,134,Talon Gates of Madara,main_set,no spread (-)
+17,019ce2f0-2d8b-7b47-b822-1d887a7012b7,TMT,269,South Wind Avatar,extended_art,used
+18,019ce2f0-2dfa-7e5b-b9be-76cf3f886255,TMT,280,Northampton Farm,extended_art,used
+19,019ce2f0-2ad9-7ddc-b741-ca52a49c6976,TLA,323,Phoenix Fleet Airship,borderless,no spread (-)
+20,019ce2f0-0412-7a05-8c2b-1540d1821cd2,ACR,268,Altair Ibn-La'Ahad,showcase,no spread (-)
+21,019ea4d0-0b8e-79ab-bd70-4dc711ac3518,MSC,629,Multiversal Recruitment,main_set,used
+22,019ce2f0-28b2-7df7-af88-15363f035ec5,ECL,13,"Eirdu, Carrier of Dawn",main_set,used
+23,019ce2f0-0031-7084-842c-b4092802e953,MKM,313,Insidious Roots,showcase,used
+24,019ce2f0-2eb7-7723-a493-be1ccc602bf5,TMT,251,"Splinter, Radical Rat",showcase,used
+25,019ce2f0-21f4-753b-bacd-5df5d531f2ca,FIN,440,Quistis Trepe,extended_art,no spread (-)
+26,019f906d-09cd-7f7f-beb7-5a9174d16d7d,HOB,214,Belladonna Took,showcase,used
+27,019d8d9d-40d8-7bfa-a44e-52f3bca5984c,SLD,2391,Shared Roots,sld-return_to_the_mystical_archive,no spread (-)
+28,019ce2f0-1d8a-7c16-9a9d-49be027ccb48,TDM,167,All-Out Assault,main_set,used
+29,01a17e5e-7f43-7f17-8ac4-0509ac7d5f0d,TRC,185,"Sulu, Heroic Helmsman",divergent_timeline_scene,used
+30,019ce2f0-0bc7-7421-92d6-9128506721e5,BLB,218,"Hugs, Grisly Guardian",main_set,used
+31,019ce2f0-24af-74a2-ae85-ae73a26f9660,EOE,277,"Adagia, Windswept Bastion",borderless,used
+32,019ce2f0-0667-7e94-880e-c2ed3ca4e991,OTC,76,Cactus Preserve,extended_art,no spread (-)
+33,019f70f5-9199-7e2c-8218-0bdae6dd29c1,FRA,195,Ajani Resolute,main_set,used
+34,019ce2f0-0d5a-7643-89ec-50bc5a75760c,BLC,67,Thickest in the Thicket,extended_art,no spread (-)
+35,019ce2f0-20cb-756c-b09b-3995893d63c9,FIN,459,"Firion, Wild Rose Warrior",extended_art,used
+36,019ce2f0-2d2a-710c-bfa7-d431f351e7fa,TMT,124,"Mutagen Man, Living Ooze",main_set,used
+37,019ce2f0-29f7-7c0d-a74b-0057862c5749,TLA,39,United Front,main_set,used
+38,019ce2f0-0bc7-75f4-b0f8-ec733e5483c8,BLB,2,"Beza, the Bounding Spring",main_set,used
+39,019ce2f0-29f7-738e-b91d-bec6b6cb4fdb,TLA,330,White Lotus Tile,borderless,used
+40,01a183b5-8fc5-751c-9b0b-b685e5bff895,TRC,256,"Geordi La Forge, Innovator",extended_art_cards,used
+41,019ce2f0-10f8-770c-b1d9-16d4451955f5,DSK,260,Gloomlake Verge,main_set,used
+42,019ce2f0-0b70-7720-b803-4bd3f2375324,FDN,66,Nine-Lives Familiar,main_set,used
+43,019ce2f0-0412-7614-bf5b-65e79f29e55c,BIG,25,Nexus of Becoming,main_set,no spread (-)
+44,019ce2f0-08c6-7015-9e0c-5d9710a17f08,MH3,170,Sowing Mycospawn,main_set,used
+45,019f7131-223c-7fba-bcce-b32c2196eec2,FRA,291,Ajani Resolute,borderless_echoed_pairs,used
+46,019ce2f0-0c40-713b-bbe0-3994408e6afd,BLB,292,Sunspine Lynx,showcase,used
+47,019ce2f0-0c41-7977-b1a7-d0f79e4de749,BLB,217,"Helga, Skittish Seer",main_set,used
+48,019fa9b9-9856-7218-a903-9ff417473cfe,HOB,238,Elven Passage,showcase,used
+49,019ce2f0-2069-7b4a-9f01-76d205eabd28,FIN,356,Summon: Bahamut,borderless,used
+50,019ce2f0-0ca0-7ca3-b282-961ad2e7aa45,BLB,286,Season of Gathering,borderless,used
+51,01a18d5b-d824-769a-b089-36325f8654b2,TRK,334,Q Continuum,borderless_lands,used
+52,019ce2f0-1552-7064-8370-d9dc41da9d93,FDN,127,Banner of Kinship,main_set,used
+53,019ce2f0-0d5a-73f8-a306-8320db50de90,BLC,62,Brightcap Badger,extended_art,no spread (-)
+54,019ce2f0-0935-7456-8295-b03e83d95800,MH3,334,Party Thrasher,borderless,used
+55,019ce2f0-29f7-73e9-b3f7-5974e5258958,TLA,348,"Bumi, Unleashed",showcase,used
+56,019e89ab-115e-728c-bd53-e1439ef89bc7,MSH,251,The Ten Rings,main_set,used
+57,019ce2f0-2c65-758f-87bd-62a3f7cf008a,ECL,307,Loch Mare,borderless,used
+58,019ce2f0-24af-7c1d-b6a7-6bf7f42bb9bf,EOE,226,"Sami, Wildcat Captain",main_set,used
+59,019fa425-589b-7114-8209-221dd4ea66fe,HOB,59,Wizard's Staff,main_set,used
+60,019ce2f0-0c40-7b25-a8b6-7c5f8b7c2177,BLB,155,Sunspine Lynx,main_set,used
+61,019fa41f-0041-733d-ba4c-a6e75fea5d40,HOB,76,Inside Information,main_set,used
+62,019ce2f0-2069-7830-89f7-c0c5671e46db,FIN,417,"Cid, Timeless Artificer",main_set,no spread (-)
+63,019ce2f0-1a3e-7c5d-998d-f42abed340da,DFT,231,The Aetherspark,main_set,used
+64,019ce2f0-26ad-75a9-ba95-8dee4694825c,SPM,92,Spider-Punk,main_set,used
+65,019ce2f0-008a-784b-a1d9-e4f2121be085,MKC,344,Prisoner's Dilemma,extended_art,no spread (-)
+66,019ce2f0-0b17-78ca-b16f-0c1f3ef2a31f,ACR,49,Basim Ibn Ishaq,main_set,used
+67,01a15aa7-99f3-7775-9560-367364df5a87,TRC,209,Locutus of Borg,borderless_cards,used
+68,019ce2f0-0cff-7bc7-a129-a7e40d405e5c,BLC,22,Alchemist's Talent,main_set,no spread (-)
+69,019ce2f0-26ac-7bce-b801-ebbb133e48bb,SPM,208,Peter Parker,showcase,no spread (-)
+70,019ce2f0-0861-7ed8-b2e0-c7c4e0733f20,MH3,251,"Grist, Voracious Larva",main_set,used
+71,019ce2f0-1abc-732a-9eaa-9e5581d6918a,DFT,373,Sunbillow Verge,borderless,used
+72,019ce2f0-0bc7-764f-92e2-bf6d7c59cf8e,DSK,383,Overlord of the Hauntwoods,extended_art,used
+73,019ce2f0-1abd-75e9-879d-b58be09cc6a6,DFT,350,"Ketramose, the New Dawn",showcase,no spread (-)
+74,019ce2f0-0996-7224-90af-0531d7e174cd,M3C,35,Selective Obliteration,main_set,no spread (-)
+75,019fae67-79ed-79b5-b5a8-83efd401ca94,HOC,101,"Bard, Heir of Girion",extended_art,used
+76,019ce2f0-25ec-7c75-b1b5-6e0d94fc3219,EOE,162,"Tannuk, Steadfast Second",main_set,used
+77,019ebd48-ea10-7ff2-ae1c-e356971826f1,MSC,436,"H.E.R.B.I.E., Lovable Robot",extended_art,used
+78,01a15a5e-2119-750e-b89b-bfe7d9552d6c,TRK,119,"Khan, Vengeful Heart",main_set,used
+79,019ce2f0-24ae-7d53-9f62-abd64957736b,EOE,228,Singularity Rupture,main_set,used
+80,019ce2f0-08c6-75f6-b536-47654a1c17e2,MH3,325,Wrath of the Skies,borderless,used
+81,019ce2ef-f8df-7d10-a635-95d6d87c3f9c,MKM,320,"Rakdos, Patron of Chaos",showcase,no spread (-)
+82,019d4526-fad5-7d57-bbac-ac2c83115239,SOS,289,The Dawning Archaic,borderless,used
+83,019ce2f0-06c5-7cad-96c1-51e64333e2c9,OTC,42,Felix Five-Boots,extended_art,no spread (-)
+84,019ce2f0-0b6f-7bc9-a675-fe3ac55bfa9a,ACR,296,Bureau Headmaster,main_set,used
+85,019ce2ef-fc24-76c4-8e70-62dff9d43bd8,MKM,110,Vein Ripper,main_set,used
+86,01a183b5-d58e-767c-8298-bb7d0054825f,TRC,205,"Captain Janeway, Endgame",borderless_cards,no spread (-)
+87,019ce2f0-2d8a-791a-a008-7a1ba84c1ff7,MSC,502,"Hulk, Always Angry",borderless,used
+88,019ce2f0-2eb7-7593-8216-dd0a32283788,TMC,4,"Raphael, the Muscle",borderless,no spread (-)
+89,019ce2f0-298d-76e2-ac3e-7a78ffa6f2a1,TLA,154,Sozin's Comet,main_set,used
+90,019ce2f0-20cb-752e-bd91-30fc37f7d5f9,FIN,489,Gladiolus Amicitia,extended_art,used
+91,019d4526-c1f1-7789-89a8-6ede57cbafd4,SOS,294,Improvisation Capstone,borderless,used
+92,019ce2f0-26ac-7f29-8550-40ce6bc14f48,SPE,2,Amazing Alliance,main_set,no spread (-)
+93,019ce2f0-2d8a-78b3-83bf-15516b6c6bdf,MSC,501,"Iron Man, Futurist Paragon",borderless,used
+94,019ce2f0-24af-7ff1-9333-3b991967b8e3,EOE,353,The Endstone,extended_art,used
+95,019ce2f0-1085-7cb5-9e5f-90034decae5a,DSK,351,The Wandering Rescuer,borderless,used
+96,019ce2f0-20cb-7517-9515-f4e2b1d021ac,FIN,500,"Noctis, Prince of Lucis",extended_art,used
+97,019ce2f0-0b17-7800-87d2-ab15185c484d,ACR,171,Abstergo Entertainment,extended_art,used
+98,019ce2f0-0937-7acc-9926-0997c0a21136,M3C,75,Sphinx of the Revelation,extended_art,no spread (-)
+99,01a0820d-0eb3-7904-b21f-f42fa36c47fa,FRA,106,Hexhaven Invigorator,main_set,used
+100,01a17e5e-7a8d-73fd-8f23-16092e9f0536,TRC,190,"Jean-Luc, Mon Capitaine",enterprise_q_scene,used
+101,019ce2f0-1e60-7e6e-a28e-80d36459ecf3,TDC,49,Will of the Sultai,main_set,used
+102,019ce2f0-04e4-7d7d-b9a1-11cdcdd249f4,OTC,2,"Olivia, Opulent Outlaw",main_set,no spread (-)
+103,019ce2f0-2256-7227-abee-52bc5750ad42,FIN,428,"Dion, Bahamut's Dominant",extended_art,used
+104,019ce2f0-29f6-7c69-b1d9-6272694ee043,TLA,342,Firebending Student,showcase,used
+105,019e94f4-814b-7b75-8425-866b37c3701d,MSH,245,Cosmic Cube,main_set,used
+106,019ce2ef-f11a-7091-94e1-c1cf207b6ec9,SLD,153,Fluttershy,sld-ponies_the_galloping_2,no spread (-)
+107,019ce2f0-238a-766d-8a55-c04482e7df72,FIC,194,Summon: Good King Mog XII,borderless,used
+108,019ce2f0-0667-783b-98b2-d077fe31f9fb,OTC,9,Angel of Indemnity,main_set,no spread (-)
+109,019ce2f0-1df9-79e5-9998-684e8cb55ba8,TDC,62,Transcendent Dragon,extended_art,used
+110,019ce2f0-0cff-7591-9087-deb258429b12,BLC,20,Swarmyard Massacre,main_set,no spread (-)
+111,01a18837-185b-761b-bf9e-f51b937157e4,TRK,287,Ni'Var Science Academy,main_set,used
+112,019e8978-82c4-7133-9bf4-b526a9a67c04,MAR,61,Simulacrum Synthesizer,borderless,used
+113,019ce2f0-08c5-7b86-a854-1cccc543ac75,MH3,209,Disruptor Flute,main_set,used
+114,019d4a1a-9bb5-75a1-b596-aad548fa7077,SOC,353,Patchwork Banner,main_set,used
+115,019ce2f0-20cb-7806-8b46-3b52fd153101,FIN,498,"Lightning, Army of One",extended_art,used
+116,019ce2f0-2069-7a51-a824-379e95d78822,FIN,404,"Yuna, Hope of Spira",borderless,used
+117,019ebd48-917d-725c-806e-6a0c6cf5245c,MSC,398,"Crystal, Inhuman Princess",extended_art,used
+118,01a18d62-7ace-7f32-97eb-2ac3ad5330b4,TRC,305,Lieutenant Hikaru Sulu,extended_art_cards,used
+119,01a18315-b829-70cc-a286-d7b1e7eb2ceb,TRK,200,Genesis Device,main_set,used
+120,019ce2f0-0667-7a52-beba-6569a3b35b94,OTC,22,Orochi Soul-Reaver,main_set,no spread (-)
+121,019ea7c9-4280-7bd1-921b-bf9cf697c4ba,MSH,425,"Taskmaster, Mercenary Mimic",extended_art,used
+122,019ce2f0-2929-7b3e-a310-31a43b7df1f7,SLD,2198,"Joel, Resolute Survivor",sld-the_last_of_us_part_i,no spread (-)
+123,019e89aa-c35e-716d-b6be-325a48d08606,MSH,338,"Thor, God of Thunder",borderless,no spread (-)
+124,019e89aa-7dfd-7419-90e5-47afdc47f3dc,MSH,330,"Leader, Super-Genius",borderless,used
+125,019ce2f0-1f30-75b4-b74c-8519d79c8a7a,TDM,351,Warden of the Grove,borderless,used
+126,019ce2f0-0724-737a-b603-a24aac97411d,MH3,330,Chthonian Nightmare,borderless,used
+127,019ce2f0-2df9-79d9-af29-28cbe32894c9,TMT,249,"Raph & Leo, Sibling Rivals",showcase,used
+128,019ce2f0-0724-7649-aa09-0ed8588f9b90,MH3,233,Ugin's Labyrinth,main_set,used
+129,01a18d62-98f8-76c8-8989-e58104fe738b,TRC,363,"U.S.S. Farragut, Bold Explorer",extended_art_cards,used
+130,01a18429-ad9d-7703-88d5-7e6dd7528cfa,TRK,140,Brazen Bluff,main_set,used
+131,019ce2f0-0cff-747d-8a21-e76b212afa35,BLC,16,Twenty-Toed Toad,main_set,no spread (-)
+132,01a0ab1a-fc1e-718a-b125-1e79ce38aa77,FRA,179,Hall of Echoes,main_set,used
+133,019ce2f0-2324-7136-8b63-807621a56410,FIC,131,"Cid, Freeflier Pilot",extended_art,used
+134,019ce2f0-0412-7bed-b7dd-e8b4cab64766,MH3,6,"Emrakul, the World Anew",main_set,no spread (-)
+135,019ce2f0-1495-71eb-9516-bb2cce0486af,J25,53,Hurska Sweet-Tooth,main_set,no spread (-)
+136,01a08bdc-78e2-7934-a83e-1ea14d0255f4,FRA,1,"Emrakul, the Exigent Doom",main_set,used
+137,019ce2f0-2c65-7d3b-855c-e31a3936420a,ECL,322,Spinerock Tyrant,borderless,used
+138,01a15a97-ba51-7f96-9709-bb3c34344ca5,TRK,475,Borg Cube,extended_art_cards,used
+139,019ce2f0-10f6-7d96-8964-e5fa7e3c8396,DSK,153,Razorkin Needlehead,main_set,used
+140,019ce2f0-2d2a-7c16-a2c5-a0470c401239,ECC,39,Springleaf Parade,extended_art,no spread (-)
+141,019ce2f0-22c9-74d0-b0cd-d7f403827448,FIN,485,"Exdeath, Void Warlock",extended_art,used
+142,019ce2f0-0724-7539-9aa9-e2d435c7c8d4,MH3,460,Wight of the Reliquary,extended_art,used
+143,01a188af-333c-7d3e-8c11-3cca72acc9fe,TRC,346,"I.K.S. Negh'Var, Imperial Flagship",extended_art_cards,no spread (-)
+144,01a17e65-1a35-7b7e-bae9-9ed386b5be58,TRC,258,Gift of Perfection,extended_art_cards,used
+145,019ce2f0-2069-7575-a3ec-651a1720cd3e,FIN,338,"Gilgamesh, Master-at-Arms",borderless,used
+146,019e2d6d-92c0-7c24-89d9-a9131028ed34,BIG,35,Esoteric Duplicator,showcase,no spread (-)
+147,019ce2f0-0bc7-7732-8a74-89d1f668661c,BLC,3,Ms. Bumbleflower,borderless,no spread (-)
+148,019ce2f0-2a5b-7b76-9c9d-1eafa0bbb83e,TLE,187,Fire Nation Occupation,extended_art,no spread (-)
+149,019ce2f0-0b6f-760b-a259-d1b4a1d8c958,ACR,123,"Staff of Eden, Vault's Key",borderless,used
+150,019ce2f0-2c65-7e7e-b98b-5a48308a31d7,ECL,326,Celestial Reunion,borderless,used
+151,019ce2f0-2069-7cd1-8617-ae21c7101fa3,FIN,407,"Cid, Timeless Artificer",main_set,no spread (-)
+152,019e8971-8ac4-7f0d-a136-c64bc7143d99,MSH,352,"Captain America, Super-Soldier",borderless,used
+153,019ce2f0-2d2a-7841-9ab5-d1791f3aea7f,TMT,142,Dark Leo & Shredder,main_set,used
+154,019ce2ef-fbb4-7437-a233-dd29e4dd346c,MKM,268,Shadowy Backstreet,main_set,used
+155,019ce2f0-122f-7cac-9f4c-3b6b33a7fa0d,DSK,377,Overlord of the Balemurk,extended_art,used
+156,019ce2f0-2d8b-79d3-b578-4212f597bbd9,TMT,266,"Rat King, Verminister",extended_art,used
+157,019ce2f0-2b34-77cc-9c75-c699ee9e6886,TLA,322,"Koh, the Face Stealer",borderless,no spread (-)
+158,019ce2f0-21f5-7877-ab36-56e16a248c7f,FIN,312,"Lindblum, Industrial Regency",borderless,used
+159,019ce2f0-0b70-7ca0-9a6b-993745df6701,ACR,126,"Yggdrasil, Rebirth Engine",borderless,used
+160,019ce2f0-25ed-77f8-92fb-058a046cc370,EOE,349,Pinnacle Emissary,extended_art,used
+161,019ce2f0-1df9-7778-a61d-c59b337565a9,TDC,34,Goldlust Triad,main_set,no spread (-)
+162,019ce2f0-1086-7650-b426-8eaecaa3c01a,DSK,92,Demonic Counsel,main_set,used
+163,019ce2f0-213c-7a9e-b551-89906bf7140f,FIN,370,Esper Origins,borderless,used
+164,019f70fc-be0c-715e-8d02-977f3dd86e06,FRA,259,"Garruk, Curse Breaker",main_set,used
+165,019ce2f0-1554-7e22-9b7a-9a4af4615ef4,FDN,106,"Loot, Exuberant Explorer",main_set,no spread (-)
+166,01a188af-2386-77b7-bbae-1969a47619a2,TRC,335,Warleader's Call,extended_art_cards,used
+167,019ce2f0-1e61-7040-9b7c-7a1e074fc23c,TDM,87,Rot-Curse Rakshasa,main_set,used
+168,019d6d70-00cd-7bc4-9ae4-1a7c72073496,SOC,104,Turbulent Moor,extended_art,used
+169,019ce2f0-238a-7f42-a946-0b8ab73be465,FIC,196,Summon: Yojimbo,borderless,used
+170,019ce2f0-1b20-73b1-81f5-d656bf62bf8d,DFT,67,Stock Up,main_set,used
+171,019e89e2-622a-76c2-86b3-69c6c309d74f,MAR,45,Final Showdown,borderless,used
+172,019ce2f0-0412-73b2-93a3-0d534e48dd52,MH3,381,"Emrakul, the World Anew",borderless,used
+173,01a17e65-1cf5-743f-aa1e-372335c8cae5,TRC,266,Transwarp Hub,extended_art_cards,used
+174,019ce2f0-2069-7068-bc36-a9d518878412,FIN,400,"Lightning, Army of One",borderless,no spread (-)
+175,019ebd48-a7b3-72b1-af43-f56e43722713,MSC,411,Power Pack,extended_art,used
+176,019edce8-d630-78c2-993a-9bded075b3ad,MSH,357,"Nick Fury, Agent of S.H.I.E.L.D.",borderless,used
+177,019ce2f0-0610-7943-be96-d0f768a3d1ae,BIG,30,Tarnation Vista,main_set,no spread (-)
+178,019ce2f0-2d8b-72b4-b2c3-37aebcc2f21b,TMC,32,Ninja Pizza,main_set,no spread (-)
+179,019ce2f0-1086-7c45-b436-923737133e7b,DSK,23,Overlord of the Mistmoors,main_set,used
+180,019ce2f0-0cff-71f4-a94c-08af16174761,BLC,51,Twenty-Toed Toad,extended_art,no spread (-)
+181,019ce2f0-0997-75c4-ae91-2151bdaa0a69,M3C,130,Horizon of Progress,main_set,no spread (-)
+182,01a15aa7-a0b6-773e-9838-0bea258322f9,TRC,340,Command Chair,extended_art_cards,used
+183,019ce2f0-0667-7673-9e8f-7b4f22cbd85b,BIG,16,Ancient Cornucopia,main_set,no spread (-)
+184,019ce2f0-1a3e-7510-bf4d-f3974a866876,DFT,270,Willowrush Verge,main_set,used
+185,019ce2f0-25ec-7b50-93ad-e9a0c188cc19,EOE,79,Starwinder,main_set,used
+186,019ce2f0-11c8-742a-a813-ed6b6a4fe985,DSK,133,Enduring Courage,main_set,used
+187,019ce2f0-0667-7f1b-aadf-4a489abf9e5e,OTC,21,Heartless Conscription,main_set,no spread (-)
+188,019ce2f0-2069-7288-852d-8a700380d51f,FIN,409,"Cid, Timeless Artificer",main_set,no spread (-)
+189,019ce2f0-0d5a-718b-92e7-ab8aa168793f,BLC,63,Communal Brewing,extended_art,no spread (-)
+190,019ce2f0-213c-7048-aa8c-fc65c648de70,FIN,439,"Matoya, Archon Elder",extended_art,used
+191,019ce2f0-2d8a-7a32-8338-9f4992edd7bd,MSC,508,"Thanos, Death's Consort",borderless,used
+192,019ce2f0-2d2b-7cc4-814a-4f62790cc933,SOS,320,Mathemagics,extended_art,used
+193,019ce2f0-0723-7fc5-864f-423c074b4428,MH3,62,Flare of Denial,main_set,used
+194,019ce2f0-2d2a-7ad4-b736-8b2d8e65a78f,TMT,80,Splinter's Technique,main_set,used
+195,019ce2f0-0cff-746c-85b0-7d822c0d71dd,BLC,47,Perch Protection,extended_art,no spread (-)
+196,019ce2f0-07fd-7ac2-9d43-bbf21320b01e,MH3,119,Flare of Duplication,main_set,used
+197,01a17e64-fa74-78f2-8acd-6b092e6cf751,TRC,219,Emergency Regeneration,extended_art_cards,used
+198,019ce2f0-1ecf-73b2-ba40-f6dc1e48a479,TDC,24,Will of the Temur,main_set,used
+199,019ce2f0-298d-7f37-9637-1da46730c66d,TLA,325,Ran and Shaw,borderless,used
+200,019ce2f0-2dfa-7ab8-bed2-9430f738769a,TMT,221,"Krang, Utrom Warlord",borderless,used
+201,019ce2f0-22c7-7e4f-85cf-f51e1a087959,FIN,368,Summon: G.F. Cerberus,borderless,used
+202,019ce2f0-2257-7aae-b139-1506c613bc2b,FIN,495,Judge Magister Gabranth,extended_art,used
+203,019ce2f0-2b34-75e3-afc8-9dbfe81e3e91,TLE,184,"Azula, Ruthless Firebender",extended_art,no spread (-)
+204,019ce2f0-2b35-7329-b6b2-db89c4a1ec96,TLE,203,The Cabbage Merchant,extended_art,no spread (-)
+205,019ce2f0-2eb7-75fa-a840-1957e07ca590,TMC,2,"Donatello, the Brains",borderless,no spread (-)
+206,019f7131-3361-7c2c-81cf-0cb46f2efccc,FRA,305,Liliana the Repentant,borderless_echoed_pairs,used
+207,019ce2f0-21f5-781f-86d9-4c70655fccac,FIN,397,"Joshua, Phoenix's Dominant",borderless,used
+208,019ce2f0-29f7-7912-bef8-4091b2007062,TLA,259,Planetarium of Wan Shi Tong,main_set,no spread (-)
+209,019ce2f0-2324-7ee6-8308-cd8ea360f298,FIC,163,"Aerith, Last Ancient",extended_art,used
+210,019ce2f0-2068-7958-bc6c-32bac2be4fe1,FIN,577,Y'shtola Rhul,borderless,used
+211,019d736a-35da-73c1-8dcd-455fa16f94d9,SOS,149,Germination Practicum,main_set,used
+212,019f7111-3e8f-7e48-8c89-abe53a68c25a,FRA,327,Craterclaw Colossus,shattered_mirror,used
+213,019ce2f0-136a-795e-9c38-fdefb6638fe4,FDN,297,Exemplar of Light,borderless,used
+214,019ce2f0-1df9-7f0c-830d-a107740bc3c3,TDC,51,Ainok Strike Leader,extended_art,used
+215,019ce2f0-0861-792a-b9f1-bd8a2812970c,MH3,333,Flare of Duplication,borderless,used
+216,01a15a91-e6de-79a3-b159-4d1b77e30422,TRK,371,Lieutenant Commander Data,lcars_showcase,used
+217,019ce2ef-fbb4-7e7a-9210-6530e3d8d307,MKM,269,Thundering Falls,main_set,used
+218,019ce2f0-0996-73cc-9dec-ef9f0b1a26a6,MH3,246,Pinnacle Monk,main_set,used
+219,019ce2f0-008a-78a4-8432-1ba33d4f9afb,MKC,332,Final-Word Phantom,extended_art,no spread (-)
+220,019ce2f0-1ece-76d3-9a7c-2d1ea061f1a5,TDC,89,Will of the Sultai,extended_art,used
+221,019ce2f0-2a5a-7580-bcc8-562d28e980f2,TLA,389,Fire Nation Palace,extended_art,used
+222,019edceb-e6d3-7576-88c0-1bfe95504b32,MSC,56,Loki's Scepter,main_set,used
+223,019ce2f0-2d2a-7b3e-a01d-a5b3cd710886,TMT,158,"Mikey & Leo, Chaos & Order",main_set,used
+224,019ce2f0-0d5a-76f0-93ea-fa44fb0e123a,BLC,61,Bloodroot Apothecary,extended_art,no spread (-)
+225,019ce2f0-2eb7-774e-8140-91a9624877cd,TMC,3,"Splinter, the Mentor",borderless,no spread (-)
+226,019ce2f0-2d8a-768e-825e-e5a811677843,SOC,1,"Dina, Essence Brewer",borderless,used
+227,019ce2f0-256c-73ab-a6ca-22b74eced25e,EOC,25,Patrolling Peacemaker,extended_art,no spread (-)
+228,019ce2f0-256c-79d8-adaa-e6ba25b0e7be,EOC,39,Surge Conductor,extended_art,used
+229,019ce2f0-22c8-7b24-8f8c-47bba492b31a,FIN,403,The Wandering Minstrel,borderless,used
+230,019f7131-3a28-79a0-a504-cf24a6ed1a2a,FRA,308,Ajani Unrelenting,borderless_echoed_pairs,used
+231,019ce2f0-298d-7598-8275-008d57793c92,TLA,304,"Aang, at the Crossroads",borderless,used
+232,019ce2f0-22c8-7d26-9eff-9e5213ec4a46,FIN,435,Zack Fair,extended_art,used
+233,019ce2f0-1d2e-73dd-9434-b5978931ce89,TDM,105,Dracogenesis,main_set,used
+234,019ce2f0-008a-726a-b57f-2f165870b21a,MKC,341,Havoc Eater,extended_art,no spread (-)
+235,019ce2f0-1d8a-747d-90a9-a02d616c14b6,TDM,338,Qarsi Revenant,borderless,used
+236,019ce2f0-04e4-7c84-83e3-4c9f1a7f9160,OTJ,297,"Rakdos, the Muscle",showcase,used
+237,01a15a95-e159-7b66-9404-24c02a66bb11,TRK,474,"U.S.S. Discovery, at Black Alert",extended_art_cards,used
+238,019ce2f0-0667-71f0-8504-3c3bac44d76a,OTC,31,Dune Chanter,main_set,no spread (-)
+239,019ce2f0-04e4-71f1-bb10-757a6b585d5d,OTC,1,"Gonti, Canny Acquisitor",main_set,no spread (-)
+240,019ce2f0-2b93-700a-83ee-e0df69272f0f,ECL,306,Glen Elendra's Answer,borderless,used
+241,019e932c-7ccb-73e7-b2d1-ae0780fa518d,MSH,375,"Storm, Windrider",borderless,used
+242,019ce2f0-29f7-72b0-bf17-332124aeef38,TLA,298,"Aang, Swift Savior",borderless,used
+243,019ce2ef-ffd3-7763-a144-4a4471a3607f,MKM,217,Leyline of the Guildpact,main_set,used
+244,01a0afd1-2e70-76ba-b373-5ac51cb5b643,FRA,251,"Samut, Hazoret's Champion",main_set,used
+245,019ce2f0-1abd-71d5-b873-8492b65fca40,DFT,374,Wastewood Verge,borderless,used
+246,019ce2f0-29f7-7977-bb3e-731d9a24f252,TLE,72,Momo's Heist,borderless,no spread (-)
+247,019ce2f0-0412-743f-ac11-a940390bb8c8,OTJ,296,"Oko, the Ringleader",showcase,used
+248,019ce2f0-1fa4-733b-b261-d6fbaacb208d,TDM,370,"Shiko, Paragon of the Way",borderless,no spread (-)
+249,019ce2f0-24af-7f8d-ae07-aba7615a698e,EOE,356,Thrumming Hivepool,extended_art,used
+250,01a18d62-95a0-7193-a491-6633fccbd76c,TRC,351,Planet Killer,extended_art_cards,used
+251,019ce2f0-0b17-7bb6-a060-61d5f64b95e2,ACR,122,"Apple of Eden, Isu Relic",borderless,used
+252,019ce2f0-0610-74c6-809d-7ea00f1ef7e7,BIG,79,Molten Duplication,extended_art,no spread (-)
+253,01a17e65-1b33-7217-a7b9-f74803faa412,TRC,262,Optimization Annex,extended_art_cards,used
+254,019ce2f0-21f5-7c33-96c1-0db9c55c6122,FIN,447,Gaius van Baelsar,extended_art,used
+255,019ce2f0-270b-7d7a-9a73-f95d75dcacfe,SPM,66,The Soul Stone,main_set,used
+256,01a08210-ea7b-74a6-bb50-0ef1cddcd937,FRA,349,Denzilore Fatehold,sculptor_s_stronghold,used
+257,019ce2f0-08c5-7fb9-bd58-f25069e0056a,MH3,110,Warren Soultrader,main_set,used
+258,019ce2f0-2ad8-77ba-8d42-4841f8e603ef,TLA,340,Obsessive Pursuit,showcase,no spread (-)
+259,019ce2f0-2a5b-72c7-9b27-f9eb9e077fb5,TLE,173,Monk Gyatso,extended_art,no spread (-)
+260,019ce2f0-0b70-7d66-93b3-7504c36bd33c,ACR,37,Overpowering Attack,main_set,no spread (-)
+261,01a17e65-4641-7f59-a7f0-85a0e88b6190,TRC,316,Collective Override,extended_art_cards,used
+262,019ce2f0-10f7-77a5-946a-a406de309d89,DSK,353,"Tyvar, the Pummeler",borderless,no spread (-)
+263,019ce2f0-2510-70c1-8330-710387bcb5f0,EOE,253,"Evendo, Waking Haven",main_set,used
+264,019ce2f0-2b93-70ea-954b-ef06c77c7d03,MAR,55,Harbinger of the Seas,borderless,used
+265,019d77ec-bee8-781c-80df-c908decde48a,SOS,296,Germination Practicum,borderless,used
+266,019ce2f0-0542-7393-953f-6135cabb6a7b,OTJ,366,Vraska Joins Up,extended_art,used
+267,019ce2f0-0b17-738b-954e-52f2b1edd0a5,ACR,129,Evie Frye,borderless,used
+268,019ce2f0-2d2a-7c4c-95e5-bab3fa327dd1,TMT,89,Cool but Rude,main_set,used
+269,01a17369-acd2-759b-9d95-2c25f6ae58f2,TRK,352,"Jadzia Dax, Living Legacy",deep_space_find_scene,used
+270,019ce2f0-2ad8-7152-aa24-7c51915b5eb0,TLA,186,The Legend of Kyoshi,main_set,used
+271,019ce2f0-2197-728a-a2e4-c0b431a4aa66,FIN,441,"Ultimecia, Temporal Threat",extended_art,no spread (-)
+272,019ce2f0-1e61-70ec-a91d-9983528444e5,TDM,339,Rot-Curse Rakshasa,borderless,used
+273,019ce2ef-fc24-7d11-89e4-c7c24f79cd3c,MKM,346,Vein Ripper,showcase,used
+274,019ce2f0-2df9-758a-90cd-1e262e5a7ae2,TMT,250,"Raph & Mikey, Troublemakers",showcase,used
+275,019ce2f0-2a5a-703d-a39b-9d7de7cfd22c,TLE,67,Earthshape,borderless,no spread (-)
+276,019ce2f0-2068-7e9c-8901-d0e5894bfa9c,FIN,96,The Darkness Crystal,main_set,used
