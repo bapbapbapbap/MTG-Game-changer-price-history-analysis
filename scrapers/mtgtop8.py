@@ -29,6 +29,7 @@ import html
 import math
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -54,6 +55,12 @@ def say(*a):
 
 def strip(s):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
+
+
+def ascii_fold(s):
+    """MTGTop8 drops a card filter with accented letters and returns every deck (found 2026-12-13 on
+    'Juzám Djinn': 59,634 Pauper decks). Send plain ASCII instead ('Juzam Djinn')."""
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii")
 
 
 def form(fmt, cards, a, b, page):
@@ -142,10 +149,12 @@ def cmd_cards(fx, rid, raw):
         w = csv.writer(fh, lineterminator="\n")
         w.writerow(["card", "format", "e", "d", "rank", "date"])
         for i, card in enumerate(cards, 1):
-            q = card.split(" // ")[0]                       # MTGTop8 lists double-faced cards by front face
+            q = ascii_fold(card.split(" // ")[0])           # front face (DFCs); ASCII (see ascii_fold)
             say(f"--- {i}/{len(cards)} {card}  (requests so far {fx.n_net})")
             for fmt in FORMATS:
-                tag = f"cards/{re.sub(r'[^A-Za-z0-9]+', '_', card)[:60]}/{fmt}"
+                # Cache folder from the ASCII name: unchanged for ASCII names, a new folder for the
+                # accented ones, so the bad unfiltered pages (cards/Juz_m_Djinn/) are kept but not reused.
+                tag = f"cards/{re.sub(r'[^A-Za-z0-9]+', '_', ascii_fold(card))[:60]}/{fmt}"
                 count, rows, ok = search_all(fx, fmt, q, START, END, tag)
                 for e, d, f, rank, day in rows:
                     w.writerow([card, fmt, e, d, rank, day.isoformat()])

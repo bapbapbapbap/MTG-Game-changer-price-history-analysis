@@ -6,7 +6,7 @@ filed on OSF 2026-12-06: https://osf.io/2mucp.
 One entry per deviation: date · what changed · why · whether any outcome had been seen · effect on results.
 
 - **D1 · 2026-12-06 · knowledge log (item 18), one line restored.** chud's prior-expectations line was written before the freeze but was left out of the frozen commit by a git autostash conflict on his laptop. It is added unchanged under "Recovered after the freeze" in `prereg/knowledge-log.md`. Why: item 18 should disclose every prior the authors held. Outcomes seen: none in-study since the freeze; the line itself predates the freeze. Effect on results: none (no analysis rule changes).
-- **A1 · 2026-12-06 · Amendment 1 drafted (EDHREC first stage, exploratory) — filing pending.** Adds EDHREC Commander inclusion (Wayback captures; the live-capture part was dropped before filing, AMENDMENT-1 A6) and the exploratory analyses in `prereg/AMENDMENT-1.md`. No prereg-v1 rule changes: confirmatory hypotheses, family, windows, donor frame and seed, models and robustness stand. It revisits OPEN-6's "EDHREC snapshots: no" for a use OPEN-6 did not weigh (first stage, not a covariate). Why: chud found on 2026-12-06, after the freeze, that EDHREC card pages are archived on the Wayback Machine past the first list event. Outcomes seen: none (no price analysis has run; Claude sessions saw EDHREC capture metadata and out-of-study values only; chud's exposure in AMENDMENT-1 A8). Effect on results: none on confirmatory results. To be filed as tag `amend-1` and an OSF update before phase E. 2026-12-07: filing moved ahead of the donor draw; the G rule is evaluated on the drawn donors after the draw, and the extraction step ships in the tagged commit and refuses to run before the tag (AMENDMENT-1 A2).
+- **A1 · 2026-12-06 · Amendment 1 drafted (EDHREC first stage, exploratory) — filed: tag `amend-1` (6702c0c) and OSF update to https://osf.io/2mucp (chud confirmed 2026-12-08).** Adds EDHREC Commander inclusion (Wayback captures; the live-capture part was dropped before filing, AMENDMENT-1 A6) and the exploratory analyses in `prereg/AMENDMENT-1.md`. No prereg-v1 rule changes: confirmatory hypotheses, family, windows, donor frame and seed, models and robustness stand. It revisits OPEN-6's "EDHREC snapshots: no" for a use OPEN-6 did not weigh (first stage, not a covariate). Why: chud found on 2026-12-06, after the freeze, that EDHREC card pages are archived on the Wayback Machine past the first list event. Outcomes seen: none (no price analysis has run; Claude sessions saw EDHREC capture metadata and out-of-study values only; chud's exposure in AMENDMENT-1 A8). Effect on results: none on confirmatory results. To be filed as tag `amend-1` and an OSF update before phase E. 2026-12-07: filing moved ahead of the donor draw; the G rule is evaluated on the drawn donors after the draw, and the extraction step ships in the tagged commit and refuses to run before the tag (AMENDMENT-1 A2).
 
 - **D2 · 2026-12-06 · reveal date, tier 2 (PREREG 13b; codebook `reveal_date`).** Frozen text: "else the earliest
   `previewed_at` in the same set". Applied: the earliest `previewed_at` among Scryfall objects with the same set code
@@ -74,4 +74,30 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   (binned by Goldfish pre-price in that unit) fall below its share. A top-up batch draws, per deficient cell, that
   cell's batch-1 allocation from the next donors in the seeded order of the same draw cell, until the cell is
   exhausted. Donors not yet mapped to Goldfish count as not clean.
-
+- **Result, no change · 2026-12-08 · Amendment 1 G rule: no candidate qualifies, so A3–A5 are not run (AMENDMENT-1 A7).** `edhrec_wayback.py coverage --donors prereg/coverage/donor_draw_all_2026-12-08.csv` (all 124 drawn donors, batches 1–2), report `prereg/coverage/edhrec_wayback_summary_2026-12-06_donors.md`. Treated Game Changers qualify from G = 56 (100% at G = 91); the drawn donors do not reach 70% in the October 2025 (62% at G = 91) or February 2026 (60%) primary stacks at any candidate. Five donor names found no EDHREC slug in the index (Juzám Djinn, Risen Riptide, Slashing Tiger, Yellow Scarves General, Zodiac Snake); counting all five as covered would add at most about 4 points, so the result does not depend on them. Capture dates only; no EDHREC value was read. `extract` is not run. The paper reports the amendment, the rule, and this result.
+- **Collection fix, no rule change · 2026-12-13 · MTGTop8 search for accented card names (`scrapers/mtgtop8.py`).**
+  The `cards` run of 2026-12-07 searched "Juzám Djinn" with the accent; MTGTop8 dropped the filter and returned every
+  deck in each format (site counts 13,193–64,682 per format; the pages echo an empty card field). Found from the
+  run's own mismatch list (counts only; no prices). It is the only accented study card. Fix: card names are sent as
+  plain ASCII ("Juzam Djinn"); the corrected search caches to `cards/Juzam_Djinn/`, and the unfiltered pages stay in
+  `cards/Juz_m_Djinn/` as raw (unused). Rerunning `cards` rewrites `card_decks_2026-12-07.csv` from the cache plus six
+  new searches. Rerun 2026-12-13: Juzám reads 0 decks in every format (card-deck rows 580,157 → 371,725; mismatches 25 → 23, the two removed being Juzám's). The denominator still needs all 39 months in all six formats from the real study cards alone, so the `decks` run (255,971 decks, 0 mismatches) was not enlarged by the bad rows.
+- **Clarifications, no change · 2026-12-13 · how `scrapers/reference_sample.py` reads PREREG 20 (Δ reference sample)**
+  (written before the script's first run; no reference-sample value seen). Page structure checked on Goldfish's live
+  `/sets` index and set "All Cards" pages (MKM, BLB, MH3, Secret Lair), reading structure only.
+  1. *Eligible card:* a Scryfall oracle card (2026-12-06 bulk, the frame's own) whose earliest paper printing is on or
+     after 2024-02-01, not in `data/membership/timeline.csv`, not flagged `game_changer`, not a token/emblem/art-series
+     layout (the donor-frame exclusions). Goldfish rows match on the front-face name (ASCII, case and punctuation
+     ignored); a name shared by two oracle cards matches neither.
+  2. *Every Goldfish printing:* read from each set's "All Cards" page, which embeds every printing (uuid, finish,
+     current paper price) in one request. Sets read: Goldfish release date on or after 2024-02-01, or a Goldfish code
+     equal to a Scryfall set code holding a paper printing of an eligible card (Secret Lair, promo sets). Scryfall codes
+     with no Goldfish match are counted in the report.
+  3. *Paper non-foil:* finish `regular`. *Current retail price:* the set page's current paper price on the run date;
+     printings without one are out of the frame. Band [e^F, e^C] inclusive, F and C from `step2_support_2026-12-05.json`.
+  4. *Random draw:* printings in order of SHA-256(seed + card_uuid), seed = SHA-256 of
+     `reference_frame_<run>.csv` (as the donor draw, 13g clarification 7). A printing whose Goldfish component has no
+     Spread row (no buylist) has no `spread` value and is skipped; the draw continues down the order until 200 have
+     one. Skips are listed in `reference_draw_<run>.csv` and counted in the report.
+  5. `scrapers/reference_probe.py` is superseded: it asked for `/sets/Murders+at+Karlov+Manor`, which is not
+     Goldfish's address for that set, and its 2026-12-08 run saved no pages (empty manifest).

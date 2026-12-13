@@ -88,7 +88,9 @@ def parse_chart(html, start):
     if not svgs:
         return None, {"status": "no_total_sold_chart"}
     s = svgs[0]
-    g = re.search(r'<g[^>]*highcharts-column-series highcharts-tracker[^>]*'
+    # The column series <g> carries both classes; Highcharts may put others between them
+    # (e.g. "highcharts-dense-data" when columns render narrow), so match them in any order.
+    g = re.search(r'<g class="(?=[^"]*\bhighcharts-column-series\b)(?=[^"]*\bhighcharts-tracker\b)[^"]*"[^>]*'
                   r'transform="translate\(([\d.]+),([\d.]+)\)[^>]*>(.*?)</g>', s, flags=re.S)
     if not g:
         return None, {"status": "no_column_series"}

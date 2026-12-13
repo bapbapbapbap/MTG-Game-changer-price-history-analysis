@@ -1,0 +1,554 @@
+card,id,name,set,set_name,set_type,collector_number,released_at,lang,finishes,games,digital,promo_types,frame,frame_effects,border_color,full_art,oversized,variation,reserved
+Academy Journeymage,a46a65e0-66a3-4896-8acc-0ad5e9927c40,Academy Journeymage,dom,Dominaria,expansion,41,2018-04-27,en,nonfoil|foil,arena|paper|mtgo,False,,2015,,black,False,False,False,False
+Academy Journeymage,6a88507f-8089-42a6-a722-d07d04a59295,Academy Journeymage,j22,Jumpstart 2022,draft_innovation,267,2022-12-02,en,nonfoil,paper,False,,2015,,black,False,False,False,False
+Academy Journeymage,ac4fba5c-1004-48e0-b758-3d343ddee4c0,Academy Journeymage,j25,Foundations Jumpstart,draft_innovation,281,2024-11-15,en,nonfoil,paper|arena,False,,2015,,black,False,False,False,False
+Academy Journeymage,5760fa89-8881-4d8f-9e19-a2ff98fddf16,Academy Journeymage,plst,The List,masters,DOM-41,2019-11-07,en,nonfoil,paper,False,,2015,,black,False,False,False,False
+Ali from Cairo,42027613-d261-4ce2-8ba1-7a2480c660f8,Ali from Cairo,arn,Arabian Nights,expansion,36,1993-12-17,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Ali from Cairo,2719516a-7a47-413e-b1a3-15543d229e08,Ali from Cairo,me4,Masters Edition IV,masters,107,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+All Hallow's Eve,18787a2d-6688-47e9-94bc-ccf229df823f,All Hallow's Eve,leg,Legends,expansion,88,1994-06-01,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+All Hallow's Eve,af266eec-e61b-4bda-be7f-3a5a59eee864,All Hallow's Eve,me3,Masters Edition III,masters,57,2009-09-07,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+All Hallow's Eve,a829b8ef-4fef-41d5-afcd-099b4ee8f293,All Hallow's Eve,olep,Oversized League Prizes,memorabilia,42,1998-05-29,en,nonfoil,paper,False,,1997,,black,False,True,False,True
+All Hallow's Eve,50e504f2-eced-4d38-9741-4d9f2cf9d51d,All Hallow's Eve,td0,Magic Online Theme Decks,box,A35,2010-11-08,en,nonfoil,mtgo,True,,1997,,black,False,False,False,True
+Ancient Brass Dragon,afe74dad-4322-4272-a331-21073065504b,Ancient Brass Dragon // Ancient Brass Dragon,aclb,Battle for Baldur's Gate Art Series,memorabilia,2,2022-06-10,en,nonfoil,paper,False,,2015,,borderless,False,False,False,False
+Ancient Brass Dragon,aece7aaf-9c50-40bd-8bfa-4ee1289652a9,Ancient Brass Dragon // Ancient Brass Dragon,aclb,Battle for Baldur's Gate Art Series,memorabilia,49,2022-06-10,en,nonfoil,paper,False,,2015,,borderless,False,False,False,False
+Ancient Brass Dragon,6430c61b-407d-471d-9012-07f1ddef28aa,Ancient Brass Dragon,clb,Commander Legends: Battle for Baldur's Gate,draft_innovation,111,2022-06-10,en,nonfoil|foil,paper,False,,2015,,black,False,False,False,False
+Ancient Brass Dragon,631a9966-b5d2-4696-a2f1-2d56fccad9b2,Ancient Brass Dragon,clb,Commander Legends: Battle for Baldur's Gate,draft_innovation,367,2022-06-10,en,nonfoil|foil,paper,False,boosterfun,2015,inverted,borderless,False,False,False,False
+Ancient Brass Dragon,763d7fcb-e5f0-4438-8d35-8beb4cc015e4,Ancient Brass Dragon,clb,Commander Legends: Battle for Baldur's Gate,draft_innovation,389,2022-06-10,en,nonfoil|foil,paper,False,boosterfun,2015,showcase,black,False,False,False,False
+Ancient Brass Dragon,952acfb9-41e1-4387-8dbd-746f52ae6395,Ancient Brass Dragon,hbg,Alchemy Horizons: Baldur's Gate,alchemy,141,2022-07-07,en,nonfoil,arena,True,,2015,,black,False,False,False,False
+Ancient Brass Dragon,536f7d4d-701b-4358-8a26-da1463a509aa,Ancient Brass Dragon,pclb,Battle for Baldur's Gate Promos,promo,111s,2022-06-10,en,foil,paper,False,prerelease|datestamped,2015,,black,False,False,False,False
+"Ashling, the Extinguisher",350580d8-45db-4428-a292-cc4802bf1e4d,"Ashling, the Extinguisher",eve,Eventide,expansion,33,2008-07-25,en,nonfoil|foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Aura Thief,0d8bdf32-a644-4931-8b5e-b379530e165b,Aura Thief,plst,The List,masters,UDS-26,2022-06-10,en,nonfoil,paper,False,,1997,,black,False,False,False,False
+Aura Thief,8ae591d2-b9d3-4bc5-bcec-5d3d79a13b41,Aura Thief,uds,Urza's Destiny,expansion,26,1999-06-07,en,nonfoil|foil,paper|mtgo,False,,1997,,black,False,False,False,False
+Avoid Fate,92f1509e-6ed5-4009-a031-ea84b43cbd1b,Avoid Fate,leg,Legends,expansion,175,1994-06-01,en,nonfoil,paper,False,,1993,,black,False,False,False,False
+Avoid Fate,04c9f48d-2213-4f95-8eac-b23bd2d95e34,Avoid Fate,tsb,Time Spiral Timeshifted,expansion,73,2006-10-06,en,nonfoil|foil,paper|mtgo,False,,1997,,black,False,False,False,False
+Badlands,5804dcd3-d41d-4cbd-9f8f-9736f2d37a64,Badlands,2ed,Unlimited Edition,core,278,1993-12-01,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Badlands,c5335e87-57e3-4da6-aba0-619628120f47,Badlands,30a,30th Anniversary Edition,memorabilia,273,2022-11-28,en,nonfoil,paper,False,,2015,,black,False,False,False,True
+Badlands,4800a492-cc37-40f1-9686-3c36f3410ec1,Badlands,30a,30th Anniversary Edition,memorabilia,570,2022-11-28,en,nonfoil,paper,False,,1997,,black,False,False,False,True
+Badlands,56058359-3c0b-49db-a0ce-9ded4c3f4372,Badlands,3ed,Revised Edition,core,282,1994-04-11,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Badlands,bae3144b-ccac-484c-b74f-c11a7c985729,Badlands,ced,Collectors' Edition,memorabilia,278,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Badlands,8b9f6057-aa8b-4baa-8336-83a353ba4d00,Badlands,cei,Intl. Collectors' Edition,memorabilia,278,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Badlands,2fb67912-3d3d-40d4-8aa0-141a8025b037,Badlands,fbb,Foreign Black Border,core,282,1994-04-11,fr,nonfoil,paper,False,,1993,,black,False,False,False,True
+Badlands,717f6d10-9144-4ade-9ac6-a481cc66b875,Badlands,lea,Limited Edition Alpha,core,277,1993-08-05,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Badlands,a3393436-3426-4903-8f41-7abcbf6c18c2,Badlands,leb,Limited Edition Beta,core,278,1993-10-04,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Badlands,725d2a47-e1d1-4440-9646-7ddbf5f59701,Badlands,me2,Masters Edition II,masters,225,2008-09-22,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Badlands,268c3e1d-2d75-4504-964a-d185ac599fcd,Badlands,me4,Masters Edition IV,masters,241,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Badlands,644aba21-1fa7-4483-b9bf-56c5fe4d8975,Badlands,olgc,Legacy Championship,memorabilia,2016NA,2016-10-29,en,nonfoil,paper,False,,2015,,black,False,True,False,True
+Badlands,de4754a8-d477-4511-8302-d52ab32f61be,Badlands,prm,Magic Online Promos,promo,43600,2014-10-17,en,foil,mtgo,True,,1997,,black,False,False,False,True
+Badlands,377cee38-e769-47b0-abd5-0f528600f36a,Badlands,sum,Summer Magic / Edgar,core,282,1994-06-21,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Badlands,73403d04-fe97-4830-8b80-16dd1a1a6cc1,Badlands,vma,Vintage Masters,masters,291,2014-06-16,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,True
+Bayou,d66e43f0-1558-409f-8248-cc1d76c6bd8e,Bayou,2ed,Unlimited Edition,core,279,1993-12-01,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Bayou,538dfd90-5215-4aa0-8e10-1e6fd9f717c8,Bayou,30a,30th Anniversary Edition,memorabilia,274,2022-11-28,en,nonfoil,paper,False,,2015,,black,False,False,False,True
+Bayou,5666a520-6903-4609-92ca-e1842214272a,Bayou,30a,30th Anniversary Edition,memorabilia,571,2022-11-28,en,nonfoil,paper,False,,1997,,black,False,False,False,True
+Bayou,56355ff3-2232-4a11-b868-aec9a50b9ee5,Bayou,3ed,Revised Edition,core,283,1994-04-11,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Bayou,61bf5625-e30c-4655-bcad-a7609be1789a,Bayou,ced,Collectors' Edition,memorabilia,279,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Bayou,d4b66dbb-3853-444c-be51-c6d85ce6cd5f,Bayou,cei,Intl. Collectors' Edition,memorabilia,279,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Bayou,937fa336-0539-425e-9de6-7029dc91f105,Bayou,fbb,Foreign Black Border,core,283,1994-04-11,fr,nonfoil,paper,False,,1993,,black,False,False,False,True
+Bayou,412ceddd-2b9a-4551-a6bf-ae2830a2010a,Bayou,lea,Limited Edition Alpha,core,278,1993-08-05,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Bayou,17db2b6a-eaa8-4a08-9e86-370bbd058574,Bayou,leb,Limited Edition Beta,core,279,1993-10-04,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Bayou,95ad0cb3-826a-4fb5-8db1-cff057752b16,Bayou,me3,Masters Edition III,masters,204,2009-09-07,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Bayou,8a2ca304-6f11-4f1c-865c-60ae64322431,Bayou,me4,Masters Edition IV,masters,242,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Bayou,771ab45c-1a14-4ea1-b35a-1cb00a0fc5ff,Bayou,olgc,Legacy Championship,memorabilia,2019A,2019-08-18,en,nonfoil,paper,False,,2015,,black,False,True,False,True
+Bayou,c2988d9d-7c56-4daa-8609-ea249c18134f,Bayou,olgc,Legacy Championship,memorabilia,2021B,2021-11-20,en,nonfoil,paper,False,,2015,,black,False,True,False,True
+Bayou,e34eedce-c0d3-4e5a-b547-de71d3fed248,Bayou,prm,Magic Online Promos,promo,43604,2014-03-01,en,foil,mtgo,True,,1997,,black,False,False,False,True
+Bayou,e83d49c1-7d84-43f9-8548-5697603fefc0,Bayou,sum,Summer Magic / Edgar,core,283,1994-06-21,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Bayou,bd7567df-b4d8-41a8-8eac-c05afa784bfe,Bayou,vma,Vintage Masters,masters,293,2014-06-16,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,True
+Bazaar of Baghdad,ff37b863-f8c4-4584-8cc2-ac0e096e583f,Bazaar of Baghdad,arn,Arabian Nights,expansion,70,1993-12-17,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Bazaar of Baghdad,917e107b-13d7-4552-b3ed-b2956266c848,Bazaar of Baghdad,me3,Masters Edition III,masters,205,2009-09-07,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Bazaar of Baghdad,e9595a2d-a3ff-4757-be02-23a317fcf1a1,Bazaar of Baghdad,ovnt,Vintage Championship,memorabilia,2022A,2022-11-26,en,nonfoil,paper,False,,2015,,black,False,True,False,True
+Bazaar of Baghdad,c88acaa8-ad4d-4321-a6f6-9361916e5b5e,Bazaar of Baghdad,vma,Vintage Masters,masters,294,2014-06-16,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,True
+Blaze of Glory,2d636573-287d-4f6f-93b0-12ddd8f3e6d1,Blaze of Glory,2ed,Unlimited Edition,core,6,1993-12-01,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Blaze of Glory,65773831-af10-45df-bc10-709158e37f79,Blaze of Glory,30a,30th Anniversary Edition,memorabilia,303,2022-11-28,en,nonfoil,paper,False,,1997,,black,False,False,False,True
+Blaze of Glory,5f56a2c7-40d3-4c9a-a742-0ad4e574c28c,Blaze of Glory,30a,30th Anniversary Edition,memorabilia,6,2022-11-28,en,nonfoil,paper,False,,2015,,black,False,False,False,True
+Blaze of Glory,edb6fd83-5fc8-4caf-a2cb-d87ab4b70fe1,Blaze of Glory,ced,Collectors' Edition,memorabilia,6,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Blaze of Glory,3706cd80-4d6a-404b-81c7-103c368c6497,Blaze of Glory,cei,Intl. Collectors' Edition,memorabilia,6,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Blaze of Glory,98fba951-c5bb-497c-9292-ce1b2a1e1247,Blaze of Glory,lea,Limited Edition Alpha,core,6,1993-08-05,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Blaze of Glory,f78aef20-e3bb-484c-9fa1-d2859408b04a,Blaze of Glory,leb,Limited Edition Beta,core,6,1993-10-04,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Blaze of Glory,2f6ed7bd-2186-4e92-9fbc-e2abbfd3bc23,Blaze of Glory,me4,Masters Edition IV,masters,7,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+"Boseiju, Who Shelters All",0180d9a8-992c-4d55-8ac4-33a587786993,"Boseiju, Who Shelters All",chk,Champions of Kamigawa,expansion,273,2004-10-01,en,nonfoil|foil,paper|mtgo,False,,2003,,black,False,False,False,False
+"Boseiju, Who Shelters All",bafe3253-feed-4cb9-a13c-9a9105462a8b,"Boseiju, Who Shelters All",ltc,Tales of Middle-earth Commander,commander,359,2023-06-23,en,nonfoil|foil,paper|mtgo,False,universesbeyond|boosterfun,2015,legendary|inverted,borderless,False,False,False,False
+"Boseiju, Who Shelters All",841802b9-adc5-455e-8a8c-2d34c2766d54,"Boseiju, Who Shelters All",ltc,Tales of Middle-earth Commander,commander,389,2023-06-23,en,foil,paper|mtgo,False,surgefoil|universesbeyond|boosterfun,2015,legendary|inverted,borderless,False,False,False,False
+"Boseiju, Who Shelters All",18402090-02af-4dc3-94ed-633a03848ab2,"Boseiju, Who Shelters All",ltc,Tales of Middle-earth Commander,commander,389z,2023-06-23,en,foil,paper,False,boosterfun|serialized|doublerainbow|universesbeyond,2015,legendary|inverted,borderless,False,False,False,False
+"Boseiju, Who Shelters All",45e69d82-bd5f-41bb-952e-b799da54a23e,"Boseiju, Who Shelters All",sld,Secret Lair Drop,box,2657,2026-06-15,en,nonfoil|foil,paper,False,,2015,legendary|inverted,borderless,False,False,False,False
+"Boseiju, Who Shelters All",7ca68ea1-5aad-4d08-b460-768f5a91f1fa,"Boseiju, Who Shelters All",sld,Secret Lair Drop,box,426,2022-02-18,en,foil,paper,False,neonink,2015,legendary|showcase|inverted,black,False,False,False,False
+"Boseiju, Who Shelters All",e01b7141-9576-445b-bcd4-00d79850a4dd,"Boseiju, Who Shelters All",v12,From the Vault: Realms,from_the_vault,2,2012-08-31,en,foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Breath of Fury,a1fce58d-d754-4532-b4d0-4bb3cf108090,Breath of Fury,c16,Commander 2016,commander,121,2016-11-11,en,nonfoil,paper,False,,2015,,black,False,False,False,False
+Breath of Fury,dbef6f4a-f9a0-4a4c-b8a2-6c3a8fb7e14a,Breath of Fury,rav,Ravnica: City of Guilds,expansion,116,2005-10-07,en,nonfoil|foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Breath of Fury,76b4f5b1-9a5f-442b-9990-4c0d654df6f0,Breath of Fury,sld,Secret Lair Drop,box,2347,2026-05-11,en,nonfoil|foil,paper,False,,1997,,black,False,False,False,False
+Breeding Pool,5656d6f2-ca19-452d-870c-d5e7a3dc9432,Breeding Pool,clu,Ravnica: Clue Edition,draft_innovation,275,2024-02-23,en,foil,paper|mtgo,False,boxtopper,2015,inverted,borderless,False,False,False,False
+Breeding Pool,b98b2a35-ec2b-47fe-903d-dd292e469a3c,Breeding Pool,dis,Dissension,expansion,172,2006-05-05,en,nonfoil|foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Breeding Pool,3c750d5a-f743-41ff-b5ba-02025ca0bec2,Breeding Pool,eoe,Edge of Eternities,expansion,251,2025-08-01,en,nonfoil|foil,paper|arena|mtgo,False,,2015,,black,False,False,False,False
+Breeding Pool,1c575871-9b46-4cd4-8596-54dc04f76456,Breeding Pool,eoe,Edge of Eternities,expansion,278,2025-08-01,en,nonfoil|foil,paper|mtgo,False,boosterfun,2015,showcase|inverted,borderless,False,False,False,False
+Breeding Pool,fda15a78-a370-4cc6-a4df-92200d6ca826,Breeding Pool,eoe,Edge of Eternities,expansion,373,2025-08-01,en,foil,paper|mtgo,False,galaxyfoil|boosterfun,2015,showcase|inverted,borderless,False,False,False,False
+Breeding Pool,045d22eb-b291-4bbe-b468-32bdf8b6eba6,Breeding Pool,exp,Zendikar Expeditions,masterpiece,15,2015-10-02,en,foil,paper|mtgo,False,,2015,,black,False,False,False,False
+Breeding Pool,ece3bcdd-cb33-4923-b919-ba57a327d3cd,Breeding Pool,gtc,Gatecrash,expansion,240,2013-02-01,en,nonfoil|foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Breeding Pool,f87797a1-9846-4f02-8fe5-cddaebef4626,Breeding Pool,peoe,Edge of Eternities Promos,promo,251p,2025-08-01,en,nonfoil|foil,paper,False,promopack|stamped,2015,,black,False,False,False,False
+Breeding Pool,7104de0c-4077-4f14-9bf5-855a0526e185,Breeding Pool,peoe,Edge of Eternities Promos,promo,251s,2025-08-01,en,foil,paper,False,prerelease|datestamped,2015,,black,False,False,False,False
+Breeding Pool,3a468a29-d1f5-491e-b306-72c22dfa9728,Breeding Pool,prm,Magic Online Promos,promo,72311,2019-04-28,en,nonfoil|foil,mtgo,True,,2015,inverted,black,False,False,False,False
+Breeding Pool,e4ab950c-9516-4b5d-bd54-a17958968320,Breeding Pool,prna,Ravnica Allegiance Promos,promo,246p,2019-01-25,en,nonfoil|foil,paper,False,setpromo|promopack|stamped,2015,,black,False,False,False,False
+Breeding Pool,bb54233c-0844-4965-9cde-e8a4ef3e11b8,Breeding Pool,rna,Ravnica Allegiance,expansion,246,2019-01-25,en,nonfoil|foil,arena|paper|mtgo,False,,2015,,black,False,False,False,False
+Breeding Pool,9b35c030-029d-4286-ab79-0165c8688c6c,Breeding Pool,rvr,Ravnica Remastered,masters,275,2024-01-12,en,nonfoil|foil,paper|mtgo,False,,2015,,black,False,False,False,False
+Breeding Pool,cebd6adc-cfb1-4cbb-abf5-9f2913c81898,Breeding Pool,rvr,Ravnica Remastered,masters,293,2024-01-12,en,nonfoil|foil,paper|mtgo,False,boosterfun,2015,inverted,borderless,False,False,False,False
+Breeding Pool,f920e32c-8a4b-4152-be3a-02810f3e5f13,Breeding Pool,rvr,Ravnica Remastered,masters,399,2024-01-12,en,nonfoil|foil,paper|mtgo,False,boosterfun,1997,,black,False,False,False,False
+Breeding Pool,4f36e582-e734-4159-b156-5a99d844f2ff,Breeding Pool,rvr,Ravnica Remastered,masters,399z,2024-01-12,en,foil,paper,False,serialized|doublerainbow|boosterfun,1997,,black,False,False,False,False
+Breeding Pool,19477aca-b8db-4061-9a78-ebb189a9df22,Breeding Pool,sld,Secret Lair Drop,box,132,2021-04-26,en,nonfoil,paper,False,,2015,,black,False,False,False,False
+Breeding Pool,63e4dc07-c742-41bd-8301-861637908fd1,Breeding Pool,trk,Star Trek,expansion,279,2026-11-13,en,nonfoil|foil,paper|mtgo|arena,False,universesbeyond,2015,,black,False,False,False,False
+Breeding Pool,e5f775cc-ab3a-4e5d-887f-ef40c45e3560,Breeding Pool,trk,Star Trek,expansion,401,2026-11-13,en,nonfoil|foil,paper|mtgo,False,universesbeyond,2015,showcase,black,True,False,False,False
+Breeding Pool,638731af-512e-42bd-813a-d540a36c8ead,Breeding Pool,trk,Star Trek,expansion,496,2026-11-13,en,foil,paper|mtgo,False,surgefoil|universesbeyond,2015,showcase,black,True,False,False,False
+Breeding Pool,830eb270-f7aa-4694-8fe1-7c19e148a39f,Breeding Pool,unf,Unfinity,funny,286,2022-10-07,en,nonfoil|foil,paper|mtgo,False,boosterfun,2015,inverted,borderless,True,False,False,False
+Breeding Pool,29ded082-0e6e-4aed-90cc-1bc4aea77dfa,Breeding Pool,unf,Unfinity,funny,537,2022-10-07,en,foil,paper,False,galaxyfoil|boosterfun,2015,inverted,borderless,False,False,False,False
+Camouflage,09243dc6-c56c-42a8-969b-2ecffe89e1ca,Camouflage,2ed,Unlimited Edition,core,188,1993-12-01,en,nonfoil,paper,False,,1993,,white,False,False,False,False
+Camouflage,3ba0c8f2-c4ce-487c-b4ab-155a5ee617cc,Camouflage,30a,30th Anniversary Edition,memorabilia,183,2022-11-28,en,nonfoil,paper,False,,2015,,black,False,False,False,False
+Camouflage,d258748b-7521-418e-bffe-129a5370c4d9,Camouflage,30a,30th Anniversary Edition,memorabilia,480,2022-11-28,en,nonfoil,paper,False,,1997,,black,False,False,False,False
+Camouflage,dd606a34-92dc-41eb-a78c-90cd89599e66,Camouflage,ced,Collectors' Edition,memorabilia,188,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,False
+Camouflage,f50f074a-0825-4ef1-8734-4914c6d6af56,Camouflage,cei,Intl. Collectors' Edition,memorabilia,188,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,False
+Camouflage,3838c2a3-7fab-4976-9c1b-2891aee24e52,Camouflage,lea,Limited Edition Alpha,core,187,1993-08-05,en,nonfoil,paper,False,,1993,,black,False,False,False,False
+Camouflage,2f55ff95-32a3-43ba-82e5-a5a3bc2cc9e5,Camouflage,leb,Limited Edition Beta,core,188,1993-10-04,en,nonfoil,paper,False,,1993,,black,False,False,False,False
+Candelabra of Tawnos,35a335bf-7358-460f-b7c9-1e8bc4300f64,Candelabra of Tawnos,atq,Antiquities,expansion,43,1994-03-04,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Candelabra of Tawnos,5e8416b8-aae1-4599-9e22-650dd86aefcb,Candelabra of Tawnos,me4,Masters Edition IV,masters,187,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Candelabra of Tawnos,f45aec99-5774-4b68-b9bb-91f90000c97e,Candelabra of Tawnos,prm,Magic Online Promos,promo,62531,2016-11-23,en,foil,mtgo,True,,2015,,black,False,False,False,True
+Canoptek Scarab Swarm,3ce2021c-1422-4901-a554-2d4fab72c8e4,Canoptek Scarab Swarm,40k,"Warhammer 40,000 Commander",commander,150,2022-10-07,en,nonfoil,paper|mtgo,False,universesbeyond,2015,,black,False,False,False,False
+Canoptek Scarab Swarm,b5025282-7bce-41fc-9af9-5f1e6704d69d,Canoptek Scarab Swarm,40k,"Warhammer 40,000 Commander",commander,150★,2022-10-07,en,foil,paper,False,surgefoil|universesbeyond,2015,,black,False,False,False,False
+"Casal, Lurkwood Pathfinder // Casal, Pathbreaker Owlbear",fb348aec-ab4e-4940-9235-43f2ef581195,"Casal, Lurkwood Pathfinder // Casal, Pathbreaker Owlbear",sld,Secret Lair Drop,box,1241,2023-03-26,en,nonfoil|foil,paper,False,universesbeyond,2015,legendary|inverted,black,False,False,False,False
+"Casal, Lurkwood Pathfinder // Casal, Pathbreaker Owlbear",d571c367-c786-41f9-9cdb-cb02594fa413,"Casal, Lurkwood Pathfinder // Casal, Pathbreaker Owlbear",slx,Universes Within,masters,29,2025-04-25,en,nonfoil,paper|mtgo,False,instore,2015,legendary|inverted,borderless,False,False,False,False
+Chains of Mephistopheles,2bb0e884-5bb4-41f3-b04b-6f638357c166,Chains of Mephistopheles,leg,Legends,expansion,91,1994-06-01,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Chains of Mephistopheles,f2edb3a6-8506-4885-b332-eca381940ce8,Chains of Mephistopheles,me1,Masters Edition,masters,63,2007-09-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Chains of Mephistopheles,db7a0517-b0ef-4fc2-be62-40f0dada02a5,Chains of Mephistopheles,prm,Magic Online Promos,promo,65646,2017-09-17,en,foil,mtgo,True,,2015,,black,False,False,False,True
+City in a Bottle,9598b346-a47d-4c4c-9571-156824e86b9c,City in a Bottle,arn,Arabian Nights,expansion,60,1993-12-17,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+City in a Bottle,cfd5c243-2a40-4ba8-ad00-715f52eeda62,City in a Bottle,vma,Vintage Masters,masters,265,2014-06-16,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,True
+Cleansing,fc1973a3-1410-4c6d-9b09-bd9d18646a1e,Cleansing,drk,The Dark,expansion,4,1994-08-01,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Copy Artifact,dde40c1f-5ccc-435b-ac35-62eb58ffeea2,Copy Artifact,2ed,Unlimited Edition,core,54,1993-12-01,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Copy Artifact,d421b206-7f10-48a2-9886-0aae72ff54bc,Copy Artifact,30a,30th Anniversary Edition,memorabilia,350,2022-11-28,en,nonfoil,paper,False,,1997,,black,False,False,False,True
+Copy Artifact,1e346604-ce68-4216-aa62-022f459f35ef,Copy Artifact,30a,30th Anniversary Edition,memorabilia,53,2022-11-28,en,nonfoil,paper,False,,2015,,black,False,False,False,True
+Copy Artifact,0d42f473-3e3f-4441-b7ee-6819a3a8f52e,Copy Artifact,3ed,Revised Edition,core,53,1994-04-11,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Copy Artifact,a8316b75-5962-4d24-a9b9-2a5b9f4b90f8,Copy Artifact,ced,Collectors' Edition,memorabilia,54,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Copy Artifact,2b3299b8-4c76-4550-ad2a-227b2bff63e9,Copy Artifact,cei,Intl. Collectors' Edition,memorabilia,54,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Copy Artifact,b112cb69-3b6f-42dc-b6ea-6537492adb95,Copy Artifact,fbb,Foreign Black Border,core,53,1994-04-11,fr,nonfoil,paper,False,,1993,,black,False,False,False,True
+Copy Artifact,fd5ed955-1193-4e6a-a3e2-f54c1f9bf063,Copy Artifact,lea,Limited Edition Alpha,core,53,1993-08-05,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Copy Artifact,e24fe07d-1328-4165-b7a0-622b60cec481,Copy Artifact,leb,Limited Edition Beta,core,54,1993-10-04,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Copy Artifact,cd360a6c-6685-462b-8aee-b869c1e4aa89,Copy Artifact,me4,Masters Edition IV,masters,44,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Copy Artifact,87bc0600-e350-461c-8fc2-542c6b95a962,Copy Artifact,prm,Magic Online Promos,promo,65650,2017-09-17,en,foil,mtgo,True,,2015,,black,False,False,False,True
+Copy Artifact,2183848b-c0ad-46a0-a017-e60210c4c6b7,Copy Artifact,sum,Summer Magic / Edgar,core,53,1994-06-21,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Damnation,dca972d7-fcf8-4ac4-a98b-fffb2fbb4dbc,Damnation,2x2,Double Masters 2022,masters,353,2022-07-08,en,nonfoil|foil,paper,False,boosterfun,2015,inverted,borderless,False,False,False,False
+Damnation,42c7ad21-2f01-4f9c-8631-7d7e17169ce4,Damnation,2x2,Double Masters 2022,masters,437,2022-07-08,en,etched,paper,False,boosterfun,2015,inverted|etched,black,False,False,False,False
+Damnation,d3c0aac5-b9f1-4446-bfea-3e1dd1cf1f2f,Damnation,2x2,Double Masters 2022,masters,73,2022-07-08,en,nonfoil|foil,paper|mtgo,False,,2015,,black,False,False,False,False
+Damnation,f4ecc134-b6df-4932-8b9c-9414c503878a,Damnation // Damnation,adsk,Duskmourn: House of Horror Art Series,memorabilia,53,2024-09-27,en,nonfoil,paper,False,stamped,2015,,borderless,False,False,False,False
+Damnation,d738f452-711f-47a2-9979-26bff7055737,Damnation,j15,Judge Gift Cards 2015,promo,5,2015-01-01,en,foil,paper,False,judgegift,2015,,black,False,False,False,False
+Damnation,795fdd00-5833-4732-bc73-0ebcd84aa330,Damnation,mm3,Modern Masters 2017,masters,63,2017-03-17,en,nonfoil|foil,paper|mtgo,False,,2015,,black,False,False,False,False
+Damnation,c916a119-9eee-440d-90ef-05ab35bf3fbe,Damnation,mp2,Amonkhet Invocations,masterpiece,39,2017-04-28,en,foil,paper|mtgo,False,,2015,,borderless,False,False,False,False
+Damnation,6c5823bb-d56d-4bed-ba3f-09bdd93c52dc,Damnation,p08,Magic Player Rewards 2008,promo,1,2008-01-01,en,foil,paper,False,playerrewards,2003,,black,True,False,False,False
+Damnation,26c68473-70ca-40ba-b5c6-71ec30f88a2c,Damnation,plc,Planar Chaos,expansion,85,2007-02-02,en,nonfoil|foil,paper|mtgo,False,,2003,colorshifted,black,False,False,False,False
+Damnation,13c7a547-ed19-465e-96d5-13aa51886239,Damnation,prm,Magic Online Promos,promo,102249,2022-12-19,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,False
+Damnation,b6b8e9a3-cba4-49c3-989e-b7ab5204a043,Damnation,prm,Magic Online Promos,promo,31417,2010-11-10,en,foil,mtgo,True,,2003,,black,True,False,False,False
+Damnation,a4426508-b398-4cde-8c51-f37551703683,Damnation,prm,Magic Online Promos,promo,55862,2017-06-17,en,foil,mtgo,True,,2015,,black,False,False,False,False
+Damnation,7fc1d7db-11a3-4ff9-8d27-1fe401053080,Damnation,sld,Secret Lair Drop,box,121,2020-11-30,en,nonfoil|foil,paper|mtgo,False,,2015,,black,False,False,False,False
+Damnation,58c26685-9f47-42fe-8cfa-7eed5f90cab9,Damnation,sld,Secret Lair Drop,box,2000,2025-09-22,en,nonfoil|foil,paper,False,universesbeyond,2015,inverted,borderless,False,False,False,False
+Damnation,c3964a56-beec-40fe-a071-8f350c07724d,Damnation,sld,Secret Lair Drop,box,2019,2025-09-22,en,nonfoil|foil,paper,False,universesbeyond,2015,inverted,borderless,False,False,False,False
+Damnation,93376e64-1086-43e1-9326-8cbe9f850233,Damnation,spg,Special Guests,masterpiece,68,2024-09-27,en,nonfoil|foil,paper|arena|mtgo,False,boosterfun,2015,inverted,borderless,False,False,False,False
+Damnation,941b65da-b9b3-4e15-bab5-bcbfd20dbe05,Damnation,tsr,Time Spiral Remastered,masters,106,2021-03-19,en,nonfoil|foil,paper|mtgo,False,,2015,,black,False,False,False,False
+Diamond Valley,e85f6f21-15a0-4a36-be95-5a0299cd01a5,Diamond Valley,arn,Arabian Nights,expansion,73,1993-12-17,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Diamond Valley,37ccc3ab-9875-4bd2-bdbd-e3af5e01d682,Diamond Valley,me1,Masters Edition,masters,175,2007-09-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Disharmony,e09a6b9b-eb0e-475d-8558-08e347412790,Disharmony,leg,Legends,expansion,142,1994-06-01,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Disharmony,37fd8d07-0eed-4b41-9468-b524439cd204,Disharmony,me3,Masters Edition III,masters,95,2009-09-07,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Drop of Honey,26e090d4-e7fe-403c-9aca-05c1b45ed238,Drop of Honey,arn,Arabian Nights,expansion,47,1993-12-17,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Drop of Honey,588f1bc5-2230-4437-8d5e-a18f6e55b390,Drop of Honey,me4,Masters Edition IV,masters,150,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Dwarven Demolition Team,a6b2fe92-0521-4a85-9a8d-4203b0e0e118,Dwarven Demolition Team,2ed,Unlimited Edition,core,143,1993-12-01,en,nonfoil,paper,False,,1993,,white,False,False,False,False
+Dwarven Demolition Team,b3e0292d-fef4-4053-9e3c-279b84268e05,Dwarven Demolition Team,30a,30th Anniversary Edition,memorabilia,139,2022-11-28,en,nonfoil,paper,False,,2015,,black,False,False,False,False
+Dwarven Demolition Team,4d80ae84-cf86-450f-ad7e-518326ab9722,Dwarven Demolition Team,30a,30th Anniversary Edition,memorabilia,436,2022-11-28,en,nonfoil,paper,False,,1997,,black,False,False,False,False
+Dwarven Demolition Team,94d17787-1f59-4e88-ba57-e69f02bb3ffe,Dwarven Demolition Team,8ed,Eighth Edition,core,184,2003-07-28,en,nonfoil,paper|mtgo,False,,2003,,white,False,False,False,False
+Dwarven Demolition Team,07f154b0-0ff2-4238-83d6-c336c5625f27,Dwarven Demolition Team,8ed,Eighth Edition,core,184★,2003-07-28,en,foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Dwarven Demolition Team,8969c53d-091b-43ef-9c54-19d5b17715cb,Dwarven Demolition Team,ced,Collectors' Edition,memorabilia,143,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,False
+Dwarven Demolition Team,364af773-d72b-463a-9591-c318d1854139,Dwarven Demolition Team,cei,Intl. Collectors' Edition,memorabilia,143,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,False
+Dwarven Demolition Team,03482c9c-1f25-4d73-9243-17462ea37ac4,Dwarven Demolition Team,lea,Limited Edition Alpha,core,142,1993-08-05,en,nonfoil,paper,False,,1993,,black,False,False,False,False
+Dwarven Demolition Team,e552dfb6-b8a5-419d-b098-5aedc0500684,Dwarven Demolition Team,leb,Limited Edition Beta,core,143,1993-10-04,en,nonfoil,paper,False,,1993,,black,False,False,False,False
+Elephant Graveyard,18348df2-9037-4db4-bddb-76dc933229bf,Elephant Graveyard,arn,Arabian Nights,expansion,74,1993-12-17,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Elephant Graveyard,88e7d9d5-3bca-4791-b850-5ae104706042,Elephant Graveyard,me4,Masters Edition IV,masters,244,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+"Elesh Norn, Grand Cenobite",a4f74725-44d4-4ad1-8365-b21bc67e952e,"Elesh Norn, Grand Cenobite",ha5,Historic Anthology 5,box,2,2021-05-27,en,nonfoil,arena,True,,2015,legendary,black,False,False,False,False
+"Elesh Norn, Grand Cenobite",78c2bfef-06a5-4c7f-8283-ea3fb673b7a1,"Elesh Norn, Grand Cenobite",ima,Iconic Masters,masters,18,2017-11-17,en,nonfoil|foil,paper|mtgo,False,,2015,,black,False,False,False,False
+"Elesh Norn, Grand Cenobite",f7a4a5cd-96f6-40ce-a7ab-5e1d0e3b4379,"Elesh Norn, Grand Cenobite",j14,Judge Gift Cards 2014,promo,8,2014-01-01,ph,foil,paper,False,judgegift,2003,,black,False,False,False,False
+"Elesh Norn, Grand Cenobite",31ecbe1d-2ad7-4cbb-8392-f41f107356db,"Elesh Norn, Grand Cenobite",mm2,Modern Masters 2015,masters,16,2015-05-22,en,nonfoil|foil,paper|mtgo,False,,2015,,black,False,False,False,False
+"Elesh Norn, Grand Cenobite",b6463953-0579-4f43-baa2-5b7127b73e30,"Elesh Norn, Grand Cenobite",mul,Multiverse Legends,masterpiece,133,2023-04-21,en,foil,paper|mtgo,False,halofoil,2015,legendary|showcase|inverted,borderless,False,False,False,False
+"Elesh Norn, Grand Cenobite",221a1c14-db49-47ce-847f-b574301408eb,"Elesh Norn, Grand Cenobite",mul,Multiverse Legends,masterpiece,133z,2023-04-21,en,foil,paper,False,serialized|doublerainbow,2015,legendary|showcase|inverted,borderless,False,False,False,False
+"Elesh Norn, Grand Cenobite",0ee0719c-07d0-419a-b6ed-fc3bf982e4d3,"Elesh Norn, Grand Cenobite",mul,Multiverse Legends,masterpiece,3,2023-04-21,en,nonfoil|foil,paper|arena|mtgo,False,,2015,legendary|showcase|inverted,borderless,False,False,False,False
+"Elesh Norn, Grand Cenobite",10a8226a-e9ba-4b2f-afd3-713270f37c21,"Elesh Norn, Grand Cenobite",mul,Multiverse Legends,masterpiece,68,2023-04-21,en,etched,paper|mtgo|arena,False,,2015,legendary|inverted|etched,black,False,False,False,False
+"Elesh Norn, Grand Cenobite",b66390d6-1649-4bfa-92d3-77664650d552,"Elesh Norn, Grand Cenobite",nph,New Phyrexia,expansion,9,2011-05-13,en,nonfoil|foil,paper|mtgo,False,,2003,,black,False,False,False,False
+"Elesh Norn, Grand Cenobite",ef29bf51-ade9-4224-836d-9732887b5f2d,"Elesh Norn, Grand Cenobite",plst,The List,masters,IMA-18,2019-11-07,en,nonfoil,paper,False,,2015,,black,False,False,False,False
+"Elesh Norn, Grand Cenobite",4d7a3892-1b50-4009-8e4a-3edd92b63641,"Elesh Norn, Grand Cenobite",prm,Magic Online Promos,promo,52306,2015-05-17,en,foil,mtgo,True,,2003,,black,False,False,False,False
+"Elesh Norn, Grand Cenobite",b436e594-ec27-465d-a570-7645ddbbc2f7,"Elesh Norn, Grand Cenobite",sld,Secret Lair Drop,box,209,2021-06-21,ph,nonfoil|foil,paper,False,,2015,legendary,black,False,False,False,False
+"Elesh Norn, Grand Cenobite",05c000fe-726f-4236-9317-c9dfeba4fb66,"Elesh Norn, Grand Cenobite",sld,Secret Lair Drop,box,811,2024-05-13,en,foil,paper,False,sldbonus,2015,legendary|inverted,borderless,False,False,False,False
+Ertai's Familiar,354c9de7-0cdf-4302-9d1a-ae17eca13053,Ertai's Familiar,wth,Weatherlight,expansion,38,1997-06-09,en,nonfoil,paper|mtgo,False,,1997,,black,False,False,False,True
+Excruciator,a3c98460-e8b8-45d6-9bf0-7600b234964b,Excruciator,rav,Ravnica: City of Guilds,expansion,121,2005-10-07,en,nonfoil|foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Forbidden Orchard,17db644c-1acf-477d-9c20-f72221f1108a,Forbidden Orchard,2x2,Double Masters 2022,masters,323,2022-07-08,en,nonfoil|foil,paper|mtgo,False,,2015,,black,False,False,False,False
+Forbidden Orchard,36dd80b6-28ff-488a-bc39-fb661da52e30,Forbidden Orchard,2x2,Double Masters 2022,masters,405,2022-07-08,en,nonfoil|foil,paper,False,boosterfun,2015,inverted,borderless,False,False,False,False
+Forbidden Orchard,8eb3e78b-4ca4-444a-9661-c0df4e36226e,Forbidden Orchard,2x2,Double Masters 2022,masters,571,2022-07-08,en,etched,paper,False,boosterfun,2015,inverted|etched,black,False,False,False,False
+Forbidden Orchard,54e03a6c-1c0a-4a24-a3fe-2f3244938769,Forbidden Orchard,c16,Commander 2016,commander,296,2016-11-11,en,nonfoil,paper,False,,2015,,black,False,False,False,False
+Forbidden Orchard,88d78261-c8c9-4e0e-b157-f70ed46c3a25,Forbidden Orchard,chk,Champions of Kamigawa,expansion,276,2004-10-01,en,nonfoil|foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Forbidden Orchard,c13bea32-5dac-4338-b570-bed58109273d,Forbidden Orchard,exp,Zendikar Expeditions,masterpiece,39,2016-01-22,en,foil,paper|mtgo,False,,2015,,black,False,False,False,False
+Forbidden Orchard,3f79add5-6c23-4a36-86d3-8647605d2a71,Forbidden Orchard,plst,The List,masters,CHK-276,2024-12-02,en,nonfoil,paper,False,,2003,,black,False,False,False,False
+Forbidden Orchard,63ddaebd-0b8d-4040-854c-cf31a1daa850,Forbidden Orchard,prm,Magic Online Promos,promo,102373,2022-12-19,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,False
+Forbidden Orchard,1fca29e1-af05-4786-aa46-3cc695c8dcd1,Forbidden Orchard,prm,Magic Online Promos,promo,62409,2016-11-23,en,foil,mtgo,True,,2015,,black,False,False,False,False
+Forbidden Orchard,fc815057-2a08-46d7-8d0f-a5e0837b9e70,Forbidden Orchard,v12,From the Vault: Realms,from_the_vault,6,2012-08-31,en,foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Forcefield,239a5d29-95cf-468a-8b07-aea1f7dc8d52,Forcefield,2ed,Unlimited Edition,core,244,1993-12-01,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Forcefield,19fdb4a9-16ae-47b5-86b6-ac35f93c1d32,Forcefield,30a,30th Anniversary Edition,memorabilia,239,2022-11-28,en,nonfoil,paper,False,,2015,,black,False,False,False,True
+Forcefield,99ba82c0-c660-48b0-ab0e-22d289e3e883,Forcefield,30a,30th Anniversary Edition,memorabilia,536,2022-11-28,en,nonfoil,paper,False,,1997,,black,False,False,False,True
+Forcefield,ea0fb629-ba9d-44bc-8a18-9f0f114ec910,Forcefield,ced,Collectors' Edition,memorabilia,244,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Forcefield,32b61363-89b5-4fbd-ab1e-d4b1461fa42b,Forcefield,cei,Intl. Collectors' Edition,memorabilia,244,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Forcefield,3f2004c1-8efe-407f-bf48-27b807422eea,Forcefield,lea,Limited Edition Alpha,core,243,1993-08-05,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Forcefield,34855fa8-959d-45a2-ad91-8b17019755be,Forcefield,leb,Limited Edition Beta,core,244,1993-10-04,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Forcefield,c6e4c51a-8539-48e0-a6dc-d66548e38f40,Forcefield,me1,Masters Edition,masters,157,2007-09-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Fyndhorn Pollen,3efbe59d-bebc-40b1-85ac-2e4c1ff3731e,Fyndhorn Pollen,ice,Ice Age,expansion,245,1995-06-03,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Fyndhorn Pollen,7b0278f9-19fb-4b6d-b765-5265f2cf0db2,Fyndhorn Pollen,me2,Masters Edition II,masters,166,2008-09-22,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Gauntlet of Might,407650c3-9388-45c3-a599-6929c7d6e5bd,Gauntlet of Might,2ed,Unlimited Edition,core,245,1993-12-01,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Gauntlet of Might,fd2c7266-17b9-46c2-9c36-c7049cd31084,Gauntlet of Might,30a,30th Anniversary Edition,memorabilia,240,2022-11-28,en,nonfoil,paper,False,,2015,,black,False,False,False,True
+Gauntlet of Might,5d14aae9-63ed-4c2d-b587-d1d11ad269dd,Gauntlet of Might,30a,30th Anniversary Edition,memorabilia,537,2022-11-28,en,nonfoil,paper,False,,1997,,black,False,False,False,True
+Gauntlet of Might,c1d71c31-f241-49e8-bbf5-d35cbf46bf67,Gauntlet of Might,ced,Collectors' Edition,memorabilia,245,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Gauntlet of Might,e23b1093-6108-476b-a8c1-581951257dc9,Gauntlet of Might,cei,Intl. Collectors' Edition,memorabilia,245,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Gauntlet of Might,da248001-ed75-4b68-9532-37d3cd5afc4c,Gauntlet of Might,lea,Limited Edition Alpha,core,244,1993-08-05,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Gauntlet of Might,63c0e240-07b0-45fb-90af-f4fce18c604e,Gauntlet of Might,leb,Limited Edition Beta,core,245,1993-10-04,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Gauntlet of Might,df3bc33f-23f8-4eb4-a70e-b8b7af5b40f6,Gauntlet of Might,me4,Masters Edition IV,masters,202,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Gauntlet of Might,47b411b2-5e9c-474b-a353-9f7246d33c9d,Gauntlet of Might,prm,Magic Online Promos,promo,65656,2017-09-17,en,foil,mtgo,True,,2003,,black,False,False,False,True
+Gemstone Caverns,946f355a-f621-4571-8082-cebba73ebd1c,Gemstone Caverns,eos,Edge of Eternities: Stellar Sights,masterpiece,106,2025-08-01,en,foil,paper|mtgo,False,galaxyfoil|boosterfun,2015,inverted|legendary,borderless,False,False,False,False
+Gemstone Caverns,a8eaadbb-2f83-4fc5-8e69-5b31b48eb254,Gemstone Caverns,eos,Edge of Eternities: Stellar Sights,masterpiece,151,2025-08-01,en,foil,paper|mtgo,False,galaxyfoil|boosterfun,2015,inverted|legendary,borderless,False,False,False,False
+Gemstone Caverns,930ff1c5-7f34-47b8-8e8b-720909cc6a69,Gemstone Caverns,eos,Edge of Eternities: Stellar Sights,masterpiece,16,2025-08-01,en,nonfoil|foil,paper|mtgo|arena,False,boosterfun,2015,inverted|legendary,borderless,False,False,False,False
+Gemstone Caverns,80c235ae-8297-4860-babe-de4a9df48c58,Gemstone Caverns,eos,Edge of Eternities: Stellar Sights,masterpiece,61,2025-08-01,en,nonfoil|foil,paper|mtgo,False,boosterfun,2015,inverted|legendary,borderless,False,False,False,False
+Gemstone Caverns,ad361175-1127-40e5-8990-24e651fc2a4d,Gemstone Caverns,ltc,Tales of Middle-earth Commander,commander,364,2023-06-23,en,nonfoil|foil,paper|mtgo,False,universesbeyond|boosterfun,2015,legendary|inverted,borderless,False,False,False,False
+Gemstone Caverns,302603c5-ced4-4ad9-801f-be5eb75096cd,Gemstone Caverns,ltc,Tales of Middle-earth Commander,commander,394,2023-06-23,en,foil,paper|mtgo,False,surgefoil|universesbeyond|boosterfun,2015,legendary|inverted,borderless,False,False,False,False
+Gemstone Caverns,bcfba3c1-b17b-4c09-94af-eb14bf2c1f77,Gemstone Caverns,ltc,Tales of Middle-earth Commander,commander,394z,2023-06-23,en,foil,paper,False,boosterfun|serialized|doublerainbow|universesbeyond,2015,inverted|legendary,borderless,False,False,False,False
+Gemstone Caverns,8f8f02f1-ccb6-48b6-ae4e-adc4fe721606,Gemstone Caverns,plst,The List,masters,TSP-274,2021-07-23,en,nonfoil,paper,False,,2003,,black,False,False,False,False
+Gemstone Caverns,94d74254-4750-4fb3-9e53-473a5f98b315,Gemstone Caverns,tsp,Time Spiral,expansion,274,2006-10-06,en,nonfoil|foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Gemstone Caverns,7f273641-c5f3-48bc-b89e-3cff52d26a0b,Gemstone Caverns,tsr,Time Spiral Remastered,masters,280,2021-03-19,en,nonfoil|foil,paper|mtgo,False,,2015,legendary,black,False,False,False,False
+Gigadrowse,bf9f85b3-eb8c-43de-aaac-8a887e9c58da,Gigadrowse,gpt,Guildpact,expansion,26,2006-02-03,en,nonfoil|foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Gigadrowse,8b2dee56-95b7-4672-aeea-56dd58c5d8dd,Gigadrowse,plst,The List,masters,GPT-26,2024-08-02,en,nonfoil,paper,False,,2003,,black,False,False,False,False
+God-Eternal Rhonas,37bc0128-a8d0-477c-abcf-2bdc9e38b872,God-Eternal Rhonas,ps19,San Diego Comic-Con 2019,promo,163,2019-07-18,en,nonfoil,paper,False,convention|glossy,2015,legendary|inverted,borderless,False,False,False,False
+God-Eternal Rhonas,ef164368-7bed-4412-af44-6d0ed43e8351,God-Eternal Rhonas,pwar,War of the Spark Promos,promo,163s,2019-05-03,en,foil,paper,False,setpromo|prerelease|datestamped,2015,legendary,black,False,False,False,False
+God-Eternal Rhonas,0eb444f0-69cc-47c8-8cd6-1f9edad5d903,God-Eternal Rhonas,war,War of the Spark,expansion,163,2019-05-03,en,nonfoil|foil,arena|paper|mtgo,False,,2015,legendary,black,False,False,False,False
+"Greymond, Avacyn's Stalwart",2c33ea62-3539-4fc8-80ce-a733d534aea8,"Greymond, Avacyn's Stalwart",plst,The List,masters,SLX-18,2026-10-19,en,nonfoil,paper,False,,2015,legendary,black,False,False,False,False
+"Greymond, Avacyn's Stalwart",0a8e78b3-3232-4d48-9d6c-540951a0330e,"Greymond, Avacyn's Stalwart",sld,Secret Lair Drop,box,143,2020-10-13,en,foil,paper|mtgo,False,universesbeyond,2015,legendary|inverted|fullart,black,False,False,False,False
+"Greymond, Avacyn's Stalwart",b7848325-c46e-4e63-90d0-c9524380eb63,"Greymond, Avacyn's Stalwart",slx,Universes Within,masters,18,2023-09-08,en,nonfoil,paper|mtgo,False,,2015,legendary,black,False,False,False,False
+Hermit Druid,6d6159f4-f6b0-43e5-b464-39c6c3c530dc,Hermit Druid,g04,Judge Gift Cards 2004,promo,6,2004-01-01,en,foil,paper,False,judgegift,2003,,black,False,False,False,False
+Hermit Druid,39c66895-9c2d-49db-8261-e300a69b6cd5,Hermit Druid,inr,Innistrad Remastered,masters,202,2025-01-24,en,nonfoil|foil,paper|mtgo,False,,2015,,black,False,False,False,False
+Hermit Druid,0458d66b-02f4-4a39-b905-b2951633a338,Hermit Druid,inr,Innistrad Remastered,masters,488,2025-01-24,en,nonfoil|foil,paper|mtgo,False,boosterfun|poster,2015,showcase,borderless,True,False,False,False
+Hermit Druid,b5e746af-e452-48be-b3ea-94a7358bc159,Hermit Druid,plst,The List,masters,STH-108,2021-07-23,en,nonfoil,paper,False,,1997,,black,False,False,False,False
+Hermit Druid,0b1a1814-2793-489b-bb1d-a676e613fb57,Hermit Druid,prm,Magic Online Promos,promo,36080,2012-12-23,en,foil,mtgo,True,,2003,,black,False,False,False,False
+Hermit Druid,3efc0622-ac2c-4722-ba05-961cc98c5940,Hermit Druid,sth,Stronghold,expansion,108,1998-03-02,en,nonfoil,paper|mtgo,False,,1997,,black,False,False,False,False
+Hermit Druid,42ad0f12-29c6-420c-858e-c8d3cc1b5636,Hermit Druid,tpr,Tempest Remastered,masters,175,2015-05-06,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,False
+Hermit Druid,d0ef60bd-e092-45fa-92ad-2bc76b5c18f0,Hermit Druid,vma,Vintage Masters,masters,216,2014-06-16,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,False
+In the Eye of Chaos,733933dd-c871-4f75-8b08-d7c010dddbe6,In the Eye of Chaos,leg,Legends,expansion,61,1994-06-01,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+In the Eye of Chaos,6964fc80-7f39-4ffd-80fd-17d9a75e8e84,In the Eye of Chaos,me4,Masters Edition IV,masters,51,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Island of Wak-Wak,f09cbd18-79f1-49a0-a3bd-b380ff5ecf03,Island of Wak-Wak,arn,Arabian Nights,expansion,75,1993-12-17,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Island of Wak-Wak,17f4a1aa-395f-423c-b70c-00cf178bb84d,Island of Wak-Wak,me1,Masters Edition,masters,176,2007-09-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Juzám Djinn,31bf3f14-b5df-498b-a1bb-965885c82401,Juzám Djinn,arn,Arabian Nights,expansion,29,1993-12-17,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Juzám Djinn,b03bc922-782b-4254-897c-90d202b4cda4,Juzám Djinn,me1,Masters Edition,masters,74,2007-09-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Juzám Djinn,4f2517e1-7b11-4bcb-816a-bc39001b325f,Juzám Djinn,o90p,Oversized 90's Promos,memorabilia,3,1996-09-01,en,nonfoil,paper,False,,1997,,black,False,True,False,True
+Koskun Falls,04292a4e-8910-4911-a76d-4f2c3e15da33,Koskun Falls,hml,Homelands,expansion,55,1995-10-01,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+"Kros, Defense Contractor",8a8ce992-8309-4397-a3ca-8fe4fc56fc9d,"Kros, Defense Contractor // Kros, Defense Contractor",asnc,New Capenna Art Series,memorabilia,44,2022-04-29,en,nonfoil,paper,False,,2015,,borderless,False,False,False,False
+"Kros, Defense Contractor",be85251c-51e2-4182-9bee-2d8a163e6f62,"Kros, Defense Contractor",ncc,New Capenna Commander,commander,105,2022-04-29,en,nonfoil|foil,paper|mtgo,False,boosterfun,2015,legendary|extendedart,black,False,False,False,False
+"Kros, Defense Contractor",12e71d52-5c75-4798-9fe7-8a34a2bf0c9a,"Kros, Defense Contractor",ncc,New Capenna Commander,commander,7,2022-04-29,en,nonfoil|foil,paper|mtgo,False,,2015,legendary,black,False,False,False,False
+Living Plane,0341da27-3d77-4959-b7fa-5929b2cc7141,Living Plane,leg,Legends,expansion,193,1994-06-01,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Living Plane,0b944310-3170-4b57-95e0-2b78a3b50f95,Living Plane,me3,Masters Edition III,masters,127,2009-09-07,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+"Lu Bu, Master-at-Arms",91bf3a4f-f004-459e-a6fd-122d4cce7d17,"Lu Bu, Master-at-Arms",me3,Masters Edition III,masters,108,2009-09-07,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,False
+"Lu Bu, Master-at-Arms",634b794d-05d9-4c1a-8d90-4f8dc42f9e0c,"Lu Bu, Master-at-Arms",pptk,Portal Three Kingdoms Promos,promo,115a,1999-04-29,en,nonfoil,paper,False,datestamped|prerelease,1997,,white,False,False,False,False
+"Lu Bu, Master-at-Arms",35e56360-6104-48f3-a54d-ad2d4fab900e,"Lu Bu, Master-at-Arms",pptk,Portal Three Kingdoms Promos,promo,115b,1999-07-04,en,nonfoil,paper,False,datestamped|prerelease,1997,,white,False,False,False,False
+"Lu Bu, Master-at-Arms",ea908c4d-99dc-4c40-ba3d-32b9db71bb1e,"Lu Bu, Master-at-Arms",prm,Magic Online Promos,promo,36130,2012-11-15,en,foil,mtgo,True,,1997,,black,False,False,False,False
+"Lu Bu, Master-at-Arms",07d60c27-8625-48eb-a3f0-1e26d6930ae7,"Lu Bu, Master-at-Arms",ptk,Portal Three Kingdoms,starter,115,1999-05-01,en,nonfoil,paper,False,,1997,,white,False,False,False,False
+"Lu Meng, Wu General",25621ccf-fa2d-4990-a908-01373fbe587f,"Lu Meng, Wu General",me3,Masters Edition III,masters,41,2009-09-07,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,False
+"Lu Meng, Wu General",77a8b376-eda5-4bf9-9093-9518c09e50e8,"Lu Meng, Wu General",ptk,Portal Three Kingdoms,starter,46,1999-05-01,en,nonfoil,paper,False,,1997,,white,False,False,False,False
+"Lu Su, Wu Advisor",9d361823-31ce-42c4-997d-3d3b52c0599a,"Lu Su, Wu Advisor",ptk,Portal Three Kingdoms,starter,47,1999-05-01,en,nonfoil,paper,False,,1997,,white,False,False,False,False
+"Lu Su, Wu Advisor",d132e6c8-293f-4f7b-94c9-c97cc01cdda9,"Lu Su, Wu Advisor",pz2,Treasure Chest,treasure_chest,65809,2016-11-16,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,False
+"Ma Chao, Western Warrior",39b8cf7f-8c40-40e9-8118-e8626c3c6433,"Ma Chao, Western Warrior",ptk,Portal Three Kingdoms,starter,116,1999-05-01,en,nonfoil,paper,False,,1997,,white,False,False,False,False
+"Ma Chao, Western Warrior",4b0fc563-46c8-4bd6-8e9b-bb0f08d9464d,"Ma Chao, Western Warrior",pz2,Treasure Chest,treasure_chest,65807,2016-11-16,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,False
+Metalworker,547db354-ae2c-4a26-a431-b78c6c59335f,Metalworker,prm,Magic Online Promos,promo,46950,2014-10-17,en,foil,mtgo,True,,2003,,black,False,False,False,True
+Metalworker,2050d414-71c7-4c42-a1ff-4c04068ba7f2,Metalworker,uds,Urza's Destiny,expansion,135,1999-06-07,en,nonfoil|foil,paper|mtgo,False,,1997,,black,False,False,False,True
+Metalworker,10f6e07b-36c1-429b-a857-ada8c643556c,Metalworker,wc00,World Championship Decks 2000,memorabilia,jf135,2000-08-02,en,nonfoil,paper,False,,1997,,gold,False,False,False,True
+Mirror Universe,a8f05d5e-bb7d-4554-b880-f0c6b4688357,Mirror Universe,leg,Legends,expansion,287,1994-06-01,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Mirror Universe,0f9cbeaf-3456-4a87-ac75-e7658ccbd97f,Mirror Universe,me1,Masters Edition,masters,159,2007-09-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Mirror Universe,3c3fb751-9380-4e40-a835-9d1cf8167bc3,Mirror Universe,olep,Oversized League Prizes,memorabilia,16,1997-09-05,en,nonfoil,paper,False,,1997,,black,False,True,False,True
+Moat,952ba126-0915-47f0-9b6a-a0a6dcd22c6f,Moat,leg,Legends,expansion,28,1994-06-01,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Moat,e2dffeb3-c858-4b8c-ae1f-109721f7d2da,Moat,me1,Masters Edition,masters,21,2007-09-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Moat,3e963d66-8527-46eb-8fdd-822a3007fde9,Moat,prm,Magic Online Promos,promo,46948,2014-10-17,en,foil,mtgo,True,,2003,,black,False,False,False,True
+"Ojer Taq, Deepest Foundation // Temple of Civilization",286a563d-e763-413e-b735-461de7408845,"Ojer Taq, Deepest Foundation // Ojer Taq, Deepest Foundation",alci,The Lost Caverns of Ixalan Art Series,memorabilia,4,2023-11-17,en,nonfoil,paper,False,stamped,2015,,borderless,False,False,False,False
+"Ojer Taq, Deepest Foundation // Temple of Civilization",aafd29de-736d-455b-88b4-48f38112dec6,"Ojer Taq, Deepest Foundation // Ojer Taq, Deepest Foundation",alci,The Lost Caverns of Ixalan Art Series,memorabilia,56,2023-11-17,en,nonfoil,paper,False,stamped,2015,,borderless,False,False,False,False
+"Ojer Taq, Deepest Foundation // Temple of Civilization",1ca79dd4-67fc-496c-96fc-489b039c4932,"Ojer Taq, Deepest Foundation // Temple of Civilization",lci,The Lost Caverns of Ixalan,expansion,26,2023-11-17,en,nonfoil|foil,paper|arena|mtgo,False,,2015,legendary,black,False,False,False,False
+"Ojer Taq, Deepest Foundation // Temple of Civilization",e87dff94-71ed-469e-a10e-3ddfbd4a8bec,"Ojer Taq, Deepest Foundation // Temple of Civilization",lci,The Lost Caverns of Ixalan,expansion,314,2023-11-17,en,nonfoil|foil,paper|mtgo,False,boosterfun,2015,showcase|legendary|inverted,black,False,False,False,False
+Old Man of the Sea,d10f8a05-78b0-42a7-adcd-83f6bafe5417,Old Man of the Sea,arn,Arabian Nights,expansion,18,1993-12-17,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Old Man of the Sea,9029ff19-753d-4031-a192-d36b165ebfe5,Old Man of the Sea,me3,Masters Edition III,masters,45,2009-09-07,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Old Man of the Sea,991975e3-56d9-4d24-be28-7af02a5a56a8,Old Man of the Sea,prm,Magic Online Promos,promo,43644,2014-10-17,en,foil,mtgo,True,,2003,,black,False,False,False,True
+Overburden,7e6cf6b6-b4c1-4742-9be4-b3b15fbb0202,Overburden,pcy,Prophecy,expansion,39,2000-06-05,en,nonfoil|foil,paper|mtgo,False,,1997,,black,False,False,False,False
+Pearl Medallion,dc49601d-d6f6-4981-8604-f6822a2ba2be,Pearl Medallion // Pearl Medallion,amh3,Modern Horizons 3 Art Series,memorabilia,43,2024-06-14,en,nonfoil,paper,False,stamped,2015,,borderless,False,False,False,False
+Pearl Medallion,989e1802-1581-402b-a2c6-3ac14121b09a,Pearl Medallion,c14,Commander 2014,commander,260,2014-11-07,en,nonfoil,paper|mtgo,False,,2015,,black,False,False,False,False
+Pearl Medallion,f256e868-92b5-4506-b409-9e1190b049dd,Pearl Medallion,cmm,Commander Masters,masters,401,2023-08-04,en,nonfoil|foil,paper|mtgo,False,,2015,,black,False,False,False,False
+Pearl Medallion,33eec8c7-0391-4d9d-a388-d4bbd11abf03,Pearl Medallion,cmm,Commander Masters,masters,612,2023-08-04,en,etched,paper|mtgo,False,boosterfun,2015,inverted|etched,black,False,False,False,False
+Pearl Medallion,1225264f-b298-4b56-b208-c5da87bd6867,Pearl Medallion,mh3,Modern Horizons 3,draft_innovation,294,2024-06-14,en,nonfoil|foil,paper|mtgo|arena,False,,2015,,black,False,False,False,False
+Pearl Medallion,18bce47b-ba52-4a6c-a0ed-f533489a077c,Pearl Medallion,mh3,Modern Horizons 3,draft_innovation,347,2024-06-14,en,nonfoil|foil,paper|mtgo,False,,2015,inverted,borderless,True,False,False,False
+Pearl Medallion,498dbe23-6996-4f08-841b-d31c8bf54afc,Pearl Medallion,plst,The List,masters,TMP-300,2023-08-10,en,nonfoil,paper,False,,1997,,black,False,False,False,False
+Pearl Medallion,44588d53-7cce-406a-8e61-cd9866691966,Pearl Medallion,tmp,Tempest,expansion,300,1997-10-14,en,nonfoil,paper|mtgo,False,,1997,,black,False,False,False,False
+Plateau,de38f96c-5d17-4cf2-9951-f0866eadd011,Plateau,2ed,Unlimited Edition,core,280,1993-12-01,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Plateau,d5ba61cb-0c57-4a94-91a9-6ce0a27b9db7,Plateau,30a,30th Anniversary Edition,memorabilia,275,2022-11-28,en,nonfoil,paper,False,,2015,,black,False,False,False,True
+Plateau,1e955934-b174-4bcf-8e30-424bb370747a,Plateau,30a,30th Anniversary Edition,memorabilia,572,2022-11-28,en,nonfoil,paper,False,,1997,,black,False,False,False,True
+Plateau,c6ae9cff-8646-4069-8761-df734e067beb,Plateau,3ed,Revised Edition,core,284,1994-04-11,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Plateau,8ca15390-0664-4ea8-b47c-88ca59025e79,Plateau,ced,Collectors' Edition,memorabilia,280,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Plateau,1daf4348-05c5-4c55-bcf2-c7bec7988bfc,Plateau,cei,Intl. Collectors' Edition,memorabilia,280,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Plateau,f747a422-2706-4b0c-b45c-bf599e2f8eed,Plateau,fbb,Foreign Black Border,core,284,1994-04-11,fr,nonfoil,paper,False,,1993,,black,False,False,False,True
+Plateau,6eafa00b-c628-40f6-86eb-88e1361fc7a0,Plateau,lea,Limited Edition Alpha,core,279,1993-08-05,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Plateau,fad0bbc4-f760-47a2-aab6-0dbb66ee3a95,Plateau,leb,Limited Edition Beta,core,280,1993-10-04,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Plateau,23054466-accd-4d83-b2ef-442a501f3eca,Plateau,me3,Masters Edition III,masters,209,2009-09-07,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Plateau,c3f0d7b9-f114-452c-9620-2ff0a45e79d6,Plateau,me4,Masters Edition IV,masters,249,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Plateau,0829af6e-7dd9-4bce-bf14-1c5d509556cb,Plateau,olgc,Legacy Championship,memorabilia,2018A,2018-08-19,en,nonfoil,paper,False,,2015,,black,False,True,False,True
+Plateau,bbdf8b02-2a7c-4484-9637-e354ca7525a1,Plateau,prm,Magic Online Promos,promo,43608,2013-01-11,en,foil,mtgo,True,,1997,,black,False,False,False,True
+Plateau,ed1995d0-9e5a-488f-ac3f-47bcc82d884c,Plateau,prm,Magic Online Promos,promo,99665,2021-10-04,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,True
+Plateau,2ff721e2-b12a-4cd1-b846-fccd61c6b69b,Plateau,sum,Summer Magic / Edgar,core,284,1994-06-21,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Plateau,bb979a96-a57d-4fb5-8ebe-0bd398272abe,Plateau,vma,Vintage Masters,masters,308,2014-06-16,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,True
+Portal to Phyrexia,5f608efc-0dbc-4cc3-aadd-ed473bfc29ab,Portal to Phyrexia,bro,The Brothers' War,expansion,240,2022-11-18,en,nonfoil|foil,paper|arena|mtgo,False,,2015,,black,False,False,False,False
+Portal to Phyrexia,b05bda29-654a-4f4f-9296-702ccda7f800,Portal to Phyrexia,bro,The Brothers' War,expansion,365,2022-11-18,en,nonfoil|foil,paper|mtgo,False,boosterfun,2015,extendedart,black,False,False,False,False
+Portal to Phyrexia,0bc1dbbf-73a7-4f79-b499-4668c853d958,Portal to Phyrexia,pbro,The Brothers' War Promos,promo,240p,2022-11-18,en,nonfoil|foil,paper,False,promopack|stamped,2015,,black,False,False,False,False
+Portal to Phyrexia,11387e41-df7e-4d25-89cc-7ec5d4ea3c8b,Portal to Phyrexia,pbro,The Brothers' War Promos,promo,240s,2022-11-18,en,foil,paper,False,prerelease|datestamped,2015,,black,False,False,False,False
+Portal to Phyrexia,04ec8190-34d2-48c2-b6c9-c9eea48123e4,Portal to Phyrexia,prm,Magic Online Promos,promo,105860,2023-05-01,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,False
+"Ragavan, Nimble Pilferer",066139cc-2b4b-4ae7-9da5-a2524a55c218,"Ragavan, Nimble Pilferer // Ragavan, Nimble Pilferer",amom,March of the Machine Art Series,memorabilia,74,2023-04-21,en,nonfoil,paper,False,,2015,,borderless,False,False,False,False
+"Ragavan, Nimble Pilferer",a71d1ec3-2d7a-4749-8936-8bf7a8b83d84,"Ragavan, Nimble Pilferer",fca,Final Fantasy: Through the Ages,masterpiece,43,2025-06-13,en,nonfoil|foil,paper|arena|mtgo,False,sourcematerial|universesbeyond|ffix|boosterfun,2015,legendary|inverted,borderless,True,False,False,False
+"Ragavan, Nimble Pilferer",8d27e717-8bda-44dc-90b9-a6f7029c7b93,"Ragavan, Nimble Pilferer",h2r,Modern Horizons 2 Timeshifts,draft_innovation,11,2024-06-14,en,nonfoil|foil,paper|mtgo,False,boosterfun,1997,,black,False,False,False,False
+"Ragavan, Nimble Pilferer",a9738cda-adb1-47fb-9f4c-ecd930228c4d,"Ragavan, Nimble Pilferer",mh2,Modern Horizons 2,draft_innovation,138,2021-06-18,en,nonfoil|foil,paper|mtgo,False,,2015,legendary,black,False,False,False,False
+"Ragavan, Nimble Pilferer",b3e685f9-cc0f-4dc6-98dc-4727944de445,"Ragavan, Nimble Pilferer",mh2,Modern Horizons 2,draft_innovation,315,2021-06-18,en,nonfoil|foil,paper|mtgo,False,boosterfun,2015,legendary|inverted,borderless,False,False,False,False
+"Ragavan, Nimble Pilferer",3a29b9b5-8c15-4058-a7d2-db7297635364,"Ragavan, Nimble Pilferer",mul,Multiverse Legends,masterpiece,151,2023-04-21,en,foil,paper|mtgo,False,halofoil,2015,legendary|showcase,black,False,False,False,False
+"Ragavan, Nimble Pilferer",fae3bf4a-a732-48aa-a1a4-7e5fd007774c,"Ragavan, Nimble Pilferer",mul,Multiverse Legends,masterpiece,151z,2023-04-21,en,foil,paper,False,serialized|doublerainbow,2015,legendary|showcase,black,False,False,False,False
+"Ragavan, Nimble Pilferer",fc898fec-4cc6-4587-b556-c5a8d38ccbd0,"Ragavan, Nimble Pilferer",mul,Multiverse Legends,masterpiece,21,2023-04-21,en,nonfoil|foil,paper|arena|mtgo,False,,2015,legendary|showcase,black,False,False,False,False
+"Ragavan, Nimble Pilferer",e90f19e0-2461-4233-80ef-dd9c582726a2,"Ragavan, Nimble Pilferer",mul,Multiverse Legends,masterpiece,86,2023-04-21,en,etched,paper|mtgo|arena,False,,2015,legendary|inverted|etched,black,False,False,False,False
+"Ragavan, Nimble Pilferer",c058155b-0fe3-4e80-9f0a-6db221d00edd,"Ragavan, Nimble Pilferer",pmh2,Modern Horizons 2 Promos,promo,138s,2021-05-06,en,foil,paper,False,prerelease|datestamped,2015,legendary,black,False,False,False,False
+"Ragavan, Nimble Pilferer",a7df6620-171d-4ae9-9cad-8576303887d9,"Ragavan, Nimble Pilferer",prm,Magic Online Promos,promo,91273,2021-11-29,en,nonfoil|foil,mtgo,True,,2015,legendary,black,False,False,False,False
+"Ragavan, Nimble Pilferer",d35c890e-ded3-46a6-9466-cfb9ca678e79,"Ragavan, Nimble Pilferer",prm,Magic Online Promos,promo,99679,2024-11-06,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,False
+"Ragavan, Nimble Pilferer",10cde602-f47c-4dac-bf1b-e300c82e5fd5,"Ragavan, Nimble Pilferer",slp,Secret Lair Promo,promo,2,2023-02-19,en,foil,paper,False,,2015,legendary|inverted,borderless,False,False,False,False
+Raging River,7ee63877-056e-413d-932a-a393a4183686,Raging River,2ed,Unlimited Edition,core,169,1993-12-01,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Raging River,df1d2fcc-e225-487d-93f0-fe95c86feb30,Raging River,30a,30th Anniversary Edition,memorabilia,164,2022-11-28,en,nonfoil,paper,False,,2015,,black,False,False,False,True
+Raging River,c5766dc4-3e03-421d-8d73-4fe114c3a349,Raging River,30a,30th Anniversary Edition,memorabilia,461,2022-11-28,en,nonfoil,paper,False,,1997,,black,False,False,False,True
+Raging River,9c118b97-1e50-4fd1-816d-a63a4128d539,Raging River,ced,Collectors' Edition,memorabilia,169,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Raging River,7359c036-cc46-4173-80b7-b280bd8dffc1,Raging River,cei,Intl. Collectors' Edition,memorabilia,169,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Raging River,61e4f56d-1f4f-49f2-8534-0d09196a3327,Raging River,lea,Limited Edition Alpha,core,168,1993-08-05,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Raging River,c14746bb-aa00-4be2-9740-d87f976296d2,Raging River,leb,Limited Edition Beta,core,169,1993-10-04,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+"Reki, the History of Kamigawa",623ec8c3-9173-4dc8-bd93-0b22d852fa60,"Reki, the History of Kamigawa",plst,The List,masters,SOK-142,2020-03-13,en,foil,paper,False,,2003,,black,False,False,False,False
+"Reki, the History of Kamigawa",f8fac46f-cf4e-47df-8f20-e1710744630b,"Reki, the History of Kamigawa",sld,Secret Lair Drop,box,263,2021-08-24,en,nonfoil|foil,paper,False,,2015,legendary|inverted,borderless,False,False,False,False
+"Reki, the History of Kamigawa",86317339-5a39-41eb-8aee-5ea926da8cd4,"Reki, the History of Kamigawa",sok,Saviors of Kamigawa,expansion,142,2005-06-03,en,nonfoil|foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Replenish,7fd2fe13-bbc0-42b7-bc42-3b51910ce118,Replenish,uds,Urza's Destiny,expansion,15,1999-06-07,en,nonfoil|foil,paper|mtgo,False,,1997,,black,False,False,False,True
+Replenish,6c900f34-1bd2-43c7-be33-cf5cc02a62ea,Replenish,wc00,World Championship Decks 2000,memorabilia,tvdl15,2000-08-02,en,nonfoil,paper,False,,1997,,gold,False,False,False,True
+Risen Riptide,f6455009-030c-4a33-a60b-80863d8f8aaf,Risen Riptide,znr,Zendikar Rising,expansion,73,2020-09-25,en,nonfoil|foil,arena|paper|mtgo,False,,2015,,black,False,False,False,False
+Savannah,38937c61-280e-457f-aef9-43139446163a,Savannah,2ed,Unlimited Edition,core,281,1993-12-01,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Savannah,3af5afd0-1b5b-4055-9d90-87356090911f,Savannah,30a,30th Anniversary Edition,memorabilia,276,2022-11-28,en,nonfoil,paper,False,,2015,,black,False,False,False,True
+Savannah,a4bea0a9-4b27-4a71-83b9-d620c5cd7f6c,Savannah,30a,30th Anniversary Edition,memorabilia,573,2022-11-28,en,nonfoil,paper,False,,1997,,black,False,False,False,True
+Savannah,5ae71290-c133-406c-8b17-9ea22b437806,Savannah,3ed,Revised Edition,core,285,1994-04-11,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Savannah,de7de05f-1a45-46b1-a217-1044dc85fcc5,Savannah,ced,Collectors' Edition,memorabilia,281,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Savannah,75e4bacd-5963-49a8-95e3-67341c1f07a9,Savannah,cei,Intl. Collectors' Edition,memorabilia,281,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Savannah,ce9c9221-582e-496d-845c-164f2502ffeb,Savannah,fbb,Foreign Black Border,core,285,1994-04-11,fr,nonfoil,paper,False,,1993,,black,False,False,False,True
+Savannah,94f7e24c-2546-41b6-81ad-5e920b07e64e,Savannah,lea,Limited Edition Alpha,core,280,1993-08-05,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Savannah,0e9aeaa8-9a75-4719-992f-cbb316f72175,Savannah,leb,Limited Edition Beta,core,281,1993-10-04,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Savannah,aa45ce79-6b3b-4203-8685-4a0455754f3c,Savannah,me2,Masters Edition II,masters,235,2008-09-22,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Savannah,5646bb65-3174-4ad5-8a44-9d36a5f45bfc,Savannah,me4,Masters Edition IV,masters,250,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Savannah,931184cf-0b9a-49d5-8234-a25b90dbaedb,Savannah,olgc,Legacy Championship,memorabilia,2017NA,2018-05-04,en,nonfoil,paper,False,,2015,,black,False,True,False,True
+Savannah,ac2dc848-655f-4018-97fe-5c59df68140b,Savannah,prm,Magic Online Promos,promo,43614,2013-01-11,en,foil,mtgo,True,,1997,,black,False,False,False,True
+Savannah,a6714aba-7576-41b8-9f6b-5303f5b69689,Savannah,sum,Summer Magic / Edgar,core,285,1994-06-21,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Savannah,b0d161fc-4a2a-4f1d-82b4-a746552552df,Savannah,vma,Vintage Masters,masters,311,2014-06-16,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,True
+Scrubland,7e18d625-0950-4062-8d41-f8b681eff234,Scrubland,2ed,Unlimited Edition,core,282,1993-12-01,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Scrubland,eb9a95ba-4c64-4547-b497-d06f3b9a397f,Scrubland,30a,30th Anniversary Edition,memorabilia,277,2022-11-28,en,nonfoil,paper,False,,2015,,black,False,False,False,True
+Scrubland,a66a4b4d-236c-48b7-aad2-396822936a42,Scrubland,30a,30th Anniversary Edition,memorabilia,574,2022-11-28,en,nonfoil,paper,False,,1997,,black,False,False,False,True
+Scrubland,472034a2-0ba9-4876-ab7a-aa7013d603bb,Scrubland,3ed,Revised Edition,core,286,1994-04-11,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Scrubland,c6aad9a9-3189-4045-abd1-abf440b307cb,Scrubland,ced,Collectors' Edition,memorabilia,282,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Scrubland,14065271-d942-42a8-aa38-d8a622c0375d,Scrubland,cei,Intl. Collectors' Edition,memorabilia,282,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Scrubland,e82fad14-3d4b-44dc-ab1c-35f535ea958b,Scrubland,fbb,Foreign Black Border,core,286,1994-04-11,fr,nonfoil,paper,False,,1993,,black,False,False,False,True
+Scrubland,bebe39d4-21fb-46a4-a1ec-b97102e46c15,Scrubland,lea,Limited Edition Alpha,core,281,1993-08-05,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Scrubland,8cf99186-3167-4092-8efb-e7448609ceba,Scrubland,leb,Limited Edition Beta,core,282,1993-10-04,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Scrubland,be068668-2683-4317-9e8f-286f87518d65,Scrubland,me3,Masters Edition III,masters,210,2009-09-07,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Scrubland,0d5cd12b-8d23-4d46-980e-2ef276265a66,Scrubland,me4,Masters Edition IV,masters,251,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Scrubland,d1428846-e0da-4b62-b0e9-25efe846cc33,Scrubland,olgc,Legacy Championship,memorabilia,2018,2017-10-19,en,nonfoil,paper,False,,2015,,black,False,True,False,True
+Scrubland,2fe01ec8-55fe-462c-8a28-a8b3908aa6f5,Scrubland,olgc,Legacy Championship,memorabilia,2022B,2022-12-09,en,nonfoil,paper,False,,2015,,black,False,True,False,True
+Scrubland,484a8933-d4db-49d8-b57f-cfa3c97c2b88,Scrubland,prm,Magic Online Promos,promo,43616,2013-01-11,en,foil,mtgo,True,,1997,,black,False,False,False,True
+Scrubland,649aa116-4bb5-4974-b8dc-38a8c627717a,Scrubland,sum,Summer Magic / Edgar,core,286,1994-06-21,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Scrubland,9d471e36-a3ab-4a96-ba4b-8eca921ea37a,Scrubland,vma,Vintage Masters,masters,313,2014-06-16,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,True
+Shipwreck Singer,6e38de33-b2f1-40f4-bf3c-2ebc738cf8ad,Shipwreck Singer,cn2,Conspiracy: Take the Crown,draft_innovation,206,2016-08-26,en,nonfoil|foil,paper,False,,2015,,black,False,False,False,False
+Shipwreck Singer,b17cf2d7-454c-4103-8d98-11c65d0d76ef,Shipwreck Singer,plst,The List,masters,CN2-206,2019-11-07,en,nonfoil,paper,False,,2015,,black,False,False,False,False
+Shipwreck Singer,13ad0c03-66d9-4fe3-bc0d-ca67d959c285,Shipwreck Singer,ths,Theros,expansion,203,2013-09-27,en,nonfoil|foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Slashing Tiger,c4aa7846-adb7-48df-b838-ffbe9f7bfd85,Slashing Tiger,me3,Masters Edition III,masters,133,2009-09-07,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,False
+Slashing Tiger,4fbedd66-457a-4e1c-a9f3-fa37dec81c7a,Slashing Tiger,ptk,Portal Three Kingdoms,starter,145,1999-05-01,en,nonfoil,paper,False,,1997,,white,False,False,False,False
+Sliver Queen,ab68bd00-7151-4a6b-ad98-134ca02d7d59,Sliver Queen,ocm1,Commander's Arsenal Oversized,memorabilia,9,2012-11-02,en,foil,paper,False,,2003,,black,False,True,False,True
+Sliver Queen,806bb894-7197-45c7-a8f2-48d5773c8d8d,Sliver Queen,prm,Magic Online Promos,promo,26980,2010-11-04,en,foil,mtgo,True,,1997,,black,False,False,False,True
+Sliver Queen,235c0ece-aed0-4120-99cc-5d0e28fa70ab,Sliver Queen,sth,Stronghold,expansion,129,1998-03-02,en,nonfoil,paper|mtgo,False,,1997,,black,False,False,False,True
+Sliver Queen,096cff82-28eb-4096-be1d-a02b9a56e682,Sliver Queen,tpr,Tempest Remastered,masters,211,2015-05-06,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,True
+Soldevi Digger,5a3a0ab4-e8ef-45fd-9a73-86d1ee30cb48,Soldevi Digger,all,Alliances,expansion,131,1996-06-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Soldevi Digger,473d6e22-1184-4d29-a7d1-f6773666ff29,Soldevi Digger,me2,Masters Edition II,masters,221,2008-09-22,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Solitude,bbc46960-fdf1-4227-93b8-3fd778be896b,Solitude,h2r,Modern Horizons 2 Timeshifts,draft_innovation,3,2024-06-14,en,nonfoil|foil,paper|mtgo,False,boosterfun,1997,,black,False,False,False,False
+Solitude,febad44a-eaf0-4122-87c5-a12d17f28392,Solitude,mh2,Modern Horizons 2,draft_innovation,307,2021-06-18,en,nonfoil|foil,paper|mtgo,False,boosterfun,2015,inverted,borderless,False,False,False,False
+Solitude,47a6234f-309f-4e03-9263-66da48b57153,Solitude,mh2,Modern Horizons 2,draft_innovation,32,2021-06-18,en,nonfoil|foil,paper|mtgo,False,,2015,,black,False,False,False,False
+Solitude,b648cc94-7880-456b-82ea-859746d52397,Solitude,pmh2,Modern Horizons 2 Promos,promo,32s,2021-05-06,en,foil,paper,False,prerelease|datestamped,2015,,black,False,False,False,False
+Solitude,1944a9b6-d9a3-458d-b967-c43092e7b976,Solitude,prm,Magic Online Promos,promo,91203,2021-11-29,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,False
+Solitude,0150e5a9-99d8-4d81-be9c-3a8e98a41758,Solitude,sld,Secret Lair Drop,box,7004,2025-06-09,en,foil,paper,False,sldbonus|ffx|universesbeyond,2015,inverted,borderless,False,False,False,False
+Solitude,09ddb4a6-8144-4acc-9caa-4026a7a0537f,Solitude,spg,Special Guests,masterpiece,44,2024-06-14,en,nonfoil|foil,paper|arena|mtgo,False,boosterfun,2015,inverted,borderless,False,False,False,False
+Solitude,2fb1d543-4f6a-41fa-b4f5-c723d203f32b,Solitude,spg,Special Guests,masterpiece,49,2024-06-14,en,foil,paper|arena|mtgo,False,textured|boosterfun,2015,inverted,borderless,False,False,False,False
+Sorrow's Path,6f75946b-1690-43cc-993c-d4e451a1a41c,Sorrow's Path,drk,The Dark,expansion,119,1994-08-01,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Sorrow's Path,9347f02e-270b-44da-988c-d99a0fc5dfcb,Sorrow's Path,me3,Masters Edition III,masters,211,2009-09-07,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Sorrow's Path,61f78b87-c861-4cd4-9b0a-a09396d51e6c,Sorrow's Path,prm,Magic Online Promos,promo,36889,2012-11-15,en,foil,mtgo,True,,2003,,black,False,False,False,True
+Spitting Dilophosaurus,cd062615-648f-4cc7-9373-520f3f6a90e3,Spitting Dilophosaurus,rex,Jurassic World Collection,eternal,29,2023-11-17,en,foil,paper|mtgo,False,universesbeyond|embossed|boosterfun,2015,inverted,borderless,False,False,False,False
+Spitting Dilophosaurus,f4f0c479-5fd1-45c2-af3f-15b6e5811b0f,Spitting Dilophosaurus,rex,Jurassic World Collection,eternal,3,2023-11-17,en,nonfoil|foil,paper|mtgo,False,universesbeyond|boosterfun,2015,inverted,borderless,False,False,False,False
+Squandered Resources,d7daafb3-58b9-4a8e-9d1b-79572aeac4d8,Squandered Resources,olep,Oversized League Prizes,memorabilia,69,1999-02-11,en,nonfoil,paper,False,,1997,,black,False,True,False,True
+Squandered Resources,fcddbea7-3025-47b1-a597-2d2b2711fb81,Squandered Resources,vis,Visions,expansion,137,1997-02-03,en,nonfoil,paper|mtgo,False,,1997,,black,False,False,False,True
+Strip Mine,8c44ecce-6019-47f6-b3e8-1394a88ff81e,Strip Mine,4bb,Fourth Edition Foreign Black Border,core,363,1995-04-01,es,nonfoil,paper,False,,1993,,black,False,False,False,False
+Strip Mine,a5899b46-226b-4be6-8e80-d2396f54210d,Strip Mine,4ed,Fourth Edition,core,363,1995-04-01,en,nonfoil,paper,False,,1993,,white,False,False,False,False
+Strip Mine,2bbff39f-f16b-4ae5-aa99-da5bdf482c33,Strip Mine,ath,Anthologies,box,77,1998-11-01,en,nonfoil,paper,False,,1997,,white,False,False,False,False
+Strip Mine,e7880157-7f27-4f1b-9cdc-ab36a6252376,Strip Mine,atq,Antiquities,expansion,82a,1994-03-04,en,nonfoil,paper,False,,1993,,black,False,False,False,False
+Strip Mine,a48bd745-5e9f-4807-97b0-29222a5b838d,Strip Mine,atq,Antiquities,expansion,82b,1994-03-04,en,nonfoil,paper,False,,1993,,black,False,False,False,False
+Strip Mine,917e98db-a0c4-4836-9e4b-3fda142eedf6,Strip Mine,atq,Antiquities,expansion,82c,1994-03-04,en,nonfoil,paper,False,,1993,,black,False,False,False,False
+Strip Mine,e0f6a92f-edd8-4cb6-be91-f3ec229b20a6,Strip Mine,atq,Antiquities,expansion,82d,1994-03-04,en,nonfoil,paper,False,,1993,,black,False,False,False,False
+Strip Mine,b462bd2a-c49c-4f6d-9525-523c4510b40f,Strip Mine,eos,Edge of Eternities: Stellar Sights,masterpiece,130,2025-08-01,en,foil,paper|mtgo,False,galaxyfoil|boosterfun,2015,inverted,borderless,False,False,False,False
+Strip Mine,320287cb-b612-469c-a9e8-ac0cb2d93676,Strip Mine,eos,Edge of Eternities: Stellar Sights,masterpiece,175,2025-08-01,en,foil,paper|mtgo,False,galaxyfoil|boosterfun,2015,inverted,borderless,False,False,False,False
+Strip Mine,62aa232c-6034-4417-95a6-77b3a81c505c,Strip Mine,eos,Edge of Eternities: Stellar Sights,masterpiece,40,2025-08-01,en,nonfoil|foil,paper|mtgo|arena,False,boosterfun,2015,inverted,borderless,False,False,False,False
+Strip Mine,6c35a930-86ee-41bf-a287-30084b33c4a4,Strip Mine,eos,Edge of Eternities: Stellar Sights,masterpiece,85,2025-08-01,en,nonfoil|foil,paper|mtgo,False,boosterfun,2015,inverted,borderless,False,False,False,False
+Strip Mine,1b8de79d-5efe-4e21-8614-786689fcad58,Strip Mine,exp,Zendikar Expeditions,masterpiece,43,2016-01-22,en,foil,paper|mtgo,False,,2015,,black,False,False,False,False
+Strip Mine,8ca63605-eb43-4565-b179-f951373fddd4,Strip Mine,me4,Masters Edition IV,masters,252,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,False
+Strip Mine,db56ca7b-1bdc-49ae-adc4-cb0edba51416,Strip Mine,ptc,Pro Tour Collector Set,memorabilia,bl363,1996-05-01,en,nonfoil,paper,False,,1993,,gold,False,False,False,False
+Strip Mine,10338b4e-f801-4066-b879-f9d21b6f9553,Strip Mine,ptc,Pro Tour Collector Set,memorabilia,ll363,1996-05-01,en,nonfoil,paper,False,,1993,,gold,False,False,False,False
+Strip Mine,1a060aea-3812-49da-b681-812fe20c023b,Strip Mine,ptc,Pro Tour Collector Set,memorabilia,ml363,1996-05-01,en,nonfoil,paper,False,,1993,,gold,False,False,False,False
+Strip Mine,7bd6a62b-2ea3-4002-b358-8ba42a91f37c,Strip Mine,ptc,Pro Tour Collector Set,memorabilia,pp363,1996-05-01,en,nonfoil,paper,False,,1993,,gold,False,False,False,False
+Strip Mine,eebb0f28-ac34-4b2e-9e22-df0d70fb3cd9,Strip Mine,ren,Renaissance,masters,189,1995-08-01,fr,nonfoil,paper,False,,1993,,black,False,False,False,False
+Strip Mine,0c5060cb-b9ec-482d-a321-533c67805758,Strip Mine,rin,Rinascimento,masters,174,1995-08-01,it,nonfoil,paper,False,,1993,,black,False,False,False,False
+Strip Mine,570ecdd3-ad07-4445-9172-81a185a0d838,Strip Mine,sld,Secret Lair Drop,box,472,2022-11-28,en,foil,paper,False,galaxyfoil,2015,inverted,borderless,False,False,False,False
+Strip Mine,2b5315a4-6a78-456f-8d5a-fea9d62f3f0e,Strip Mine,v09,From the Vault: Exiled,from_the_vault,13,2009-08-28,en,foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Strip Mine,f57fd4c9-0004-4f71-a30f-2720943f57ca,Strip Mine,vma,Vintage Masters,masters,316,2014-06-16,en,nonfoil|foil,mtgo|arena,True,,2015,,black,False,False,False,False
+Strip Mine,e8f7a850-e049-48a0-95ac-afdac6e204e5,Strip Mine,zne,Zendikar Rising Expeditions,masterpiece,28,2020-09-25,en,nonfoil|foil,paper|mtgo,False,,2015,,black,False,False,False,False
+Taiga,01006833-6007-4c16-9ebb-20d31c60a57a,Taiga,2ed,Unlimited Edition,core,283,1993-12-01,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Taiga,e53c3622-1000-4727-9473-bacf20c8d682,Taiga,30a,30th Anniversary Edition,memorabilia,278,2022-11-28,en,nonfoil,paper,False,,2015,,black,False,False,False,True
+Taiga,6c44f71f-4125-4ad8-8342-b848c9115cdf,Taiga,30a,30th Anniversary Edition,memorabilia,575,2022-11-28,en,nonfoil,paper,False,,1997,,black,False,False,False,True
+Taiga,54c5c65a-a444-4e0f-ae44-a3722cdd32a1,Taiga,3ed,Revised Edition,core,287,1994-04-11,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Taiga,9ffd9e89-bd00-4c92-8710-b256a213fe64,Taiga,ced,Collectors' Edition,memorabilia,283,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Taiga,352a70b0-cd96-4c6c-9cd5-23a1ac45182d,Taiga,cei,Intl. Collectors' Edition,memorabilia,283,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Taiga,1ddfceae-b9d0-4de8-aaf1-c12f780536c6,Taiga,fbb,Foreign Black Border,core,287,1994-04-11,fr,nonfoil,paper,False,,1993,,black,False,False,False,True
+Taiga,60df6592-0b3b-4b87-aeb2-8fa94b4fb7be,Taiga,lea,Limited Edition Alpha,core,282,1993-08-05,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Taiga,30ce1bf0-7561-418f-a217-3ce10f28be82,Taiga,leb,Limited Edition Beta,core,283,1993-10-04,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Taiga,1e260268-835d-4983-88e3-ab9180b32b9a,Taiga,me2,Masters Edition II,masters,238,2008-09-22,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Taiga,c0882749-3580-4657-8a7a-e8662a059121,Taiga,me4,Masters Edition IV,masters,253,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Taiga,453e1bf8-e570-4b9b-8f41-5f4f31ae3b0e,Taiga,olgc,Legacy Championship,memorabilia,2017EU,2017-03-31,en,nonfoil,paper,False,,2015,,black,False,True,False,True
+Taiga,09945835-91e5-433e-af61-1d892a4209ab,Taiga,prm,Magic Online Promos,promo,43618,2014-10-17,en,foil,mtgo,True,,1997,,black,False,False,False,True
+Taiga,79cc2242-6064-4c90-a46b-0e59144bc04a,Taiga,sum,Summer Magic / Edgar,core,287,1994-06-21,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Taiga,0c2c39fc-b564-4ab5-833c-ff029760b7a7,Taiga,vma,Vintage Masters,masters,317,2014-06-16,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,True
+Tainted Pact,c513f51b-a0db-4c08-8acc-1e91060b93b7,Tainted Pact,ody,Odyssey,expansion,164,2001-10-01,en,nonfoil|foil,paper|mtgo,False,,1997,,black,False,False,False,False
+Tainted Pact,b9f1a168-cd43-418c-bf49-ab1c252927d7,Tainted Pact,slc,Secret Lair Countdown,box,59,2026-11-02,en,nonfoil|foil,paper,False,universesbeyond,2015,inverted,borderless,False,False,False,False
+Tainted Pact,4e0e47c3-2759-47ba-96c1-1b2cafc10a23,Tainted Pact,slc,Secret Lair Countdown,box,90,2026-11-02,en,foil,paper,False,surgefoil|universesbeyond,2015,inverted,borderless,False,False,False,False
+Tainted Pact,4c92756f-1dc2-49be-bb38-0f8cf10079fa,Tainted Pact,sta,Strixhaven Mystical Archive,masterpiece,33,2021-04-23,en,nonfoil|foil|etched,arena|paper|mtgo,False,,2015,showcase,borderless,False,False,False,False
+Tainted Pact,9b8f466f-83ec-4d72-90de-0e30069f7ecd,Tainted Pact,sta,Strixhaven Mystical Archive,masterpiece,96,2021-04-23,ja,nonfoil|foil|etched,arena|paper|mtgo,False,,2015,,borderless,False,False,False,False
+Taunting Challenge,4620867c-a3a6-4c81-b923-24007367132e,Taunting Challenge,ptk,Portal Three Kingdoms,starter,152,1999-05-01,en,nonfoil,paper,False,,1997,,white,False,False,False,False
+Taunting Challenge,769a8758-6638-45f6-b3a0-1f161f80983d,Taunting Challenge,tle,Avatar: The Last Airbender Eternal,eternal,46,2025-11-21,en,nonfoil|foil,paper|arena|mtgo,False,sourcematerial|universesbeyond|boosterfun,2015,inverted,borderless,True,False,False,False
+Teeka's Dragon,57e8971d-baeb-4e4f-8c4d-0e8109e4505e,Teeka's Dragon,mir,Mirage,expansion,320,1996-10-08,en,nonfoil,paper|mtgo,False,,1997,,black,False,False,False,True
+Temple of Abandon,c12a751e-82e9-4181-bb9d-f9412b9c6df3,Temple of Abandon,40k,"Warhammer 40,000 Commander",commander,297,2022-10-07,en,nonfoil,paper|mtgo,False,universesbeyond,2015,,black,False,False,False,False
+Temple of Abandon,ef6b0b27-e08c-4875-93c0-e15f8f99b85f,Temple of Abandon,40k,"Warhammer 40,000 Commander",commander,297★,2022-10-07,en,foil,paper,False,surgefoil|universesbeyond,2015,,black,False,False,False,False
+Temple of Abandon,59866586-8a4c-464e-8273-2ec06f29d28e,Temple of Abandon,blc,Bloomburrow Commander,commander,338,2024-08-02,en,nonfoil,paper|mtgo,False,,2015,,black,False,False,False,False
+Temple of Abandon,e544fd20-019a-4f96-891a-6eab4d6a01d7,Temple of Abandon,clb,Commander Legends: Battle for Baldur's Gate,draft_innovation,921,2022-06-10,en,nonfoil,paper|mtgo,False,,2015,,black,False,False,False,False
+Temple of Abandon,8a990a92-8d0f-489f-ae97-68c90fc5ccf1,Temple of Abandon,fdn,Foundations,core,696,2024-11-15,en,nonfoil,paper|arena|mtgo,False,startercollection,2015,,black,False,False,False,False
+Temple of Abandon,50df8997-5d09-4d8f-afd6-e48aee0aed79,Temple of Abandon,m3c,Modern Horizons 3 Commander,commander,385,2024-06-14,en,nonfoil|foil,paper|mtgo,False,ripplefoil,2015,,black,False,False,False,False
+Temple of Abandon,2f4a85ee-235c-448c-b75b-808a70ed95d2,Temple of Abandon,mkc,Murders at Karlov Manor Commander,commander,301,2024-02-09,en,nonfoil,paper|mtgo,False,,2015,,black,False,False,False,False
+Temple of Abandon,0203d093-a060-47d7-876b-e7ce8e444bc6,Temple of Abandon,moc,March of the Machine Commander,commander,430,2023-04-21,en,nonfoil,paper|mtgo,False,,2015,,black,False,False,False,False
+Temple of Abandon,1f539604-8847-45c7-9934-532583c42eab,Temple of Abandon,nec,Neon Dynasty Commander,commander,179,2022-02-18,en,nonfoil,paper,False,,2015,,black,False,False,False,False
+Temple of Abandon,e073d623-551c-489c-8f66-082c3c2a84fa,Temple of Abandon,pip,Fallout,commander,1044,2024-03-08,en,foil,paper|mtgo,False,surgefoil|universesbeyond,2015,extendedart,black,False,False,False,False
+Temple of Abandon,7a83e083-bdaf-4f11-9be2-7d148428f479,Temple of Abandon,pip,Fallout,commander,302,2024-03-08,en,nonfoil|foil,paper|mtgo,False,universesbeyond,2015,,black,False,False,False,False
+Temple of Abandon,3ef9db60-85d6-4008-9224-37caa5efb63d,Temple of Abandon,pip,Fallout,commander,516,2024-03-08,en,nonfoil|foil,paper|mtgo,False,universesbeyond,2015,extendedart,black,False,False,False,False
+Temple of Abandon,917e4b28-8800-48cf-ace8-1669cfd5f67c,Temple of Abandon,pip,Fallout,commander,830,2024-03-08,en,foil,paper|mtgo,False,surgefoil|universesbeyond,2015,,black,False,False,False,False
+Temple of Abandon,61f07081-f776-4f71-8ab2-289d1cea152b,Temple of Abandon,prm,Magic Online Promos,promo,79877,2020-02-07,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,False
+Temple of Abandon,e240d766-06a0-4a6f-ac59-7b2d33d524fe,Temple of Abandon,pthb,Theros Beyond Death Promos,promo,244p,2020-01-24,en,nonfoil|foil,paper,False,promopack|stamped,2015,,black,False,False,False,False
+Temple of Abandon,37ec420c-bae6-40d6-b0d8-30742c14753b,Temple of Abandon,pthb,Theros Beyond Death Promos,promo,244s,2020-01-24,en,foil,paper,False,prerelease|datestamped,2015,,black,False,False,False,False
+Temple of Abandon,49dceacc-a71a-4115-b0a9-7c7bd3c9f451,Temple of Abandon,scd,Starter Commander Decks,commander,323,2022-12-02,en,nonfoil,paper|mtgo,False,,2015,,black,False,False,False,False
+Temple of Abandon,d2ce0759-6b24-41a6-8a24-16cf44dfc162,Temple of Abandon,tdc,Tarkir: Dragonstorm Commander,commander,400,2025-04-11,en,nonfoil,paper|mtgo,False,,2015,,black,False,False,False,False
+Temple of Abandon,7d5f8481-47f7-4531-9dad-686cdfb5d2ad,Temple of Abandon,thb,Theros Beyond Death,expansion,244,2020-01-24,en,nonfoil|foil,arena|paper|mtgo,False,,2015,,black,False,False,False,False
+Temple of Abandon,2a4471a4-efcf-46a9-87df-62af9d616bd1,Temple of Abandon,thb,Theros Beyond Death,expansion,347,2020-01-24,en,nonfoil,paper|mtgo,False,boosterfun,2015,extendedart,black,False,False,False,False
+Temple of Abandon,b543f825-dc15-4267-8579-5d07c771dd95,Temple of Abandon,thb,Theros Beyond Death,expansion,347★,2020-01-24,en,foil,paper|mtgo,False,boosterfun,2015,extendedart,black,False,False,False,False
+Temple of Abandon,46febc5d-1625-4e48-bb3f-31ee06fc13dd,Temple of Abandon,ths,Theros,expansion,224,2013-09-27,en,nonfoil|foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Temple of Abandon,46f94647-cd6c-4ac7-87fb-e5a6e646fe09,Temple of Abandon,who,Doctor Who,commander,1114,2023-10-13,en,foil,paper,False,surgefoil|universesbeyond|boosterfun,2015,extendedart,black,False,False,False,False
+Temple of Abandon,b1511f21-d9ae-4949-859a-3246a01c1166,Temple of Abandon,who,Doctor Who,commander,313,2023-10-13,en,nonfoil|foil,paper,False,universesbeyond,2015,,black,False,False,False,False
+Temple of Abandon,94b9443b-60d6-4afb-b365-432184b4d79a,Temple of Abandon,who,Doctor Who,commander,523,2023-10-13,en,nonfoil|foil,paper,False,universesbeyond|boosterfun,2015,extendedart,black,False,False,False,False
+Temple of Abandon,03148778-0471-47a6-a43f-232dbf52b0e2,Temple of Abandon,who,Doctor Who,commander,904,2023-10-13,en,foil,paper,False,surgefoil|universesbeyond|boosterfun,2015,,black,False,False,False,False
+Terror of the Peaks,432ecd5f-966f-4403-a973-51e175a524a0,Terror of the Peaks,m21,Core Set 2021,core,164,2020-07-03,en,nonfoil|foil,arena|paper|mtgo,False,,2015,,black,False,False,False,False
+Terror of the Peaks,ac35ea21-fef4-4000-9b22-c8d07420827b,Terror of the Peaks,m21,Core Set 2021,core,369,2020-07-03,en,nonfoil|foil,paper|mtgo,False,boosterfun,2015,extendedart,black,False,False,False,False
+Terror of the Peaks,904ff94a-4db4-44a6-8593-89c32905b3fc,Terror of the Peaks,otj,Outlaws of Thunder Junction,expansion,149,2024-04-19,en,nonfoil|foil,paper|mtgo|arena,False,,2015,,black,False,False,False,False
+Terror of the Peaks,cd20aae9-9de0-498b-8325-f8e8290d56e3,Terror of the Peaks,otj,Outlaws of Thunder Junction,expansion,337,2024-04-19,en,nonfoil|foil,paper|mtgo,False,boosterfun,2015,extendedart,black,False,False,False,False
+Terror of the Peaks,06728070-b888-4a57-9248-2a9615a4cda0,Terror of the Peaks,pm21,Core Set 2021 Promos,promo,164p,2020-07-03,en,nonfoil|foil,paper,False,promopack|stamped,2015,,black,False,False,False,False
+Terror of the Peaks,e1a872ab-dff4-4a94-80c1-580300c7bf04,Terror of the Peaks,pm21,Core Set 2021 Promos,promo,164s,2020-07-03,en,foil,paper,False,prerelease|datestamped,2015,,black,False,False,False,False
+Terror of the Peaks,aa33fdf3-7540-4b3c-8d11-d43344264ab9,Terror of the Peaks,potj,Outlaws of Thunder Junction Promos,promo,149p,2024-04-19,en,nonfoil|foil,paper,False,promopack|stamped,2015,,black,False,False,False,False
+Terror of the Peaks,87c0d59b-4454-4100-a117-a61974fdd9a5,Terror of the Peaks,potj,Outlaws of Thunder Junction Promos,promo,149s,2024-04-19,en,foil,paper,False,prerelease|datestamped,2015,,black,False,False,False,False
+Terror of the Peaks,351fad5e-d750-43fc-84b6-f991d46e8433,Terror of the Peaks,prm,Magic Online Promos,promo,81976,2020-07-31,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,False
+Terror of the Peaks,4311bea6-a65c-4c1b-9596-797cc3410eb7,Terror of the Peaks,pspl,Spotlight Series,promo,1,2025-01-03,en,nonfoil|foil,paper,False,,2015,inverted,borderless,False,False,False,False
+Terror of the Peaks,2febfa1b-5a5e-411a-a7aa-f2ca6ee66f51,Terror of the Peaks,sld,Secret Lair Drop,box,2650,2026-04-27,en,nonfoil|foil,paper,False,universesbeyond,2015,inverted,borderless,False,False,False,False
+The Seedcore,29c91aad-bf33-448e-b122-65940fb2e33b,The Seedcore,one,Phyrexia: All Will Be One,expansion,259,2023-02-10,en,nonfoil|foil,paper|arena|mtgo,False,,2015,,black,False,False,False,False
+The Seedcore,7e3e28ca-bd1a-46bf-8ce0-56807cbb41c6,The Seedcore,one,Phyrexia: All Will Be One,expansion,403,2023-02-10,en,nonfoil|foil,paper|mtgo,False,boosterfun,2015,extendedart,black,False,False,False,False
+The Seedcore,186e2807-3e17-49dc-9b8e-ff6c9699183e,The Seedcore,pone,Phyrexia: All Will Be One Promos,promo,259p,2023-02-10,en,nonfoil|foil,paper,False,promopack|stamped,2015,,black,False,False,False,False
+The Seedcore,c7112cc9-f8ee-4500-9234-6fb6493d1211,The Seedcore,pone,Phyrexia: All Will Be One Promos,promo,259s,2023-02-10,en,foil,paper,False,prerelease|datestamped,2015,,black,False,False,False,False
+The Skullspore Nexus,b56a7631-5f94-468d-aab7-7e9e129c5f49,The Skullspore Nexus,lci,The Lost Caverns of Ixalan,expansion,212,2023-11-17,en,nonfoil|foil,paper|arena|mtgo,False,,2015,legendary,black,False,False,False,False
+The Skullspore Nexus,85c4b837-1557-4dda-a324-9646ce702dfd,The Skullspore Nexus,lci,The Lost Caverns of Ixalan,expansion,340,2023-11-17,en,nonfoil|foil,paper|mtgo,False,boosterfun,2015,legendary|inverted,borderless,False,False,False,False
+The Skullspore Nexus,c0bbdd04-d778-4de5-9ecd-cfac48792139,The Skullspore Nexus,plci,The Lost Caverns of Ixalan Promos,promo,212p,2023-11-17,en,nonfoil|foil,paper,False,promopack|stamped,2015,legendary,black,False,False,False,False
+The Skullspore Nexus,97f57b80-d0b7-4f97-8103-8b772eeee5d6,The Skullspore Nexus,plci,The Lost Caverns of Ixalan Promos,promo,212s,2023-11-17,en,foil,paper,False,prerelease|datestamped,2015,legendary,black,False,False,False,False
+Timetwister,01bda3d7-122a-48a0-bab3-676c4a557b74,Timetwister,2ed,Unlimited Edition,core,85,1993-12-01,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Timetwister,d3c0c1da-e14f-4ce5-a639-c9bb8af0baab,Timetwister,30a,30th Anniversary Edition,memorabilia,381,2022-11-28,en,nonfoil,paper,False,,1997,,black,False,False,False,True
+Timetwister,f4524a4f-9b00-4b40-8461-33e36865df7e,Timetwister,30a,30th Anniversary Edition,memorabilia,84,2022-11-28,en,nonfoil,paper,False,,2015,,black,False,False,False,True
+Timetwister,14eee1b5-d41a-44b6-af2f-d367fd606ef1,Timetwister,ced,Collectors' Edition,memorabilia,85,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Timetwister,bfad968e-9c13-410a-97b5-fe65aa6d5880,Timetwister,cei,Intl. Collectors' Edition,memorabilia,85,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Timetwister,9a49dc44-616e-4bdd-8220-0bb71eccc512,Timetwister,lea,Limited Edition Alpha,core,84,1993-08-05,en,nonfoil,paper|mtgo,False,,1993,,black,False,False,False,True
+Timetwister,09f1958a-50cc-43cc-80e1-988800e44ca8,Timetwister,leb,Limited Edition Beta,core,85,1993-10-04,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Timetwister,6912ce0b-87cc-4c97-81e1-a66088b5f154,Timetwister,ovnt,Vintage Championship,memorabilia,2004,2004-08-19,en,nonfoil,paper,False,,2003,,black,False,True,False,True
+Timetwister,38f1f76f-4eff-4a38-9619-166b9f245012,Timetwister,ovnt,Vintage Championship,memorabilia,2012,2012-08-17,en,nonfoil,paper,False,,2003,,black,False,True,False,True
+Timetwister,38dff637-abeb-4c41-9962-148205fee651,Timetwister,ovnt,Vintage Championship,memorabilia,2018A,2018-08-18,en,nonfoil,paper,False,,2015,,black,False,True,False,True
+Timetwister,d6157016-a16c-46c8-9daf-6edcddd6a1c1,Timetwister,ovnt,Vintage Championship,memorabilia,2021B,2021-11-27,en,nonfoil,paper,False,,2015,,black,False,True,False,True
+Timetwister,94c6fdd8-21e7-48ae-aa05-a3666b928c1a,Timetwister,prm,Magic Online Promos,promo,46918,2014-10-17,en,foil,mtgo,True,,2003,,black,False,False,False,True
+Timetwister,fbee1e10-0b8c-44ea-b0e5-44cdd0bfcd76,Timetwister,vma,Vintage Masters,masters,3,2014-06-16,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,True
+Timetwister,b4249540-d391-4ed8-aa88-fa781d584683,Timetwister,ydmu,Alchemy: Dominaria,alchemy,34,2022-10-05,en,nonfoil,arena,True,,2015,,black,False,False,False,True
+Tribute to the World Tree,c0cdeaba-fc21-44e6-bf99-aa1ff379401b,Tribute to the World Tree,mom,March of the Machine,expansion,211,2023-04-21,en,nonfoil|foil,paper|arena|mtgo,False,,2015,,black,False,False,False,False
+Tribute to the World Tree,30cde7d3-e4b9-4c2e-a541-c7644e527551,Tribute to the World Tree,mom,March of the Machine,expansion,373,2023-04-21,en,nonfoil|foil,paper|mtgo,False,boosterfun,2015,extendedart,black,False,False,False,False
+Tribute to the World Tree,071a261b-2ac8-4656-bf97-d66d9ceb6bd1,Tribute to the World Tree,pmom,March of the Machine Promos,promo,211p,2023-04-21,en,nonfoil|foil,paper,False,promopack|stamped,2015,,black,False,False,False,False
+Tribute to the World Tree,43e22330-3e02-4a01-a432-62b3d85a2060,Tribute to the World Tree,pmom,March of the Machine Promos,promo,211s,2023-04-21,en,foil,paper,False,prerelease|datestamped,2015,,black,False,False,False,False
+Tribute to the World Tree,4f80e176-9106-42ce-be93-a63a9a80faef,Tribute to the World Tree,sld,Secret Lair Drop,box,2708,2026-10-26,en,nonfoil|foil,paper,False,,1997,,black,False,False,False,False
+"Ulamog, the Infinite Gyre",9464a820-65de-44f2-9895-46a35e8621a0,"Ulamog, the Infinite Gyre",2x2,Double Masters 2022,masters,3,2022-07-08,en,nonfoil|foil,paper|mtgo,False,,2015,legendary,black,False,False,False,False
+"Ulamog, the Infinite Gyre",cbc085e9-bbb2-463a-b35c-bee13008a2c6,"Ulamog, the Infinite Gyre",2x2,Double Masters 2022,masters,337,2022-07-08,en,nonfoil|foil,paper,False,boosterfun,2015,legendary|inverted,borderless,False,False,False,False
+"Ulamog, the Infinite Gyre",942c0703-f745-40bb-b894-8a64e854cd64,"Ulamog, the Infinite Gyre",2x2,Double Masters 2022,masters,415,2022-07-08,en,etched,paper,False,boosterfun,2015,legendary|inverted|etched,black,False,False,False,False
+"Ulamog, the Infinite Gyre",00afe028-fef9-49dd-a062-085fafa8586d,"Ulamog, the Infinite Gyre",2x2,Double Masters 2022,masters,577,2022-07-08,en,foil,paper,False,textured|boosterfun,2015,legendary|inverted,borderless,False,False,False,False
+"Ulamog, the Infinite Gyre",f6e2c8eb-9c03-4641-80af-4f7164870d49,"Ulamog, the Infinite Gyre",aa3,Arena Anthology 3,box,2,2025-09-23,en,nonfoil,arena,True,,2015,,black,False,False,False,False
+"Ulamog, the Infinite Gyre",a056241d-513a-4de7-a604-bf8248c31225,"Ulamog, the Infinite Gyre",mm2,Modern Masters 2015,masters,6,2015-05-22,en,nonfoil|foil,paper|mtgo,False,,2015,,black,False,False,False,False
+"Ulamog, the Infinite Gyre",576e54d3-6bf0-4511-ab3e-eb712070abe6,"Ulamog, the Infinite Gyre",prm,Magic Online Promos,promo,102345,2022-12-19,en,nonfoil|foil,mtgo,True,,2015,legendary,black,False,False,False,False
+"Ulamog, the Infinite Gyre",d8705c3e-d620-43fb-8773-65b412f555ef,"Ulamog, the Infinite Gyre",puma,Ultimate Box Topper,masterpiece,U4,2018-12-07,en,foil,paper|mtgo,False,boxtopper,2015,extendedart|legendary,black,False,False,False,False
+"Ulamog, the Infinite Gyre",225e3cc6-34d0-4f81-9f49-162d97e2ea59,"Ulamog, the Infinite Gyre",roe,Rise of the Eldrazi,expansion,12,2010-04-23,en,nonfoil|foil,paper|mtgo,False,,2003,,black,False,False,False,False
+"Ulamog, the Infinite Gyre",ffe0f77f-5092-4372-83fb-269dfb11f9b5,"Ulamog, the Infinite Gyre",uma,Ultimate Masters,masters,7,2018-12-07,en,nonfoil|foil,paper|mtgo,False,,2015,legendary,black,False,False,False,False
+"Ulamog, the Infinite Gyre",0645f487-efe5-4764-b361-85e07bb5ccca,"Ulamog, the Infinite Gyre",v11,From the Vault: Legends,from_the_vault,14,2011-08-26,en,foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Underground Sea,bc98d888-4af3-43a3-b035-40c651057b6e,Underground Sea,2ed,Unlimited Edition,core,286,1993-12-01,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Underground Sea,cbde3041-fb76-4dc8-9cdf-359ad955fd73,Underground Sea,30a,30th Anniversary Edition,memorabilia,281,2022-11-28,en,nonfoil,paper,False,,2015,,black,False,False,False,True
+Underground Sea,28dee88a-8961-4bf7-8eb2-3d9ae2dab5de,Underground Sea,30a,30th Anniversary Edition,memorabilia,578,2022-11-28,en,nonfoil,paper,False,,1997,,black,False,False,False,True
+Underground Sea,1f35877c-e66c-4ef0-842a-f68cd233ae4b,Underground Sea,3ed,Revised Edition,core,290,1994-04-11,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Underground Sea,434ff57b-0bfd-4c17-ad56-909e72f3e2ee,Underground Sea,ced,Collectors' Edition,memorabilia,286,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Underground Sea,9f99ac99-77c0-4dd2-b7bf-e5d8fa152816,Underground Sea,cei,Intl. Collectors' Edition,memorabilia,286,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Underground Sea,8d4a47d3-75f4-4770-8fbf-735b97811d82,Underground Sea,fbb,Foreign Black Border,core,290,1994-04-11,fr,nonfoil,paper,False,,1993,,black,False,False,False,True
+Underground Sea,ff76ac86-8a8a-47fe-9388-8950ca3e26c3,Underground Sea,lea,Limited Edition Alpha,core,285,1993-08-05,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Underground Sea,5e91ce41-053e-4203-8860-49cbf854cc18,Underground Sea,leb,Limited Edition Beta,core,286,1993-10-04,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Underground Sea,06b453f0-773b-489f-9de8-812b20d4793b,Underground Sea,me2,Masters Edition II,masters,240,2008-09-22,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Underground Sea,7f121e0c-6480-4e48-9e2c-03ce287c5112,Underground Sea,me4,Masters Edition IV,masters,256,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Underground Sea,962719f7-ff8e-480b-985e-bd53a111793b,Underground Sea,olgc,Legacy Championship,memorabilia,2016EU,2016-10-22,en,nonfoil,paper,False,,2015,,black,False,True,False,True
+Underground Sea,f5e659d7-b433-4693-b0dd-3e4ca1fa5893,Underground Sea,prm,Magic Online Promos,promo,43624,2013-01-11,en,foil,mtgo,True,,1997,,black,False,False,False,True
+Underground Sea,068bb15a-fc2d-42a2-859b-837b946d23c0,Underground Sea,sum,Summer Magic / Edgar,core,290,1994-06-21,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Underground Sea,26cee543-6eab-494e-a803-33a5d48d7d74,Underground Sea,vma,Vintage Masters,masters,323,2014-06-16,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,True
+Vedalken Outlander,d75a7314-39f2-4e32-a5b0-ac1761b6d238,Vedalken Outlander,con,Conflux,expansion,132,2009-02-06,en,nonfoil|foil,paper|mtgo,False,,2003,,black,False,False,False,False
+"Vogar, Necropolis Tyrant",42679318-e5c4-4aa4-8097-97552defc8bf,"Vogar, Necropolis Tyrant",gn3,Game Night: Free-for-All,box,3,2022-10-14,en,foil,paper,False,,2015,legendary,black,False,False,False,False
+"Vogar, Necropolis Tyrant",6f8fca40-1f5c-4f93-8c02-b697fa592c11,"Vogar, Necropolis Tyrant",sld,Secret Lair Drop,box,2591,2026-10-12,en,nonfoil|foil,paper,False,universesbeyond,2015,legendary|inverted,borderless,False,False,False,False
+Voyaging Satyr,180773da-dadc-414a-92c6-f4e13c753718,Voyaging Satyr,cn2,Conspiracy: Take the Crown,draft_innovation,195,2016-08-26,en,nonfoil|foil,paper,False,,2015,,black,False,False,False,False
+Voyaging Satyr,fde9c0b4-f9df-4b9e-bf99-c0dbd1666b71,Voyaging Satyr,pio,Pioneer Masters,masters,199,2024-12-10,en,nonfoil,arena,True,,2015,,black,False,False,False,False
+Voyaging Satyr,155ae6c0-5085-45f1-ba9f-508d501fee2c,Voyaging Satyr,ths,Theros,expansion,182,2013-09-27,en,nonfoil|foil,paper|mtgo,False,,2003,,black,False,False,False,False
+Weakstone,46adf48f-99d2-440e-9129-794584c1ea21,Weakstone,atq,Antiquities,expansion,78,1994-03-04,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Weakstone,5029bc71-29bf-47cf-a64b-7ab3d9af39ca,Weakstone,me4,Masters Edition IV,masters,239,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Wheel of Fortune,4407fb95-0ed2-4c95-91b9-09eb52bf537e,Wheel of Fortune,2ed,Unlimited Edition,core,184,1993-12-01,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Wheel of Fortune,3a21478b-aa47-442d-b04b-33db3f9fe529,Wheel of Fortune,30a,30th Anniversary Edition,memorabilia,179,2022-11-28,en,nonfoil,paper,False,,2015,,black,False,False,False,True
+Wheel of Fortune,98d13e16-928c-40ea-bf0a-255c4fc811dc,Wheel of Fortune,30a,30th Anniversary Edition,memorabilia,476,2022-11-28,en,nonfoil,paper,False,,1997,,black,False,False,False,True
+Wheel of Fortune,c14c07d4-6971-483a-add1-f3cdf18feae9,Wheel of Fortune,3ed,Revised Edition,core,185,1994-04-11,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Wheel of Fortune,8faa3dfe-b343-421b-af07-8023436a6ee4,Wheel of Fortune,ced,Collectors' Edition,memorabilia,184,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Wheel of Fortune,4c23fbbc-511c-494b-9a5c-c164b1af6091,Wheel of Fortune,cei,Intl. Collectors' Edition,memorabilia,184,1993-12-10,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Wheel of Fortune,eecdd5a0-f4cf-42da-9570-84ab943e7025,Wheel of Fortune,fbb,Foreign Black Border,core,185,1994-04-11,fr,nonfoil,paper,False,,1993,,black,False,False,False,True
+Wheel of Fortune,a8a47aa2-7274-465a-865b-68fe47d4fa81,Wheel of Fortune,g10,Judge Gift Cards 2010,promo,7,2010-01-01,en,foil,paper,False,judgegift,2003,,black,False,False,False,True
+Wheel of Fortune,67b369c4-faa8-45c8-a1b9-98f228b69682,Wheel of Fortune,lea,Limited Edition Alpha,core,183,1993-08-05,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Wheel of Fortune,9052369f-840f-438e-b86d-e2f8d6339585,Wheel of Fortune,leb,Limited Edition Beta,core,184,1993-10-04,en,nonfoil,paper,False,,1993,,black,False,False,False,True
+Wheel of Fortune,4a7a420a-d924-422a-afd9-81a821ace048,Wheel of Fortune,me4,Masters Edition IV,masters,140,2011-01-10,en,nonfoil|foil,mtgo,True,,1997,,black,False,False,False,True
+Wheel of Fortune,3bb47025-abe1-41c5-aa3f-77e198949f2b,Wheel of Fortune,olep,Oversized League Prizes,memorabilia,7,1997-05-30,en,nonfoil,paper,False,,1997,,black,False,True,False,True
+Wheel of Fortune,4844a4ab-c29b-4152-a6bc-d6130701022d,Wheel of Fortune,prm,Magic Online Promos,promo,36879,2011-09-29,en,foil,mtgo,True,,2003,,black,False,False,False,True
+Wheel of Fortune,3f3c77ad-fce8-4506-90e1-7ef71552a71c,Wheel of Fortune,sum,Summer Magic / Edgar,core,185,1994-06-21,en,nonfoil,paper,False,,1993,,white,False,False,False,True
+Wheel of Fortune,2597050f-6b1b-474e-aa16-33fd154628ca,Wheel of Fortune,vma,Vintage Masters,masters,192,2014-06-16,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,True
+"Xun Yu, Wei Advisor",8f0a25ea-b414-423c-94a6-8a4795d60b46,"Xun Yu, Wei Advisor",ptk,Portal Three Kingdoms,starter,93,1999-05-01,en,nonfoil,paper,False,,1997,,white,False,False,False,False
+"Xun Yu, Wei Advisor",3156d253-e38f-4d2b-b899-6119d9e1cb31,"Xun Yu, Wei Advisor",pz2,Treasure Chest,treasure_chest,65799,2016-11-16,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,False
+Yawgmoth's Will,75d4f6fc-c5cd-416c-aafd-19c2f2c0cd51,Yawgmoth's Will,g07,Judge Gift Cards 2007,promo,3,2007-01-01,en,foil,paper,False,judgegift,2003,,black,False,False,False,True
+Yawgmoth's Will,efda91fa-03b2-4fb4-ae07-b45f6c6d3eab,Yawgmoth's Will,prm,Magic Online Promos,promo,35080,2010-11-04,en,foil,mtgo,True,,2003,,black,False,False,False,True
+Yawgmoth's Will,6d3e3c3a-d351-4d91-8884-312d4b6f540d,Yawgmoth's Will,usg,Urza's Saga,expansion,171,1998-10-12,en,nonfoil,paper|mtgo,False,,1997,,black,False,False,False,True
+Yawgmoth's Will,337239c7-73c4-4e2d-9160-ed26927dea1d,Yawgmoth's Will,vma,Vintage Masters,masters,148,2014-06-16,en,nonfoil|foil,mtgo,True,,2015,,black,False,False,False,True
+Yawgmoth's Will,3425067d-89c6-4ae3-b895-662c4c077101,Yawgmoth's Will,wc00,World Championship Decks 2000,memorabilia,nl171,2000-08-02,en,nonfoil,paper,False,,1997,,gold,False,False,False,True
+Yawgmoth's Will,2d9dd0bc-6169-4fce-96ed-0e929e2902a6,Yawgmoth's Will,wc99,World Championship Decks 1999,memorabilia,js171,1999-08-04,en,nonfoil,paper,False,,1997,,gold,False,False,False,True

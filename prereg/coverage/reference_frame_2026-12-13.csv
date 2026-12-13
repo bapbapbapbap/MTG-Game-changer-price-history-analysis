@@ -1,0 +1,2504 @@
+card_uuid,gf_set_code,card_num,card,subset
+019ce2ef-f11a-7091-94e1-c1cf207b6ec9,SLD,153,Fluttershy,sld-ponies_the_galloping_2
+019ce2ef-f11a-76ab-a29e-0b7e5aa37933,SLD,1537,Applejack,sld-ponies_the_galloping_2
+019ce2ef-f11a-77e6-aea2-80f96e932690,SLD,1540,Rainbow Dash,sld-ponies_the_galloping_2
+019ce2ef-f11a-7bee-af1b-75ba299c7452,SLD,1539,Pinkie Pie,sld-ponies_the_galloping_2
+019ce2ef-f8de-7311-bd6f-e15c0c4f832b,MKM,357,"Aurelia, the Law Above",showcase
+019ce2ef-f8de-7363-a6cf-ed6f717677c4,MKM,317,"Aurelia, the Law Above",showcase
+019ce2ef-f8de-7865-86f7-7b377e51273e,MKM,188,"Aurelia, the Law Above",main_set
+019ce2ef-f8de-7b60-b6bc-8846b0d639b9,MKM,224,"Rakdos, Patron of Chaos",main_set
+019ce2ef-f8de-7c94-9af5-e3f52c5e9359,MKM,369,"Rakdos, Patron of Chaos",showcase
+019ce2ef-f8df-7d10-a635-95d6d87c3f9c,MKM,320,"Rakdos, Patron of Chaos",showcase
+019ce2ef-fb54-7f26-97dd-31fbb3ac8c63,MKM,242,Warleader's Call,main_set
+019ce2ef-fbb4-70db-9fd7-70e5b6abcd18,MKM,259,Commercial District,main_set
+019ce2ef-fbb4-70fe-98f9-c1acd823ea7f,MKM,324,Commercial District,borderless
+019ce2ef-fbb4-7129-9027-b963537699d0,MKM,327,Lush Portico,borderless
+019ce2ef-fbb4-7196-ae13-d229cef67467,MKM,271,Underground Mortuary,main_set
+019ce2ef-fbb4-725e-90c2-1dcfc379e3b9,MKM,344,"Massacre Girl, Known Killer",showcase
+019ce2ef-fbb4-72b5-a5ce-bdea1fe9d681,MKM,332,Undercity Sewers,borderless
+019ce2ef-fbb4-72cd-89fb-aa163a2a9b52,MKM,264,Meticulous Archive,main_set
+019ce2ef-fbb4-7339-a3b5-9f811f2ff4ca,MKM,325,Elegant Parlor,borderless
+019ce2ef-fbb4-73dc-909d-e481dcacd589,MKM,266,Raucous Theater,main_set
+019ce2ef-fbb4-7421-a0d5-aa8b2fc3de15,MKM,333,Underground Mortuary,borderless
+019ce2ef-fbb4-7437-a233-dd29e4dd346c,MKM,268,Shadowy Backstreet,main_set
+019ce2ef-fbb4-74ec-9b50-3df714307c71,MKM,331,Thundering Falls,borderless
+019ce2ef-fbb4-7606-91e3-899b023bd3a6,MKM,326,Hedge Maze,borderless
+019ce2ef-fbb4-764f-918c-cd7d38f8b5cb,MKM,330,Shadowy Backstreet,borderless
+019ce2ef-fbb4-7764-b93e-00f0ae2451fe,MKC,318,"Nelly Borca, Impulsive Accuser",extended_art
+019ce2ef-fbb4-7827-b3b4-ac7dff55ca3a,MKM,270,Undercity Sewers,main_set
+019ce2ef-fbb4-7aae-8694-6edcec7bf83a,MKC,316,"Mirko, Obsessive Theorist",extended_art
+019ce2ef-fbb4-7b20-8918-cca14afc58cb,MKM,328,Meticulous Archive,borderless
+019ce2ef-fbb4-7b47-b861-214bb7a9678c,MKM,263,Lush Portico,main_set
+019ce2ef-fbb4-7cb0-87e7-0afa6e33f7d7,MKM,260,Elegant Parlor,main_set
+019ce2ef-fbb4-7cc9-9fd2-ff7aa33e9f90,MKM,262,Hedge Maze,main_set
+019ce2ef-fbb4-7d32-8a58-bab46a284dc9,MKM,329,Raucous Theater,borderless
+019ce2ef-fbb4-7e7a-9210-6530e3d8d307,MKM,269,Thundering Falls,main_set
+019ce2ef-fbb4-7efb-9887-3bc05e225dac,MKM,121,Crime Novelist,main_set
+019ce2ef-fbb5-7126-85fb-4b2d2737a171,MKM,322,"Trostani, Three Whispers",showcase
+019ce2ef-fbb5-7c65-b60e-d358dd9d4e82,MKM,321,"Teysa, Opulent Oligarch",showcase
+019ce2ef-fbb5-7ee0-b9b2-22b26a44511a,MKM,315,Warleader's Call,showcase
+019ce2ef-fc24-722e-989d-941ffa6efa94,MKM,12,"Delney, Streetwise Lookout",main_set
+019ce2ef-fc24-7405-b8f8-d5a7de935393,MKM,337,"Delney, Streetwise Lookout",showcase
+019ce2ef-fc24-75a3-ac22-7b7316a70355,MKM,323,"Vannifar, Evolved Enigma",showcase
+019ce2ef-fc24-76c4-8e70-62dff9d43bd8,MKM,110,Vein Ripper,main_set
+019ce2ef-fc24-76ff-8f15-bfa7584cab82,MKM,172,The Pride of Hull Clade,main_set
+019ce2ef-fc24-7bac-9f38-dbbb982584be,MKM,352,The Pride of Hull Clade,showcase
+019ce2ef-fc24-7d11-89e4-c7c24f79cd3c,MKM,346,Vein Ripper,showcase
+019ce2ef-fc25-7287-86c1-cc9118bbe64a,MKM,181,Undergrowth Recon,main_set
+019ce2ef-fc25-7570-a08d-77db102f52b4,MKM,414,Doppelgang,extended_art
+019ce2ef-fc25-75f4-9dbb-e170370e4e49,MKM,356,"Anzrag, the Quake-Mole",showcase
+019ce2ef-fc25-76d1-a707-d17116dd35fb,MKM,148,Aftermath Analyst,main_set
+019ce2ef-fc25-7795-9266-2e1065acda5b,MKM,155,Case of the Locked Hothouse,main_set
+019ce2ef-fc25-7b9f-8539-6908c9f58991,MKM,396,Proft's Eidetic Memory,extended_art
+019ce2ef-fc25-7bdc-a4af-d3c13788f199,MKM,151,Archdruid's Charm,main_set
+019ce2ef-fc25-7be9-b21e-610dc27e8a1c,MKM,408,Archdruid's Charm,extended_art
+019ce2ef-fc25-7f2c-9434-da8c48b26f55,MKM,186,"Anzrag, the Quake-Mole",main_set
+019ce2ef-fc25-7fbe-8e43-0e33fbc7182b,MKM,67,Proft's Eidetic Memory,main_set
+019ce2ef-fc25-7ff3-b131-1e90e10a3dbe,MKM,177,Slime Against Humanity,main_set
+019ce2ef-ff58-7729-aa4a-801aca2186c2,MKM,399,Deadly Cover-Up,extended_art
+019ce2ef-ff58-7798-b5af-c8ea1a73c718,MKM,411,Undergrowth Recon,extended_art
+019ce2ef-ffd3-7558-b72b-982521c5c26f,MKM,338,Doorkeeper Thrull,showcase
+019ce2ef-ffd3-7763-a144-4a4471a3607f,MKM,217,Leyline of the Guildpact,main_set
+019ce2ef-ffd3-786f-8e3a-41e5aaa0328f,MKM,342,Forensic Gadgeteer,showcase
+019ce2ef-ffd3-7894-bdc1-b9c90b739711,MKM,13,Doorkeeper Thrull,main_set
+019ce2ef-ffd3-7f1f-ab1c-89551643909b,MKM,418,Leyline of the Guildpact,extended_art
+019ce2ef-ffd3-7ff5-8287-2d14056e389f,MKM,57,Forensic Gadgeteer,main_set
+019ce2f0-0031-7084-842c-b4092802e953,MKM,313,Insidious Roots,showcase
+019ce2f0-0031-750b-9e21-d80dbdfc83a1,MKM,208,Insidious Roots,main_set
+019ce2f0-0032-738b-bc46-8bd7d1e7da4c,MKC,34,Prisoner's Dilemma,main_set
+019ce2f0-0032-74d1-9b4f-2b02d14209b9,MKC,39,On the Trail,main_set
+019ce2f0-0032-78f0-8fc7-823f172eea9b,MKC,43,Take the Bait,main_set
+019ce2f0-0032-794e-a471-04f9c0118a16,MKC,22,Final-Word Phantom,main_set
+019ce2f0-0032-7b3d-8b7a-037a5cf29fa0,MKC,31,Havoc Eater,main_set
+019ce2f0-008a-71ae-9500-052b309028e0,MKC,315,"Marvo, Deep Operative",extended_art
+019ce2f0-008a-726a-b57f-2f165870b21a,MKC,341,Havoc Eater,extended_art
+019ce2f0-008a-7419-82ce-39ffc3221827,MKC,353,Take the Bait,extended_art
+019ce2f0-008a-762c-9464-8022f37216be,MKC,349,On the Trail,extended_art
+019ce2f0-008a-77f5-8c12-5a4ac26b5b10,MKC,312,"Duskana, the Rage Mother",extended_art
+019ce2f0-008a-784b-a1d9-e4f2121be085,MKC,344,Prisoner's Dilemma,extended_art
+019ce2f0-008a-78a4-8432-1ba33d4f9afb,MKC,332,Final-Word Phantom,extended_art
+019ce2f0-008a-7fb9-8ae3-b4489de6e91e,MKC,322,Merchant of Truth,extended_art
+019ce2f0-0412-70d1-90b1-9d31f116efa1,BLB,342,"Lumra, Bellow of the Woods",borderless
+019ce2f0-0412-71e7-b18e-ebb68803e7ce,ACR,225,Altair Ibn-La'Ahad,foil_etched
+019ce2f0-0412-71ff-abed-8a19f5120c5a,BIG,26,Sword of Wealth and Power,main_set
+019ce2f0-0412-724c-850c-40ffe5af5c33,MH3,338,Flare of Cultivation,borderless
+019ce2f0-0412-72f1-a57d-92edf3380502,BIG,90,Nexus of Becoming,extended_art
+019ce2f0-0412-7303-b1a1-78dcdbd79e03,ACR,119,"Cleopatra, Exiled Pharaoh",borderless
+019ce2f0-0412-735b-93e8-31fdb248923b,MH3,384,"Emrakul, the World Anew",retro
+019ce2f0-0412-73b2-93a3-0d534e48dd52,MH3,381,"Emrakul, the World Anew",borderless
+019ce2f0-0412-7401-a2a4-0424935d80dc,ACR,267,Ezio Auditore da Firenze,showcase
+019ce2f0-0412-740a-bf09-5057c10961b2,OTJ,109,"Tinybones, the Pickpocket",main_set
+019ce2f0-0412-743f-ac11-a940390bb8c8,OTJ,296,"Oko, the Ringleader",showcase
+019ce2f0-0412-7515-9092-f3484c3cc935,BLB,336,"Mabel, Heir to Cragflame",showcase
+019ce2f0-0412-7542-9a87-cba5335eafd3,ACR,203,Ezio Auditore da Firenze,foil_etched
+019ce2f0-0412-7614-bf5b-65e79f29e55c,BIG,25,Nexus of Becoming,main_set
+019ce2f0-0412-77a8-8b78-6ce9ac4027b8,ACR,20,Leonardo da Vinci,main_set
+019ce2f0-0412-77bd-b08e-181a4ef22f3f,ACR,113,Ezio Auditore da Firenze,borderless
+019ce2f0-0412-77ce-a878-bef8014d8a3a,MH3,237,"Ajani, Nacatl Pariah",main_set
+019ce2f0-0412-77eb-9d95-f9d873ddbd0f,ACR,118,Leonardo da Vinci,borderless
+019ce2f0-0412-7957-88bd-b67e0ba14354,BLB,183,"Lumra, Bellow of the Woods",main_set
+019ce2f0-0412-7969-bd8e-85ce9c363fc7,MH3,199,Psychic Frog,main_set
+019ce2f0-0412-7a05-8c2b-1540d1821cd2,ACR,268,Altair Ibn-La'Ahad,showcase
+019ce2f0-0412-7a6e-903c-a7c7f9d8c6d0,OTJ,290,"Tinybones, the Pickpocket",showcase
+019ce2f0-0412-7a7b-ab3e-0c767bb8d236,BLB,293,"Lumra, Bellow of the Woods",showcase
+019ce2f0-0412-7aeb-8adc-7c9f61fafc6e,BIG,91,Sword of Wealth and Power,extended_art
+019ce2f0-0412-7b4f-8897-6ce5a25d5361,OTJ,319,"Fblthp, Lost on the Range",extended_art
+019ce2f0-0412-7b98-89eb-f5c8028ff094,OTJ,305,"Oko, the Ringleader",borderless
+019ce2f0-0412-7bed-b7dd-e8b4cab64766,MH3,6,"Emrakul, the World Anew",main_set
+019ce2f0-0412-7c1f-b9fb-4eec24379355,OTJ,332,Hell to Pay,extended_art
+019ce2f0-0412-7cbb-b2fb-9fb67e2b2be4,MH3,344,Psychic Frog,borderless
+019ce2f0-0412-7cdc-afe8-ec2b22f8c041,MH3,425,Flare of Cultivation,retro
+019ce2f0-0412-7d8c-a79c-88971b201fe5,MH3,442,"Ajani, Nacatl Pariah",borderless
+019ce2f0-0412-7de6-afe4-a30503872668,MH3,433,Psychic Frog,retro
+019ce2f0-04e4-7018-ae45-a39009e67836,OTC,3,"Stella Lee, Wild Card",main_set
+019ce2f0-04e4-7051-9132-7cca7364f45f,BIG,28,Transmutation Font,main_set
+019ce2f0-04e4-7095-8dc2-aceb2121eb79,OTJ,226,"Rakdos, the Muscle",main_set
+019ce2f0-04e4-7097-b1df-6f8184f4eb0a,OTJ,306,Jace Reawakened,borderless
+019ce2f0-04e4-7111-9969-54f4d2879af2,OTJ,271,Jace Reawakened,main_set
+019ce2f0-04e4-71f1-bb10-757a6b585d5d,OTC,1,"Gonti, Canny Acquisitor",main_set
+019ce2f0-04e4-72f6-95cf-54fd2b6f03ff,OTJ,288,"Gisa, the Hellraiser",showcase
+019ce2f0-04e4-7488-8c25-d9a9536d701d,OTJ,89,"Gisa, the Hellraiser",main_set
+019ce2f0-04e4-74c3-afc8-0262fd5b8c31,OTJ,213,"Kellan, the Kid",main_set
+019ce2f0-04e4-750c-aa76-b5fe47476466,OTJ,294,"Kellan, the Kid",showcase
+019ce2f0-04e4-764b-bb60-f14bc8770103,OTJ,146,Slickshot Show-Off,main_set
+019ce2f0-04e4-76c0-8b61-263c014c4b5e,OTJ,299,"Vraska, the Silencer",showcase
+019ce2f0-04e4-76e3-9254-06727908f3e8,OTJ,125,Great Train Heist,main_set
+019ce2f0-04e4-779d-8386-29bcd0383681,BIG,3,Oltec Matterweaver,main_set
+019ce2f0-04e4-78b8-a64d-cd08f4423b0d,BIG,20,Vaultborn Tyrant,main_set
+019ce2f0-04e4-7a74-9b8f-595dcc05c25a,OTJ,91,Insatiable Avarice,main_set
+019ce2f0-04e4-7b13-a2c4-c20da5bb8431,OTJ,312,Final Showdown,extended_art
+019ce2f0-04e4-7bf3-acd1-5e329ab0a017,BIG,93,Transmutation Font,extended_art
+019ce2f0-04e4-7c43-9f23-a1974d8a5c86,OTJ,206,"The Gitrog, Ravenous Ride",main_set
+019ce2f0-04e4-7c84-83e3-4c9f1a7f9160,OTJ,297,"Rakdos, the Muscle",showcase
+019ce2f0-04e4-7cc2-951a-2233de4a289c,OTJ,11,Final Showdown,main_set
+019ce2f0-04e4-7ce1-bb3b-a06ebf54d41a,OTJ,237,"Vraska, the Silencer",main_set
+019ce2f0-04e4-7d7d-b9a1-11cdcdd249f4,OTC,2,"Olivia, Opulent Outlaw",main_set
+019ce2f0-04e4-7da4-b00c-d6c0cdd31125,OTJ,320,The Key to the Vault,extended_art
+019ce2f0-04e4-7e67-a560-626519d47e53,OTJ,243,Lavaspur Boots,main_set
+019ce2f0-04e4-7ec4-b335-3329bb5afaf4,OTJ,133,"Magda, the Hoardmaster",main_set
+019ce2f0-04e4-7f46-b957-84437f2b8034,BIG,68,Oltec Matterweaver,extended_art
+019ce2f0-04e5-725c-b943-101da92f92b0,OTJ,328,Tinybones Joins Up,extended_art
+019ce2f0-04e5-72e1-9fba-25bd5ea34297,OTJ,334,"Magda, the Hoardmaster",extended_art
+019ce2f0-04e5-789b-a8df-bd5c392028ac,OTJ,340,Freestrider Lookout,extended_art
+019ce2f0-04e5-7add-92a8-620573a7390b,OTJ,352,"The Gitrog, Ravenous Ride",extended_art
+019ce2f0-04e5-7b43-b38b-7fdde69bce07,OTJ,335,Slickshot Show-Off,extended_art
+019ce2f0-04e5-7c31-9dcd-b8087550a65e,OTJ,331,Great Train Heist,extended_art
+019ce2f0-0542-7021-86a7-5598ecb45267,OTJ,252,Arid Archway,main_set
+019ce2f0-0542-70b3-a5e4-49d1fec77fdc,OTJ,325,Insatiable Avarice,extended_art
+019ce2f0-0542-717c-94b8-4ea7c04dfa08,OTJ,338,"Bristly Bill, Spine Sower",extended_art
+019ce2f0-0542-72bb-8882-7be6578a6ff9,OTJ,75,Three Steps Ahead,main_set
+019ce2f0-0542-7393-953f-6135cabb6a7b,OTJ,366,Vraska Joins Up,extended_art
+019ce2f0-0542-741b-89d7-8d6af3908cdd,OTJ,15,High Noon,main_set
+019ce2f0-0542-748e-8f1b-7a178e8c36cf,OTJ,157,"Bristly Bill, Spine Sower",main_set
+019ce2f0-0542-74d0-b01a-b1205639f757,OTJ,314,High Noon,extended_art
+019ce2f0-0542-754c-ba83-d57605654010,OTJ,228,"Roxanne, Starfall Savant",main_set
+019ce2f0-0542-7735-87f9-1e25f54735be,OTJ,309,Aven Interrupter,extended_art
+019ce2f0-0542-7781-814e-f35ed51b2b7b,OTJ,317,Double Down,extended_art
+019ce2f0-0542-7b5a-9e58-afcf66e08fcc,OTJ,93,Lively Dirge,main_set
+019ce2f0-0542-7b94-965b-43d6b1a6178f,BIG,85,Vaultborn Tyrant,extended_art
+019ce2f0-0543-703a-9b6a-e33a73ecbfe1,OTJ,349,"Bonny Pall, Clearcutter",extended_art
+019ce2f0-0543-71c3-a2f8-64f210c257ba,OTJ,4,Aven Interrupter,main_set
+019ce2f0-0543-73fe-abff-83c06a65205c,OTJ,88,Forsaken Miner,main_set
+019ce2f0-0543-762f-b968-0482781806e0,OTJ,50,"Geralf, the Fleshwright",main_set
+019ce2f0-0543-7861-ac60-7f79ab8a16e8,OTJ,287,"Geralf, the Fleshwright",showcase
+019ce2f0-0543-79ba-ac92-a0c6cc29adb9,OTJ,345,Smuggler's Surprise,extended_art
+019ce2f0-0543-79de-b998-95d2f01d6425,OTJ,173,Outcaster Trailblazer,main_set
+019ce2f0-0543-7bd5-bec4-5da3549f6d07,OTJ,323,Three Steps Ahead,extended_art
+019ce2f0-0543-7cbe-b3af-8b67a6d10316,OTJ,180,Smuggler's Surprise,main_set
+019ce2f0-0543-7e18-a152-d71e8b672830,OTJ,343,Outcaster Trailblazer,extended_art
+019ce2f0-0543-7f6c-b8d9-9e0d0861f0d5,OTJ,348,Assimilation Aegis,extended_art
+019ce2f0-059e-7203-8e0e-f8a13e3ffc83,OTJ,327,Rush of Dread,extended_art
+019ce2f0-059e-738f-a2c8-f8cbbd0147bf,OTJ,344,Railway Brawler,extended_art
+019ce2f0-059e-77ac-93fb-78f989df1b08,OTJ,175,Railway Brawler,main_set
+019ce2f0-059e-7d6d-9b3a-6164a66f1220,OTJ,355,Laughing Jasper Flint,extended_art
+019ce2f0-059e-7efb-b51c-c546ca160bed,OTJ,362,"Roxanne, Starfall Savant",extended_art
+019ce2f0-059e-7f7d-94ba-cc4a81cb347a,OTJ,351,"Ghired, Mirror of the Wilds",extended_art
+019ce2f0-059f-73a0-ba5f-5d21f27942e9,OTJ,310,Claim Jumper,extended_art
+019ce2f0-059f-7404-bc1a-3c022214250b,OTJ,142,Return the Favor,main_set
+019ce2f0-059f-76eb-9dc6-95c623fe5793,OTJ,211,"Kambal, Profiteering Mayor",main_set
+019ce2f0-059f-7856-b81f-c7b3509e979b,OTJ,353,"Kambal, Profiteering Mayor",extended_art
+019ce2f0-059f-792c-96c6-5ef0328776b9,OTJ,167,Goldvein Hydra,main_set
+019ce2f0-059f-7e5c-9aa3-c902dc5c9853,OTJ,358,"Obeka, Splitter of Seconds",extended_art
+019ce2f0-059f-7faa-813c-1d9a989df326,OTJ,191,Annie Joins Up,main_set
+019ce2f0-060f-724e-a838-d32aa0a03c2d,OTJ,360,Rakdos Joins Up,extended_art
+019ce2f0-060f-73b1-92bb-ab52164ef5fe,OTJ,341,Goldvein Hydra,extended_art
+019ce2f0-060f-7e96-ac62-3c00668182d6,OTJ,347,Annie Joins Up,extended_art
+019ce2f0-0610-7067-9823-3132cbbfec51,BIG,74,Harvester of Misery,extended_art
+019ce2f0-0610-70a1-8452-00aafee1f183,BIG,9,Harvester of Misery,main_set
+019ce2f0-0610-7156-91d5-2dc2cca9cedb,BIG,12,Legion Extruder,main_set
+019ce2f0-0610-7281-8b31-d5bc7f6d8335,BIG,14,Molten Duplication,main_set
+019ce2f0-0610-74c6-809d-7ea00f1ef7e7,BIG,79,Molten Duplication,extended_art
+019ce2f0-0610-760f-98e0-b80790e58147,BIG,22,Pest Control,main_set
+019ce2f0-0610-773f-851c-45d7091511e9,BIG,18,Omenpath Journey,main_set
+019ce2f0-0610-7773-a8f7-6a9bc9a13cba,BIG,83,Omenpath Journey,extended_art
+019ce2f0-0610-787d-bae1-b8cfd8beb77f,BIG,82,Bristlebud Farmer,extended_art
+019ce2f0-0610-78e4-93b5-4cabd023e873,BIG,24,Lotus Ring,main_set
+019ce2f0-0610-78f4-bcdd-d272d3e5de46,BIG,5,Esoteric Duplicator,main_set
+019ce2f0-0610-7943-be96-d0f768a3d1ae,BIG,30,Tarnation Vista,main_set
+019ce2f0-0610-79e3-8834-18f5555f7582,BIG,88,Lost Jitte,extended_art
+019ce2f0-0610-79f9-8638-1010709d5ac4,BIG,70,Esoteric Duplicator,extended_art
+019ce2f0-0610-7b2e-a1a9-12674c302113,BIG,7,Worldwalker Helm,main_set
+019ce2f0-0610-7b49-a4b9-d1f7c67d87ee,BIG,6,Simulacrum Synthesizer,main_set
+019ce2f0-0610-7c05-9576-f3d43970a2cc,BIG,72,Worldwalker Helm,extended_art
+019ce2f0-0610-7eab-b786-b55b37470948,BIG,86,"Loot, the Key to Everything",extended_art
+019ce2f0-0610-7f10-aa46-1f3555b078c6,BIG,87,Pest Control,extended_art
+019ce2f0-0666-7b6c-8729-0b97829ed145,BIG,71,Simulacrum Synthesizer,extended_art
+019ce2f0-0667-7118-bf7c-08313364f1e7,OTC,33,Savvy Trader,main_set
+019ce2f0-0667-71d7-846b-f6d340b0c359,BIG,77,Legion Extruder,extended_art
+019ce2f0-0667-71f0-8504-3c3bac44d76a,OTC,31,Dune Chanter,main_set
+019ce2f0-0667-7263-a6eb-513d3e742540,OTC,27,Elemental Eruption,main_set
+019ce2f0-0667-7269-a750-27ea6e23b250,OTC,23,Thieving Varmint,main_set
+019ce2f0-0667-73a6-bb80-24028c0ef607,BIG,89,Lotus Ring,extended_art
+019ce2f0-0667-73c9-89c8-465cc9bfa30c,OTC,40,Cactus Preserve,main_set
+019ce2f0-0667-7528-8218-f1f30b9e90b7,OTC,45,Angel of Indemnity,extended_art
+019ce2f0-0667-7673-9e8f-7b4f22cbd85b,BIG,16,Ancient Cornucopia,main_set
+019ce2f0-0667-769f-a6f8-358dfc92c714,OTC,18,Back in Town,main_set
+019ce2f0-0667-773a-a873-77af238e32ea,BIG,81,Ancient Cornucopia,extended_art
+019ce2f0-0667-777c-8492-a9b40937c6d3,OTC,11,Sand Scout,main_set
+019ce2f0-0667-778c-a6cb-9bb32fb3225f,OTC,68,Rumbleweed,extended_art
+019ce2f0-0667-783b-98b2-d077fe31f9fb,OTC,9,Angel of Indemnity,main_set
+019ce2f0-0667-78d7-94ca-bb876cc76eca,OTC,32,Rumbleweed,main_set
+019ce2f0-0667-791b-943a-a506a0dec1c7,BIG,11,Generous Plunderer,main_set
+019ce2f0-0667-79bc-96f8-38b83d696c6f,OTC,47,Sand Scout,extended_art
+019ce2f0-0667-79ed-bb09-51663e6b1b43,OTC,13,Arcane Heist,main_set
+019ce2f0-0667-7a52-beba-6569a3b35b94,OTC,22,Orochi Soul-Reaver,main_set
+019ce2f0-0667-7b3b-8a32-930568ac386e,OTC,17,Thunderclap Drake,main_set
+019ce2f0-0667-7b4d-ba1f-3bcadf111f00,OTC,16,Smirking Spelljacker,main_set
+019ce2f0-0667-7b55-9ffc-ce4af8b8fc74,BIG,76,Generous Plunderer,extended_art
+019ce2f0-0667-7d1e-9907-635b0831976d,OTC,38,Dream-Thief's Bandana,main_set
+019ce2f0-0667-7d37-9521-40cbb7bd1c98,OTC,34,Tower Winder,main_set
+019ce2f0-0667-7d88-9f4e-3ff374ca1126,BIG,29,Fomori Vault,main_set
+019ce2f0-0667-7e94-880e-c2ed3ca4e991,OTC,76,Cactus Preserve,extended_art
+019ce2f0-0667-7f1b-aadf-4a489abf9e5e,OTC,21,Heartless Conscription,main_set
+019ce2f0-0668-7456-b7a5-d1b3705263c9,BIG,66,Collector's Cage,extended_art
+019ce2f0-0668-7864-9dcd-98040c3cdce3,BIG,73,Greed's Gambit,extended_art
+019ce2f0-0668-7c4a-a0a4-0597e30abb86,BIG,23,Lost Jitte,main_set
+019ce2f0-0668-7ce7-996c-19c5038a3633,BIG,75,Hostile Investigator,extended_art
+019ce2f0-0668-7f43-a8aa-eaf39a23edf8,OTC,37,Bounty Board,main_set
+019ce2f0-0668-7f9f-8408-e18fdc475356,BIG,84,Sandstorm Salvager,extended_art
+019ce2f0-06c4-71b9-b76c-3dea3dc24b26,OTC,57,Heartless Conscription,extended_art
+019ce2f0-06c4-75d2-8f4b-8c71f5d755c7,OTC,49,Arcane Heist,extended_art
+019ce2f0-06c4-784c-ae7e-080942c8e97b,OTC,54,Back in Town,extended_art
+019ce2f0-06c4-7aa1-9c9d-d9bfcb18053b,OTC,52,Smirking Spelljacker,extended_art
+019ce2f0-06c4-7b0f-95a6-d97cd5924df8,OTC,53,Thunderclap Drake,extended_art
+019ce2f0-06c4-7c7d-aa33-bfddc678aafa,OTC,58,Orochi Soul-Reaver,extended_art
+019ce2f0-06c4-7cf1-803a-818fbce21006,BIG,95,Tarnation Vista,extended_art
+019ce2f0-06c4-7ef9-a21a-0826d4274d31,BIG,94,Fomori Vault,extended_art
+019ce2f0-06c5-70de-802f-6041d0dd16b4,OTC,44,"Vihaan, Goldwaker",extended_art
+019ce2f0-06c5-73a6-bf52-80b78fc858fa,OTC,63,Elemental Eruption,extended_art
+019ce2f0-06c5-7533-85e0-72ffe25e0f9f,OTC,67,Dune Chanter,extended_art
+019ce2f0-06c5-794b-80a2-0994ad2b9a2a,OTC,41,"Eris, Roar of the Storm",extended_art
+019ce2f0-06c5-795f-ad84-e92c0a66ef75,OTC,73,Bounty Board,extended_art
+019ce2f0-06c5-7c1b-af85-000798814b71,OTC,70,Tower Winder,extended_art
+019ce2f0-06c5-7cad-96c1-51e64333e2c9,OTC,42,Felix Five-Boots,extended_art
+019ce2f0-06c5-7dac-a085-8cc657590440,OTC,59,Thieving Varmint,extended_art
+019ce2f0-06c5-7e7f-9978-bcfc616943be,OTC,69,Savvy Trader,extended_art
+019ce2f0-06c6-738f-ada5-9a317684306e,OTC,74,Dream-Thief's Bandana,extended_art
+019ce2f0-0723-7e0d-8a36-85ed4a076ff4,MH3,326,Flare of Denial,borderless
+019ce2f0-0723-7e4a-b6b5-e060780c99da,MH3,400,Flare of Denial,retro
+019ce2f0-0723-7fc5-864f-423c074b4428,MH3,62,Flare of Denial,main_set
+019ce2f0-0724-7067-a11f-cf03ca0b3dc3,MH3,406,Chthonian Nightmare,retro
+019ce2f0-0724-7100-95ff-280817505be4,MH3,388,Nulldrifter,retro
+019ce2f0-0724-737a-b603-a24aac97411d,MH3,330,Chthonian Nightmare,borderless
+019ce2f0-0724-7478-83c7-a7d2318fd642,M3C,113,Siege-Gang Lieutenant,main_set
+019ce2f0-0724-7539-9aa9-e2d435c7c8d4,MH3,460,Wight of the Reliquary,extended_art
+019ce2f0-0724-75bb-98bc-a8c7e2cb5276,MH3,362,"Herigast, Erupting Nullkite",borderless
+019ce2f0-0724-761d-ac5b-d0b1fea37a06,MH3,364,"Phelia, Exuberant Shepherd",borderless
+019ce2f0-0724-7649-aa09-0ed8588f9b90,MH3,233,Ugin's Labyrinth,main_set
+019ce2f0-0724-7972-8cb6-a7d1c0414f94,MH3,359,Ugin's Labyrinth,borderless
+019ce2f0-0724-7a04-bb4e-f07e7ce8cf04,MH3,103,Nethergoyf,main_set
+019ce2f0-0724-7a5c-8de8-eae3fe1e080e,MH3,234,Urza's Cave,main_set
+019ce2f0-0724-7ae4-937d-9b0bdb96b954,MH3,462,Winter Moon,extended_art
+019ce2f0-0724-7d57-a5fc-533cdcd2e8d4,MH3,40,"Phelia, Exuberant Shepherd",main_set
+019ce2f0-0724-7d58-a801-45970d54f86b,MH3,454,Nethergoyf,extended_art
+019ce2f0-0724-7e14-a574-e5b4bf7f9041,M3C,132,Planar Nexus,main_set
+019ce2f0-07fd-7095-988c-715385256195,MH3,26,Flare of Fortitude,main_set
+019ce2f0-07fd-7174-9c2b-6d273efab4ea,MH3,169,Six,main_set
+019ce2f0-07fd-7435-aac4-067a9875fb2b,MH3,10,"Kozilek, the Broken Reality",main_set
+019ce2f0-07fd-743b-964a-4fd9d49440df,MH3,15,"Ulamog, the Defiler",main_set
+019ce2f0-07fd-74a6-a1ee-eb1ac731b4d0,MH3,320,Echoes of Eternity,borderless
+019ce2f0-07fd-76f0-b151-1b79e05525a5,MH3,95,Flare of Malice,main_set
+019ce2f0-07fd-77dd-98b9-880e403bb1ff,MH3,4,Echoes of Eternity,main_set
+019ce2f0-07fd-7ac2-9d43-bbf21320b01e,MH3,119,Flare of Duplication,main_set
+019ce2f0-07fe-7050-a905-17d145260575,MH3,245,Sorin of House Markov,main_set
+019ce2f0-07fe-712c-a188-d7dfccbe3293,MH3,329,Volatile Stormdrake,borderless
+019ce2f0-07fe-7147-825e-870e2bac9c3c,MH3,404,Volatile Stormdrake,retro
+019ce2f0-07fe-75c1-8191-c240d63a9731,MH3,149,"Eladamri, Korvecdal",main_set
+019ce2f0-07fe-77e0-a8d9-30f7552d5f1c,MH3,250,Disciple of Freyalise,main_set
+019ce2f0-07fe-789a-a1e5-f55145dad5fa,MH3,423,"Eladamri, Korvecdal",retro
+019ce2f0-07fe-7938-b7a8-5d643400ead0,MH3,369,"Eladamri, Korvecdal",borderless
+019ce2f0-07fe-7b7e-8c5f-84aff0621678,MH3,446,"Grist, Voracious Larva",borderless
+019ce2f0-07fe-7ba4-a484-112477e22db2,MH3,239,Witch Enchanter,main_set
+019ce2f0-07fe-7d48-989f-2b56af5d56e2,MH3,444,Sorin of House Markov,borderless
+019ce2f0-07fe-7d77-90b5-9ebd261548c5,MH3,443,"Tamiyo, Inquisitive Student",borderless
+019ce2f0-07fe-7d78-acf7-344f57d8e82e,MH3,242,"Tamiyo, Inquisitive Student",main_set
+019ce2f0-07fe-7fa7-a9d8-85eeeb0d143c,MH3,445,"Ral, Monsoon Mage",borderless
+019ce2f0-0860-7d50-882a-199f1ea23885,MH3,457,Detective's Phoenix,extended_art
+019ce2f0-0861-7024-9bf6-ba59f5c41629,MH3,389,"Ulamog, the Defiler",retro
+019ce2f0-0861-72a7-9e1d-9e2b1ce18695,MH3,408,Flare of Malice,retro
+019ce2f0-0861-732e-b08d-e8d4c2ac6f53,MH3,331,Flare of Malice,borderless
+019ce2f0-0861-7364-9737-1353e559a26a,MH3,383,"Ulamog, the Defiler",borderless
+019ce2f0-0861-7377-bc13-4fee63cc5929,MH3,324,White Orchid Phantom,borderless
+019ce2f0-0861-743c-80a5-0be909f4785a,MH3,382,"Kozilek, the Broken Reality",borderless
+019ce2f0-0861-752e-a695-e24a2d6e06a6,MH3,391,Flare of Fortitude,retro
+019ce2f0-0861-75e0-af3d-617596ff4ba9,MH3,416,Flare of Duplication,retro
+019ce2f0-0861-76b9-8c0d-2b7a2d912478,MH3,386,"Kozilek, the Broken Reality",retro
+019ce2f0-0861-792a-b9f1-bd8a2812970c,MH3,333,Flare of Duplication,borderless
+019ce2f0-0861-7a54-92db-44a0a6fa3dec,MH3,321,Flare of Fortitude,borderless
+019ce2f0-0861-7ae9-a714-490983f68054,MH3,247,"Ral, Monsoon Mage",main_set
+019ce2f0-0861-7e1d-94c8-91fda557947d,MH3,370,Six,borderless
+019ce2f0-0861-7ed8-b2e0-c7c4e0733f20,MH3,251,"Grist, Voracious Larva",main_set
+019ce2f0-0861-7f4d-96b2-39ae2911b652,MH3,396,White Orchid Phantom,retro
+019ce2f0-0861-7fe5-b8dd-759286d202c9,MH3,430,Six,retro
+019ce2f0-0862-70b2-8b22-315fad869229,MH3,378,The Necrobloom,borderless
+019ce2f0-0862-7489-997c-4be56b5aa253,MH3,256,Revitalizing Repast,main_set
+019ce2f0-0862-74e6-92b9-cd1fe2d95f43,MH3,49,Wrath of the Skies,main_set
+019ce2f0-0862-7651-ac88-99844575dcd3,MH3,63,Harbinger of the Seas,main_set
+019ce2f0-0862-7d17-8eb3-39f6913df7bd,MH3,90,Emperor of Bones,main_set
+019ce2f0-0862-7f8c-b4f5-841d620fd248,MH3,147,Collective Resistance,main_set
+019ce2f0-08c5-702a-8725-c36645773eb0,MH3,327,Strix Serenade,borderless
+019ce2f0-08c5-720e-805c-a94f086f76ea,MH3,379,"Phlage, Titan of Fire's Fury",borderless
+019ce2f0-08c5-7281-bdd9-d4b1354a2c37,MH3,410,Marionette Apprentice,retro
+019ce2f0-08c5-728e-91f3-f435d965a84b,MH3,230,Spymaster's Vault,main_set
+019ce2f0-08c5-75e1-8bf1-541ecbd15b0f,MH3,100,Marionette Apprentice,main_set
+019ce2f0-08c5-76e4-9aae-7290c02a8f02,MH3,244,Fell the Profane,main_set
+019ce2f0-08c5-7922-9ae4-9ea935966084,MH3,241,Sink into Stupor,main_set
+019ce2f0-08c5-79f4-9fb6-0a98fc83f1e4,MH3,71,Strix Serenade,main_set
+019ce2f0-08c5-7b86-a854-1cccc543ac75,MH3,209,Disruptor Flute,main_set
+019ce2f0-08c5-7c62-bc46-aed56c9a5228,MH3,358,Spymaster's Vault,borderless
+019ce2f0-08c5-7fb9-bd58-f25069e0056a,MH3,110,Warren Soultrader,main_set
+019ce2f0-08c6-7015-9e0c-5d9710a17f08,MH3,170,Sowing Mycospawn,main_set
+019ce2f0-08c6-712b-b4da-1b997c623a83,MH3,332,Warren Soultrader,borderless
+019ce2f0-08c6-7136-9694-2eadf452d683,MH3,461,Disruptor Flute,extended_art
+019ce2f0-08c6-713d-b638-252422fa8a90,MH3,197,"Phlage, Titan of Fire's Fury",main_set
+019ce2f0-08c6-71e7-8835-5fba893c9d1c,MH3,11,Kozilek's Command,main_set
+019ce2f0-08c6-75e6-bd45-e45f8830cea2,MH3,397,Wrath of the Skies,retro
+019ce2f0-08c6-75f6-b536-47654a1c17e2,MH3,325,Wrath of the Skies,borderless
+019ce2f0-08c6-775b-aa00-47e972e5d919,MH3,102,Necrodominance,main_set
+019ce2f0-08c6-77c2-bc0f-00fb23bc7f80,MH3,152,Fanatic of Rhonas,main_set
+019ce2f0-08c6-77e6-ad7a-94c07ddbcc95,MH3,448,Guide of Souls,extended_art
+019ce2f0-08c6-79bc-a73c-153e48a9cd72,MH3,228,Shifting Woodland,main_set
+019ce2f0-08c6-7a00-860c-79aee4f7a6c9,MH3,340,Sowing Mycospawn,borderless
+019ce2f0-08c6-7a66-a079-0f426431ea39,MH3,367,"Ashling, Flame Dancer",borderless
+019ce2f0-08c6-7ad5-9789-eaeec2c3f672,MH3,451,Harbinger of the Seas,extended_art
+019ce2f0-08c6-7af1-a496-0d4672b29efa,MH3,357,Shifting Woodland,borderless
+019ce2f0-08c6-7c11-b5c7-d1b48389dfa0,MH3,453,Emperor of Bones,extended_art
+019ce2f0-08c6-7ce6-87db-8261d6a0f943,MH3,414,Warren Soultrader,retro
+019ce2f0-08c6-7dee-90ec-c6be9e191f75,MH3,115,"Ashling, Flame Dancer",main_set
+019ce2f0-08c6-7fab-aff2-7c508bd1ff7a,MH3,29,Guide of Souls,main_set
+019ce2f0-08c6-7fe0-8f2a-52861d447877,MH3,411,Necrodominance,retro
+019ce2f0-0935-7020-85b6-0d8ba24e3618,MH3,243,Boggart Trawler,main_set
+019ce2f0-0935-7193-a567-9741906696ab,MH3,449,Amphibian Downpour,extended_art
+019ce2f0-0935-71d3-b515-2924049e69e4,MH3,51,Amphibian Downpour,main_set
+019ce2f0-0935-7456-8295-b03e83d95800,MH3,334,Party Thrasher,borderless
+019ce2f0-0935-751e-9efe-1d99f03d3786,MH3,171,Springheart Nantuko,main_set
+019ce2f0-0935-7695-85f2-7e04b6a3681d,MH3,341,Springheart Nantuko,borderless
+019ce2f0-0935-7825-b506-e9e7149ab110,MH3,212,Vexing Bauble,main_set
+019ce2f0-0935-784e-8522-5318ffa58384,MH3,146,Birthing Ritual,main_set
+019ce2f0-0935-7880-97c1-0fb7245a4d47,MH3,337,Birthing Ritual,borderless
+019ce2f0-0935-7f08-96ef-654afdc6f758,MH3,54,Consign to Memory,main_set
+019ce2f0-0935-7f78-9298-6f5befd2e025,MH3,107,Ripples of Undeath,main_set
+019ce2f0-0936-71ca-b8b6-cfddb3357bc9,MH3,322,Ocelot Pride,borderless
+019ce2f0-0936-7284-b52e-ac467af75898,MH3,328,Ugin's Binding,borderless
+019ce2f0-0936-7297-942a-b8689bdf2838,MH3,458,Fanatic of Rhonas,extended_art
+019ce2f0-0936-7413-8a94-5045708c46f9,MH3,415,"Ashling, Flame Dancer",retro
+019ce2f0-0936-74e0-95b8-84ab4e5c09e3,MH3,459,Invert Polarity,extended_art
+019ce2f0-0936-7522-91d2-924671cb523a,MH3,455,Ripples of Undeath,extended_art
+019ce2f0-0936-7765-b115-225466a3cda9,MH3,394,Ocelot Pride,retro
+019ce2f0-0936-7809-a6c0-c28403d73061,MH3,59,Dreamtide Whale,main_set
+019ce2f0-0936-780b-9c54-40eb67534b50,MH3,38,Ocelot Pride,main_set
+019ce2f0-0936-7d0a-a5f9-64a04f40fd57,MH3,450,Dreamtide Whale,extended_art
+019ce2f0-0936-7ec8-b64c-2f5fa35d6ae5,MH3,240,Hydroelectric Specimen,main_set
+019ce2f0-0937-7058-bd14-98465873a927,M3C,40,Hourglass of the Lost,extended_art
+019ce2f0-0937-7739-be5a-bf174000c1d5,MH3,7,Glaring Fleshraker,main_set
+019ce2f0-0937-7acc-9926-0997c0a21136,M3C,75,Sphinx of the Revelation,extended_art
+019ce2f0-0937-7ce1-ba7e-6e0f23fcf654,MH3,214,Archway of Innovation,main_set
+019ce2f0-0937-7d2d-b7f2-1aa0a735220f,MH3,354,Monumental Henge,borderless
+019ce2f0-0937-7ee7-ad84-c1d212caf604,MH3,350,Archway of Innovation,borderless
+019ce2f0-0996-70dc-9c53-54d8c1d83f70,M3C,63,Chittering Dispatcher,main_set
+019ce2f0-0996-7224-90af-0531d7e174cd,M3C,35,Selective Obliteration,main_set
+019ce2f0-0996-73cc-9dec-ef9f0b1a26a6,MH3,246,Pinnacle Monk,main_set
+019ce2f0-0996-74ba-b1a2-52ac5ed70eb5,M3C,36,Spawnbed Protector,main_set
+019ce2f0-0996-7662-8817-2ca1dda4650d,M3C,46,Benthic Anomaly,main_set
+019ce2f0-0996-7949-a5c8-1ef5c4230fa2,M3C,33,Eldritch Immunity,main_set
+019ce2f0-0996-7a17-a2b4-dfb631250695,M3C,32,Eldrazi Confluence,main_set
+019ce2f0-0996-7a33-a1cc-fcfa06b274fe,MH3,351,Arena of Glory,borderless
+019ce2f0-0996-7d89-b113-08fe0b1d336a,MH3,215,Arena of Glory,main_set
+019ce2f0-0996-7dd5-8478-2a3b8b9964c7,M3C,38,Ulamog's Dreadsire,main_set
+019ce2f0-0997-71bf-b166-96f8168f6dea,M3C,131,Lazotep Quarry,main_set
+019ce2f0-0997-75c4-ae91-2151bdaa0a69,M3C,130,Horizon of Progress,main_set
+019ce2f0-0997-7a83-9b2e-bf7b7fa97064,MH3,405,Accursed Marauder,retro
+019ce2f0-0997-7d25-adc5-5bc10b31faff,M3C,47,Copy Land,extended_art
+019ce2f0-0997-7d9c-8e63-d4136aab456c,M3C,134,Talon Gates of Madara,main_set
+019ce2f0-09f1-70f0-854d-a42ca1519ecd,M3C,50,Barrowgoyf,extended_art
+019ce2f0-09f1-714c-b97b-c11e1fbce67c,M3C,60,Sawhorn Nemesis,extended_art
+019ce2f0-09f1-7199-929e-480cb07ac01e,M3C,59,Pyrogoyf,extended_art
+019ce2f0-09f1-72ba-b632-10b03147a72e,M3C,79,Lazotep Quarry,extended_art
+019ce2f0-09f1-78a9-bcee-6da1415e30a7,M3C,66,Rampant Frogantua,extended_art
+019ce2f0-09f1-7994-9713-1f05f3b0cb7d,M3C,78,Horizon of Progress,extended_art
+019ce2f0-09f1-7d10-a792-cf6be79908b9,M3C,82,Talon Gates of Madara,extended_art
+019ce2f0-09f1-7fcf-8f2c-fedfda2d8233,M3C,102,Barrowgoyf,main_set
+019ce2f0-0a4c-7254-92c7-0358828ed97c,MH3,309,Snow-Covered Wastes,main_set
+019ce2f0-0ac1-7082-99f0-419c64cfd396,ACR,142,Bayek of Siwa,borderless
+019ce2f0-0ac1-7234-85be-6e5887d512a3,ACR,143,Edward Kenway,borderless
+019ce2f0-0ac1-75bd-b557-abbdac2584fd,ACR,38,The Spear of Leonidas,main_set
+019ce2f0-0ac1-7799-8b58-8f0b9d7bbd0f,ACR,78,"Yggdrasil, Rebirth Engine",main_set
+019ce2f0-0ac1-784e-a51a-a649bb6e1714,ACR,53,Edward Kenway,main_set
+019ce2f0-0ac1-78ea-9f98-8e05f7e415df,ACR,165,The Spear of Leonidas,extended_art
+019ce2f0-0ac1-7a9b-b7a8-b52f356fb146,ACR,59,"Kassandra, Eagle Bearer",main_set
+019ce2f0-0b17-70e2-90f8-983e9fe569d4,ACR,2,"Caduceus, Staff of Hermes",main_set
+019ce2f0-0b17-71d8-a7d3-c62a5d7bcad1,ACR,1,The Capitoline Triad,main_set
+019ce2f0-0b17-734f-8d9e-48898b3fde20,ACR,117,The Capitoline Triad,borderless
+019ce2f0-0b17-738b-954e-52f2b1edd0a5,ACR,129,Evie Frye,borderless
+019ce2f0-0b17-7534-8d55-934204d73d96,ACR,8,"Senu, Keen-Eyed Protector",main_set
+019ce2f0-0b17-7572-b1dc-08df4c077b15,ACR,79,Abstergo Entertainment,main_set
+019ce2f0-0b17-7574-bb31-b3eab118fb98,ACR,293,"Surtr, Fiery Jotun",main_set
+019ce2f0-0b17-75c9-a8b0-66ce64d877ad,ACR,155,"Caduceus, Staff of Hermes",extended_art
+019ce2f0-0b17-76f3-bd05-17fb451103fb,ACR,67,"Sokrates, Athenian Teacher",main_set
+019ce2f0-0b17-7729-8daa-eb90e1909664,ACR,294,Achilles Davenport,main_set
+019ce2f0-0b17-7800-87d2-ab15185c484d,ACR,171,Abstergo Entertainment,extended_art
+019ce2f0-0b17-78ca-b16f-0c1f3ef2a31f,ACR,49,Basim Ibn Ishaq,main_set
+019ce2f0-0b17-79d6-b3ff-c941dfffc02d,ACR,121,"Sokrates, Athenian Teacher",borderless
+019ce2f0-0b17-79e2-a31c-ab8bafacd60e,ACR,141,Basim Ibn Ishaq,borderless
+019ce2f0-0b17-7a5e-8b64-7c93954de3ea,ACR,127,Layla Hassan,borderless
+019ce2f0-0b17-7bb6-a060-61d5f64b95e2,ACR,122,"Apple of Eden, Isu Relic",borderless
+019ce2f0-0b17-7e71-b3fc-147a6045a0bb,ACR,144,"Eivor, Wolf-Kissed",borderless
+019ce2f0-0b17-7f12-9987-f74891b7c126,ACR,298,Rooftop Bypass,main_set
+019ce2f0-0b17-7fed-915c-743a2dddc522,ACR,10,Templar Knight,main_set
+019ce2f0-0b18-703f-b0bd-b774139a11ab,ACR,74,"Mjolnir, Storm Hammer",main_set
+019ce2f0-0b18-740a-85fc-05c22a8b6352,ACR,140,Aya of Alexandria,borderless
+019ce2f0-0b18-77f8-a9f5-c8a861f50cf4,ACR,120,Mary Read and Anne Bonny,borderless
+019ce2f0-0b18-78c5-9db8-213d5b130fab,ACR,170,"Mjolnir, Storm Hammer",extended_art
+019ce2f0-0b18-7aad-8e91-1e558ef446fd,ACR,15,"Crystal Skull, Isu Spyglass",main_set
+019ce2f0-0b6f-7261-9c82-df9d1b77f068,ACR,71,Brotherhood Regalia,main_set
+019ce2f0-0b6f-760b-a259-d1b4a1d8c958,ACR,123,"Staff of Eden, Vault's Key",borderless
+019ce2f0-0b6f-7bc9-a675-fe3ac55bfa9a,ACR,296,Bureau Headmaster,main_set
+019ce2f0-0b6f-7bef-a5ec-8f9f5f6d548f,ACR,76,"Staff of Eden, Vault's Key",main_set
+019ce2f0-0b6f-7d3c-a7bd-93c78a64cfc7,ACR,276,Battlefield Improvisation,main_set
+019ce2f0-0b70-7062-8a51-fc408d4d1a0e,ACR,169,"Excalibur, Sword of Eden",extended_art
+019ce2f0-0b70-7181-9b78-7a64b86a9d6d,ACR,72,"Excalibur, Sword of Eden",main_set
+019ce2f0-0b70-724f-b620-90cff90b3c09,ACR,16,Desynchronization,main_set
+019ce2f0-0b70-7271-a140-92b1abef09d4,ACR,158,"Crystal Skull, Isu Spyglass",extended_art
+019ce2f0-0b70-7274-95fa-eb65b1b21aaa,ACR,128,"Senu, Keen-Eyed Protector",borderless
+019ce2f0-0b70-7720-b803-4bd3f2375324,FDN,66,Nine-Lives Familiar,main_set
+019ce2f0-0b70-7ca0-9a6b-993745df6701,ACR,126,"Yggdrasil, Rebirth Engine",borderless
+019ce2f0-0b70-7d66-93b3-7504c36bd33c,ACR,37,Overpowering Attack,main_set
+019ce2f0-0b70-7df9-b22a-fcf99b3e146d,ACR,159,Desynchronization,extended_art
+019ce2f0-0b70-7f28-bf60-4633b375797a,FDN,462,Nine-Lives Familiar,extended_art
+019ce2f0-0bc6-77b3-8784-6ff2e835de03,DSK,351,The Wandering Rescuer,showcase
+019ce2f0-0bc6-7964-bbd3-67150a5a5881,DSK,128,Chainsaw,main_set
+019ce2f0-0bc6-7f20-9912-ed64c18c8867,DSK,136,Fear of Missing Out,main_set
+019ce2f0-0bc7-7019-833f-0ce703390c7f,BLB,294,"Ygra, Eater of All",showcase
+019ce2f0-0bc7-71d5-b376-135d58aabaf3,BLB,197,Thornvault Forager,main_set
+019ce2f0-0bc7-7207-b373-60a8691bb953,BLB,112,Season of Loss,main_set
+019ce2f0-0bc7-7229-a2a9-f2fe30571c10,BLB,24,Parting Gust,main_set
+019ce2f0-0bc7-7265-9e84-6dc388ad7fe1,BLB,327,"Alania, Divergent Storm",showcase
+019ce2f0-0bc7-73b0-99ca-f92cb2b727f3,BLB,207,"Camellia, the Seedmiser",main_set
+019ce2f0-0bc7-73f2-bdc5-90c055f3e3c7,DSK,346,Doomsday Excruciator,borderless
+019ce2f0-0bc7-7402-bf98-b851a26c7d21,BLB,152,Season of the Bold,main_set
+019ce2f0-0bc7-7421-92d6-9128506721e5,BLB,218,"Hugs, Grisly Guardian",main_set
+019ce2f0-0bc7-7497-96c1-4e4f68052181,BLB,100,"Maha, Its Feathers Night",main_set
+019ce2f0-0bc7-74ba-b768-c3f00e55d10a,BLB,333,"Hugs, Grisly Guardian",showcase
+019ce2f0-0bc7-74f5-9aa7-34fe1dc19b14,DSK,94,Doomsday Excruciator,main_set
+019ce2f0-0bc7-74f9-aa47-60898f6e4426,BLB,313,Valley Rotcaller,showcase
+019ce2f0-0bc7-7513-84d1-7a6795b28c26,BLB,287,"Beza, the Bounding Spring",showcase
+019ce2f0-0bc7-7552-9e2a-7e18db4e2ae5,BLB,284,Season of Loss,borderless
+019ce2f0-0bc7-7578-80ef-8185dd96ab0a,BLB,68,Season of Weaving,main_set
+019ce2f0-0bc7-75f4-b0f8-ec733e5483c8,BLB,2,"Beza, the Bounding Spring",main_set
+019ce2f0-0bc7-764f-92e2-bf6d7c59cf8e,DSK,383,Overlord of the Hauntwoods,extended_art
+019ce2f0-0bc7-7683-9ac4-e95a649edc04,BLB,331,"Glarb, Calamity's Augur",showcase
+019ce2f0-0bc7-7684-8855-0e9c04f95f85,BLB,300,Warren Warleader,showcase
+019ce2f0-0bc7-76a9-8fab-12ccadd44b22,BLB,289,"Maha, Its Feathers Night",showcase
+019ce2f0-0bc7-76ac-9a9b-a9c89213a2ff,BLB,38,Warren Warleader,main_set
+019ce2f0-0bc7-771b-ab69-805705472919,DSK,405,Overlord of the Hauntwoods,showcase
+019ce2f0-0bc7-7732-8a74-89d1f668661c,BLC,3,Ms. Bumbleflower,borderless
+019ce2f0-0bc7-778a-a727-5b8d44eb3d71,BLB,285,Season of the Bold,borderless
+019ce2f0-0bc7-77e9-ad90-2e59f489f138,DSK,374,Enduring Tenacity,extended_art
+019ce2f0-0bc7-781c-a3d8-021b28c5d3d3,FDN,321,Nine-Lives Familiar,borderless
+019ce2f0-0bc7-7875-a896-e3abc39452a6,BLB,307,Thundertrap Trainer,showcase
+019ce2f0-0bc7-78f0-b4ce-d6ec966783b9,BLB,328,"Camellia, the Seedmiser",showcase
+019ce2f0-0bc7-790f-ba56-4d237be0448f,BLC,1,"Bello, Bard of the Brambles",borderless
+019ce2f0-0bc7-7b12-809a-3fa121fef738,BLB,230,"Ral, Crackling Wit",main_set
+019ce2f0-0bc7-7b2d-99b4-0548dafcb0df,BLB,260,Three Tree City,main_set
+019ce2f0-0bc7-7b34-b229-b091a8e4f8a6,BLB,299,Valley Questcaller,showcase
+019ce2f0-0bc7-7b45-9f22-ec9f8d8f114c,BLB,119,Valley Rotcaller,main_set
+019ce2f0-0bc7-7c95-a07a-0301c6bdd876,BLB,124,Artist's Talent,main_set
+019ce2f0-0bc7-7d08-930f-d245d74e037a,BLC,2,Hazel of the Rootbloom,borderless
+019ce2f0-0bc7-7d55-b280-d1fdb5e9189e,DSK,157,Screaming Nemesis,main_set
+019ce2f0-0bc7-7da2-8508-44adec0a0510,DSK,348,Screaming Nemesis,borderless
+019ce2f0-0bc7-7e23-9e4b-950ea214332b,BLC,356,"Flubs, the Fool",promo
+019ce2f0-0bc7-7e2e-bdb2-7ecf41101117,BLB,283,Season of Weaving,borderless
+019ce2f0-0bc7-7e9e-8b26-9ba2909cc4f2,DSK,95,Enduring Tenacity,main_set
+019ce2f0-0bc7-7f06-a1ad-0d2e5641ffcb,BLB,364,Thornvault Forager,extended_art
+019ce2f0-0bc7-7f81-9ea0-2c1ef4b2ca67,BLB,215,"Glarb, Calamity's Augur",main_set
+019ce2f0-0bc7-7fca-8650-3fb30c9b0316,BLB,341,"Ral, Crackling Wit",borderless
+019ce2f0-0bc7-7ff2-8fed-6771fcc87604,BLB,241,"Ygra, Eater of All",main_set
+019ce2f0-0c3f-721a-a3db-a9434197f0f4,BLB,339,Three Tree City,borderless
+019ce2f0-0c3f-733e-8e81-3402f46d0f66,BLB,359,Iridescent Vinelasher,extended_art
+019ce2f0-0c3f-7381-9d2e-2353ce72ae09,BLB,315,Emberheart Challenger,showcase
+019ce2f0-0c3f-7a01-85b1-4b1d420c3054,BLB,337,Three Tree City,borderless
+019ce2f0-0c3f-7c31-9c9f-3b4e2fb5e93d,BLB,99,Iridescent Vinelasher,main_set
+019ce2f0-0c3f-7d4b-b0a8-0249352a645d,BLB,340,Three Tree City,borderless
+019ce2f0-0c3f-7da8-bab1-58517ea5a5a9,BLB,338,Three Tree City,borderless
+019ce2f0-0c40-70c7-bd6d-ee357d169e4e,BLB,9,Dawn's Truce,main_set
+019ce2f0-0c40-713b-bbe0-3994408e6afd,BLB,292,Sunspine Lynx,showcase
+019ce2f0-0c40-7357-8f47-76ca100211f8,BLB,180,Innkeeper's Talent,main_set
+019ce2f0-0c40-74cd-b341-35e85f7e4584,BLB,311,Darkstar Augur,showcase
+019ce2f0-0c40-7737-a58f-3bf5e8e7e3b2,BLB,298,Starfall Invocation,showcase
+019ce2f0-0c40-785d-9d9b-0fd064aa3756,BLB,295,Dawn's Truce,showcase
+019ce2f0-0c40-79b8-926b-1911e12bef4d,BLB,219,The Infamous Cruelclaw,main_set
+019ce2f0-0c40-7acb-b4bf-c5ff04214a62,BLB,334,The Infamous Cruelclaw,showcase
+019ce2f0-0c40-7b25-a8b6-7c5f8b7c2177,BLB,155,Sunspine Lynx,main_set
+019ce2f0-0c40-7dd6-8347-0d1265930ab8,BLB,29,Season of the Burrow,main_set
+019ce2f0-0c40-7ed9-afdc-e69ecc12f14d,BLB,52,Into the Flood Maw,main_set
+019ce2f0-0c40-7f86-9923-433ca454f996,BLB,131,Coruscation Mage,main_set
+019ce2f0-0c41-71ba-8d40-e23ea3165a4a,BLB,172,For the Common Good,main_set
+019ce2f0-0c41-73b8-b6e0-cb12a3db8e2e,BLB,79,Valley Floodcaller,main_set
+019ce2f0-0c41-75c0-9a99-184fbc84f2e6,BLB,107,Rottenmouth Viper,main_set
+019ce2f0-0c41-764f-829e-391fb7ab78f0,BLB,282,Season of the Burrow,borderless
+019ce2f0-0c41-7977-b1a7-d0f79e4de749,BLB,217,"Helga, Skittish Seer",main_set
+019ce2f0-0c41-7a48-b5f7-fb9fa6d4cfe8,BLB,185,Overprotect,main_set
+019ce2f0-0c41-7c2f-96fa-f3aec4fd7d2a,BLB,332,"Helga, Skittish Seer",showcase
+019ce2f0-0c41-7c50-a56e-c290a3002521,BLB,290,Rottenmouth Viper,showcase
+019ce2f0-0c41-7c6c-8f5f-1c187f00ae06,BLB,192,Season of Gathering,main_set
+019ce2f0-0ca0-7021-9924-0f73a32e73ef,BLB,253,Fountainport,main_set
+019ce2f0-0ca0-708a-b1a6-9cc81f99ffb9,BLB,303,Dour Port-Mage,showcase
+019ce2f0-0ca0-70e3-9cc9-bf1fc16b5c3f,BLB,154,Stormsplitter,main_set
+019ce2f0-0ca0-731a-910f-dcd8dac165bf,BLB,319,Stormsplitter,showcase
+019ce2f0-0ca0-7363-8356-f33bef015ff6,BLB,304,"Kitsa, Otterball Elite",showcase
+019ce2f0-0ca0-741f-a39e-6176ea75f12a,BLB,326,Valley Mightcaller,showcase
+019ce2f0-0ca0-754a-81d8-abc82dbd0506,BLB,321,For the Common Good,showcase
+019ce2f0-0ca0-75e3-8af5-620fc347ee87,BLB,288,"Eluge, the Shoreless Sea",showcase
+019ce2f0-0ca0-77b7-a38a-cf23548e1e3b,BLB,247,Patchwork Banner,main_set
+019ce2f0-0ca0-77d0-aab2-9ce8c8c5827a,BLB,308,Valley Floodcaller,showcase
+019ce2f0-0ca0-7827-b18e-69d3ef88dec1,BLB,366,Lunar Convocation,extended_art
+019ce2f0-0ca0-78ac-9f7a-6baa62e66736,BLB,202,Valley Mightcaller,main_set
+019ce2f0-0ca0-7913-92a0-261564b294a3,BLB,47,Dour Port-Mage,main_set
+019ce2f0-0ca0-79db-a01b-9e12eb355429,BLB,61,Mockingbird,main_set
+019ce2f0-0ca0-7af8-940f-72427004d827,BLB,322,Keen-Eyed Curator,showcase
+019ce2f0-0ca0-7b77-8624-731e6f449b17,BLB,305,Mockingbird,showcase
+019ce2f0-0ca0-7c60-b737-66282741dbbd,BLB,49,"Eluge, the Shoreless Sea",main_set
+019ce2f0-0ca0-7ca3-b282-961ad2e7aa45,BLB,286,Season of Gathering,borderless
+019ce2f0-0ca0-7e93-afd0-9797d6bc3d76,BLB,54,"Kitsa, Otterball Elite",main_set
+019ce2f0-0ca1-7475-b0fd-8442dd318a85,BLB,356,Essence Channeler,extended_art
+019ce2f0-0ca1-760f-85af-9f1e73915095,BLB,302,Azure Beastbinder,showcase
+019ce2f0-0ca1-7f84-b291-83e7ebeb5926,BLB,6,Caretaker's Talent,main_set
+019ce2f0-0cff-7062-838c-2f623d195d7e,BLC,9,Jacked Rabbit,main_set
+019ce2f0-0cff-711e-942d-b11c93cf5418,BLC,50,Pollywog Prodigy,extended_art
+019ce2f0-0cff-71f4-a94c-08af16174761,BLC,51,Twenty-Toed Toad,extended_art
+019ce2f0-0cff-72ef-a451-4d51571dd235,BLC,49,Tempt with Bunnies,extended_art
+019ce2f0-0cff-746c-85b0-7d822c0d71dd,BLC,47,Perch Protection,extended_art
+019ce2f0-0cff-747d-8a21-e76b212afa35,BLC,16,Twenty-Toed Toad,main_set
+019ce2f0-0cff-74d4-9b30-0d3f87b065f9,BLC,17,Hazel's Brewmaster,main_set
+019ce2f0-0cff-7591-9087-deb258429b12,BLC,20,Swarmyard Massacre,main_set
+019ce2f0-0cff-75f2-bbd9-feba6177403d,BLB,75,Stormchaser's Talent,main_set
+019ce2f0-0cff-7618-a54f-19eca3203697,BLC,11,Perch Protection,main_set
+019ce2f0-0cff-7679-b0fb-1719f9de1428,BLC,45,Jacked Rabbit,extended_art
+019ce2f0-0cff-76a1-bb9e-3a8c4af4b7f6,BLB,291,"Dragonhawk, Fate's Tempest",showcase
+019ce2f0-0cff-76ac-ba99-69151eeac2d3,BLC,27,Bloodroot Apothecary,main_set
+019ce2f0-0cff-7736-bb28-de07944c194c,BLC,21,Agate Instigator,main_set
+019ce2f0-0cff-7940-9c14-4583719e2cc7,BLB,132,"Dragonhawk, Fate's Tempest",main_set
+019ce2f0-0cff-7b44-a72d-f238cafd3586,BLB,368,Fountainport,extended_art
+019ce2f0-0cff-7bc7-a129-a7e40d405e5c,BLC,22,Alchemist's Talent,main_set
+019ce2f0-0cff-7c2c-998a-7c3540b38c95,BLC,46,Murmuration,extended_art
+019ce2f0-0cff-7d73-acc6-4afd177e0033,BLC,15,Pollywog Prodigy,main_set
+019ce2f0-0cff-7da1-b8d8-7890bc163165,BLC,28,Brightcap Badger,main_set
+019ce2f0-0cff-7e7c-8ca3-cba2bd6fa9b5,BLC,13,Tempt with Bunnies,main_set
+019ce2f0-0cff-7ea2-991a-9d048f9461e1,BLC,33,Scurry of Squirrels,main_set
+019ce2f0-0d00-747e-9554-a637fba5a50f,BLC,55,Swarmyard Massacre,extended_art
+019ce2f0-0d00-7ba7-b2b7-9cca1badfe1c,BLC,52,Hazel's Brewmaster,extended_art
+019ce2f0-0d00-7eda-a177-12dd114c776d,BLC,56,Agate Instigator,extended_art
+019ce2f0-0d5a-706c-8e70-ba3b087fa172,BLC,69,Octomancer,extended_art
+019ce2f0-0d5a-7119-a447-7192d1bae7f6,BLC,43,The Odd Acorn Gang,extended_art
+019ce2f0-0d5a-718b-92e7-ab8aa168793f,BLC,63,Communal Brewing,extended_art
+019ce2f0-0d5a-7241-8153-8afc682eee6d,BLC,72,Sword of the Squeak,extended_art
+019ce2f0-0d5a-73f8-a306-8320db50de90,BLC,62,Brightcap Badger,extended_art
+019ce2f0-0d5a-7643-89ec-50bc5a75760c,BLC,67,Thickest in the Thicket,extended_art
+019ce2f0-0d5a-76f0-93ea-fa44fb0e123a,BLC,61,Bloodroot Apothecary,extended_art
+019ce2f0-0d5a-77d1-8ee3-30f15272181e,BLC,66,Scurry of Squirrels,extended_art
+019ce2f0-0d5a-7971-88e0-df90707e584b,BLC,42,Mr. Foxglove,extended_art
+019ce2f0-0d5a-7cff-a6ec-266076f0b704,BLC,44,"Wildsear, Scouring Maw",extended_art
+019ce2f0-0d5a-7f10-89dd-5c5f10a79a25,BLC,65,Rootcast Apprenticeship,extended_art
+019ce2f0-0d5a-7f22-93fb-5b44b68378ac,BLC,64,Evercoat Ursine,extended_art
+019ce2f0-0d5a-7f36-8c44-0e09ced58f09,BLC,41,"Arthur, Marigold Knight",extended_art
+019ce2f0-0d5b-75bf-9f24-2be15a5883dc,BLB,379,"Bria, Riptide Rogue",starter_kit
+019ce2f0-1085-70c2-88bd-126ae59bdd99,DSK,314,Chainsaw,showcase
+019ce2f0-1085-7a67-8bb6-acec97b3caa1,DSK,220,"Kaito, Bane of Nightmares",main_set
+019ce2f0-1085-7cb5-9e5f-90034decae5a,DSK,351,The Wandering Rescuer,borderless
+019ce2f0-1085-7ec9-8b32-7b677e539db2,DSK,316,Fear of Missing Out,showcase
+019ce2f0-1085-7ef2-89f0-639af4490505,DSK,120,"Valgavoth, Terror Eater",main_set
+019ce2f0-1086-702a-9ce4-87aecebfa79f,DSK,51,Enduring Curiosity,main_set
+019ce2f0-1086-724e-9ec3-f6be9d65392b,DSK,182,Hauntwoods Shrieker,main_set
+019ce2f0-1086-764e-a9e8-a39b600b4635,DSK,359,The Jolly Balloon Man,borderless
+019ce2f0-1086-7650-b426-8eaecaa3c01a,DSK,92,Demonic Counsel,main_set
+019ce2f0-1086-7690-a273-236ed8c73206,DSK,304,Split Up,showcase
+019ce2f0-1086-7bd7-8721-765cacb8adf4,DSK,6,Enduring Innocence,main_set
+019ce2f0-1086-7c45-b436-923737133e7b,DSK,23,Overlord of the Mistmoors,main_set
+019ce2f0-1086-7d4a-a418-d1e33c29ca32,DSK,4,Dollmaker's Shop // Porcelain Gallery,main_set
+019ce2f0-10f6-70d4-808b-bea1cc3c5e9b,DSK,335,Dollmaker's Shop // Porcelain Gallery,borderless
+019ce2f0-10f6-7233-b991-74c90ec4d6b0,DSK,354,"Kaito, Bane of Nightmares",borderless
+019ce2f0-10f6-7319-b3a8-f99d54235e5a,DSK,32,Split Up,main_set
+019ce2f0-10f6-74d6-92cf-cf3c3e5a60c9,DSK,352,"Valgavoth, Terror Eater",borderless
+019ce2f0-10f6-75e0-8d8b-0b4b966fcb60,DSK,310,Demonic Counsel,showcase
+019ce2f0-10f6-75f8-ba3c-5d869f8831e2,DSK,347,Razorkin Needlehead,borderless
+019ce2f0-10f6-7918-bcc0-7c93ffc675b5,DSK,368,Enduring Innocence,extended_art
+019ce2f0-10f6-7aea-b05c-4ceb27a7d865,DSK,327,Valgavoth's Lair,showcase
+019ce2f0-10f6-7d34-a8ce-f0af4ed44ee1,DSK,349,Hauntwoods Shrieker,borderless
+019ce2f0-10f6-7d96-8964-e5fa7e3c8396,DSK,153,Razorkin Needlehead,main_set
+019ce2f0-10f6-7f30-8213-2b3125a09ccb,DSK,370,Overlord of the Mistmoors,extended_art
+019ce2f0-10f7-7009-afb2-314d5d702f68,DSK,326,Ghost Vacuum,showcase
+019ce2f0-10f7-702e-a1ac-35ea44dbbeab,DSK,202,"Tyvar, the Pummeler",main_set
+019ce2f0-10f7-73b6-ac70-0abfbc57defd,DSK,371,Enduring Curiosity,extended_art
+019ce2f0-10f7-7536-8d64-76dc33467bdb,DSK,311,Meathook Massacre II,showcase
+019ce2f0-10f7-76a4-af56-74e4cd07b084,DSK,67,Mirror Room // Fractured Realm,main_set
+019ce2f0-10f7-77a5-946a-a406de309d89,DSK,353,"Tyvar, the Pummeler",borderless
+019ce2f0-10f7-79cc-aee9-c15e2907df61,DSK,146,Overlord of the Boilerbilges,main_set
+019ce2f0-10f7-7cde-9aee-3837d449ea41,DSK,337,Mirror Room // Fractured Realm,borderless
+019ce2f0-10f7-7d55-9685-33762d107c7b,DSK,293,Meathook Massacre II,main_set
+019ce2f0-10f7-7e06-bb61-0d71f15e7ff3,DSK,108,Meathook Massacre II,main_set
+019ce2f0-10f7-7fe9-9ef3-849313f8d998,DSK,248,Ghost Vacuum,main_set
+019ce2f0-10f8-7220-afdd-bd1fffeb5c75,DSK,183,Hedge Shredder,main_set
+019ce2f0-10f8-723c-a1ec-906e2c84fe13,DSK,256,Blazemire Verge,main_set
+019ce2f0-10f8-73b3-bff4-08906a197a00,DSK,373,Overlord of the Floodpits,extended_art
+019ce2f0-10f8-7488-b0ba-dcda55cf5a1d,DSK,259,Floodfarm Verge,main_set
+019ce2f0-10f8-75d5-b7b8-baa5db4de59a,DSK,68,Overlord of the Floodpits,main_set
+019ce2f0-10f8-7694-bd42-5781fbdb35f0,DSK,270,Thornspire Verge,main_set
+019ce2f0-10f8-770c-b1d9-16d4451955f5,DSK,260,Gloomlake Verge,main_set
+019ce2f0-10f8-775f-99cf-65ade66c39c7,DSK,331,Gloomlake Verge,borderless
+019ce2f0-10f8-7afc-a620-fff842d1b5ce,DSK,329,Blazemire Verge,borderless
+019ce2f0-10f8-7b53-9024-72acd87958ec,DSK,330,Floodfarm Verge,borderless
+019ce2f0-10f8-7b5b-a93e-29c18b9dbfe2,DSK,261,Hushwood Verge,main_set
+019ce2f0-10f8-7bd1-b5f4-f6f526203480,DSK,333,Thornspire Verge,borderless
+019ce2f0-10f8-7c16-844c-5323d8c3de50,DSK,201,Twitching Doll,main_set
+019ce2f0-10f8-7e28-bab3-7cea7e2af665,DSK,100,Funeral Room // Awakening Hall,main_set
+019ce2f0-10f8-7f1b-907c-7de826c4c6a1,DSK,338,Funeral Room // Awakening Hall,borderless
+019ce2f0-10f8-7fa4-b8d8-2b19ffc17055,DSK,332,Hushwood Verge,borderless
+019ce2f0-10f8-7faa-adfd-50dd4b0976cd,DSK,384,Twitching Doll,extended_art
+019ce2f0-1164-713c-9377-be1cc7ad5052,DSK,317,The Rollercrusher Ride,showcase
+019ce2f0-1164-71fd-b25e-bcf604d5f666,DSK,294,Unstoppable Slasher,main_set
+019ce2f0-1164-7515-b9a6-ecc64fba4987,DSK,119,Unstoppable Slasher,main_set
+019ce2f0-1164-7db9-8a38-679c6d440d03,DSK,312,Unstoppable Slasher,showcase
+019ce2f0-1164-7f41-b2d6-5472f753c351,DSK,380,Overlord of the Boilerbilges,extended_art
+019ce2f0-1164-7f9d-8a94-195cd62c092d,DSK,161,Untimely Malfunction,main_set
+019ce2f0-1165-7024-ba5f-42df1e3f0364,DSK,344,Abhorrent Oculus,borderless
+019ce2f0-1165-71d0-923a-6ca984ca0c78,DSC,39,Giggling Skitterspike,main_set
+019ce2f0-1165-7426-addd-ad281253f30d,DSK,42,Abhorrent Oculus,main_set
+019ce2f0-1165-75a0-b789-c528dcfa6bc0,DSK,339,Unholy Annex // Ritual Chamber,borderless
+019ce2f0-1165-7cca-b27e-3ab66c7b7046,DSK,118,Unholy Annex // Ritual Chamber,main_set
+019ce2f0-11c8-7046-ae1a-d89f66362a9d,DSK,176,Enduring Vitality,main_set
+019ce2f0-11c8-7075-986c-ba2d7e803534,DSC,11,Soaring Lightbringer,main_set
+019ce2f0-11c8-708b-8581-a65ed659babd,DSC,42,Soaring Lightbringer,extended_art
+019ce2f0-11c8-7092-b38d-3a72c2fdc174,DSK,357,The Mindskinner,borderless
+019ce2f0-11c8-7216-9a4c-3e5f7c4897c6,DSK,340,Charred Foyer // Warped Space,borderless
+019ce2f0-11c8-7247-9df0-c1f10be815ec,DSK,129,Charred Foyer // Warped Space,main_set
+019ce2f0-11c8-72c5-8ea0-397e78b8b56a,DSK,253,"Marvin, Murderous Mimic",main_set
+019ce2f0-11c8-72ef-8ebf-921bd34d4db4,DSK,313,Withering Torment,showcase
+019ce2f0-11c8-7422-92af-1f02606cd17a,DSK,299,"Kona, Rescue Beastie",main_set
+019ce2f0-11c8-742a-a813-ed6b6a4fe985,DSK,133,Enduring Courage,main_set
+019ce2f0-11c8-75f2-a24e-2f6cec7d0244,DSK,367,"Marvin, Murderous Mimic",borderless
+019ce2f0-11c8-7699-bc8c-7614c033fb66,DSK,66,The Mindskinner,main_set
+019ce2f0-11c8-7733-a6db-5df932cd8364,DSC,51,Metamorphosis Fanatic,extended_art
+019ce2f0-11c8-7786-8571-2d55baa329f5,DSC,10,Secret Arcade // Dusty Parlor,main_set
+019ce2f0-11c8-79e4-83da-b3f0470e414c,DSC,47,Ancient Cellarspawn,extended_art
+019ce2f0-11c8-7a30-9459-fe977c883363,DSK,381,Enduring Vitality,extended_art
+019ce2f0-11c8-7b8e-b253-2057e089204a,DSC,16,Ancient Cellarspawn,main_set
+019ce2f0-11c8-7cbe-8682-bd36d7f5865b,DSK,187,"Kona, Rescue Beastie",main_set
+019ce2f0-11c8-7d05-8574-a4148d889ee1,DSK,320,Hedge Shredder,showcase
+019ce2f0-11c8-7d9f-b1f1-1e69b740fb43,DSK,345,Silent Hallcreeper,borderless
+019ce2f0-11c8-7e0b-86e8-ea321d129756,DSK,378,Enduring Courage,extended_art
+019ce2f0-11c8-7ef4-b48b-7c17496bdd57,DSK,358,"Kona, Rescue Beastie",borderless
+019ce2f0-11c8-7ef9-b0e3-813e044a70b2,DSC,21,Metamorphosis Fanatic,main_set
+019ce2f0-11c8-7feb-b27f-5a50f36ffbd7,DSK,124,Withering Torment,main_set
+019ce2f0-11c9-79f3-9e62-985eeb462dc3,DSK,30,Sheltered by Ghosts,main_set
+019ce2f0-11c9-7de2-a688-1ef0dce6faf0,DSK,113,Overlord of the Balemurk,main_set
+019ce2f0-122f-7309-a185-2be1c19d004f,DSC,27,Gleeful Arsonist,main_set
+019ce2f0-122f-734f-8219-2239ffc44e77,DSC,22,Persistent Constrictor,main_set
+019ce2f0-122f-7b8a-9b43-d913705e9f7c,DSK,341,Walk-In Closet // Forgotten Cellar,borderless
+019ce2f0-122f-7cac-9f4c-3b6b33a7fa0d,DSK,377,Overlord of the Balemurk,extended_art
+019ce2f0-122f-7cf8-8b70-aecd8b63eabd,DSK,205,Walk-In Closet // Forgotten Cellar,main_set
+019ce2f0-122f-7ee2-acaf-badbc0dbafc4,DSC,40,Seance Board,main_set
+019ce2f0-122f-7f1d-804e-f81377490a75,DSC,28,Spiked Corridor // Torture Pit,main_set
+019ce2f0-1230-7783-be6c-662ce2ebb5f3,DSK,334,Dazzling Theater // Prop Room,borderless
+019ce2f0-129f-75ef-a118-0242ba3103be,DSC,56,Gleeful Arsonist,extended_art
+019ce2f0-129f-76ff-b82d-397ad68ce0c1,DSC,52,Persistent Constrictor,extended_art
+019ce2f0-12a0-79e8-b1f3-07a2b0aebd84,DSC,67,Seance Board,extended_art
+019ce2f0-1303-70cb-a019-424d7f42fc8a,FDN,434,"Kaito, Cunning Infiltrator",showcase
+019ce2f0-1303-712a-98d0-bc63d3fb727d,FDN,58,Bloodthirsty Conqueror,main_set
+019ce2f0-1303-7202-887f-7bd5644d6a97,FDN,350,"Niv-Mizzet, Visionary",borderless
+019ce2f0-1303-726d-ad83-27eaca1d6c24,FDN,72,"Tinybones, Bauble Burglar",main_set
+019ce2f0-1303-7321-a502-0808d9b14d81,FDN,107,Mossborn Hydra,main_set
+019ce2f0-1303-73b0-9099-ae38d099523e,FDN,2,"Arahbo, the First Fang",main_set
+019ce2f0-1303-73bf-a5e2-2440409197e1,FDN,30,Archmage of Runes,main_set
+019ce2f0-1303-73c6-bae6-d0988f5431c5,FDN,442,"Arahbo, the First Fang",extended_art
+019ce2f0-1303-74e3-9ca5-7ed2232f6c13,FDN,296,Crystal Barricade,borderless
+019ce2f0-1303-754f-aa0d-f2b3cddcc3ae,FDN,123,"Niv-Mizzet, Visionary",main_set
+019ce2f0-1303-766c-bad7-88911f06f434,DFT,191,Brightglass Gearhulk,main_set
+019ce2f0-1303-76e6-a9b7-5165a8da2232,SLD,1726,"Captain America, First Avenger",sld-marvel_s_captain_america
+019ce2f0-1303-7715-9cc2-981fbd1400f1,FDN,97,Twinflame Tyrant,main_set
+019ce2f0-1303-77f4-8280-396e759aea34,SLD,1742,"Storm, Force of Nature",sld-marvel_storm
+019ce2f0-1303-780e-a18f-139f5fd0f8bf,FDN,444,Crystal Barricade,extended_art
+019ce2f0-1303-795f-9e63-253e4dd619db,SLD,1731,"Iron Man, Titan of Innovation",sld-marvel_s_iron_man
+019ce2f0-1303-79d0-8594-3cdd66217edd,FDN,299,Herald of Eternal Dawn,borderless
+019ce2f0-1303-7b0e-92eb-a886f2737213,SLD,1747,"Black Panther, Wakandan King",sld-marvel_s_black_panther
+019ce2f0-1303-7b8d-876e-b44fadfeff90,SLD,1737,"Wolverine, Best There Is",sld-marvel_wolverine
+019ce2f0-1303-7caf-b79a-f89e482254c9,FDN,294,"Arahbo, the First Fang",borderless
+019ce2f0-1303-7d20-8d3b-feb44a3b9b67,FDN,326,"Zul Ashur, Lich Lord",borderless
+019ce2f0-1303-7d95-8640-12a29e948e65,FDN,7,Crystal Barricade,main_set
+019ce2f0-1303-7e4e-be49-b813732d81b3,FDN,304,Archmage of Runes,borderless
+019ce2f0-1303-7e66-bfa1-c1ece3e5b936,FDN,446,Herald of Eternal Dawn,extended_art
+019ce2f0-1303-7eeb-8c0d-5e80c4e43de9,FDN,324,"Tinybones, Bauble Burglar",borderless
+019ce2f0-1304-70e9-9dd8-1d2d7784a9a4,FDN,318,Bloodthirsty Conqueror,borderless
+019ce2f0-1304-75ba-9412-8826bf734bc2,FDN,358,"Kaito, Cunning Infiltrator",borderless
+019ce2f0-1304-770f-80cf-50d0b810dd4d,FDN,450,Archmage of Runes,extended_art
+019ce2f0-1304-78ac-8f26-fd5498a1bb6e,FDN,460,Bloodthirsty Conqueror,extended_art
+019ce2f0-1304-7b81-b054-6e5678983394,FDN,463,"Tinybones, Bauble Burglar",extended_art
+019ce2f0-136a-70a4-8991-38d635a703b2,FDN,445,Exemplar of Light,extended_art
+019ce2f0-136a-70ef-b540-3932a1895adb,FDN,482,"Niv-Mizzet, Visionary",extended_art
+019ce2f0-136a-73a8-9b4a-351cd868d5d2,FDN,11,Exemplar of Light,main_set
+019ce2f0-136a-742d-84d2-13ad7b14f564,FDN,332,Searslicer Goblin,borderless
+019ce2f0-136a-74b6-a888-3840d694a571,FDN,337,Mossborn Hydra,borderless
+019ce2f0-136a-74f2-a50e-204cd808d5a5,J25,24,Scythecat Cub,main_set
+019ce2f0-136a-7506-8169-f4f63806b67f,FDN,360,"Chandra, Flameshaper",borderless
+019ce2f0-136a-7557-b390-7c75c938938a,FDN,464,"Zul Ashur, Lich Lord",extended_art
+019ce2f0-136a-7572-b5cb-38a3a235e622,FDN,314,Sphinx of Forgotten Lore,borderless
+019ce2f0-136a-779e-9ac9-4218b253014a,FDN,471,Mossborn Hydra,extended_art
+019ce2f0-136a-792c-a386-810c31461e9c,FDN,328,Electroduplicate,borderless
+019ce2f0-136a-795e-9c38-fdefb6638fe4,FDN,297,Exemplar of Light,borderless
+019ce2f0-136a-7c48-996a-fecdb3e46e3e,J25,4,Generous Pup,main_set
+019ce2f0-136a-7c9b-b0b5-4e84c4de6fb1,FDN,333,Twinflame Tyrant,borderless
+019ce2f0-136a-7eaa-a9ed-cf4f58f032d9,FDN,469,Twinflame Tyrant,extended_art
+019ce2f0-136a-7fe0-bb8b-f73a705c28d3,FDN,468,Searslicer Goblin,extended_art
+019ce2f0-136a-7fe2-b58a-58b963c14741,FDN,41,Homunculus Horde,main_set
+019ce2f0-136b-7212-beb1-9d4eaa811b4c,FDN,449,Valkyrie's Call,extended_art
+019ce2f0-136b-7754-8f8e-1b3b100ad37d,FDN,454,Homunculus Horde,extended_art
+019ce2f0-136b-78ff-a2d4-44b9928359b6,FDN,308,Homunculus Horde,borderless
+019ce2f0-136b-7988-b5ce-502f9cfad76d,FDN,302,Valkyrie's Call,borderless
+019ce2f0-13cc-758a-a66c-0644748b2dbf,J25,36,"Neerdiv, Devious Diver",main_set
+019ce2f0-13cc-7b9c-8a79-b8720bebf9d8,J25,39,"Taeko, the Patient Avalanche",main_set
+019ce2f0-13cc-7c6b-97ef-eb42e3428bf2,J25,33,"Thurid, Mare of Destiny",main_set
+019ce2f0-13cc-7ccb-98a6-df95a55b4f4d,J25,37,"Plagon, Lord of the Beach",main_set
+019ce2f0-13cc-7d97-bdb0-eedf9877aefa,J25,40,"Aphelia, Viper Whisperer",main_set
+019ce2f0-143c-7020-9308-3f201aaf6f19,J25,45,"Rev, Tithe Extractor",main_set
+019ce2f0-143c-7aff-85b1-f9f552362c31,J25,42,"Fumulus, the Infestation",main_set
+019ce2f0-143c-7cd8-835b-3b59604bbb74,J25,41,"Evereth, Viceroy of Plunder",main_set
+019ce2f0-143d-743c-878b-7a4afa7d93d5,J25,48,"General Kreat, the Boltbringer",main_set
+019ce2f0-143d-7764-8780-c01f98bfcc34,J25,49,"Gornog, the Red Reaper",main_set
+019ce2f0-1495-71eb-9516-bb2cce0486af,J25,53,Hurska Sweet-Tooth,main_set
+019ce2f0-1495-73f5-bb72-32e30ff147a5,J25,52,"Dionus, Elvish Archdruid",main_set
+019ce2f0-1495-7851-ba3a-44ecf2a3b7dc,J25,54,Shroofus Sproutsire,main_set
+019ce2f0-1496-70b6-9a86-f322e95380ea,FDN,476,"Alesha, Who Laughs at Fate",extended_art
+019ce2f0-1496-7364-9203-e232ab8e46ed,FDN,343,"Alesha, Who Laughs at Fate",borderless
+019ce2f0-1496-7504-b2db-984b0bfba9c2,FDN,486,Scrawling Crawler,extended_art
+019ce2f0-1496-754e-a549-89e9f8eaa887,FDN,40,High Fae Trickster,main_set
+019ce2f0-1496-76de-884c-f0929eaa460c,FDN,129,Leyline Axe,main_set
+019ce2f0-1496-77c2-be1f-ba68ad8a6db4,FDN,115,"Alesha, Who Laughs at Fate",main_set
+019ce2f0-1496-7ac1-ae97-996c95fb3e04,FDN,354,Scrawling Crawler,borderless
+019ce2f0-1496-7cbf-8802-73d9d8a8f33f,FDN,353,Leyline Axe,borderless
+019ce2f0-1496-7e1c-95e4-76690140544b,FDN,132,Scrawling Crawler,main_set
+019ce2f0-14f4-756d-b28f-2b3fb8309896,FDN,453,High Fae Trickster,extended_art
+019ce2f0-14f4-7ce7-8eea-ba9030e91f31,FDN,1,Sire of Seven Deaths,main_set
+019ce2f0-14f4-7e97-ba6c-c430f1fa4188,FDN,307,High Fae Trickster,borderless
+019ce2f0-14f5-73a9-9e25-99bc632e2da8,FDN,484,Banner of Kinship,extended_art
+019ce2f0-14f5-7cba-ac4c-5c1c8b1e1ffa,FDN,352,Banner of Kinship,borderless
+019ce2f0-1551-7631-ba1a-b4528568d495,FDN,309,"Kiora, the Rising Tide",borderless
+019ce2f0-1551-764f-8698-5b904908cc0b,FDN,111,Quilled Greatwurm,main_set
+019ce2f0-1551-779c-884b-ba35b7d4e893,FDN,338,Preposterous Proportions,borderless
+019ce2f0-1551-7fd7-a929-5f17cd87276b,FDN,339,Quilled Greatwurm,borderless
+019ce2f0-1552-7064-8370-d9dc41da9d93,FDN,127,Banner of Kinship,main_set
+019ce2f0-1552-71dc-bb19-16c31590f900,FDN,57,Blasphemous Edict,main_set
+019ce2f0-1552-7235-a045-9bd9861bdf09,FDN,351,"Zimone, Paradox Sculptor",borderless
+019ce2f0-1552-775b-b28c-ec0fc628187c,FDN,317,Blasphemous Edict,borderless
+019ce2f0-1552-77d9-b552-d34da3cc1d2a,FDN,295,Celestial Armor,borderless
+019ce2f0-1552-7a2b-8596-a70107691bd0,FDN,292,Sire of Seven Deaths,borderless
+019ce2f0-1552-7c09-8812-55c301c38433,FDN,300,Raise the Past,borderless
+019ce2f0-1552-7c3c-950b-b447ad8cd796,FDN,485,Leyline Axe,extended_art
+019ce2f0-1552-7c96-b2c1-3e5bc2a46f3d,FDN,79,Boltwave,main_set
+019ce2f0-1552-7cd7-acd6-6cb327198d67,FDN,472,Preposterous Proportions,extended_art
+019ce2f0-1552-7d9c-a979-e47a9af9f3e6,FDN,126,"Zimone, Paradox Sculptor",main_set
+019ce2f0-1552-7db0-9d7b-d9d292a5dea6,FDN,483,"Zimone, Paradox Sculptor",extended_art
+019ce2f0-1552-7f29-8e4e-0758a52c7437,FDN,459,Blasphemous Edict,extended_art
+019ce2f0-1553-7063-8f2d-20607478fc15,FDN,347,"Koma, World-Eater",borderless
+019ce2f0-1553-7638-a052-b961c3ba468a,FDN,356,Soulstone Sanctuary,borderless
+019ce2f0-1553-77b1-9c05-a9af8f339c67,FDN,487,Soulstone Sanctuary,extended_art
+019ce2f0-1553-7d29-8252-5698d76fa03f,FDN,480,"Koma, World-Eater",extended_art
+019ce2f0-1553-7fd7-a730-d14ffda7e40c,FDN,473,Quilled Greatwurm,extended_art
+019ce2f0-1554-7444-9f7f-63d2b845937d,FDN,467,Rite of the Dragoncaller,extended_art
+019ce2f0-1554-745c-9914-f965fb3288f9,FDN,331,Rite of the Dragoncaller,borderless
+019ce2f0-1554-78a5-a2e3-342e387b4cb9,FDN,15,Hare Apparent,main_set
+019ce2f0-1554-7e22-9b7a-9a4af4615ef4,FDN,106,"Loot, Exuberant Explorer",main_set
+019ce2f0-15c4-78e9-8f32-85517236707e,FDN,92,Rite of the Dragoncaller,main_set
+019ce2f0-15c5-769b-8f4e-86f57ff0c4c0,FDN,336,"Loot, Exuberant Explorer",borderless
+019ce2f0-1621-7a57-839b-1dd4411b6480,FDN,470,"Loot, Exuberant Explorer",extended_art
+019ce2f0-1a3e-70da-ba30-7181117e638d,DFT,264,Sunbillow Verge,main_set
+019ce2f0-1a3e-7348-943f-61edb887205d,DFT,250,Bleachbone Verge,main_set
+019ce2f0-1a3e-738d-a6ab-68ebb6ce2c14,DFT,116,"Chandra, Spark Hunter",main_set
+019ce2f0-1a3e-7510-bf4d-f3974a866876,DFT,270,Willowrush Verge,main_set
+019ce2f0-1a3e-768b-8be7-169b72ee6b4c,DFT,260,Riverpyre Verge,main_set
+019ce2f0-1a3e-7bb4-b842-eba1b701f6d3,DFT,268,Wastewood Verge,main_set
+019ce2f0-1a3e-7c5d-998d-f42abed340da,DFT,231,The Aetherspark,main_set
+019ce2f0-1a3e-7dd7-9aac-8af815b4a0b5,DFT,317,Thunderous Velocipede,showcase
+019ce2f0-1a3e-7f34-9317-12c1ee06d3dd,DFT,356,"Vnwxt, Verbose Host",borderless
+019ce2f0-1a3f-7123-8f74-c098553c9246,DFT,354,"Sab-Sunen, Luxa Embodied",showcase
+019ce2f0-1a3f-7358-825a-33aff3abad8a,DFT,361,"Captain Howler, Sea Scourge",borderless
+019ce2f0-1a3f-7427-997f-a71418f1bd17,DFT,221,"Sab-Sunen, Luxa Embodied",main_set
+019ce2f0-1a3f-7b67-b8a1-f9a260b2a4c4,DFT,348,Brightglass Gearhulk,showcase
+019ce2f0-1abb-7412-89ef-751d240221f8,DFT,351,Oildeep Gearhulk,showcase
+019ce2f0-1abb-779c-ae66-e9f2b524311d,DFT,365,"Mendicant Core, Guidelight",borderless
+019ce2f0-1abc-717a-b89c-0629050933f0,DFT,372,Riverpyre Verge,borderless
+019ce2f0-1abc-732a-9eaa-9e5581d6918a,DFT,373,Sunbillow Verge,borderless
+019ce2f0-1abc-7aa0-83e3-8429f82a5435,DFT,371,Bleachbone Verge,borderless
+019ce2f0-1abd-712e-b8e2-7ea647f145c0,DFT,127,Full Throttle,main_set
+019ce2f0-1abd-714c-a346-071f6a5a8321,DFT,209,"Ketramose, the New Dawn",main_set
+019ce2f0-1abd-71d5-b873-8492b65fca40,DFT,374,Wastewood Verge,borderless
+019ce2f0-1abd-73ea-98d7-c66fea99a287,DRC,1,"Hashaton, Scarab's Fist",borderless
+019ce2f0-1abd-75e9-879d-b58be09cc6a6,DFT,350,"Ketramose, the New Dawn",showcase
+019ce2f0-1abd-76dc-90b6-d63a1b6024d9,DFT,375,Willowrush Verge,borderless
+019ce2f0-1abd-7845-8315-e89963bdee92,DFT,169,March of the World Ooze,main_set
+019ce2f0-1abd-7fc3-9235-ee245166f555,DFT,386,Full Throttle,extended_art
+019ce2f0-1b20-70c9-8290-75520936099a,DRC,19,Stridehangar Automaton,main_set
+019ce2f0-1b20-73b1-81f5-d656bf62bf8d,DFT,67,Stock Up,main_set
+019ce2f0-1b20-743e-861b-9381169ac975,DFT,388,March of the World Ooze,extended_art
+019ce2f0-1b20-75f8-bf54-84c45147403b,DRC,7,Renewed Solidarity,main_set
+019ce2f0-1b20-7713-ada5-cb48be873d12,DRC,16,Adaptive Omnitool,main_set
+019ce2f0-1b20-7980-8640-15e94c8f89d1,DRC,18,Aetheric Amplifier,main_set
+019ce2f0-1b21-7131-bbd5-c291469ffcf2,DRC,34,Aetheric Amplifier,extended_art
+019ce2f0-1b21-7faf-9b27-c27082582f3d,DRC,35,Stridehangar Automaton,extended_art
+019ce2f0-1b21-7fe1-a54f-7d5bc5f7ed4b,DRC,32,Adaptive Omnitool,extended_art
+019ce2f0-1b81-7529-8b4f-920b7cd669e7,DFT,381,Riverchurn Monument,extended_art
+019ce2f0-1b81-76c2-bf0a-32de0f1fef4a,DFT,57,Riverchurn Monument,main_set
+019ce2f0-1b81-772b-ab4c-e8090e5967fb,DFT,72,Unstoppable Plan,main_set
+019ce2f0-1b81-7875-84f9-4a56d213a3c0,DFT,353,Riptide Gearhulk,showcase
+019ce2f0-1b81-7a43-a4ad-f5953499e7e6,DFT,382,Unstoppable Plan,extended_art
+019ce2f0-1b81-7f02-8bcb-8e09099d26fa,DFT,219,Riptide Gearhulk,main_set
+019ce2f0-1b82-73bb-8d2f-81549569b2f7,DFT,395,Radiant Lotus,extended_art
+019ce2f0-1b82-75a5-9e35-5a6fe5bf14cc,DFT,237,Monument to Endurance,main_set
+019ce2f0-1b82-7ed8-a1b3-25032a908449,DFT,240,Radiant Lotus,main_set
+019ce2f0-1be1-7303-9ce0-adbfb8bb2263,DFT,342,Howlsquad Heavy,showcase
+019ce2f0-1be1-7448-af4f-51834ba41fa9,DFT,134,Howlsquad Heavy,main_set
+019ce2f0-1be1-7471-9d5f-1f2ac63e87a3,DFT,394,Monument to Endurance,extended_art
+019ce2f0-1be1-794d-a319-648e0529eb00,DFT,359,"Oviya, Automech Artisan",borderless
+019ce2f0-1be1-7c92-a243-5f65d7ac54ed,DFT,295,Salvation Engine,showcase
+019ce2f0-1be1-7d0e-a680-f142982b25fc,DFT,27,Salvation Engine,main_set
+019ce2f0-1be2-7174-b176-2b63d4e38171,DFT,349,Coalstoke Gearhulk,showcase
+019ce2f0-1c59-7170-955f-4e96c03b2964,FIC,2,"Cloud, Ex-SOLDIER",main_set
+019ce2f0-1c59-71f9-b6c1-e267ceb9eb06,DRC,27,Lost Monarch of Ifnir,extended_art
+019ce2f0-1c59-7257-8c4f-4026461e38a8,DRC,36,Accursed Duneyard,extended_art
+019ce2f0-1c59-7548-9ba8-1b8fb5844a5e,FIC,7,"Y'shtola, Night's Blessed",main_set
+019ce2f0-1c59-762f-ad95-213257bf884d,DRC,23,Renewed Solidarity,extended_art
+019ce2f0-1c59-7838-aaeb-aa8d16cc3e1f,DFT,357,"Gonti, Night Minister",borderless
+019ce2f0-1c59-7970-b0d9-0a6019b5ef08,FIC,5,"Tidus, Yuna's Guardian",main_set
+019ce2f0-1c5a-702e-ace6-77a0518fb306,FIC,202,"Cloud, Ex-SOLDIER",borderless
+019ce2f0-1c5a-705c-835c-ee2c9214bdf5,TDM,24,Smile at Death,main_set
+019ce2f0-1c5a-710c-9ea1-39e978ec68ad,FIN,483,"Emet-Selch, Unsundered",extended_art
+019ce2f0-1c5a-71b0-b82d-9f2eb5c44a1a,FIN,380,"Cecil, Dark Knight",borderless
+019ce2f0-1c5a-723a-bac2-3abe0842e50c,FIC,191,"Y'shtola, Night's Blessed",extended_art
+019ce2f0-1c5a-7366-80a9-21c7eb47e569,TDM,303,Stormscale Scion,showcase
+019ce2f0-1c5a-73ab-a221-393a01de89e7,FIN,508,"Sin, Spira's Punishment",extended_art
+019ce2f0-1c5a-73b0-b1ee-daf9d799e369,FIN,445,"Cecil, Dark Knight",extended_art
+019ce2f0-1c5a-7424-850c-6ad5dabe9953,FIC,186,"Terra, Herald of Hope",extended_art
+019ce2f0-1c5a-7436-a740-8d19d900d05a,FIC,204,"Terra, Herald of Hope",borderless
+019ce2f0-1c5a-7441-aae5-eade35beb444,FIN,343,Jumbo Cactuar,borderless
+019ce2f0-1c5a-747f-96c2-9df04bf62dd7,TDC,8,"Teval, the Balanced Scale",borerless
+019ce2f0-1c5a-7549-b1c7-a040269482f5,SPE,23,"Green Goblin, Nemesis",borderless
+019ce2f0-1c5a-75a2-9414-92ffc9651490,FIN,218,"Emet-Selch, Unsundered",main_set
+019ce2f0-1c5a-7773-abf9-1b42957f9a87,TDM,123,Stormscale Scion,main_set
+019ce2f0-1c5a-7781-bc45-bd72cec1a645,TDM,246,Mox Jasper,main_set
+019ce2f0-1c5a-77d9-b518-2ba911735276,FIN,486,"Garland, Knight of Cornelia",extended_art
+019ce2f0-1c5a-7803-8b78-170196a878a1,SPE,25,Sensational Spider-Man,borderless
+019ce2f0-1c5a-789e-9956-5befcffac70f,FIC,168,"Cloud, Ex-SOLDIER",extended_art
+019ce2f0-1c5a-78e1-a88a-65474c37932a,FIC,205,"Tidus, Yuna's Guardian",borderless
+019ce2f0-1c5a-7943-a01b-5bf6fdcf12c7,TDC,1,"Betor, Ancestor's Voice",borerless
+019ce2f0-1c5a-7964-8486-715c15035f4b,TDM,325,Mox Jasper,showcase
+019ce2f0-1c5a-797b-a75f-1147213e5f51,FIC,187,"Tidus, Yuna's Guardian",extended_art
+019ce2f0-1c5a-7b29-bf19-cc4cd1e8ddd0,FIN,327,"Stiltzkin, Moogle Merchant",borderless
+019ce2f0-1c5a-7bcc-ab88-967be8f3c9d1,FIC,207,"Y'shtola, Night's Blessed",borderless
+019ce2f0-1c5a-7cd1-9926-6c9b1647435d,FIN,191,Jumbo Cactuar,main_set
+019ce2f0-1c5a-7ce4-9f53-c644fd76548b,SPE,22,"Venom, Deadly Devourer",borderless
+019ce2f0-1c5a-7d12-a71e-17708be132c9,FIN,394,"Emet-Selch, Unsundered",borderless
+019ce2f0-1c5a-7d42-a8f1-146c015c3ddb,FIN,348,"Sin, Spira's Punishment",borderless
+019ce2f0-1c5a-7d8b-8dd1-db8a9f83a697,SPE,26,Pumpkin Bombs,borderless
+019ce2f0-1d2e-711f-91f8-b46415c9623d,TDM,187,Frostcliff Siege,main_set
+019ce2f0-1d2e-716c-bb6b-1ad989d5ac5f,TDM,210,"Neriv, Heart of the Storm",main_set
+019ce2f0-1d2e-72db-b8a9-dffd989341c8,TDM,11,"Elspeth, Storm Slayer",main_set
+019ce2f0-1d2e-72ed-8d5b-ce87e9273220,FIC,201,"Celes, Rune Knight",borderless
+019ce2f0-1d2e-736d-aa6c-bb69c4d12297,TDM,33,Voice of Victory,main_set
+019ce2f0-1d2e-73dd-9434-b5978931ce89,TDM,105,Dracogenesis,main_set
+019ce2f0-1d2e-7475-bd0c-cd701d46a772,TDM,398,"Elspeth, Storm Slayer",borderless
+019ce2f0-1d2e-74d2-8610-22a58f83c3b3,TDM,385,Frostcliff Siege,borderless
+019ce2f0-1d2e-7547-a7c5-a80c63347285,TDM,233,"Ureni, the Song Unending",main_set
+019ce2f0-1d2e-759a-ad6e-7995525f43dd,TDM,51,Marang River Regent,main_set
+019ce2f0-1d2e-774d-b8b9-12caad4cb5a8,TDC,4,Felothar the Steadfast,borerless
+019ce2f0-1d2e-7874-ae58-204162640557,FIC,1,"Celes, Rune Knight",main_set
+019ce2f0-1d2e-7a74-8e97-34c517f37aa3,TDC,10,Zurgo Stormrender,borerless
+019ce2f0-1d2e-7aa1-8775-df8ee013f39f,TDM,172,"Betor, Kin to All",main_set
+019ce2f0-1d2e-7be3-bfd5-05b89787eea3,TDM,300,Dracogenesis,showcase
+019ce2f0-1d2e-7bf9-9db4-65a9c97833b2,TDC,3,"Eshki, Temur's Roar",borerless
+019ce2f0-1d2e-7ca0-a5a1-dd2d8f415203,TDM,1,"Ugin, Eye of the Storms",main_set
+019ce2f0-1d2e-7cf9-a9e0-3fd07fd38a93,TDC,9,Ureni of the Unwritten,borerless
+019ce2f0-1d2e-7ea8-9d85-9377d7583d67,TDM,86,Qarsi Revenant,main_set
+019ce2f0-1d2e-7f90-a49b-8e091941e627,TDM,260,Maelstrom of the Spirit Dragon,main_set
+019ce2f0-1d2f-7082-9a50-a53f70767b95,TDM,335,"Taigam, Master Opportunist",borderless
+019ce2f0-1d2f-76f0-b87f-855d3222bb06,TDM,331,Voice of Victory,borderless
+019ce2f0-1d2f-7a4f-b2ac-eacbbd87a40c,TDM,373,"Teval, Arbiter of Virtue",borderless
+019ce2f0-1d2f-7ca5-ae0d-27dfa7b425cd,TDM,319,"Teval, Arbiter of Virtue",showcase
+019ce2f0-1d8a-7338-b057-4b7cc6e9596a,TDM,308,"Betor, Kin to All",showcase
+019ce2f0-1d8a-747d-90a9-a02d616c14b6,TDM,338,Qarsi Revenant,borderless
+019ce2f0-1d8a-7c16-9a9d-49be027ccb48,TDM,167,All-Out Assault,main_set
+019ce2f0-1d8b-728e-9008-78b3a2c31dbc,TDM,366,"Neriv, Heart of the Storm",borderless
+019ce2f0-1d8b-7350-8b0c-835d8607450e,TDM,352,All-Out Assault,borderless
+019ce2f0-1d8b-77ab-9d11-f4353b0ecfab,TDM,326,Maelstrom of the Spirit Dragon,showcase
+019ce2f0-1d8b-7a3a-9f37-ed8d0dbbc11b,TDM,374,"Ureni, the Song Unending",borderless
+019ce2f0-1d8b-7b84-8b45-7a66156d40a6,TDM,314,"Neriv, Heart of the Storm",showcase
+019ce2f0-1d8b-7f4a-bead-a5f3924f5a3f,TDM,321,"Ureni, the Song Unending",showcase
+019ce2f0-1d8b-7f68-b08c-3a5f0c4a0d1b,TDM,353,"Betor, Kin to All",borderless
+019ce2f0-1d8c-7142-9a3f-746054f9ed16,TDC,40,Will of the Jeskai,main_set
+019ce2f0-1d8c-7276-b580-2fe40317c3d3,TDM,179,Dragonback Assault,main_set
+019ce2f0-1d8c-7dd0-948e-6604e4e94d1a,TDM,301,Magmatic Hellkite,showcase
+019ce2f0-1df9-70cc-877e-ab142ae1b950,TDC,74,Goldlust Triad,extended_art
+019ce2f0-1df9-718e-80bf-88d88b585a04,TDM,336,Winternight Stories,borderless
+019ce2f0-1df9-7481-9957-aab80997bcc9,TDC,56,Tempest Technique,extended_art
+019ce2f0-1df9-74c8-9d03-eb18080f7511,TDM,261,Mistrise Village,main_set
+019ce2f0-1df9-74e6-ba52-92e1a372fe8d,TDC,35,Infantry Shield,main_set
+019ce2f0-1df9-76eb-be89-3ce3582a0eeb,TDC,11,Ainok Strike Leader,main_set
+019ce2f0-1df9-76f0-93a6-6fda2b7bb6ab,TDM,397,Mistrise Village,borderless
+019ce2f0-1df9-7778-a61d-c59b337565a9,TDC,34,Goldlust Triad,main_set
+019ce2f0-1df9-7819-b000-8ecc8f937351,TDC,80,Will of the Jeskai,extended_art
+019ce2f0-1df9-7952-9ee1-0238bcd49a44,TDC,72,Within Range,extended_art
+019ce2f0-1df9-79e5-9998-684e8cb55ba8,TDC,62,Transcendent Dragon,extended_art
+019ce2f0-1df9-7a4a-9db4-a5fbf08bcb9c,TDM,355,Dragonback Assault,borderless
+019ce2f0-1df9-7bcb-88ea-87b142187f70,TDM,393,Cori Mountain Monastery,borderless
+019ce2f0-1df9-7bdd-a4af-076f36ca011d,TDC,77,Redoubled Stormsinger,extended_art
+019ce2f0-1df9-7d3b-a35b-ac746b26a771,TDC,17,Will of the Mardu,main_set
+019ce2f0-1df9-7e96-8468-99571afebba7,TDC,57,Will of the Mardu,extended_art
+019ce2f0-1df9-7f0c-830d-a107740bc3c3,TDC,51,Ainok Strike Leader,extended_art
+019ce2f0-1df9-7f73-b2fa-28e61a24aaa0,TDC,73,Caldera Pyremaw,extended_art
+019ce2f0-1e5f-7744-9384-0fc86c514eac,TDM,5,Clarion Conqueror,main_set
+019ce2f0-1e60-7796-bb62-84fd41366818,TDC,28,Teval's Judgment,main_set
+019ce2f0-1e60-77f5-863d-ccd5924d431e,TDC,50,Colossal Grave-Reaver,main_set
+019ce2f0-1e60-7dc0-be61-0beaf6b88884,TDC,75,Infantry Shield,extended_art
+019ce2f0-1e60-7e6e-a28e-80d36459ecf3,TDC,49,Will of the Sultai,main_set
+019ce2f0-1e61-7040-9b7c-7a1e074fc23c,TDM,87,Rot-Curse Rakshasa,main_set
+019ce2f0-1e61-70da-b70b-b3482025c40e,TDM,144,Herd Heirloom,main_set
+019ce2f0-1e61-70ec-a91d-9983528444e5,TDM,339,Rot-Curse Rakshasa,borderless
+019ce2f0-1e61-71c8-8d0b-13b0e5bc6cbc,TDM,349,Nature's Rhythm,borderless
+019ce2f0-1e61-7340-b2bd-9a226a6f4420,TDM,150,Nature's Rhythm,main_set
+019ce2f0-1e61-7582-9331-6ed759a3b97c,TDM,309,Call the Spirit Dragons,showcase
+019ce2f0-1e61-79f6-a24c-181e66275ebc,TDM,174,Call the Spirit Dragons,main_set
+019ce2f0-1e61-7c0a-bd4b-97d797641110,TDM,103,Cori-Steel Cutter,main_set
+019ce2f0-1e61-7eec-a22e-337208b3170f,TDM,343,Cori-Steel Cutter,borderless
+019ce2f0-1ece-719f-9a5a-759db90bec5d,TDC,65,Afterlife from the Loam,extended_art
+019ce2f0-1ece-74a6-9a22-230e24a61bcd,TDC,45,Canopy Gargantuan,main_set
+019ce2f0-1ece-76ad-94d1-76d355df1695,TDC,42,Arbor Adherent,main_set
+019ce2f0-1ece-76d3-9a7c-2d1ea061f1a5,TDC,89,Will of the Sultai,extended_art
+019ce2f0-1ece-7771-92f2-87608e0818ad,TDM,347,Herd Heirloom,borderless
+019ce2f0-1ece-7e71-a230-0ed9c06f837a,TDC,31,Will of the Abzan,main_set
+019ce2f0-1ece-7fe2-8a30-46a67b0d5dc0,TDC,68,Teval's Judgment,extended_art
+019ce2f0-1ecf-7119-9def-37932997fd4a,TDM,235,Windcrag Siege,main_set
+019ce2f0-1ecf-7151-a4d8-3cebd3c313f8,TDM,240,Dragonfire Blade,main_set
+019ce2f0-1ecf-7301-b9ec-727e071c25b4,TDC,36,Parapet Thrasher,main_set
+019ce2f0-1ecf-7349-ba7a-69cbda66ed68,TDC,59,Deceptive Frostkite,extended_art
+019ce2f0-1ecf-73b2-ba40-f6dc1e48a479,TDC,24,Will of the Temur,main_set
+019ce2f0-1ecf-7534-9d04-3eac5c1975f8,TDC,78,Thundermane Dragon,extended_art
+019ce2f0-1ecf-7552-b4ec-efd4ae5388b4,TDC,76,Parapet Thrasher,extended_art
+019ce2f0-1ecf-78aa-80a0-538c0064c220,TDC,64,Will of the Temur,extended_art
+019ce2f0-1ecf-78c8-ab24-62f8f43811d6,TDM,324,Dragonfire Blade,showcase
+019ce2f0-1ecf-7b5d-a4bc-e4b16cc767a2,TDC,19,Deceptive Frostkite,main_set
+019ce2f0-1ecf-7b91-8ee0-60f465d86f11,TDC,90,Colossal Grave-Reaver,extended_art
+019ce2f0-1ecf-7bf3-924f-e912cf504422,TDC,84,Broodcaller Scourge,extended_art
+019ce2f0-1ecf-7eac-89b9-b4b4c022c6f1,TDM,196,Jeskai Revelation,main_set
+019ce2f0-1ecf-7f3a-aeeb-f0ad91c0b179,TDM,361,Jeskai Revelation,borderless
+019ce2f0-1ed0-701d-902d-ab8b8169cf42,TDC,71,Will of the Abzan,extended_art
+019ce2f0-1ed0-79f5-a4ba-0f4fa246993c,TDC,67,Jaws of Defeat,extended_art
+019ce2f0-1ed0-7b9d-93be-61ef753154ab,TDC,82,Arbor Adherent,extended_art
+019ce2f0-1ed0-7c24-8c10-b3d59c8c42fc,TDC,85,Canopy Gargantuan,extended_art
+019ce2f0-1f30-7307-9a80-33de47f1401c,TDM,392,Windcrag Siege,borderless
+019ce2f0-1f30-75b4-b74c-8519d79c8a7a,TDM,351,Warden of the Grove,borderless
+019ce2f0-1f30-7b7c-b383-ae594bd798b5,TDM,166,Warden of the Grove,main_set
+019ce2f0-1f30-7c7a-ba30-95c51196980d,TDM,329,Smile at Death,borderless
+019ce2f0-1f31-75ef-81e2-5a3367644009,TDM,139,Dragon Sniper,main_set
+019ce2f0-1fa4-733b-b261-d6fbaacb208d,TDM,370,"Shiko, Paragon of the Way",borderless
+019ce2f0-1fa4-790f-81d5-1f75e9306460,TDM,380,Magmatic Hellkite,borderless
+019ce2f0-1fa4-7b0a-a2ef-322aaf04ce5e,TDM,381,Bloomvine Regent,borderless
+019ce2f0-1fa4-7b1f-a423-dfca0d6242a4,SLD,1753,"Deadpool, Trading Card",sld-marvel_s_deadpool
+019ce2f0-1fa4-7bf6-9f1a-7226af20b538,TDM,378,Marang River Regent,borderless
+019ce2f0-1fa4-7d45-b09f-58378a9be9ee,TDM,317,"Shiko, Paragon of the Way",showcase
+019ce2f0-1fa4-7daf-bf68-8e06a7d1d84f,TDM,382,"Ugin, Eye of the Storms",borderless
+019ce2f0-1fa4-7edb-b434-8fa5afd2f8da,TDM,377,Clarion Conqueror,borderless
+019ce2f0-2068-739b-9db7-f2f13d3f0dd4,FIC,8,"Yuna, Grand Summoner",main_set
+019ce2f0-2068-77ce-90b7-f00084280391,FIC,208,"Yuna, Grand Summoner",borderless
+019ce2f0-2068-7958-bc6c-32bac2be4fe1,FIN,577,Y'shtola Rhul,borderless
+019ce2f0-2068-7a2b-b25c-7ec39beb8b20,FIC,206,"Tifa, Martial Artist",borderless
+019ce2f0-2068-7a45-8ff1-69d6ab61953e,FIC,6,"Tifa, Martial Artist",main_set
+019ce2f0-2068-7b3c-9ed3-c2df2cc66487,FIC,203,"G'raha Tia, Scion Reborn",borderless
+019ce2f0-2068-7b86-bbf1-6713a772ef2b,FIN,335,The Darkness Crystal,borderless
+019ce2f0-2068-7e9c-8901-d0e5894bfa9c,FIN,96,The Darkness Crystal,main_set
+019ce2f0-2068-7ee3-a5ff-5d82c7663e8a,FIN,384,Zenos yae Galvus,borderless
+019ce2f0-2069-7016-97ae-d2f798cdca1a,FIN,427,"Cloud, Midgar Mercenary",extended_art
+019ce2f0-2069-7068-bc36-a9d518878412,FIN,400,"Lightning, Army of One",borderless
+019ce2f0-2069-713b-86bb-625c851a8fe9,FIN,413,"Cid, Timeless Artificer",main_set
+019ce2f0-2069-7142-a2eb-c1f309301d1d,FIN,206,Tifa Lockhart,main_set
+019ce2f0-2069-7152-8888-89b72f4143a4,FIN,10,"Cloud, Midgar Mercenary",main_set
+019ce2f0-2069-7182-a71b-ccb2d232c527,FIN,233,"Lightning, Army of One",main_set
+019ce2f0-2069-71c0-8886-69b6251e8168,FIN,416,"Cid, Timeless Artificer",main_set
+019ce2f0-2069-71fa-bfcb-438c4a95f8bf,FIN,378,"Jill, Shiva's Dominant",borderless
+019ce2f0-2069-7238-9097-81a6894d2bbd,FIN,415,"Cid, Timeless Artificer",main_set
+019ce2f0-2069-7251-a00e-26d63f2707f7,FIN,401,"Noctis, Prince of Lucis",borderless
+019ce2f0-2069-7268-b39e-c4ecfe739d2f,FIN,414,"Cid, Timeless Artificer",main_set
+019ce2f0-2069-7288-852d-8a700380d51f,FIN,409,"Cid, Timeless Artificer",main_set
+019ce2f0-2069-729c-b692-855bd349a15f,FIN,336,"Zodiark, Umbral God",borderless
+019ce2f0-2069-72fb-8331-b2d052932550,FIN,423,Aerith Gainsborough,extended_art
+019ce2f0-2069-730d-8da9-af6a147d482a,FIN,379,"Ardyn, the Usurper",borderless
+019ce2f0-2069-7334-8788-a879d2f80df3,FIN,133,"Clive, Ifrit's Dominant",main_set
+019ce2f0-2069-733b-b76b-9805228bbcf5,FIN,385,"Clive, Ifrit's Dominant",borderless
+019ce2f0-2069-733b-bbf9-10df382360ea,FIN,1,Summon: Bahamut,main_set
+019ce2f0-2069-744f-aa3b-6398f415f714,FIN,216,"Cid, Timeless Artificer",main_set
+019ce2f0-2069-7456-8307-a92546054912,FIN,4,Aerith Gainsborough,main_set
+019ce2f0-2069-7498-afab-90a54a8e7d86,FIN,420,"Cid, Timeless Artificer",main_set
+019ce2f0-2069-749c-8220-a60c3a84c755,FIC,198,Summon: Esper Valigarmanda,borderless
+019ce2f0-2069-7575-a3ec-651a1720cd3e,FIN,338,"Gilgamesh, Master-at-Arms",borderless
+019ce2f0-2069-7610-8216-de26a88459d3,FIN,86,Y'shtola Rhul,main_set
+019ce2f0-2069-763f-bafa-19a1236c9b82,FIN,408,"Cid, Timeless Artificer",main_set
+019ce2f0-2069-774e-9b50-8923a713fe4b,FIN,212,Absolute Virtue,main_set
+019ce2f0-2069-7750-8214-2917892b2b5b,FIN,418,"Cid, Timeless Artificer",main_set
+019ce2f0-2069-7784-941e-5ad5b94a0496,FIN,406,Traveling Chocobo,borderless
+019ce2f0-2069-77a5-a182-13efa3fe9589,FIN,248,Vivi Ornitier,main_set
+019ce2f0-2069-7830-89f7-c0c5671e46db,FIN,417,"Cid, Timeless Artificer",main_set
+019ce2f0-2069-78ab-8878-9ffbdc4303a5,FIN,411,"Cid, Timeless Artificer",main_set
+019ce2f0-2069-7a09-8e7e-71f4d3e7c8bb,FIN,412,"Cid, Timeless Artificer",main_set
+019ce2f0-2069-7a26-89cb-d1341976511b,FIN,232,"Kuja, Genome Sorcerer",main_set
+019ce2f0-2069-7a34-820a-4696f33ea8f8,FIN,419,"Cid, Timeless Artificer",main_set
+019ce2f0-2069-7a4a-a690-de031499ac05,FIN,386,"Firion, Wild Rose Warrior",borderless
+019ce2f0-2069-7a51-a824-379e95d78822,FIN,404,"Yuna, Hope of Spira",borderless
+019ce2f0-2069-7a54-a45a-67da163d457b,FIN,398,"Kefka, Court Mage",borderless
+019ce2f0-2069-7ae8-9907-a0b37f388fd3,FIN,391,Tifa Lockhart,borderless
+019ce2f0-2069-7b25-8a6f-7c3113e3ec04,FIN,323,"Terra, Magical Adept",borderless
+019ce2f0-2069-7b33-bb1e-68069bcfbb7d,FIN,438,"Jill, Shiva's Dominant",extended_art
+019ce2f0-2069-7b4a-9f01-76d205eabd28,FIN,356,Summon: Bahamut,borderless
+019ce2f0-2069-7c11-ad35-b5e22dac1ff8,FIN,314,"Zanarkand, Ancient Metropolis",borderless
+019ce2f0-2069-7c1c-a2fe-bce6ce33a4ca,FIN,375,"Cloud, Midgar Mercenary",borderless
+019ce2f0-2069-7c52-8a7b-edf94ce351f3,FIN,402,"Squall, SeeD Mercenary",borderless
+019ce2f0-2069-7c72-bef0-9490b61c9351,FIN,231,"Kefka, Court Mage",main_set
+019ce2f0-2069-7cbc-b71c-2824bc3091c8,FIN,121,Summon: Primal Odin,main_set
+019ce2f0-2069-7cd1-8617-ae21c7101fa3,FIN,407,"Cid, Timeless Artificer",main_set
+019ce2f0-2069-7d10-8beb-e42a050cd666,FIN,245,"Terra, Magical Adept",main_set
+019ce2f0-2069-7dcd-b951-5bb0204d27de,FIN,399,"Kuja, Genome Sorcerer",borderless
+019ce2f0-2069-7ddf-b8dc-9df82726c5be,FIN,410,"Cid, Timeless Artificer",main_set
+019ce2f0-2069-7e12-a5cd-0f93dec2835f,FIN,374,Aerith Gainsborough,borderless
+019ce2f0-2069-7e36-a1af-5e1d7bf2a46c,FIN,250,"Yuna, Hope of Spira",main_set
+019ce2f0-206a-70a2-aeba-df9cf1302ada,FIN,365,Summon: Primal Odin,borderless
+019ce2f0-206a-70aa-a35e-025dcfde85db,FIC,167,"Celes, Rune Knight",extended_art
+019ce2f0-206a-71d1-8987-d62f12e44668,FIN,382,"Sephiroth, Fabled SOLDIER",borderless
+019ce2f0-206a-7323-85bd-13d875a24611,FIC,188,"Tifa, Martial Artist",extended_art
+019ce2f0-206a-7343-a3bc-a8c13e425a74,FIC,172,"G'raha Tia, Scion Reborn",extended_art
+019ce2f0-206a-73d0-86f4-c76b80b2b11e,FIC,170,Emet-Selch of the Third Seat,extended_art
+019ce2f0-206a-7580-92d3-56ff4a4ff4b1,FIN,451,"Sephiroth, Fabled SOLDIER",extended_art
+019ce2f0-206a-75cd-bf8b-1bee908f8089,FIN,443,Y'shtola Rhul,extended_art
+019ce2f0-206a-76c1-b95f-bf4ee91e2815,FIN,89,"Ardyn, the Usurper",main_set
+019ce2f0-206a-76ce-a184-a60bcb473c7a,FIN,456,"Zodiark, Umbral God",extended_art
+019ce2f0-206a-783c-a6b0-7fd74883ed4e,FIC,182,"Sephiroth, Fallen Hero",extended_art
+019ce2f0-206a-78e0-9487-37dc1dc8a02c,FIN,446,"Fang, Fearless l'Cie",extended_art
+019ce2f0-206a-7cd9-acb8-9d8cac80e4d1,FIN,115,"Sephiroth, Fabled SOLDIER",main_set
+019ce2f0-206a-7d51-8e11-29fc5dddf272,FIC,192,"Yuna, Grand Summoner",extended_art
+019ce2f0-206a-7d7a-8851-5623840a16eb,FIN,455,Zenos yae Galvus,extended_art
+019ce2f0-206a-7fb0-94f5-bf481ada5878,FIN,444,"Ardyn, the Usurper",extended_art
+019ce2f0-20cb-7108-9f7e-7b85471edbdc,FIN,473,Tifa Lockhart,extended_art
+019ce2f0-20cb-719d-9a62-24ea9029e894,FIN,468,Zell Dincht,extended_art
+019ce2f0-20cb-7262-9eea-af1f28d98201,FIN,480,"Cid, Timeless Artificer",extended_art
+019ce2f0-20cb-72c7-868f-adef4c351e90,FIN,476,Absolute Virtue,extended_art
+019ce2f0-20cb-734c-a30e-aebf488e1b59,FIN,482,"Cloud, Planet's Champion",extended_art
+019ce2f0-20cb-7517-9515-f4e2b1d021ac,FIN,500,"Noctis, Prince of Lucis",extended_art
+019ce2f0-20cb-752e-bd91-30fc37f7d5f9,FIN,489,Gladiolus Amicitia,extended_art
+019ce2f0-20cb-756c-b09b-3995893d63c9,FIN,459,"Firion, Wild Rose Warrior",extended_art
+019ce2f0-20cb-758c-82cc-ae75deb4af8e,FIN,484,The Emperor of Palamecia,extended_art
+019ce2f0-20cb-75e4-b85f-7ced9636de2e,FIN,344,A Realm Reborn,borderless
+019ce2f0-20cb-7660-9bed-7cbc7f18e511,FIN,461,"Gilgamesh, Master-at-Arms",extended_art
+019ce2f0-20cb-7806-8b46-3b52fd153101,FIN,498,"Lightning, Army of One",extended_art
+019ce2f0-20cb-78d7-8fa8-7cff0e1b13f6,FIN,496,"Kefka, Court Mage",extended_art
+019ce2f0-20cb-79d5-960c-1e896bb25a20,FIN,497,"Kuja, Genome Sorcerer",extended_art
+019ce2f0-20cb-7eb1-b6b5-9a9a04019020,FIN,372,Summon: Fenrir,borderless
+019ce2f0-20cb-7ece-9d9c-789486f5f169,FIN,458,"Clive, Ifrit's Dominant",extended_art
+019ce2f0-20cb-7f33-b5a8-23e5dbfa7830,FIN,469,Bartz and Boko,extended_art
+019ce2f0-20cb-7f34-b4a6-c8e6c20e1e09,FIN,210,Traveling Chocobo,main_set
+019ce2f0-20cc-7066-ae80-32c023316898,FIN,502,Rinoa Heartilly,extended_art
+019ce2f0-20cc-723b-a5ce-775295f9e0fe,FIN,517,"Yuna, Hope of Spira",extended_art
+019ce2f0-20cc-7248-a5d4-27fdf000e238,FIN,507,"Shantotto, Tactician Magician",extended_art
+019ce2f0-20cc-779a-8d35-d4ecdb031d04,FIN,311,"Jidoor, Aristocratic Capital",borderless
+019ce2f0-20cc-7824-90ad-1575d47b358c,FIN,514,Vivi Ornitier,extended_art
+019ce2f0-20cc-793a-9013-7f1665bd3e38,FIN,509,"Squall, SeeD Mercenary",extended_art
+019ce2f0-20cc-7996-b2ba-38650380a308,FIN,284,"Jidoor, Aristocratic Capital",main_set
+019ce2f0-20cc-7a79-acd8-b3867668be34,FIN,505,"Sephiroth, Planet's Heir",extended_art
+019ce2f0-20cc-7aa4-9802-05e212c7fe57,FIN,511,"Terra, Magical Adept",extended_art
+019ce2f0-20cc-7eb1-ae9d-12813ad6009e,FIN,513,"Ultimecia, Time Sorceress",extended_art
+019ce2f0-20cd-7c61-8e04-c84917d492e8,FIN,361,Summon: Leviathan,borderless
+019ce2f0-213c-7048-aa8c-fc65c648de70,FIN,439,"Matoya, Archon Elder",extended_art
+019ce2f0-213c-727a-ab29-e17d6e8340ab,FIN,310,"Ishgard, the Holy See",borderless
+019ce2f0-213c-74e8-ae9e-c3d11668aef0,FIC,11,Champions from Beyond,main_set
+019ce2f0-213c-79d0-9d9b-4960f482687e,FIN,283,"Ishgard, the Holy See",main_set
+019ce2f0-213c-7a9e-b551-89906bf7140f,FIN,370,Esper Origins,borderless
+019ce2f0-213c-7b46-a00d-d394f45435eb,FIN,289,Starting Town,main_set
+019ce2f0-213c-7e62-9910-9d03cd0bbf03,FIC,30,Tataru Taru,main_set
+019ce2f0-213c-7f07-84e6-47e89dd381a2,FIN,185,Esper Origins,main_set
+019ce2f0-213d-7b81-b210-c6cba772a2e8,FIC,70,Sphere Grid,main_set
+019ce2f0-2197-7044-91c4-bc6528defe4c,FIN,462,"Lightning, Security Sergeant",extended_art
+019ce2f0-2197-7181-84df-d9d0d6f96d09,FIN,324,"Ultima, Origin of Oblivion",borderless
+019ce2f0-2197-728a-a2e4-c0b431a4aa66,FIN,441,"Ultimecia, Temporal Threat",extended_art
+019ce2f0-2197-72e6-9993-45f818a9ef09,FIN,479,"Choco, Seeker of Paradise",extended_art
+019ce2f0-2197-7354-8fd4-7333eb17abfc,FIN,426,"Beatrix, Loyal General",extended_art
+019ce2f0-2197-73d2-b3c7-e2bc439c6ae1,FIN,363,"Jecht, Reluctant Guardian",borderless
+019ce2f0-2197-7486-a830-289a8eb99c46,FIN,321,Vivi Ornitier,borderless
+019ce2f0-2197-7492-9bf7-11c7ad2e78ac,FIN,316,"Kain, Traitorous Dragoon",borderless
+019ce2f0-2197-7503-a066-3dd86f0115ad,FIN,383,Vincent Valentine,borderless
+019ce2f0-2197-77b9-8391-be04e328c374,FIN,326,Moogles' Valor,borderless
+019ce2f0-2197-7822-b0c6-cd5d90ef5254,FIN,563,Ultima Weapon,starter_kit
+019ce2f0-2197-7b64-bd5f-5965cf2be180,FIN,516,"Xande, Dark Mage",extended_art
+019ce2f0-2197-7bbb-96a3-94d9323c4bf1,FIN,431,"Rosa, Resolute White Mage",extended_art
+019ce2f0-2197-7bc6-8395-e9ad670a1bbf,FIN,452,Seymour Flux,extended_art
+019ce2f0-2197-7cb6-9137-f1699b2a2fa8,FIN,454,Vincent Valentine,extended_art
+019ce2f0-2197-7de7-972c-6b9d3d04f855,FIN,125,Vincent Valentine,main_set
+019ce2f0-2197-7eba-93ba-b53ae4d80c12,FIN,460,Freya Crescent,extended_art
+019ce2f0-2197-7ec5-9e34-d398a12f1311,FIN,77,Summon: Leviathan,main_set
+019ce2f0-2197-7ee4-8841-37e2762f4be3,FIN,421,"Ultima, Origin of Oblivion",extended_art
+019ce2f0-2197-7f0f-a470-5bd623635727,FIN,448,"Jecht, Reluctant Guardian",extended_art
+019ce2f0-2197-7f34-aab1-390fc8bebde3,FIN,555,"Rosa, Resolute White Mage",starter_kit
+019ce2f0-21f4-753b-bacd-5df5d531f2ca,FIN,440,Quistis Trepe,extended_art
+019ce2f0-21f4-75ce-bb7e-5ecbfa958c17,FIN,340,Triple Triad,borderless
+019ce2f0-21f4-7ade-8a2e-9615b3808c55,FIN,36,Summon: Knights of Round,main_set
+019ce2f0-21f4-7d2b-8ebd-f47095e7b2c9,FIN,359,Summon: Knights of Round,borderless
+019ce2f0-21f5-7036-86a3-340a298f62fd,FIN,255,Buster Sword,main_set
+019ce2f0-21f5-7067-8e01-110a70e24dc1,FIN,253,Aettir and Priwen,main_set
+019ce2f0-21f5-708e-b704-e79f0391c62e,FIN,450,Reno and Rude,extended_art
+019ce2f0-21f5-70ab-ac51-7b3cf80e970d,FIN,464,Queen Brahne,extended_art
+019ce2f0-21f5-70e2-9a11-b57be7016856,FIN,506,Serah Farron,extended_art
+019ce2f0-21f5-7110-8bb5-c3f5414829d2,FIN,342,The Earth Crystal,borderless
+019ce2f0-21f5-7154-89c2-1c2549f1346e,FIN,436,"Edgar, King of Figaro",extended_art
+019ce2f0-21f5-7182-b1b6-ede91136e070,FIN,43,The Wind Crystal,main_set
+019ce2f0-21f5-71a3-b17b-d19d495332dc,FIN,333,The Water Crystal,borderless
+019ce2f0-21f5-71b7-af58-36de8f2f79b8,FIN,146,Nibelheim Aflame,main_set
+019ce2f0-21f5-732c-aa26-5282cd73ed1c,FIN,204,Summon: Titan,main_set
+019ce2f0-21f5-745d-8550-d37709fadf32,FIN,494,"Joshua, Phoenix's Dominant",extended_art
+019ce2f0-21f5-753f-ba70-95443d6b74b9,FIN,285,"Lindblum, Industrial Regency",main_set
+019ce2f0-21f5-7571-a6bc-0d876e076a4b,FIN,471,"Quina, Qu Gourmet",extended_art
+019ce2f0-21f5-772c-b2d2-6580ffd92ee1,FIN,339,Nibelheim Aflame,borderless
+019ce2f0-21f5-781f-86d9-4c70655fccac,FIN,397,"Joshua, Phoenix's Dominant",borderless
+019ce2f0-21f5-7849-b9fb-a5f5ad52e78a,FIN,337,The Fire Crystal,borderless
+019ce2f0-21f5-7877-ab36-56e16a248c7f,FIN,312,"Lindblum, Industrial Regency",borderless
+019ce2f0-21f5-7885-9250-12990c260aca,FIN,474,"Torgal, A Fine Hound",extended_art
+019ce2f0-21f5-78ab-bea8-10d3cc3aad68,FIN,85,The Water Crystal,main_set
+019ce2f0-21f5-7a16-8dc7-7382a8cbe3c1,FIN,229,"Joshua, Phoenix's Dominant",main_set
+019ce2f0-21f5-7aa2-b8bd-da326ef8a938,FIN,472,Sazh Katzroy,extended_art
+019ce2f0-21f5-7bc5-b6f8-16bcc2907c48,FIN,422,Adelbert Steiner,extended_art
+019ce2f0-21f5-7c33-96c1-0db9c55c6122,FIN,447,Gaius van Baelsar,extended_art
+019ce2f0-21f5-7c83-9175-94c04f766b62,FIN,184,The Earth Crystal,main_set
+019ce2f0-21f5-7d47-94ea-9b21fb0c1f53,FIN,346,"Jenova, Ancient Calamity",borderless
+019ce2f0-21f5-7d4e-91fe-f056e75be665,FIN,135,The Fire Crystal,main_set
+019ce2f0-21f5-7eda-9966-475ed7f17b12,FIN,350,Aettir and Priwen,borderless
+019ce2f0-21f5-7f14-9cc5-246bc03fdc13,FIN,330,The Wind Crystal,borderless
+019ce2f0-21f5-7f30-9d6b-a79541ce2abd,FIN,512,"Tidus, Blitzball Star",extended_art
+019ce2f0-21f5-7f40-bbfc-0d09549fa1f2,FIN,351,Buster Sword,borderless
+019ce2f0-21f6-78d8-b28d-695ea03994e9,FIN,487,"Garnet, Princess of Alexandria",extended_art
+019ce2f0-2255-726e-8623-176502fbb30a,FIN,499,Locke Cole,extended_art
+019ce2f0-2256-7161-9c91-8e4a968ce060,FIN,396,Hope Estheim,borderless
+019ce2f0-2256-7175-be64-8e00dc7bf034,FIN,478,Black Waltz No. 3,extended_art
+019ce2f0-2256-71c9-85de-cb1de981d019,FIN,493,"Jenova, Ancient Calamity",extended_art
+019ce2f0-2256-7227-abee-52bc5750ad42,FIN,428,"Dion, Bahamut's Dominant",extended_art
+019ce2f0-2256-727e-8a59-499324543e7f,FIN,453,Sidequest: Hunt the Mark,extended_art
+019ce2f0-2256-7340-8279-1dfa0c66d33e,FIN,313,"Midgar, City of Mako",borderless
+019ce2f0-2256-7540-8973-1ec90de53cd1,FIN,267,The Regalia,main_set
+019ce2f0-2256-76a1-8d43-a5230e0cbe98,FIN,373,Summon: Titan,borderless
+019ce2f0-2256-788f-8005-fc29709a210a,FIN,328,Ultima,borderless
+019ce2f0-2256-7939-857a-3135f75f530f,FIN,286,"Midgar, City of Mako",main_set
+019ce2f0-2256-7a74-abfb-617b2b4dfaec,FIN,376,"Dion, Bahamut's Dominant",borderless
+019ce2f0-2256-7b0a-92d7-621e90cdcfff,FIN,172,Ancient Adamantoise,main_set
+019ce2f0-2256-7dc0-8dce-7b6997a3829e,FIN,388,"Raubahn, Bull of Ala Mhigo",borderless
+019ce2f0-2256-7e9b-82ab-7ca21a9940c4,FIN,54,"Gogo, Master of Mimicry",main_set
+019ce2f0-2256-7f6d-8d08-5e47b7dd4847,FIN,377,"Gogo, Master of Mimicry",borderless
+019ce2f0-2257-74fe-be9b-3f09a814fc12,FIN,349,"Tellah, Great Sage",borderless
+019ce2f0-2257-772f-b10b-799ced2d9431,FIN,430,"Minwu, White Mage",extended_art
+019ce2f0-2257-782d-87d6-85adfd9242fd,FIN,30,Restoration Magic,main_set
+019ce2f0-2257-7a95-baf0-f4614d2c4358,FIN,425,"Ashe, Princess of Dalmasca",extended_art
+019ce2f0-2257-7aae-b139-1506c613bc2b,FIN,495,Judge Magister Gabranth,extended_art
+019ce2f0-2257-7cab-af4f-a5881d838120,FIN,467,"Vaan, Street Thief",extended_art
+019ce2f0-2257-7de2-933e-bc18675b9028,FIN,437,"Gogo, Master of Mimicry",extended_art
+019ce2f0-22c7-769f-baf9-b2a8a61480a7,FIN,353,The Masamune,borderless
+019ce2f0-22c7-7e19-bc51-fef43af589a5,FIN,491,Hope Estheim,extended_art
+019ce2f0-22c7-7e4f-85cf-f51e1a087959,FIN,368,Summon: G.F. Cerberus,borderless
+019ce2f0-22c8-70e4-afe0-0e434a517982,FIN,39,"Venat, Heart of Hydaelyn",main_set
+019ce2f0-22c8-74df-84cb-49282a6202ab,FIN,466,Seifer Almasy,extended_art
+019ce2f0-22c8-753f-b822-8cf4e6babc5e,FIN,488,"Giott, King of the Dwarves",extended_art
+019ce2f0-22c8-759e-b1d4-0e0923cf7b97,FIN,329,"Venat, Heart of Hydaelyn",borderless
+019ce2f0-22c8-7812-a485-a45f7fb13437,FIN,352,Excalibur II,borderless
+019ce2f0-22c8-7943-aedb-67bbfea3c9de,FIN,470,Diamond Weapon,extended_art
+019ce2f0-22c8-79eb-98d6-cedd5a2a2f9c,FIN,395,"Golbez, Crystal Collector",borderless
+019ce2f0-22c8-7a2d-bc06-89c63fc83a90,FIN,490,"Golbez, Crystal Collector",extended_art
+019ce2f0-22c8-7b24-8f8c-47bba492b31a,FIN,403,The Wandering Minstrel,borderless
+019ce2f0-22c8-7d26-9eff-9e5213ec4a46,FIN,435,Zack Fair,extended_art
+019ce2f0-22c8-7d26-bc95-d003b3b87352,FIN,366,Summon: Brynhildr,borderless
+019ce2f0-22c8-7d58-9c93-0ec58a5978ae,FIN,258,Genji Glove,main_set
+019ce2f0-22c8-7d86-81aa-8160547292ba,FIN,515,The Wandering Minstrel,extended_art
+019ce2f0-22c8-7e60-b0de-1f39c1f70f43,FIN,434,"Venat, Heart of Hydaelyn",extended_art
+019ce2f0-22c9-70d4-99c3-6bbc142710fa,FIN,504,"Rydia, Summoner of Mist",extended_art
+019ce2f0-22c9-74d0-b0cd-d7f403827448,FIN,485,"Exdeath, Void Warlock",extended_art
+019ce2f0-2324-7136-8b63-807621a56410,FIC,131,"Cid, Freeflier Pilot",extended_art
+019ce2f0-2324-7363-9a3b-3e8a2a546c15,FIC,101,Champions from Beyond,extended_art
+019ce2f0-2324-75b4-a965-a5e7ce18f69a,FIC,164,"Ardbert, Warrior of Darkness",extended_art
+019ce2f0-2324-7868-83c2-8fa83250ae56,FIC,159,"Bugenhagen, Wise Elder",extended_art
+019ce2f0-2324-795a-87bf-e3a208701f34,FIC,129,Alisaie Leveilleur,extended_art
+019ce2f0-2324-7ee6-8308-cd8ea360f298,FIC,163,"Aerith, Last Ancient",extended_art
+019ce2f0-2325-701a-85e9-9439cdcab2d0,FIC,146,"Fandaniel, Telophoroi Ascian",extended_art
+019ce2f0-2325-73a4-9a2a-678d744f2cc7,FIC,115,Eye of Nidhogg,extended_art
+019ce2f0-2325-7483-ba31-3bb682efa24e,FIC,153,"Gogo, Mysterious Mime",extended_art
+019ce2f0-2325-7df2-8bf8-8cc893ca04ef,FIC,141,"Hermes, Overseer of Elpis",extended_art
+019ce2f0-2389-73bd-bd80-678d51b36239,FIC,143,"Lulu, Stern Guardian",extended_art
+019ce2f0-2389-740f-b1d5-cdf80d1bdfa8,FIC,122,Lifestream's Blessing,extended_art
+019ce2f0-2389-77bc-8028-78db1380de39,FIC,174,"Kefka, Dancing Mad",extended_art
+019ce2f0-238a-72af-b964-b8fe32534c85,FIC,195,Summon: Ixion,borderless
+019ce2f0-238a-748d-91cd-9cc7da0e2bba,FIC,123,Sphere Grid,extended_art
+019ce2f0-238a-75ad-9f9f-e6ad03d84ee8,FIC,200,Summon: Magus Sisters,borderless
+019ce2f0-238a-766d-8a55-c04482e7df72,FIC,194,Summon: Good King Mog XII,borderless
+019ce2f0-238a-7afc-be97-30e1b1ac31b6,FIC,145,"Rikku, Resourceful Guardian",extended_art
+019ce2f0-238a-7de3-8c52-b9ebda1cd55f,FIC,197,Summon: Valefor,borderless
+019ce2f0-238a-7f28-81e6-dda461c003e5,FIC,199,Summon: Kujata,borderless
+019ce2f0-238a-7f42-a946-0b8ab73be465,FIC,196,Summon: Yojimbo,borderless
+019ce2f0-238a-7f4e-87ed-e939f9a3fc01,FIC,185,"Sin, Unending Cataclysm",extended_art
+019ce2f0-238b-7843-bf23-21a2c624f12e,FIC,138,Tataru Taru,extended_art
+019ce2f0-238b-78d7-84a4-05afbcf1000d,FIC,193,The Warring Triad,extended_art
+019ce2f0-238b-7cc5-83b8-2d6fe0d510d2,FIC,110,Ultimate Magic: Holy,extended_art
+019ce2f0-238b-7cde-828b-4ed3d85b2b8a,FIC,162,"Tromell, Seymour's Butler",extended_art
+019ce2f0-23e3-7246-b9e2-01e8ca664922,EOE,233,"Tannuk, Memorial Ensign",main_set
+019ce2f0-23e3-737f-b1bf-0e934e77ea9b,EOE,323,The Seriema,extended_art
+019ce2f0-23e3-7557-93b8-041e83e19126,TLA,207,Avatar Aang,main_set
+019ce2f0-23e3-775b-a235-ee2a99a999bb,EOE,35,The Seriema,main_set
+019ce2f0-23e3-79a6-ac70-738b1d7dbd64,EOE,2,"Tezzeret, Cruel Captain",main_set
+019ce2f0-23e3-7b5a-ab26-2f3e5c8a9d54,EOC,3,"Kilo, Apogee Mind",borderless
+019ce2f0-23e3-7bc9-88f5-444b1bfb66b4,FIC,157,"Vincent, Vengeful Atoner",extended_art
+019ce2f0-23e3-7ca6-90a1-aeab97c035c2,EOE,115,"Sothera, the Supervoid",main_set
+019ce2f0-23e4-721b-b7c1-3a1825465852,SLD,2083,Amy Rose,sld-sonic_friends_foes
+019ce2f0-23e4-7467-b745-172cdca62333,SLD,2086,Shadow the Hedgehog,sld-sonic_friends_foes
+019ce2f0-23e4-78b1-a691-f401334b8062,SLD,2087,Sonic the Hedgehog,sld-sonic_friends_foes
+019ce2f0-23e4-7a98-a89a-4d644307ab1f,SLD,2085,"Miles ""Tails"" Prower",sld-sonic_friends_foes
+019ce2f0-23e4-7b99-a2ee-8d1f7d5f1850,SLD,2081,Super State,sld-sonic_friends_foes
+019ce2f0-23e4-7bb8-9346-afba1b060a74,SLD,2084,Dr. Eggman,sld-sonic_friends_foes
+019ce2f0-23e4-7e1d-8a3f-d40e67e850f6,SLD,2082,Knuckles the Echidna,sld-sonic_friends_foes
+019ce2f0-2455-706a-8cc3-c7941c73b6ce,EOE,72,Quantum Riddler,main_set
+019ce2f0-2455-7144-bc49-a45f2457f0c7,EOE,169,Weftstalker Ardent,main_set
+019ce2f0-2455-7192-a464-28a1ed315d0f,EOE,1,Anticausal Vestige,main_set
+019ce2f0-2455-7200-ac3f-7375ee9a7f25,EOE,78,Starfield Vocalist,main_set
+019ce2f0-2455-7208-8133-bf0f05aa0a50,EOE,242,Extinguisher Battleship,main_set
+019ce2f0-2455-7285-b6db-c2a9b2367973,EOE,285,"Uthros, Titanic Godcore",borderless
+019ce2f0-2455-738e-aeb3-e9d4f76230b2,EOE,19,"Haliya, Guided by Light",main_set
+019ce2f0-2455-77db-9d0a-11e61d5bcc9f,EOE,241,The Eternity Elevator,main_set
+019ce2f0-2455-79ee-b943-88c9b0a53e10,EOE,260,"Uthros, Titanic Godcore",main_set
+019ce2f0-2455-7af3-b5d2-365fb0cd73bd,EOE,348,Infinite Guideline Station,extended_art
+019ce2f0-2455-7b49-9060-a0ec8318e49a,EOC,2,"Inspirit, Flagship Vessel",borderless
+019ce2f0-2455-7cca-906e-50b085f4729e,EOE,247,Thrumming Hivepool,main_set
+019ce2f0-2455-7d75-86d6-213b8be411c1,EOE,15,Exalted Sunborn,main_set
+019ce2f0-2455-7f50-904b-8792b2786673,EOE,259,"Susur Secundi, Void Altar",main_set
+019ce2f0-24ae-7090-baed-d1ca6314f7b3,EOE,345,Ouroboroid,extended_art
+019ce2f0-24ae-7114-b8c6-3c253fc0d93b,EOE,210,Terrasymbiosis,main_set
+019ce2f0-24ae-7427-9173-51dd118d2d44,EOE,318,Exalted Sunborn,extended_art
+019ce2f0-24ae-74e1-99de-8ec740d00a7b,EOE,183,Frenzied Baloth,main_set
+019ce2f0-24ae-756f-9069-3edb0bcda688,EOE,88,Archenemy's Charm,main_set
+019ce2f0-24ae-7664-b673-4d5beeaf4ef4,EOE,201,Ouroboroid,main_set
+019ce2f0-24ae-770b-a46c-d5cd1ed5338f,EOE,240,The Endstone,main_set
+019ce2f0-24ae-7c58-bb85-478fa010c503,EOE,350,Singularity Rupture,extended_art
+019ce2f0-24ae-7cd3-8b77-cbb0cc93090d,EOE,168,Weapons Manufacturing,main_set
+019ce2f0-24ae-7d10-b642-7af056499667,EOE,328,Starfield Vocalist,extended_art
+019ce2f0-24ae-7d53-9f62-abd64957736b,EOE,228,Singularity Rupture,main_set
+019ce2f0-24ae-7f60-8ac3-08dfff949bc5,EOE,342,Frenzied Baloth,extended_art
+019ce2f0-24af-708a-8d0a-e204d443e140,EOE,347,Biotech Specialist,extended_art
+019ce2f0-24af-71e5-acd6-4df86fbfbd2e,EOE,279,"Evendo, Waking Haven",borderless
+019ce2f0-24af-72b9-835f-279ab2a00a73,EOE,354,The Eternity Elevator,extended_art
+019ce2f0-24af-74a2-ae85-ae73a26f9660,EOE,277,"Adagia, Windswept Bastion",borderless
+019ce2f0-24af-7543-b024-3784701c3d41,EOE,9,Cosmogrand Zenith,main_set
+019ce2f0-24af-7619-bf2c-4dee153f3b36,EOE,250,"Adagia, Windswept Bastion",main_set
+019ce2f0-24af-77bb-a96f-82eeba66b3f0,EOE,238,"Dawnsire, Sunstar Dreadnought",main_set
+019ce2f0-24af-79a5-959f-af4fea1f13a8,EOE,325,Consult the Star Charts,extended_art
+019ce2f0-24af-79bd-a787-9234fc0ceb70,EOC,14,Exploration Broodship,main_set
+019ce2f0-24af-7a4a-89e7-15c65b1cb389,EOE,355,Extinguisher Battleship,extended_art
+019ce2f0-24af-7a9c-8410-bb31229c21c0,EOE,284,"Susur Secundi, Void Altar",borderless
+019ce2f0-24af-7b24-a650-c5ad95e9524e,EOE,281,"Kavaron, Memorial World",borderless
+019ce2f0-24af-7c1d-b6a7-6bf7f42bb9bf,EOE,226,"Sami, Wildcat Captain",main_set
+019ce2f0-24af-7cb8-86b5-838e26a6679b,EOE,317,Anticausal Vestige,extended_art
+019ce2f0-24af-7d87-a8ea-b59409ea2381,EOE,51,Consult the Star Charts,main_set
+019ce2f0-24af-7e2d-abe7-7be3fe84ac05,EOE,255,"Kavaron, Memorial World",main_set
+019ce2f0-24af-7f8d-ae07-aba7615a698e,EOE,356,Thrumming Hivepool,extended_art
+019ce2f0-24af-7fb4-872e-2f31cb3d4bb9,EOC,15,Horizon Explorer,main_set
+019ce2f0-24af-7ff1-9333-3b991967b8e3,EOE,353,The Endstone,extended_art
+019ce2f0-24b0-775b-a5f0-79016e0d5bbe,EOC,91,Aftermath Analyst,main_set
+019ce2f0-24b0-77ee-b2be-f49a324b4e3a,EOC,35,Horizon Explorer,extended_art
+019ce2f0-24b0-7a65-ba4f-eb99bd1ff4b7,EOC,34,Exploration Broodship,extended_art
+019ce2f0-250f-768b-86d2-eca955d912d0,EOE,341,Famished Worldsire,extended_art
+019ce2f0-250f-798c-95c1-d51558952ad8,EOE,351,"Dawnsire, Sunstar Dreadnought",extended_art
+019ce2f0-250f-7b1e-92d0-7ec4b6f76ba3,EOC,44,Vernal Fen,extended_art
+019ce2f0-250f-7bdb-9dd1-9cca7228cf6d,EOE,182,Famished Worldsire,main_set
+019ce2f0-2510-70c1-8330-710387bcb5f0,EOE,253,"Evendo, Waking Haven",main_set
+019ce2f0-2510-776e-ae76-64370c0efab8,EOE,337,Pain for All,extended_art
+019ce2f0-2510-77b3-a9f4-f19aa3f10b8d,EOC,5,Patrolling Peacemaker,main_set
+019ce2f0-2510-7874-8c6d-70a00f85956a,EOE,200,Mightform Harmonizer,main_set
+019ce2f0-2510-7b5c-9d75-a90cbef92f0d,EOC,6,Insight Engine,main_set
+019ce2f0-2510-7ff9-a1c3-27f9c4c69595,EOC,7,Uthros Research Craft,main_set
+019ce2f0-256c-73ab-a6ca-22b74eced25e,EOC,25,Patrolling Peacemaker,extended_art
+019ce2f0-256c-7686-aa99-e133adc36c93,EOE,223,Pinnacle Emissary,main_set
+019ce2f0-256c-79d8-adaa-e6ba25b0e7be,EOC,39,Surge Conductor,extended_art
+019ce2f0-256c-79f1-983e-d11bf3d6dd23,EOC,43,Radiant Summit,extended_art
+019ce2f0-256c-7a8d-ac4b-73973c1faa2b,EOC,26,Insight Engine,extended_art
+019ce2f0-256c-7f7a-b2e1-4c7d90b02528,EOE,196,Loading Zone,main_set
+019ce2f0-256c-7f97-a0a4-10bf6e1f5c01,EOC,27,Uthros Research Craft,extended_art
+019ce2f0-256d-7923-b71e-a39ebfafd144,EOE,132,Devastating Onslaught,main_set
+019ce2f0-256d-7b09-b5a1-cb81f2347603,EOE,192,Icetill Explorer,main_set
+019ce2f0-25ec-7630-95e5-bd47b5ea313c,EOE,327,Moonlit Meditation,extended_art
+019ce2f0-25ec-7a9d-9ec5-3df25b1b449a,EOE,332,Entropic Battlecruiser,extended_art
+019ce2f0-25ec-7b50-93ad-e9a0c188cc19,EOE,79,Starwinder,main_set
+019ce2f0-25ec-7c75-b1b5-6e0d94fc3219,EOE,162,"Tannuk, Steadfast Second",main_set
+019ce2f0-25ed-732e-bc31-c76ad2f7a1c6,EOE,343,Icetill Explorer,extended_art
+019ce2f0-25ed-77f8-92fb-058a046cc370,EOE,349,Pinnacle Emissary,extended_art
+019ce2f0-264a-7f4b-9988-ff551a47f01a,EOE,344,Loading Zone,extended_art
+019ce2f0-264c-77fb-a8b5-48e52e8585b6,EOE,292,"Alpharael, Stonechosen",borderless
+019ce2f0-26ac-704f-b6e1-18752b8f190c,EOE,294,"Xu-Ifit, Osteoharmonist",borderless
+019ce2f0-26ac-7072-9c54-0d971751d4c4,SPE,4,"Spider-Man, Peter Parker",main_set
+019ce2f0-26ac-7097-a9b6-4feb0d7012bc,SPM,228,"Doctor Octopus, Master Planner",showcase
+019ce2f0-26ac-7146-b61c-f67ec2a95022,EOE,287,"Tezzeret, Cruel Captain",borderless
+019ce2f0-26ac-7213-81dc-f94308886f96,SPM,1,"Anti-Venom, Horrifying Healer",main_set
+019ce2f0-26ac-7246-a8a8-aa01582ccafc,EOE,300,"Ragost, Deft Gastronaut",borderless
+019ce2f0-26ac-7310-8eb6-779a22f62400,SPE,12,"Venom, Eddie Brock",main_set
+019ce2f0-26ac-7358-a2ce-7893486965f4,SPE,13,Double Trouble,main_set
+019ce2f0-26ac-7397-b0af-2bfd81e886a6,SPM,210,Spider-Punk,showcase
+019ce2f0-26ac-7545-b836-d234ae7c8951,SPE,10,Lethal Protection,main_set
+019ce2f0-26ac-7585-b1a5-e8c286f4b0d5,EOE,296,"Tannuk, Steadfast Second",borderless
+019ce2f0-26ac-75f4-9ef8-45794d8cdbeb,EOE,306,Starwinder,borderless
+019ce2f0-26ac-764e-ade6-397682f0bbcb,EOE,308,Devastating Onslaught,borderless
+019ce2f0-26ac-76c4-8497-8037d144b82c,EOE,305,Quantum Riddler,borderless
+019ce2f0-26ac-76e4-be72-8be926d68a42,EOE,309,Nova Hellkite,borderless
+019ce2f0-26ac-770c-bb47-682cf28b0ca9,EOE,307,Archenemy's Charm,borderless
+019ce2f0-26ac-77a5-a95b-5e3e1f747836,SPE,18,"Spider-Man, Miles Morales",main_set
+019ce2f0-26ac-7804-a524-62ec64bf54e1,SPE,7,"Lyla, Holographic Assistant",main_set
+019ce2f0-26ac-782c-bb2c-3980cbe9100d,SPM,14,Spectacular Spider-Man,borderless
+019ce2f0-26ac-7841-9ce9-a87601ec1b8c,EOE,303,Beyond the Quiet,borderless
+019ce2f0-26ac-7892-b952-e907c5df861b,SPM,202,Gwen Stacy,borderless
+019ce2f0-26ac-789c-b178-cc7ba0f09b50,EOE,311,Weapons Manufacturing,borderless
+019ce2f0-26ac-7910-938d-33701499f216,SPM,209,Gwen Stacy,showcase
+019ce2f0-26ac-7a23-aa85-c43faedb0290,SPM,216,Spider-Man 2099,showcase
+019ce2f0-26ac-7a39-b997-0b1e674ec814,EOE,304,Cosmogrand Zenith,borderless
+019ce2f0-26ac-7a90-8ae9-5247eefd31fd,SPE,14,"Ghost-Spider, Gwen Stacy",main_set
+019ce2f0-26ac-7aeb-8fe8-117016f6c4ff,EOE,297,Mightform Harmonizer,borderless
+019ce2f0-26ac-7bce-b801-ebbb133e48bb,SPM,208,Peter Parker,showcase
+019ce2f0-26ac-7c44-b453-4e8c51f94542,SPM,166,"Iron Spider, Stark Upgrade",main_set
+019ce2f0-26ac-7d05-8582-bbf095d55450,EOE,316,Secluded Starforge,borderless
+019ce2f0-26ac-7d54-86b0-466534a369ee,EOE,301,"Sami, Wildcat Captain",borderless
+019ce2f0-26ac-7dfd-ab29-138a9636c59d,SPM,211,Miles Morales,showcase
+019ce2f0-26ac-7e49-8489-0dc29298a141,SPE,8,"Spider-Man 2099, Miguel O'Hara",main_set
+019ce2f0-26ac-7e73-9e53-629aad906f87,EOE,315,Space-Time Anomaly,borderless
+019ce2f0-26ac-7ebb-bd80-c9c79f782c8d,EOE,312,Terrasymbiosis,borderless
+019ce2f0-26ac-7f29-8550-40ce6bc14f48,SPE,2,Amazing Alliance,main_set
+019ce2f0-26ac-7f39-a261-c3101616f119,EOE,291,Starwinder,borderless
+019ce2f0-26ac-7f8a-9a96-a4ebb4e2c350,EOE,290,"Mm'menon, the Right Hand",borderless
+019ce2f0-26ac-7fb0-b4a1-5dd9a36615d8,SPM,10,Peter Parker,main_set
+019ce2f0-26ac-7fe2-bab9-e5448c26d303,EOE,289,"Haliya, Guided by Light",borderless
+019ce2f0-26ad-75a9-ba95-8dee4694825c,SPM,92,Spider-Punk,main_set
+019ce2f0-26ad-7d74-9f66-ed6ebecc50f6,SPM,244,"Anti-Venom, Horrifying Healer",extended_art
+019ce2f0-26ad-7e95-9cc4-7c56f8f2139c,SPM,78,Gwen Stacy,main_set
+019ce2f0-270b-747c-b01e-feb76ef79873,SPM,279,"Iron Spider, Stark Upgrade",extended_art
+019ce2f0-270b-74b4-adcd-72c4a3dcaf6e,SPM,180,Multiversal Passage,main_set
+019ce2f0-270b-750f-baf4-66c9b830ebc4,SPM,205,Spider-Man 2099,borderless
+019ce2f0-270b-75ad-b064-cf80d2d9f316,SPM,200,Miles Morales,borderless
+019ce2f0-270b-7756-a68d-eff678baf49c,SPM,108,Miles Morales,main_set
+019ce2f0-270b-778d-a2fc-9e918b966997,TLA,247,"Toph, the First Metalbender",main_set
+019ce2f0-270b-787a-8248-412de3c11f59,SPM,206,Multiversal Passage,borderless
+019ce2f0-270b-78f6-a927-1337dae1f5b4,SPM,128,"Doctor Octopus, Master Planner",main_set
+019ce2f0-270b-79c1-a252-c43273e804ff,TLA,338,"Yue, the Moon Spirit",showcase
+019ce2f0-270b-7a2d-8457-cae07f5f4294,SPM,207,Spider-Punk,borderless
+019ce2f0-270b-7b59-b83e-a98275299fa0,SPM,201,"Spider-Ham, Peter Porker",borderless
+019ce2f0-270b-7d7a-9a73-f95d75dcacfe,SPM,66,The Soul Stone,main_set
+019ce2f0-270c-7098-a06e-13bfcfb25148,TLA,341,Fated Firepower,showcase
+019ce2f0-270c-70af-9782-e5afd7868a70,TLA,350,"Katara, the Fearless",showcase
+019ce2f0-270c-70cf-b77a-00df8b3207be,TLA,316,"Appa, Steadfast Guardian",borderless
+019ce2f0-270c-7401-b742-73eb94223593,TLA,366,"Hakoda, Selfless Commander",extended_art
+019ce2f0-270c-7587-a0ae-f67c83a0a37f,TLA,317,"Momo, Friendly Flier",borderless
+019ce2f0-270c-758e-9c72-53ce424faa34,TLA,343,Redirect Lightning,showcase
+019ce2f0-270c-759d-9b5c-87fbe22b5136,TLA,353,"Toph, the First Metalbender",showcase
+019ce2f0-270c-76c3-84a7-ee284ed0c4ce,TLE,134,The Cabbage Merchant,main_set
+019ce2f0-270c-76cd-af91-d6b3b2689cbb,TLA,356,The Rise of Sozin,borderless
+019ce2f0-270c-76fc-83a9-020d1d384a67,TLA,305,"Katara, the Fearless",borderless
+019ce2f0-270c-791a-b604-64dba757bc5e,TLE,104,Fire Lord Ozai,main_set
+019ce2f0-270c-794d-8db6-66e180159411,TLA,351,"Katara, Water Tribe's Hope",showcase
+019ce2f0-270c-7afa-a29f-49f0770b6aa1,TLA,315,Fire Lord Zuko,borderless
+019ce2f0-270c-7c55-a26f-a1d02f19173c,TLE,248,"Bumi, Eclectic Earthbender",main_set
+019ce2f0-270c-7c8b-ae17-059ac7e5625e,TLA,117,The Rise of Sozin,main_set
+019ce2f0-270c-7d08-8ffe-490384c760d0,TLA,10,"Appa, Steadfast Guardian",main_set
+019ce2f0-270c-7d5d-8919-9e1a17543f3d,TLA,132,Fated Firepower,main_set
+019ce2f0-270c-7db1-924d-76b3793f0a18,TLE,74,"Aang, Airbending Master",main_set
+019ce2f0-270c-7e4c-824f-0579ecc75098,TLE,93,"Katara, Waterbending Master",main_set
+019ce2f0-270c-7edb-9124-37a12e3f2b9e,TLA,151,Redirect Lightning,main_set
+019ce2f0-2789-7302-bc50-b66f1f02bc1f,SPM,55,Eddie Brock,main_set
+019ce2f0-2789-75db-9233-9f9e1a5fad49,SPM,51,Behold the Sinister Six!,main_set
+019ce2f0-2789-7716-beb3-da112a6068f8,SPM,76,"Electro, Assaulting Battery",main_set
+019ce2f0-27e5-7016-9410-561e6bd16bbc,SPM,56,"Gwenom, Remorseless",main_set
+019ce2f0-27e5-7614-936b-97caa53c5c61,SPM,224,Eddie Brock,showcase
+019ce2f0-27e5-7728-b025-c0b6381ed800,SPM,227,"Carnage, Crimson Chaos",showcase
+019ce2f0-27e5-7935-a2d4-df732f31fc5f,SPM,39,Norman Osborn,main_set
+019ce2f0-27e5-79dd-8c8a-e4974868a19d,SPM,260,"Electro, Assaulting Battery",extended_art
+019ce2f0-27e5-7bf1-9128-c6ecfff70f3e,SPM,220,Norman Osborn,showcase
+019ce2f0-27e5-7d19-847a-ee21547962fb,SPM,221,Behold the Sinister Six!,showcase
+019ce2f0-27e5-7eee-9474-818efa7983f8,SPM,256,"Gwenom, Remorseless",extended_art
+019ce2f0-27e6-717b-addd-a60884e363bd,SPM,152,"Spider-Woman, Stunning Savior",main_set
+019ce2f0-27e6-7258-a84e-020b276982b4,SPM,254,Spider-Sense,extended_art
+019ce2f0-27e6-72a1-af70-092bce09bf78,SPM,251,Impostor Syndrome,extended_art
+019ce2f0-27e6-7381-947c-6b000a42ff95,SPM,155,Superior Spider-Man,main_set
+019ce2f0-27e6-7426-8340-ccc4949dc8eb,SPM,280,Peter Parker's Camera,extended_art
+019ce2f0-27e6-7539-8287-3231bb22da38,SPM,230,"Spider-Woman, Stunning Savior",showcase
+019ce2f0-27e6-75f3-afcc-56a2c6424fe4,SPM,127,Cosmic Spider-Man,main_set
+019ce2f0-27e6-763f-9402-53eea457b3b2,SPM,268,Web of Life and Destiny,extended_art
+019ce2f0-27e6-7aba-a41c-a5f4fad9d1db,SPM,34,Impostor Syndrome,main_set
+019ce2f0-27e6-7bc6-ac44-3b046dfd932d,SPM,275,Superior Spider-Man,extended_art
+019ce2f0-27e6-7c03-833f-75822d39ea2e,SPM,46,Spider-Sense,main_set
+019ce2f0-27e6-7ec4-ae02-d60bd1da6478,SPM,171,Peter Parker's Camera,main_set
+019ce2f0-27e6-7ed6-a9e6-f4476a8345b8,SPM,182,Oscorp Industries,main_set
+019ce2f0-27e6-7fb2-8ca8-1b550814063e,SPM,267,Strength of Will,extended_art
+019ce2f0-2849-75f5-992c-002b898a6398,SPM,271,Cosmic Spider-Man,extended_art
+019ce2f0-284a-71d4-bf2d-ee1c21c31076,SPM,83,Maximum Carnage,main_set
+019ce2f0-284a-7a64-99a4-b599a1bfd063,SPM,225,Maximum Carnage,showcase
+019ce2f0-284b-74dc-b7db-85a10c2f17f2,SPM,282,Oscorp Industries,extended_art
+019ce2f0-284b-750c-841c-a83ddedb5314,SPM,274,Mister Negative,extended_art
+019ce2f0-284b-7b8b-9aad-c3d9585ac54f,SPM,135,Mister Negative,main_set
+019ce2f0-28b2-75b8-9c7f-e0853d6b4c4d,ECL,186,Mutable Explorer,main_set
+019ce2f0-28b2-7798-8cf2-e99142cd0177,ECL,310,Bitterbloom Bearer,borderless
+019ce2f0-28b2-77b1-a4e5-c24f9728b13c,ECL,88,Bitterbloom Bearer,main_set
+019ce2f0-28b2-7886-ae8a-48d7cec5c539,ECL,327,Mutable Explorer,borderless
+019ce2f0-28b2-7b8a-8524-702a018bdc6b,ECL,27,Morningtide's Light,main_set
+019ce2f0-28b2-7df7-af88-15363f035ec5,ECL,13,"Eirdu, Carrier of Dawn",main_set
+019ce2f0-2928-7241-8fe2-89f302c3a181,FIC,453,"Squall, Gunblade Duelist",lotr-scene-box
+019ce2f0-2928-72bc-95d9-b5aaa4190e35,FIC,445,Chaos Shrine's Black Crystal,lotr-scene-box
+019ce2f0-2928-7316-9cd7-4586e2091f72,FIC,460,"Noctis, Heir Apparent",lotr-scene-box
+019ce2f0-2928-745b-acaf-0b9a721da838,FIC,461,Fishing Gear,lotr-scene-box
+019ce2f0-2928-74ef-bc77-e8c9c1d4dca3,FIC,462,Chocobo Camp,lotr-scene-box
+019ce2f0-2928-751b-b550-2f90536c15cb,FIC,463,Flash Photography,lotr-scene-box
+019ce2f0-2928-7534-8809-26d98a02f870,FIC,444,The Destined White Mage,lotr-scene-box
+019ce2f0-2928-75b4-9f5f-f4bf3435a899,FIC,450,"Rinoa, Angel Wing",lotr-scene-box
+019ce2f0-2928-7602-894a-aa6af5275540,ECL,290,"Ashling, Rekindled",borderless
+019ce2f0-2928-764d-af9c-a913ba9cbc1c,FIC,449,Fated Clash,lotr-scene-box
+019ce2f0-2928-76cf-b6f3-3c5af696ee99,FIC,452,Duelist's Flame,lotr-scene-box
+019ce2f0-2928-773f-8a1e-a9000076aff4,SLD,2175,"Jaws, Relentless Predator",sld-jaws_terror_of_amity_island
+019ce2f0-2928-77ff-ab1a-f9e29f1e2c01,ECL,294,Emptiness,borderless
+019ce2f0-2928-78b5-bf7c-6ecb37e58eed,FIC,443,The Destined Warrior,lotr-scene-box
+019ce2f0-2928-78e2-9053-af2cf61020ad,FIC,446,The Destined Thief,lotr-scene-box
+019ce2f0-2928-792f-9ed2-a714249a80df,FIC,448,"Edea, Possessed Sorceress",lotr-scene-box
+019ce2f0-2928-79f8-9ff1-6737b7ef0f1d,FIC,451,"Seifer, Balamb Rival",lotr-scene-box
+019ce2f0-2928-7a2a-97e7-89e037dc2bac,FIC,465,Warrior's Resolve,lotr-scene-box
+019ce2f0-2928-7a76-867f-1a9433cd73dc,ECL,286,"Eirdu, Carrier of Dawn",borderless
+019ce2f0-2928-7be3-9900-4f95e586d98e,FIC,484,Campsite Cuisine,lotr-scene-box
+019ce2f0-2928-7c2b-bd20-539937a2f133,FIC,447,The Destined Black Mage,lotr-scene-box
+019ce2f0-2928-7c2f-ada6-1bec42a7b883,ECL,293,Deceit,borderless
+019ce2f0-2928-7d02-9bdc-e52a89c51927,ECL,301,Morningtide's Light,borderless
+019ce2f0-2928-7e70-b377-1cb31407c609,FIC,442,"Garland, Royal Kidnapper",lotr-scene-box
+019ce2f0-2928-7fe1-a5c3-ffe251fda03a,ECL,212,Deceit,main_set
+019ce2f0-2929-702a-92bd-823a26d9c3f3,SLD,2226,"Jin Sakai, Ghost of Tsushima",sld-ghost_of_tsushima
+019ce2f0-2929-721b-aa0a-d2c55f071af7,ECL,176,Formidable Speaker,main_set
+019ce2f0-2929-7233-be8e-7e7fd3718e87,SLD,2216,"Nathan Drake, Treasure Hunter",sld-uncharted
+019ce2f0-2929-72a5-8696-da20e45a7673,FIC,456,Mega Flare,lotr-scene-box
+019ce2f0-2929-7361-a61a-9d01d8903a26,SLD,2202,"Abby, Merciless Soldier",sld-the_last_of_us_part_ii
+019ce2f0-2929-7397-a769-fafbe9eb448c,FIC,454,Brilliant Wings,lotr-scene-box
+019ce2f0-2929-750d-83c4-9227d6cf9f1d,SLD,2197,"Ellie, Brick Master",sld-the_last_of_us_part_i
+019ce2f0-2929-7576-a018-9d99bebcd4f1,FIC,457,Amarant Coral,lotr-scene-box
+019ce2f0-2929-75a0-970b-b0a3a06c822b,SLD,2284,"Voja, Jaws of the Conclave",sld-trick_or_treat
+019ce2f0-2929-7873-81b2-38e758a107cf,SLD,2213,"Kratos, Stoic Father",sld-god_of_war_norse
+019ce2f0-2929-7aa9-9f31-6c11a913d06c,SLD,2212,"Atreus, Impulsive Son",sld-god_of_war_norse
+019ce2f0-2929-7b17-b4c4-cfc77d3d4f13,SLD,2221,"Aloy, Savior of Meridian",sld-horizon_into_the_forbidden_west
+019ce2f0-2929-7b3e-a310-31a43b7df1f7,SLD,2198,"Joel, Resolute Survivor",sld-the_last_of_us_part_i
+019ce2f0-2929-7b40-8198-45ff0f216dac,SLD,2203,"Ellie, Vengeful Hunter",sld-the_last_of_us_part_ii
+019ce2f0-2929-7c50-a88b-dabce0520ac3,FIC,459,Search for Dagger,lotr-scene-box
+019ce2f0-2929-7ee1-9bbd-c92dec9b60fa,FIC,455,Judgment of Alexander,lotr-scene-box
+019ce2f0-2929-7f06-9097-0bb1876310db,SLD,2207,"Kratos, God of War",sld-god_of_war_greek
+019ce2f0-2929-7f6a-b192-d66104202525,ECL,366,Formidable Speaker,extended_art
+019ce2f0-2929-7f7b-bb62-b97a269e3b09,FIC,458,Vivi's Persistence,lotr-scene-box
+019ce2f0-298c-74f7-b5d5-8695db2264a1,TMT,17,"Leonardo, Sewer Samurai",main_set
+019ce2f0-298c-7749-8dea-d52ed51bd86e,TMT,261,Turtles Forever,extended_art
+019ce2f0-298c-7a46-b7a5-57d218dfcc45,TMT,83,Super Shredder,main_set
+019ce2f0-298d-7142-94d4-20bd32e996dc,TLA,309,Sozin's Comet,borderless
+019ce2f0-298d-7246-856a-d463a4bde0cd,TLA,167,Badgermole Cub,main_set
+019ce2f0-298d-72d0-b62b-b0e3de94dcfd,TLA,313,Fire Lord Azula,borderless
+019ce2f0-298d-7344-90be-f34bf6272b1d,TLA,311,"Ozai, the Phoenix King",borderless
+019ce2f0-298d-73ea-969f-3f3740aa99df,TLA,220,Fire Lord Azula,main_set
+019ce2f0-298d-7598-8275-008d57793c92,TLA,304,"Aang, at the Crossroads",borderless
+019ce2f0-298d-761a-896e-bbe9e31c840e,TLA,61,The Legend of Kuruk,main_set
+019ce2f0-298d-7639-aa91-1b04cceec0d3,TLA,355,The Legend of Kuruk,borderless
+019ce2f0-298d-7685-9923-77f9376f71a4,TLA,364,Airbender Ascension,extended_art
+019ce2f0-298d-76b0-9c20-b795338b3763,TLA,320,"Wan Shi Tong, Librarian",borderless
+019ce2f0-298d-76e2-ac3e-7a78ffa6f2a1,TLA,154,Sozin's Comet,main_set
+019ce2f0-298d-76fa-b1cf-cd17da475952,TLE,71,Sokka and Suki,borderless
+019ce2f0-298d-7752-a7f6-f10707be55fb,TLA,349,"Iroh, Grand Lotus",showcase
+019ce2f0-298d-778c-b5e1-6518658b11ee,TLE,63,Katara's Reversal,borderless
+019ce2f0-298d-77c2-8642-2583c39c224e,TLE,130,"Avatar Kyoshi, Earthbender",main_set
+019ce2f0-298d-78f5-abaf-6d5e45c47966,TLE,139,"Hei Bai, Forest Guardian",main_set
+019ce2f0-298d-791b-b03a-a4ef456a7870,TLA,78,"Wan Shi Tong, Librarian",main_set
+019ce2f0-298d-7959-8c5b-64ca2ca05263,TLA,303,"Azula, Cunning Usurper",borderless
+019ce2f0-298d-7975-90b7-229a84e40fc4,TLE,83,"Sokka, Swordmaster",main_set
+019ce2f0-298d-79dd-9755-3a5e632dfe06,TLA,6,Airbender Ascension,main_set
+019ce2f0-298d-7a74-8f10-0bf80e60dee9,TMC,118,"Raphael, Tag Team Tough",main_set
+019ce2f0-298d-7a97-ae2d-1aac571259c9,TLA,314,The Last Agni Kai,borderless
+019ce2f0-298d-7ba7-a959-2d0849fe8884,TLA,144,The Last Agni Kai,main_set
+019ce2f0-298d-7cc9-9197-ee8fe0048b61,TLA,326,Badgermole Cub,borderless
+019ce2f0-298d-7dc7-9794-21ee68633fd7,TLA,371,"Ty Lee, Chi Blocker",extended_art
+019ce2f0-298d-7dc7-a79b-8263f8ca066d,TLA,352,"Sokka, Tenacious Tactician",showcase
+019ce2f0-298d-7e05-bb03-45d17aa72b55,TLA,235,"Ozai, the Phoenix King",main_set
+019ce2f0-298d-7e5f-9d18-f71d4c4d803e,TLE,145,"Toph, Earthbending Master",main_set
+019ce2f0-298d-7eb7-85b0-ebdfa0093862,TLE,127,"Zuko, Firebending Master",main_set
+019ce2f0-298d-7efd-9e91-eb89c1b1429c,TLE,112,"Avatar Roku, Firebender",main_set
+019ce2f0-298d-7f37-9637-1da46730c66d,TLA,325,Ran and Shaw,borderless
+019ce2f0-298e-75dd-99f6-cda717ac07a7,TLA,94,Day of Black Sun,main_set
+019ce2f0-298e-7722-94c3-13a56373037e,TLA,373,Day of Black Sun,extended_art
+019ce2f0-298e-7c17-a9cc-1fb74a497433,TLA,337,Secret of Bloodbending,showcase
+019ce2f0-298e-7c65-b3fd-46eb4ed5d1ef,TLA,145,The Legend of Roku,main_set
+019ce2f0-29f6-7c69-b1d9-6272694ee043,TLA,342,Firebending Student,showcase
+019ce2f0-29f6-7ca4-89ef-7f9222d569cc,TLA,357,The Legend of Roku,borderless
+019ce2f0-29f6-7f5e-be6c-486a2508882d,TLA,297,Fated Firepower,borderless
+019ce2f0-29f7-70f2-be0c-9687c0c38f67,TLA,385,Planetarium of Wan Shi Tong,extended_art
+019ce2f0-29f7-72b0-bf17-332124aeef38,TLA,298,"Aang, Swift Savior",borderless
+019ce2f0-29f7-738e-b91d-bec6b6cb4fdb,TLA,330,White Lotus Tile,borderless
+019ce2f0-29f7-73d6-ab4d-91c799d3fc2b,TLA,27,The Legend of Yangchen,main_set
+019ce2f0-29f7-73e9-b3f7-5974e5258958,TLA,348,"Bumi, Unleashed",showcase
+019ce2f0-29f7-7441-94af-284788063894,TLE,69,Aang and Katara,borderless
+019ce2f0-29f7-74d2-8f5e-0a5a5c6f05eb,TLE,68,Mai and Zuko,borderless
+019ce2f0-29f7-74e4-a27a-0b349218a575,TLA,262,White Lotus Tile,main_set
+019ce2f0-29f7-7912-bef8-4091b2007062,TLA,259,Planetarium of Wan Shi Tong,main_set
+019ce2f0-29f7-7977-bb3e-731d9a24f252,TLE,72,Momo's Heist,borderless
+019ce2f0-29f7-797f-b3db-0610ef95c323,TLA,370,Spirit Water Revival,extended_art
+019ce2f0-29f7-7b0c-97d0-173e5dbca764,TLA,392,Secret Tunnel,extended_art
+019ce2f0-29f7-7b7e-8b3b-53d4839abf61,TLE,70,"Toph, Greatest Earthbender",borderless
+019ce2f0-29f7-7c01-bfa8-f4e7ebd5fb98,TLA,381,"Iroh, Tea Master",extended_art
+019ce2f0-29f7-7c0d-a74b-0057862c5749,TLA,39,United Front,main_set
+019ce2f0-29f7-7c2a-b4c8-908100d134dc,TLA,346,"Aang, at the Crossroads",showcase
+019ce2f0-29f7-7ca4-96c1-794022bbf0d5,TLA,347,"Aang, Swift Savior",showcase
+019ce2f0-29f7-7d55-b746-fee2d02a7e68,TLA,204,"Aang, Swift Savior",main_set
+019ce2f0-29f7-7e96-8008-92e2c90595c7,TLA,278,Secret Tunnel,main_set
+019ce2f0-29f7-7ec2-a6b5-f18410e9a931,TLA,211,"Bumi, Unleashed",main_set
+019ce2f0-29f7-7f0b-a59b-14e1da70a033,TLA,12,Avatar's Wrath,main_set
+019ce2f0-29f8-7432-9856-1e206a6b97c1,TLA,354,The Legend of Yangchen,borderless
+019ce2f0-29f8-7483-aaad-6fdc6f8993c5,TLA,312,Firebender Ascension,borderless
+019ce2f0-29f8-7cb7-8e84-a72f293ff315,TLA,77,The Unagi of Kyoshi Island,main_set
+019ce2f0-29f8-7ce7-b8cb-f884ecc553f6,TLA,319,The Unagi of Kyoshi Island,borderless
+019ce2f0-29f8-7fa7-843f-fab627f4d308,TLA,365,Avatar's Wrath,extended_art
+019ce2f0-2a5a-703d-a39b-9d7de7cfd22c,TLE,67,Earthshape,borderless
+019ce2f0-2a5a-72e3-924c-085008aaa280,TLA,390,Jasmine Dragon Tea Shop,extended_art
+019ce2f0-2a5a-749d-87d8-12a2e626e468,TLE,62,"Appa, the Vigilant",borderless
+019ce2f0-2a5a-7580-bcc8-562d28e980f2,TLA,389,Fire Nation Palace,extended_art
+019ce2f0-2a5a-7968-8742-39b44e856bf6,TLA,172,The Earth King,main_set
+019ce2f0-2a5a-79eb-83f0-e42d12faacbf,TLA,268,Fire Nation Palace,main_set
+019ce2f0-2a5a-7a5b-8dcb-d328104ef4a1,TLE,64,Fire Nation Turret,borderless
+019ce2f0-2a5a-7d8e-aed0-f7854c1e62cf,TLE,66,Sokka's Charge,borderless
+019ce2f0-2a5a-7f68-82aa-f0ea3915d591,TLA,344,The Earth King,showcase
+019ce2f0-2a5a-7f77-9ad3-b859b082fdfc,TLA,374,"Mai, Scornful Striker",extended_art
+019ce2f0-2a5b-72c7-9b27-f9eb9e077fb5,TLE,173,Monk Gyatso,extended_art
+019ce2f0-2a5b-72f2-85eb-8725566acb5d,TLE,81,Monk Gyatso,main_set
+019ce2f0-2a5b-733d-a982-5738fdfe851b,TLA,175,Earthbender Ascension,main_set
+019ce2f0-2a5b-79ae-8b01-c3c153cd9fa1,TLE,178,The Blue Spirit,extended_art
+019ce2f0-2a5b-7b36-9902-b226eee73534,TLE,95,Princess Yue,main_set
+019ce2f0-2a5b-7b76-9c9d-1eafa0bbb83e,TLE,187,Fire Nation Occupation,extended_art
+019ce2f0-2a5b-7d07-a8ff-83424ebd12af,TLE,179,Chakra Meditation,extended_art
+019ce2f0-2a5b-7e9d-96d2-9ec1f29a30e9,TLA,307,Earthbender Ascension,borderless
+019ce2f0-2a5b-7f4d-a313-837fca701d22,TLE,99,Waterbender's Restoration,main_set
+019ce2f0-2a5b-7f7e-a863-1b147ef1d3b1,TLE,183,Waterbender's Restoration,extended_art
+019ce2f0-2a5b-7f9d-8901-549af5c637bc,TLE,181,"Tui and La, Moon and Ocean",extended_art
+019ce2f0-2a5c-7b59-8dad-78bd5554d19c,TLE,120,"Longshot, Rebel Bowman",main_set
+019ce2f0-2ad7-7646-a2f4-5ddd86596b60,TLE,198,"Smellerbee, Rebel Fighter",extended_art
+019ce2f0-2ad7-7a1f-94a8-27e994e9a44a,TLE,194,"Iroh, Dragon of the West",extended_art
+019ce2f0-2ad7-7a76-94b0-9508bc12d5f7,TLE,119,"Iroh, Dragon of the West",main_set
+019ce2f0-2ad7-7a9d-8daf-b9c1297078d9,TLE,142,Solid Ground,main_set
+019ce2f0-2ad7-7aed-ab05-744cf3ed0b30,TLE,144,Tectonic Split,main_set
+019ce2f0-2ad7-7e69-8582-50450c95e57a,TLE,128,Animal Attendant,main_set
+019ce2f0-2ad7-7f03-ae46-19d0f4720b23,TLE,208,Tectonic Split,extended_art
+019ce2f0-2ad7-7f49-af37-8dbb779f9eff,TLE,196,Overwhelming Victory,extended_art
+019ce2f0-2ad8-7065-b7e4-032778de2df0,TLA,387,Agna Qel'a,extended_art
+019ce2f0-2ad8-707c-934d-60cb2ef58251,TLE,207,Tale of Katara and Toph,extended_art
+019ce2f0-2ad8-70ce-8a82-1902dd9edde7,TLA,358,The Legend of Kyoshi,borderless
+019ce2f0-2ad8-7152-aa24-7c51915b5eb0,TLA,186,The Legend of Kyoshi,main_set
+019ce2f0-2ad8-73d4-b301-33f894ec8da2,TLE,143,Tale of Katara and Toph,main_set
+019ce2f0-2ad8-73dd-8b7c-6c10c570c381,TLA,329,The Walls of Ba Sing Se,borderless
+019ce2f0-2ad8-7469-8d87-5e10d3afe033,TLA,181,Great Divide Guide,main_set
+019ce2f0-2ad8-74dd-84ec-ec93c5f3cb13,TLE,204,Crystalline Armor,extended_art
+019ce2f0-2ad8-7521-bf9c-5a56c5a0f6e4,TLA,261,The Walls of Ba Sing Se,main_set
+019ce2f0-2ad8-779f-a930-8688bad6da02,TLA,310,Waterbender Ascension,borderless
+019ce2f0-2ad8-77ba-8d42-4841f8e603ef,TLA,340,Obsessive Pursuit,showcase
+019ce2f0-2ad8-78dc-bb5c-73c621db04c1,TLA,388,Ba Sing Se,extended_art
+019ce2f0-2ad8-7c74-9b22-b099717047b0,TLA,345,Great Divide Guide,showcase
+019ce2f0-2ad8-7caf-860f-f8f97a8f697a,TLA,266,Ba Sing Se,main_set
+019ce2f0-2ad9-798f-921d-e0398944c845,TLA,114,Phoenix Fleet Airship,main_set
+019ce2f0-2ad9-7b74-8c06-ed34b507151e,TLA,263,Abandoned Air Temple,main_set
+019ce2f0-2ad9-7ddc-b741-ca52a49c6976,TLA,323,Phoenix Fleet Airship,borderless
+019ce2f0-2b34-7112-9511-c7143cdd22f0,TLE,180,"Katara, Waterbending Master",extended_art
+019ce2f0-2b34-715e-87a4-e7a3c57566f0,TLE,182,"Wan Shi Tong, All-Knowing",extended_art
+019ce2f0-2b34-72d9-a668-d317da07f106,TLE,174,"Sokka, Swordmaster",extended_art
+019ce2f0-2b34-7457-93b9-ea51aae5a5c6,TLA,386,Abandoned Air Temple,extended_art
+019ce2f0-2b34-75e3-afc8-9dbfe81e3e91,TLE,184,"Azula, Ruthless Firebender",extended_art
+019ce2f0-2b34-76d9-8ec2-5a625936fd1b,TLA,391,Realm of Koh,extended_art
+019ce2f0-2b34-77cc-9c75-c699ee9e6886,TLA,322,"Koh, the Face Stealer",borderless
+019ce2f0-2b34-77ee-b4a0-a3f0df841493,TLE,171,"Aang, Airbending Master",extended_art
+019ce2f0-2b34-7a0e-a760-f5854fac39ae,TLE,186,Fire Lord Ozai,extended_art
+019ce2f0-2b34-7e2e-819a-fb0e19f4e8dd,TLA,384,"Toph, Hardheaded Teacher",extended_art
+019ce2f0-2b35-7295-82f8-9bf2cfba7732,TLE,205,"Hei Bai, Forest Guardian",extended_art
+019ce2f0-2b35-7329-b6b2-db89c4a1ec96,TLE,203,The Cabbage Merchant,extended_art
+019ce2f0-2b35-7401-b039-d46f9af8ced2,TLE,191,"Avatar Roku, Firebender",extended_art
+019ce2f0-2b35-77f6-9c82-bb4ea497a44b,TLE,200,"Zuko, Firebending Master",extended_art
+019ce2f0-2b35-7970-9669-91772332a3d4,TLE,201,"Avatar Kyoshi, Earthbender",extended_art
+019ce2f0-2b35-7bd6-a1b8-75b5469fb682,TLE,209,"Toph, Earthbending Master",extended_art
+019ce2f0-2b92-7277-a456-b054faa1be71,TLA,334,Fire Lord Azula,borderless
+019ce2f0-2b92-7403-bee5-84bf5aefbde4,TLA,332,Sozin's Comet,borderless
+019ce2f0-2b92-772e-a137-e1acca9552ff,TLA,308,Avatar Aang,borderless
+019ce2f0-2b92-789b-b45a-a491889a8d1e,TLA,335,"Ozai, the Phoenix King",borderless
+019ce2f0-2b92-78aa-9ec3-93925ffde99d,MSH,9,"Captain America, Super-Soldier",main_set
+019ce2f0-2b92-7ad4-b55c-59778f5e5cfa,TLA,331,United Front,borderless
+019ce2f0-2b93-700a-83ee-e0df69272f0f,ECL,306,Glen Elendra's Answer,borderless
+019ce2f0-2b93-70cc-96a6-c27142a5cd3e,ECL,381,Mirrormind Crown,extended_art
+019ce2f0-2b93-70ea-954b-ef06c77c7d03,MAR,55,Harbinger of the Seas,borderless
+019ce2f0-2b93-70f3-bf70-ccd38701e3bc,ECL,317,Hexing Squelcher,borderless
+019ce2f0-2b93-728d-95d6-fee4628d1275,MSH,95,Doctor Doom,main_set
+019ce2f0-2b93-7328-ab54-73c9c75eff42,ECL,323,Aurora Awakener,borderless
+019ce2f0-2b93-7392-9522-20608a9e0f17,MSH,69,Namor the Sub-Mariner,main_set
+019ce2f0-2b93-73e8-af06-d93bd6b6ed4c,ECL,298,Curious Colossus,borderless
+019ce2f0-2b93-750e-baa6-9e4ef9e8f178,MSH,307,The Coming of Galactus,borderless
+019ce2f0-2b93-759a-af2c-cef4f2b899e0,ECL,12,Curious Colossus,main_set
+019ce2f0-2b93-7613-b8d2-4fb17b04fb2b,ECL,346,Chronicle of Victory,borderless
+019ce2f0-2b93-77cb-b09e-77f4b50710e3,ECL,253,Chronicle of Victory,main_set
+019ce2f0-2b93-7896-8e33-03a9ca2554ad,MSH,304,World War Hulk,borderless
+019ce2f0-2b93-78cc-b918-6934656ae49e,ECL,145,Hexing Squelcher,main_set
+019ce2f0-2b93-7a9f-80f6-1a5ee7bbfb80,ECL,287,"Oko, Lorwyn Liege",borderless
+019ce2f0-2b93-7ad5-8e6a-d6f72d9cb4e7,ECL,59,Mirrorform,main_set
+019ce2f0-2b93-7b38-a44b-1d9ad2824030,ECL,373,High Perfect Morcant,extended_art
+019ce2f0-2b93-7bef-80da-5f8a9c5d4c1b,ECL,308,Mirrorform,borderless
+019ce2f0-2b93-7f57-a2b4-53dcf03580aa,MSH,49,Bruce Banner,main_set
+019ce2f0-2b93-7f9a-97e8-a43a9c4f4215,ECL,249,Vibrance,main_set
+019ce2f0-2bee-71d5-b016-5bbb2b7c037c,ECL,365,Champions of the Perfect,extended_art
+019ce2f0-2bee-750c-8e7f-77600fb41191,SLP,49,"Tamiyo, Inquisitive Student",main_set
+019ce2f0-2bee-754c-9083-1c06f781be68,ECL,295,Vibrance,borderless
+019ce2f0-2bef-7e44-91cc-502fec6547d6,ECC,19,Springleaf Parade,main_set
+019ce2f0-2c64-71aa-8534-b9d3232f02c2,ECL,252,Wistfulness,main_set
+019ce2f0-2c64-71e0-97fb-d2c547640c55,ECL,132,Collective Inferno,main_set
+019ce2f0-2c64-740c-8f84-c5b74d3d092d,ECL,91,Bloodline Bidding,main_set
+019ce2f0-2c64-7419-91c7-fb4f64bc722e,ECC,22,Abundant Countryside,main_set
+019ce2f0-2c64-7638-b3ba-7bc1886d0419,ECL,363,Collective Inferno,extended_art
+019ce2f0-2c64-7a03-8319-89e1bfcbe09f,ECL,74,Sunderflock,main_set
+019ce2f0-2c64-7ae7-9670-a362a480900c,ECL,4,"Ajani, Outland Chaperone",main_set
+019ce2f0-2c64-7b4e-a04c-46e78e4c017c,ECL,334,"Doran, Besieged by Time",borderless
+019ce2f0-2c64-7b72-a5d0-906a554a3cb6,ECL,359,Bloodline Bidding,extended_art
+019ce2f0-2c64-7e28-824f-2b28bebbe63c,ECL,309,Sunderflock,borderless
+019ce2f0-2c65-754c-bf01-0932f6de239f,ECL,296,Wistfulness,borderless
+019ce2f0-2c65-758f-87bd-62a3f7cf008a,ECL,307,Loch Mare,borderless
+019ce2f0-2c65-7819-9045-c4473a5c1669,ECL,328,Sapling Nursery,borderless
+019ce2f0-2c65-7d3b-855c-e31a3936420a,ECL,322,Spinerock Tyrant,borderless
+019ce2f0-2c65-7e7e-b98b-5a48308a31d7,ECL,326,Celestial Reunion,borderless
+019ce2f0-2c65-7f14-9cd4-af21b0282960,ECL,285,"Brigid, Clachan's Heart",borderless
+019ce2f0-2c65-7ffb-8350-a43c0f5dee58,ECL,192,Sapling Nursery,main_set
+019ce2f0-2cc9-703f-b26e-f1724a2d987a,ECL,110,Moonshadow,main_set
+019ce2f0-2cc9-7288-9774-90420099c0ea,ECL,292,Catharsis,borderless
+019ce2f0-2cc9-7307-9140-1da9e4dce1e4,ECL,284,"Ajani, Outland Chaperone",borderless
+019ce2f0-2cc9-73ab-9bfd-6d9749a9590c,ECL,156,Soul Immolation,main_set
+019ce2f0-2cc9-796e-9940-c84a190f6821,ECL,321,Soul Immolation,borderless
+019ce2f0-2cc9-7d29-b0f6-226d03d0f328,ECL,376,"Maralen, Fae Ascendant",extended_art
+019ce2f0-2cc9-7fa5-9e51-e55607e80c37,ECL,315,Twilight Diviner,borderless
+019ce2f0-2cc9-7fc4-910d-f6ac8ec2ef42,ECL,122,Twilight Diviner,main_set
+019ce2f0-2cca-7f5d-bee2-c616f9edc9ec,ECL,313,Moonshadow,borderless
+019ce2f0-2d2a-705f-8637-2d80551decbb,TMT,78,South Wind Avatar,main_set
+019ce2f0-2d2a-710c-bfa7-d431f351e7fa,TMT,124,"Mutagen Man, Living Ooze",main_set
+019ce2f0-2d2a-7258-a8e1-34c232468e7a,ECC,42,Abundant Countryside,extended_art
+019ce2f0-2d2a-72d1-aade-ac350de4053a,TMT,60,The Cloning of Shredder,main_set
+019ce2f0-2d2a-737c-9dd4-7335e3ea3b00,SLD,2454,Mutational Advantage,sld-fallout_rad
+019ce2f0-2d2a-7397-b67f-18ae3e894bd2,TMT,167,"Raph & Mikey, Troublemakers",main_set
+019ce2f0-2d2a-73c9-bd72-e65e0effff78,SLD,2455,The Wise Mothman,sld-fallout_rad
+019ce2f0-2d2a-773a-ad2d-4aee06dd3125,TMT,121,"Michelangelo, Weirdness to 11",main_set
+019ce2f0-2d2a-7841-9ab5-d1791f3aea7f,TMT,142,Dark Leo & Shredder,main_set
+019ce2f0-2d2a-78d3-8382-e0ef4e09c3ea,SLD,2466,Patchwork Banner,sld-fallout_greet_the_dog
+019ce2f0-2d2a-78d9-975b-a6a5b95ae3cc,SLD,2448,"The Ghoul, Gunslinger",sld-fallout_beyond_vault_33
+019ce2f0-2d2a-78da-aef2-7f011fb105af,SLD,2449,"Maximus, Knight Apparent",sld-fallout_beyond_vault_33
+019ce2f0-2d2a-78f3-a3ea-229d5cd9b5d0,TMT,67,Ninja Teen,main_set
+019ce2f0-2d2a-7aaf-ade2-d763605735b7,SLD,2450,Pre-War Formalwear,sld-fallout_beyond_vault_33
+019ce2f0-2d2a-7ad4-b736-8b2d8e65a78f,TMT,80,Splinter's Technique,main_set
+019ce2f0-2d2a-7b3e-a01d-a5b3cd710886,TMT,158,"Mikey & Leo, Chaos & Order",main_set
+019ce2f0-2d2a-7c16-a2c5-a0470c401239,ECC,39,Springleaf Parade,extended_art
+019ce2f0-2d2a-7c4a-a639-2aa2f9ada590,TMT,177,The Ooze,main_set
+019ce2f0-2d2a-7c4c-95e5-bab3fa327dd1,TMT,89,Cool but Rude,main_set
+019ce2f0-2d2a-7cd7-a589-5954bcbd11f3,TMT,175,"Krang, Utrom Warlord",main_set
+019ce2f0-2d2a-7ce9-bc66-7a6227d433f4,TMT,103,"Raphael, the Nightwatcher",main_set
+019ce2f0-2d2a-7d2b-8b57-c7c39bc00df5,TMT,119,"Michelangelo, Improviser",main_set
+019ce2f0-2d2a-7d6b-8e2e-4d0a75fbc2ce,TMT,92,Improvised Arsenal,main_set
+019ce2f0-2d2a-7da0-9483-20415ea751b6,TMT,106,Ravenous Robots,main_set
+019ce2f0-2d2a-7ece-abe6-6f83361caebe,TMT,179,Technodrome,main_set
+019ce2f0-2d2a-7f41-b579-2db8c97b8d18,SLD,2447,"Lucy MacLean, Positively Armed",sld-fallout_beyond_vault_33
+019ce2f0-2d2b-70a1-898b-13552ae78937,SOS,58,Mathemagics,main_set
+019ce2f0-2d2b-740d-9bb3-73140eef6027,SOS,284,"Lorehold, the Historian",borderless
+019ce2f0-2d2b-7cc4-814a-4f62790cc933,SOS,320,Mathemagics,extended_art
+019ce2f0-2d2b-7d66-8d7a-f700f21efecf,SOS,201,"Lorehold, the Historian",main_set
+019ce2f0-2d8a-7024-8c6f-2b42a9d4d055,MSC,510,Absorbing Man and Titania,borderless
+019ce2f0-2d8a-7095-8db0-d1eafcc334e1,MSC,507,"Ultron, Machine Overlord",borderless
+019ce2f0-2d8a-7378-9a94-958bfd3d29e0,MSC,5,"Captain America, Team Leader",borderless
+019ce2f0-2d8a-73cc-971a-915e04986ccd,MSC,6,"Doctor Doom, King of Latveria",borderless
+019ce2f0-2d8a-758e-985d-1e21eaa6b6cd,MSC,505,"Captain America, Unbowed",borderless
+019ce2f0-2d8a-768e-825e-e5a811677843,SOC,1,"Dina, Essence Brewer",borderless
+019ce2f0-2d8a-786e-9f0f-d4d09dccf1c0,MSC,506,"Hawkeye, Trick Shot",borderless
+019ce2f0-2d8a-78b3-83bf-15516b6c6bdf,MSC,501,"Iron Man, Futurist Paragon",borderless
+019ce2f0-2d8a-791a-a008-7a1ba84c1ff7,MSC,502,"Hulk, Always Angry",borderless
+019ce2f0-2d8a-7927-be49-da28bfd8295e,MSC,503,"Thor, Guardian of Midgard",borderless
+019ce2f0-2d8a-7a32-8338-9f4992edd7bd,MSC,508,"Thanos, Death's Consort",borderless
+019ce2f0-2d8a-7e8f-8085-74b6f0856ef1,MSC,504,"Black Widow, Intel Expert",borderless
+019ce2f0-2d8b-710d-b8f2-18fee702d8ea,TMT,263,Turtles in Time,extended_art
+019ce2f0-2d8b-72b4-b2c3-37aebcc2f21b,TMC,32,Ninja Pizza,main_set
+019ce2f0-2d8b-737d-981a-421f890b9e81,TMT,265,"Madame Null, Power Broker",extended_art
+019ce2f0-2d8b-7617-bafc-cc0806cc3cf9,TMT,231,Mondo Gecko,showcase
+019ce2f0-2d8b-7823-9ea2-7914eafde785,TMT,217,Super Shredder,borderless
+019ce2f0-2d8b-7935-9e56-d57d54e30c2c,TMT,226,Triceraton Commander,showcase
+019ce2f0-2d8b-79d3-b578-4212f597bbd9,TMT,266,"Rat King, Verminister",extended_art
+019ce2f0-2d8b-79ec-8186-631a8a70571b,TMT,216,"Donatello, Mutant Mechanic",borderless
+019ce2f0-2d8b-7a91-8d1b-0798bbcf0b3f,TMC,107,"April O'Neil, Human Element",main_set
+019ce2f0-2d8b-7af8-9d37-2157473d07e8,TMT,268,"Shark Shredder, Killer Clone",extended_art
+019ce2f0-2d8b-7b47-b822-1d887a7012b7,TMT,269,South Wind Avatar,extended_art
+019ce2f0-2d8b-7ba7-9355-46885c30920b,TMT,215,"Leonardo, Sewer Samurai",borderless
+019ce2f0-2d8b-7be0-95de-1ef5689006eb,TMT,264,"Armaggon, Future Shark",extended_art
+019ce2f0-2d8b-7bef-8ef9-4ba74ef3262c,TMC,31,Level Up,main_set
+019ce2f0-2d8b-7f89-aa15-a75f6d371083,TMT,230,"Krang, Master Mind",showcase
+019ce2f0-2d8c-726d-b132-9099096dbe9c,TMT,234,Broadcast Takeover,showcase
+019ce2f0-2d8c-7991-83f0-a3a7bf738e52,TMT,271,Ravenous Robots,extended_art
+019ce2f0-2d8c-7c4d-b8ad-6dd0fec822b4,TMT,218,"Raphael, Ninja Destroyer",borderless
+019ce2f0-2d8c-7d6a-8779-4beb8e5859b3,TMT,270,Improvised Arsenal,extended_art
+019ce2f0-2d8c-7e62-b5a4-e6575053b12d,PZA,20,Undercity Sewers,borderless
+019ce2f0-2df9-709c-9754-c4a835d26582,TMT,247,"Mikey & Leo, Chaos & Order",showcase
+019ce2f0-2df9-70f3-8bf0-6e801f776508,TMT,245,Krang & Shredder,showcase
+019ce2f0-2df9-7151-a0f3-cbd86591fa12,TMT,241,Bebop & Rocksteady,showcase
+019ce2f0-2df9-74c0-8423-0c4e67535a67,TMT,273,"Mutagen Man, Living Ooze",extended_art
+019ce2f0-2df9-758a-90cd-1e262e5a7ae2,TMT,250,"Raph & Mikey, Troublemakers",showcase
+019ce2f0-2df9-75d5-97b6-d706483a603f,TMT,248,North Wind Avatar,showcase
+019ce2f0-2df9-76dd-aab7-2d49cabed591,TMT,204,Bebop & Rocksteady,borderless
+019ce2f0-2df9-77bf-9028-c62de8e1bef9,TMT,219,"Michelangelo, Improviser",borderless
+019ce2f0-2df9-77d8-b5df-9412ad1cdf37,TMT,272,"Leatherhead, Swamp Stalker",extended_art
+019ce2f0-2df9-79d9-af29-28cbe32894c9,TMT,249,"Raph & Leo, Sibling Rivals",showcase
+019ce2f0-2df9-7a6e-bced-4b28d654431a,TMT,243,"Don & Raph, Hard Science",showcase
+019ce2f0-2df9-7db0-aea5-5bdda03e1f6b,TMT,220,Dark Leo & Shredder,borderless
+019ce2f0-2df9-7f0c-8e03-6a04de4a6fd4,TMT,201,Krang & Shredder,borderless
+019ce2f0-2dfa-7083-b65a-ffafd236dd82,TMT,222,Technodrome,borderless
+019ce2f0-2dfa-7207-86b0-711f0746e7a6,TMT,279,Weather Maker,extended_art
+019ce2f0-2dfa-72c1-b129-bf12de4af884,TMC,37,Big Mother Mouser,main_set
+019ce2f0-2dfa-7323-a322-6a7e8dd69e75,TMC,7,Continue?,main_set
+019ce2f0-2dfa-783d-bd09-21cc0ea96906,TMT,276,Chrome Dome,extended_art
+019ce2f0-2dfa-792e-ad5f-cf8412de9e4b,TMC,8,Endless Foot Assault,main_set
+019ce2f0-2dfa-795f-a046-20fb21dab41c,TMC,12,"Irma, Part-Time Mutant",main_set
+019ce2f0-2dfa-7ab8-bed2-9430f738769a,TMT,221,"Krang, Utrom Warlord",borderless
+019ce2f0-2dfa-7b87-913b-942f5fca9d89,TMC,38,Coin of Mastery,main_set
+019ce2f0-2dfa-7e5b-b9be-76cf3f886255,TMT,280,Northampton Farm,extended_art
+019ce2f0-2dfa-7fa9-ae07-9ef334ae0e75,TMT,277,The Ooze,extended_art
+019ce2f0-2e57-7528-84d8-1a09bf74296e,TMC,113,Utrom Monitor,main_set
+019ce2f0-2e57-7b9e-8f26-3bee960ce385,TMC,43,Hidden Hideout,main_set
+019ce2f0-2e57-7f69-902d-6175dfc054f2,TMC,126,"Mona Lisa, Ever Adaptable",main_set
+019ce2f0-2e58-707d-b3fc-17ed65908055,TMT,211,"Leonardo, Cutting Edge",borderless
+019ce2f0-2e58-7181-bb0f-62b104c8fd9a,TMT,212,"Donatello, Gadget Master",borderless
+019ce2f0-2e58-7388-abbc-537c268fdc79,TMT,213,"Raphael, the Nightwatcher",borderless
+019ce2f0-2e58-750e-bfae-25f7bba220cf,TMT,200,"Mikey & Leo, Chaos & Order",borderless
+019ce2f0-2e58-7606-9778-4086375b5f29,TMT,205,"Don & Raph, Hard Science",borderless
+019ce2f0-2e58-7c9a-887b-08a73c6672f8,TMT,208,"Slash, Reptile Rampager",borderless
+019ce2f0-2e58-7e48-9cc2-bb71d2908606,TMT,214,"Michelangelo, Weirdness to 11",borderless
+019ce2f0-2eb7-72ff-93c0-804d226e8b8a,TMC,5,"Michelangelo, the Heart",borderless
+019ce2f0-2eb7-738b-8fb4-d00707c15601,TMC,6,Heroes in a Half Shell,borderless
+019ce2f0-2eb7-7593-8216-dd0a32283788,TMC,4,"Raphael, the Muscle",borderless
+019ce2f0-2eb7-75fa-a840-1957e07ca590,TMC,2,"Donatello, the Brains",borderless
+019ce2f0-2eb7-7723-a493-be1ccc602bf5,TMT,251,"Splinter, Radical Rat",showcase
+019ce2f0-2eb7-774e-8140-91a9624877cd,TMC,3,"Splinter, the Mentor",borderless
+019ce2f0-2eb7-7e5b-8fd8-9c7a7bb2f8f7,TMT,233,Splinter's Technique,showcase
+019ce2f0-2eb7-7fe2-99bd-7f5f249fcfec,TMC,1,"Leonardo, the Balance",borderless
+019d409c-b5e6-7f29-86be-c74cf1699e81,SOA,89,Stock Up,borderless
+019d44df-cf8d-7e17-9f10-f7d05e88c39e,SOS,218,"Quandrix, the Proof",main_set
+019d44df-d1c3-75e5-a314-971a67e5e259,SOS,212,"Prismari, the Inspiration",main_set
+019d44df-d523-78ba-85a8-ccb46358f0e6,SOS,245,"Witherbloom, the Balancer",main_set
+019d44e4-5122-79ea-9289-948186b5bdeb,SOS,97,"Ral Zarek, Guest Lecturer",main_set
+019d44ec-bbd5-7d03-8c19-6fdb66ab46ea,SOS,85,Grave Researcher,main_set
+019d44ec-bd75-7c2e-9786-8136f8d3275d,SOS,315,Emeritus of Ideation,extended_art
+019d44ec-bf16-71d9-bc23-8fce3a2ff61c,SOS,45,Emeritus of Ideation,main_set
+019d44f1-46bd-7279-984e-0d3cba0ddfd4,SOS,214,Professor Dellian Fel,main_set
+019d44f6-bb22-79c8-ac4e-066ef2e1b1d5,SOS,120,Improvisation Capstone,main_set
+019d4526-b99a-77bf-95e9-d49b12884fe4,SOS,282,"Ral Zarek, Guest Lecturer",borderless
+019d4526-bb3c-7f85-8168-452dd25761eb,SOS,325,Grave Researcher,extended_art
+019d4526-bce3-7943-8bc4-a2eaf23067f8,SOS,330,Withering Curse,extended_art
+019d4526-c1f1-7789-89a8-6ede57cbafd4,SOS,294,Improvisation Capstone,borderless
+019d4526-e09c-798b-9cb5-db10999163e0,SOS,283,Professor Dellian Fel,borderless
+019d4526-e21b-7479-8d09-7bd1021d9ec3,SOS,285,"Prismari, the Inspiration",borderless
+019d4526-e3d6-7e1a-ac5c-96e2213ed414,SOS,286,"Quandrix, the Proof",borderless
+019d4526-e57d-79b7-9c47-ad3669c95320,SOS,287,"Silverquill, the Disputant",borderless
+019d4526-e701-7be2-a3ee-3d628b75d879,SOS,288,"Witherbloom, the Balancer",borderless
+019d4526-fad5-7d57-bbac-ac2c83115239,SOS,289,The Dawning Archaic,borderless
+019d4534-fc18-7b12-b8ea-8353b5dc7790,SOC,63,Eiganjo Dynastorian,extended_art
+019d4a19-e046-7393-9633-eb82f4d355fa,SOC,171,Sheltered by Ghosts,main_set
+019d4a19-ecf7-75f0-84c6-41dca5632ce4,SOC,19,Expansion Algorithm,main_set
+019d4a1a-04a4-792b-b9b0-b0f0fb0ece88,SOC,23,Changing Loyalty,main_set
+019d4a1a-0a22-78cd-8ab5-f64ee5f0bd5b,SOC,29,Stensian Sanguinist,main_set
+019d4a1a-2421-7dd5-859b-6c525039ead8,SOC,33,Naktamun Lorespinner,main_set
+019d4a1a-4dc0-773c-a730-d62f0eb99813,SOC,270,Goldvein Hydra,main_set
+019d4a1a-5ed7-7b87-b1b0-e7e807301df7,SOC,3,"Gorma, the Gullet",borderless
+019d4a1a-9bb5-75a1-b596-aad548fa7077,SOC,353,Patchwork Banner,main_set
+019d4a1a-a1bb-7de8-ab5c-be92fb1923bc,SOC,53,Eclipsed Steppe,main_set
+019d4a1a-a301-7a67-9462-69da2ef9c00d,SOC,55,Turbulent Fen,main_set
+019d4a1a-a3bc-7521-9768-6b24aa2998e1,SOC,56,Turbulent Moor,main_set
+019d4a1a-a456-751d-b0f5-b8b90cff15ff,SOC,57,Turbulent Springs,main_set
+019d4a1a-a540-7181-bd0d-e38ecbb8c010,SOC,58,Turbulent Steppe,main_set
+019d4a1a-a5e4-7343-b739-087a92ad87af,SOC,59,Turbulent Wilderness,main_set
+019d4f6d-bf86-7492-9f8a-b13b805084ff,SOS,355,Resonating Lute,extended_art
+019d53dd-f046-7c76-8e0b-c6b5d4acfee5,SOS,319,Mana Sculpt,extended_art
+019d53dd-f5a8-76ed-bca8-20691032a5b7,SOS,115,Flashback,main_set
+019d53dd-fa37-7713-a486-c77aea049d71,SOS,333,Flashback,extended_art
+019d53f2-5f50-7ae9-91a4-0ae2212cd87e,SOS,332,Emeritus of Conflict,extended_art
+019d5451-a3a5-7282-9c9a-d4a26a2f6f64,SOS,310,Erode,extended_art
+019d5451-a4a1-724b-9256-2979fafca34b,SOS,15,Erode,main_set
+019d5524-cd71-77cc-9bb8-9324fe64d239,SOS,25,Practiced Offense,main_set
+019d6364-e09f-7249-973c-2fabc3affc0f,SOS,145,Emeritus of Abundance,main_set
+019d6365-067a-73c5-b0e7-68643b6b6c88,SOS,158,Planar Engineering,main_set
+019d6368-ffbd-7f51-a675-00b8473b28a6,SOS,30,Restoration Seminar,main_set
+019d6369-03bb-7aa8-9d8d-4368d28eb33e,SOS,290,Restoration Seminar,borderless
+019d6369-0788-7197-81a6-b13cf4edf411,SOS,313,Practiced Offense,extended_art
+019d6369-13bf-74c0-900d-9ab352c79fb7,SOS,113,Emeritus of Conflict,main_set
+019d6374-df6f-7fa4-9ada-f1dde5d943ef,SOS,44,Echocasting Symposium,main_set
+019d6383-7c87-77ef-b23a-78bf35394136,SOS,339,Emeritus of Abundance,extended_art
+019d6383-7e8f-7eb3-a171-3fa09913461d,SOS,317,Harmonized Trio,extended_art
+019d6383-7ffb-7fe7-9d20-2bbe41096f68,SOS,340,Planar Engineering,extended_art
+019d6394-b0e1-70a8-9334-218ee0c030d7,SOS,49,Flow State,main_set
+019d687b-258c-76fe-9e47-f768c981d90f,SOS,291,Echocasting Symposium,borderless
+019d6a40-4271-7884-9944-480ea471e73a,SOS,78,Decorum Dissertation,main_set
+019d6a40-43d2-73fe-86dd-1ad677d0a7d2,SOS,292,Decorum Dissertation,borderless
+019d6d6f-d2c9-7887-829a-8e0a654990c4,SOC,69,Expansion Algorithm,extended_art
+019d6d6f-d77d-763e-b3b3-94d44e9e52b8,SOC,73,Changing Loyalty,extended_art
+019d6d6f-d8ea-7cf4-ae5e-9cf7fd5da839,SOC,75,Defiling Daemogoth,extended_art
+019d6d6f-db0b-7277-bc91-6948f64a0ef5,SOC,78,Stensian Sanguinist,extended_art
+019d6d6f-df5e-73cc-ac06-970be3f8372d,SOC,81,Naktamun Lorespinner,extended_art
+019d6d6f-f1a6-791f-b80e-8950965f10bf,SOC,93,Defacing Duskmage,extended_art
+019d6d6f-f323-71ab-a315-dbb13f347e51,SOC,95,Immoral Bargain,extended_art
+019d6d6f-fe91-72a8-ae0a-41d0a426d04c,SOC,101,Eclipsed Steppe,extended_art
+019d6d6f-ff43-7b39-a597-dbd8d2c5e6b5,SOC,102,Scorched Geyser,extended_art
+019d6d6f-fffa-7dd8-b73c-7de0b6445c6b,SOC,103,Turbulent Fen,extended_art
+019d6d70-00cd-7bc4-9ae4-1a7c72073496,SOC,104,Turbulent Moor,extended_art
+019d6d70-018a-7877-bda2-b28424e08264,SOC,105,Turbulent Springs,extended_art
+019d6d70-027a-73d0-94cc-b44f5f427c3d,SOC,106,Turbulent Steppe,extended_art
+019d6d70-042f-728a-9fe8-42e9854d9810,SOC,107,Turbulent Wilderness,extended_art
+019d6da1-353b-78eb-86a7-e9ae6dfed1ab,SOS,362,Petrified Hamlet,extended_art
+019d6de4-2eab-78f1-bfdd-9d48e186f12d,SOS,309,Emeritus of Truce,extended_art
+019d6de4-2fdd-7834-bb84-d957b6ce69e6,SOS,13,Emeritus of Truce,main_set
+019d71d5-8971-7548-a600-77e645309fd1,SOS,179,Cauldron of Essence,main_set
+019d71e1-6103-7c8c-bc5d-98e5d3f75c1b,SOS,298,"Blech, Loafing Pest",borderless
+019d72c4-c65f-7eb7-a8c1-0d491ce8d6f1,SOS,99,Scheming Silvertongue,main_set
+019d72c4-c7e5-7d19-8ff7-e2cc62b925f5,SOS,329,Scheming Silvertongue,extended_art
+019d72d6-e40b-7bb8-b40e-9afaae36962d,SOS,349,Dina's Guidance,extended_art
+019d736a-35da-73c1-8dcd-455fa16f94d9,SOS,149,Germination Practicum,main_set
+019d74a3-ed73-7dfb-9e15-941884fbad9f,SOS,80,Emeritus of Woe,main_set
+019d74a3-ee98-7b47-8428-5377fe43ef4e,SOS,324,Emeritus of Woe,extended_art
+019d77ec-5d59-767c-bd54-5d3602959ce9,SOS,91,"Moseo, Vein's New Dean",main_set
+019d77ec-73c8-76dc-94af-16378582c445,SOS,326,"Moseo, Vein's New Dean",extended_art
+019d77ec-bee8-781c-80df-c908decde48a,SOS,296,Germination Practicum,borderless
+019d77ec-ebc7-7b19-898c-4ec0dc1055ae,SOS,347,Cauldron of Essence,extended_art
+019d8d9d-40d8-7bfa-a44e-52f3bca5984c,SLD,2391,Shared Roots,sld-return_to_the_mystical_archive
+019d8da0-8c7f-7c91-81d6-e6d15e41b2f2,SLD,2651,Communal Brewing,sld-dwarf_fortress_create_new_world
+019d8da0-938c-7e4e-9c37-8f548176deea,SLD,2387,Duty Beyond Death,sld-return_to_the_mystical_archive
+019de533-a02c-7e23-8236-6a2379118894,HOB,229,Smaug the Magnificent,showcase
+019de533-a159-7b69-a3ae-02f03296ee78,HOB,110,Smaug the Magnificent,main_set
+019de533-a7cd-75e0-a3ef-ecdf171d42cf,HOB,176,My Precious,main_set
+019de533-a920-72d3-9e36-ea02fa401897,HOB,235,My Precious,showcase
+019de536-00a1-72f4-9738-ec7b1a28dc40,HOB,33,"Bilbo, Thief in the Night",main_set
+019de536-01ca-71ec-81bb-28b444a54b18,HOB,219,"Bilbo, Thief in the Night",showcase
+019de536-02e9-77f1-8f4c-0a7aabfc8158,HOB,247,The Arkenstone,showcase
+019de536-03f8-77b9-98c1-60099af50c65,HOB,170,The Arkenstone,main_set
+019de536-04ea-71a4-9ceb-32586a8dbe19,HOB,234,The Arkenstone,showcase
+019de538-b93e-711d-b48b-5b34458dbc77,HOB,243,"Thorin, Mountain-king",showcase
+019de538-baf8-7b76-aa51-7f604bb870f9,HOB,114,"Thorin, Mountain-king",main_set
+019de543-1804-757f-9fc9-508a86a50bf9,FRA,212,"Chandra, Chill of Compliance",main_set
+019de54a-9e80-7031-ac3d-4a3e6e529286,FRA,49,Bloodline Recollector,main_set
+019de54a-9fbd-75ab-9ec1-52f93666840a,FRA,427,Bloodline Recollector,extended_art
+019de54d-ff3e-7966-be81-07b6a155657a,FRA,329,Stingcaster Mage,shattered_mirror
+019de556-9a45-7cac-b5ed-e8cc24bfe7fe,MSH,255,The Vision,main_set
+019de556-9b9f-76b2-b99c-5774bb2c2e89,MSC,460,"Vision, Synthezoid Avenger",extended_art
+019de55a-cc06-7af4-9c64-c1e655177999,MSH,21,The Mind Stone,main_set
+019e2d6d-858e-7071-a1e2-7cbd8a0c343d,BIG,46,Ancient Cornucopia,showcase
+019e2d6d-8b4a-76d0-b9ed-e5fd7f3fb79a,BIG,47,Bristlebud Farmer,showcase
+019e2d6d-8ec7-7c9a-8367-d4c5404562ae,BIG,31,Collector's Cage,showcase
+019e2d6d-92c0-7c24-89d9-a9131028ed34,BIG,35,Esoteric Duplicator,showcase
+019e2d6d-961c-7769-bc73-8e5a85735338,BIG,59,Fomori Vault,showcase
+019e2d6d-9a1f-7a42-b421-6716e7b4e28a,BIG,41,Generous Plunderer,showcase
+019e2d6d-a252-7f03-9de4-e7bba93c73be,BIG,38,Greed's Gambit,showcase
+019e2d6d-a5a9-7770-a42d-e5a2806a6503,BIG,39,Harvester of Misery,showcase
+019e2d6d-a988-755f-93bf-db0c4e8df948,BIG,40,Hostile Investigator,showcase
+019e2d6d-add1-7bda-9450-ab296715ba02,BIG,42,Legion Extruder,showcase
+019e2d6d-b1a3-78d0-a1a0-3dceeff0938f,BIG,51,"Loot, the Key to Everything",showcase
+019e2d6d-b68c-7f68-88c0-f900e7ed5ee0,BIG,53,Lost Jitte,showcase
+019e2d6d-baa2-780b-b06a-d4a15429f12b,BIG,54,Lotus Ring,showcase
+019e2d6d-bf35-75fa-9ccf-7f88034be05d,BIG,43,Memory Vessel,showcase
+019e2d6d-c298-7b7a-894f-fb370ae0ab51,BIG,44,Molten Duplication,showcase
+019e2d6d-c662-773a-8018-0f1fe08a0720,BIG,55,Nexus of Becoming,showcase
+019e2d6d-ca27-79ac-92ae-58fd42c80d6c,BIG,33,Oltec Matterweaver,showcase
+019e2d6d-cdfa-75b1-8b50-ee234e150b33,BIG,48,Omenpath Journey,showcase
+019e2d6d-d21c-7941-bcc9-4488d999516c,BIG,52,Pest Control,showcase
+019e2d6d-d9a4-739a-81e0-b64402c3c923,BIG,49,Sandstorm Salvager,showcase
+019e2d6d-dd22-752e-b556-0c176c964a6d,BIG,36,Simulacrum Synthesizer,showcase
+019e2d6d-e0ee-7292-b884-003e87594c7a,BIG,56,Sword of Wealth and Power,showcase
+019e2d6d-e58b-7231-9dfa-644d1391c0f7,BIG,60,Tarnation Vista,showcase
+019e2d6d-e936-7e67-8d8b-a358e3fe937a,BIG,45,Territory Forge,showcase
+019e2d6d-eecb-758a-bad3-dd61b1a75aa4,BIG,58,Transmutation Font,showcase
+019e2d6d-f2a5-75ff-98f7-c8968393e531,BIG,50,Vaultborn Tyrant,showcase
+019e2d6d-f788-7d9e-bd95-efd328441ae8,BIG,37,Worldwalker Helm,showcase
+019e8950-196f-7d2d-8b8c-800aa49b8335,MSH,156,"Thor, God of Thunder",main_set
+019e8950-1a8f-7df9-8ddf-101a565adb20,MSH,146,"Mjolnir, Hammer of Thor",main_set
+019e8952-1bed-77a7-bf81-1f3a31694ad0,MSH,233,"Thanos, the Mad Titan",main_set
+019e8952-1d12-7f4c-8943-bf6e930db489,MSH,11,"Captain Marvel, Earth's Protector",main_set
+019e8957-90b6-7931-b823-7dcf442d374c,MSH,23,Monica Rambeau,main_set
+019e8957-93a1-7315-a1c8-752027d4e448,MSH,80,Tony Stark,main_set
+019e895a-9519-70d3-9d5f-389d2397c6b9,MSH,366,"Elektra, Daughter of the Hand",borderless
+019e895b-e39a-7057-922d-85cc4f74cf24,MSH,219,King T'Challa,main_set
+019e895b-e4d4-70a0-bf23-e518e6e6390d,MSH,380,Dark Fortress,borderless
+019e8962-136b-7632-9e0f-09fe94b52c7c,MSH,300,Multiversal Incursion,borderless
+019e8962-151a-78a4-8c56-b1c876933e7a,MSH,313,The Ten Rings,borderless
+019e8962-1736-7fc3-8f90-b4abecd1f44e,MSH,310,Arc Reactor,borderless
+019e8962-9924-7429-a266-0b848d13f23f,MSH,106,M.O.D.O.K.,main_set
+019e8969-88a7-73a7-a92c-0b3efe1c8b2f,MSC,33,"Iron Man, Armored Avenger",main_set
+019e896c-e182-7e9b-a922-44c38cf9bc2c,MSH,341,Avengers Assemble!,borderless
+019e896c-e2b7-746a-a5ae-65b4f7011a6e,MSH,343,"Loki, God of Mischief",borderless
+019e8971-8537-794f-a1ef-c5ba76ce4699,MSH,378,"Wolverine, Fierce Fighter",borderless
+019e8971-864e-7ce3-9132-dbf4c8e52c97,MSH,376,"Thanos, the Mad Titan",borderless
+019e8971-8744-742d-b53b-ebf10dbcfd64,MSH,365,Doctor Doom,borderless
+019e8971-8970-7afd-90fa-963a521c6221,MSH,369,"Thor, God of Thunder",borderless
+019e8971-8ac4-7f0d-a136-c64bc7143d99,MSH,352,"Captain America, Super-Soldier",borderless
+019e8978-82c4-7133-9bf4-b526a9a67c04,MAR,61,Simulacrum Synthesizer,borderless
+019e8992-7929-7772-bc02-950626f9c2af,MSH,373,King T'Challa,borderless
+019e8992-7a48-7733-88a8-ee4b27f8a4d6,MSH,374,The Kingpin of Crime,borderless
+019e8998-db01-7142-ba9f-b288d9b5abdd,MAR,97,"Wolverine, Best There Is",borderless
+019e8998-dd58-7ab5-a5f7-0addb875ca89,MAR,94,"Storm, Force of Nature",borderless
+019e8998-df3e-73b6-a2ad-08c46b3daaf6,MAR,87,"Black Panther, Wakandan King",borderless
+019e8998-e0d5-7ecb-b7c7-2f564fd49f0e,MAR,88,"Captain America, First Avenger",borderless
+019e8998-e21d-76da-abb1-e335ac341151,MAR,91,"Iron Man, Titan of Innovation",borderless
+019e899a-aeb1-74d7-b0da-3535eb2b6835,MSC,723,Hit-Monkey,main_set
+019e899a-b150-7830-8308-757b9a46a2f9,MSC,626,"Iron Man, Bleeding Edge",main_set
+019e899a-b2b2-77a1-8708-ec0bce930dad,MSC,741,The Fantastic Four,main_set
+019e899f-0f87-7b35-875c-fecfd7bffaee,MSH,193,The Unbeatable Squirrel Girl,main_set
+019e899f-1168-7575-ae80-44e277fa8d9e,MSH,371,The Unbeatable Squirrel Girl,borderless
+019e89aa-3fa0-7d30-a4bd-9bf4e01e3efb,MSH,6,Avengers Assemble!,main_set
+019e89aa-4db9-73c3-9f01-ea09fa050b9c,MSH,297,Avengers Assemble!,borderless
+019e89aa-500c-7bd5-a87a-2d11cd881f17,MSH,316,"Captain America, Super-Soldier",borderless
+019e89aa-5642-7c04-9ce6-a8f2581a9ee0,MSH,342,"Captain Marvel, Earth's Protector",borderless
+019e89aa-57fb-76fd-84bb-5f41ef9d666b,MSH,345,Monica Rambeau,borderless
+019e89aa-5a2f-7d64-a7d0-853bd98f007c,MSH,358,"The Sentry, Golden Guardian",borderless
+019e89aa-713a-7093-bde0-61b2f3fb741c,MSH,68,Multiversal Incursion,main_set
+019e89aa-7dfd-7419-90e5-47afdc47f3dc,MSH,330,"Leader, Super-Genius",borderless
+019e89aa-801b-750c-ae37-59e7eb7f9c07,MSH,331,Bruce Banner,borderless
+019e89aa-83ea-7828-b265-30c2483759ea,MSH,350,Tony Stark,borderless
+019e89aa-85b4-7d66-bba9-02f9b6d83b0a,MSH,362,Namor the Sub-Mariner,borderless
+019e89aa-8cb8-7685-9af0-524b40fcd6bb,MSH,403,Kang the Conqueror,extended_art
+019e89aa-9ff5-7933-82e4-bdf7775c2688,MSH,336,Doctor Doom,borderless
+019e89aa-a9b2-7b0f-b41b-799f28d6b7be,MSH,407,Doom Reigns Supreme,extended_art
+019e89aa-abf8-779b-8641-c5938feb0b15,MSH,408,M.O.D.O.K.,extended_art
+019e89aa-be12-7b4f-893d-9a65f0f52e6d,MSH,303,"Mjolnir, Hammer of Thor",borderless
+019e89aa-c35e-716d-b6be-325a48d08606,MSH,338,"Thor, God of Thunder",borderless
+019e89aa-c517-782f-b1c7-c795be930823,MSH,339,"Mjolnir, Hammer of Thor",borderless
+019e89aa-c6d2-7595-bb03-03a501b705ce,MSH,368,The Scarlet Witch,borderless
+019e89aa-feea-7a47-9887-033abee1974e,MSH,346,King T'Challa,borderless
+019e89ab-115e-728c-bd53-e1439ef89bc7,MSH,251,The Ten Rings,main_set
+019e89ab-19dd-74da-8f5c-e6dc50c7b10d,MSH,379,The Vision,borderless
+019e89c0-f5dd-7c52-8e11-b4eb386215e3,MSH,384,Training Compound,borderless
+019e89c0-f757-7f9f-ab67-578eb94070f3,MSH,381,Gathering Place,borderless
+019e89c0-f887-7af9-b336-dafaf9c8d707,MSH,382,Gleaming Bastion,borderless
+019e89c0-f9d3-71cb-a665-e724154712e6,MSH,383,Hidden Lair,borderless
+019e89e2-622a-76c2-86b3-69c6c309d74f,MAR,45,Final Showdown,borderless
+019e89e2-7a4b-7d9e-a5ba-9b30ab7d4714,MAR,66,Final Act,borderless
+019e89e2-a3db-73ab-87d7-4df6a17692fd,MAR,96,Warleader's Call,borderless
+019e89e9-495d-7830-8aed-33f9b480942c,MSC,833,"Hulk, Brutal Brawler",main_set
+019e89e9-4a96-7f8b-842f-13c10a64c327,MSC,832,"Spider-Man, Web-Spinner",main_set
+019e89e9-4b88-7c07-bff5-f72f21bb7922,MSC,829,"Black Panther, Claws of Bast",main_set
+019e89e9-4c8c-7663-9bbb-03e3dba3b18a,MSC,830,"Iron Man, Modern Marvel",main_set
+019e89e9-4d79-7448-aa5d-a8abf755abbe,MSC,831,"Black Widow, Daring Operative",main_set
+019e8a2f-2429-7151-8966-f3fa30c35b07,MSH,324,"Daredevil, Man Without Fear",borderless
+019e8a2f-2525-7a28-be4b-2abc1ccf7854,MSH,372,"Daredevil, Man Without Fear",borderless
+019e8ce8-9c3a-7507-ab50-cfe551c7c083,MSH,252,"Ultron, Artificial Malevolence",main_set
+019e8cf7-23aa-70a6-939b-aec3346c9056,MSH,244,Captain America's Shield,main_set
+019e8e29-d600-7ff1-8428-2c997a940c66,MSH,311,Captain America's Shield,borderless
+019e8e29-d7d8-7d5d-b7d8-af964b9d8833,MSH,317,Captain America's Shield,borderless
+019e8e29-da87-7d2a-956d-61558e474c1c,MSH,264,Dark Fortress,main_set
+019e8e29-dbac-7a7b-9e0c-b48ef86f58cd,MSH,266,Gathering Place,main_set
+019e8e29-dd13-7171-b1c3-2c2208c4d181,MSH,267,Gleaming Bastion,main_set
+019e8e29-de46-793d-a230-ada6ee82cae5,MSH,269,Hidden Lair,main_set
+019e8e29-dfae-7d1e-8eef-3cdd45d95aa8,MSH,275,Training Compound,main_set
+019e8edb-8bba-7969-869f-519c76444b40,MSH,177,"Mole Man, Moloid Master",main_set
+019e9243-a1d1-7f81-8131-fed627d8e303,MSH,18,Jennifer Walters,main_set
+019e9248-ad70-7f5a-925d-8c79b2f67fcc,MSH,328,Jennifer Walters,borderless
+019e9248-af16-76e4-bb31-0c9ada0da76d,MSH,355,Jennifer Walters,borderless
+019e9258-655a-787d-a33e-8b3f1c0d6f86,MSH,84,The Wondrous Wasp,main_set
+019e932c-310f-7b6e-bc4b-d1dd5e936cae,MSH,314,"Nick Fury, Agent of S.H.I.E.L.D.",borderless
+019e932c-6530-72b3-b6e4-0efaa8d78355,MSH,367,"Hawkeye, Master Marksman",borderless
+019e932c-6dd3-7185-b61c-eb9fbc95f8fe,MSH,415,"Mole Man, Moloid Master",extended_art
+019e932c-7ccb-73e7-b2d1-ae0780fa518d,MSH,375,"Storm, Windrider",borderless
+019e932c-84ad-7e86-8b29-53446d80cf29,MSH,344,"Ultron, Artificial Malevolence",borderless
+019e93e1-778e-7047-9338-3eee348d69b7,MSH,353,"Captain America, Wings of Freedom",borderless
+019e93e5-12ec-7721-8e7e-e148f69ba47e,MSH,360,"Ironheart, Clever Champion",borderless
+019e943c-3602-7789-9d14-42d6c583e0a0,MSH,429,Castle Doom,extended_art
+019e94f4-7f16-75ed-9a35-5b8150f4106f,MSH,312,Cosmic Cube,borderless
+019e94f4-814b-7b75-8425-866b37c3701d,MSH,245,Cosmic Cube,main_set
+019e9850-6efd-783d-b7b3-4d97fbf8eea1,MSH,349,Earth's Mightiest Heroes,borderless
+019e9850-81a3-78d5-a11e-55d9dcbb9283,MSH,420,"The Mighty Thor, Jane Foster",extended_art
+019e9850-8a0a-7f1e-9266-c136e70a0fd7,MSH,337,Cosmic Cube,borderless
+019e985a-d2db-7210-bc88-48047f78bfe8,ACR,148,"Kassandra, Eagle Bearer",borderless
+019e985b-11d2-72bb-a117-4a31ac07e20b,ACR,150,Ratonhnhake?ton,borderless
+019e9eed-a5a3-7579-9357-73680f775b15,MSH,187,"Shang-Chi, Master of Kung Fu",main_set
+019ea4ce-487c-7462-a211-1d755827633d,MSC,589,"Captain Marvel, Shooting Star",main_set
+019ea4ce-d2b0-74f1-80ab-5b7bc8cdf607,MSC,618,Daughter of the Deep,main_set
+019ea4ce-d3b9-7c52-aa6c-2981f3131b96,MSC,719,Devil Dinosaur,main_set
+019ea4ce-d637-70a5-bbfb-de73f69c2386,MSC,654,"Doctor Doom, Unrivaled",main_set
+019ea4cf-7a78-75fe-8b99-33a6e792651f,MSC,599,"Hyperion, Supreme Hero",main_set
+019ea4cf-7dad-76e0-ac62-81c1add5a330,MSC,623,"Immortus, Master of Eternity",main_set
+019ea4cf-8013-754d-a5ad-4aa5e5453b6c,MSC,625,Impossible Man,main_set
+019ea4cf-f8ef-787c-9ad2-e5c5ed2060d5,MSC,694,"Karolina Dean, Runaway",main_set
+019ea4cf-fe10-766e-adea-e248f71e8614,MSC,628,"Loki, Lord of Misrule",main_set
+019ea4d0-0b8e-79ab-bd70-4dc711ac3518,MSC,629,Multiversal Recruitment,main_set
+019ea4d0-7e18-7227-bdee-01572d748fa7,MSC,700,"Nico Minoru, Runaway",main_set
+019ea4d0-89f7-7c29-93b7-1e3eb6800857,MSC,607,Quantum Entanglement,main_set
+019ea4d0-8fd9-7e8d-a0d3-7c1a82281f51,MSC,729,Return of the Mole Man,main_set
+019ea4d0-931e-7918-89c1-bd7b0da7a877,MSC,731,"Sauron, Dino Devotee",main_set
+019ea4d1-5d70-713a-8402-f6770e7c62bb,MSC,752,Swordsman's Steel,main_set
+019ea4d1-6105-75c7-a16b-2d8e8f796beb,MSC,707,The Vision and Scarlet Witch,main_set
+019ea4d2-547c-7682-b6da-386b0380ca95,MSC,734,"Tippy-Toe, Terrific Partner",main_set
+019ea4d3-33f3-7213-97ef-cc5326c1e359,MSC,708,Wanda's Vision,main_set
+019ea4d3-3be3-7a46-aeba-6b227c405e08,MSC,737,"Wolverine, Claws Out",main_set
+019ea7c8-d7b5-72d0-9117-c4bc41b806a7,MSH,347,"Black Widow, Super Spy",borderless
+019ea7c9-2344-742b-be3e-ce7f6a7c5fec,MSH,370,"Shang-Chi, Master of Kung Fu",borderless
+019ea7c9-4280-7bd1-921b-bf9cf697c4ba,MSH,425,"Taskmaster, Mercenary Mimic",extended_art
+019ea7c9-4a27-7ad3-9de4-d6e0c93cc5e1,MSH,248,Iron Man Armor,main_set
+019ea7c9-56c6-7de8-a2f2-b8b87958a736,MSH,427,Iron Man Armor,extended_art
+019ea7c9-d28e-7ed2-bdb3-936c2139c22f,MSC,835,"Captain America, Steve Rogers",main_set
+019ea7c9-e00c-7ad6-9c66-c4d0ed9d18a4,MSC,533,Stark's Ingenuity,main_set
+019ea7ca-5a11-766b-98fa-7f74ec7e4e92,MSC,668,Ultron the Annihilator,main_set
+019ea7ca-c6c2-7e43-8e82-7e6652369302,MSC,851,"Iron Man, Tony Stark",main_set
+019ead59-22f0-7eda-a002-54063302160c,MSC,8,"Galactus, Devourer of Worlds",main_set
+019eaf14-0b42-76ae-a6c6-b346f603bb64,MAR,62,Three Steps Ahead,borderless
+019eb280-1c4e-77e9-8703-d5990edde77d,MSC,9,Molecule Man,main_set
+019eb7eb-b583-7a89-b8e1-667b0cbf6b1e,MSC,112,Panther Habit,main_set
+019ebc66-f233-7e6a-8c8f-099d06df1206,MSC,509,"M.O.D.O.K., Evil Intellect",borderless
+019ebd47-ccb8-758c-b0a0-1ec23b9e1324,MSC,304,Falcon and Redwing,extended_art
+019ebd47-d3d5-7b73-a88d-cda128fe5816,MSC,308,"Hercules, Olympian Hero",extended_art
+019ebd47-d75d-70dc-9daf-dc1027b3b336,MSC,310,Heroic Sacrifice,extended_art
+019ebd47-d8b6-7424-9eb0-e8e4858b5f74,MSC,311,Invisible Force Field,extended_art
+019ebd47-de00-7740-b2f4-2d746af4a042,MSC,315,Methods of the Mighty,extended_art
+019ebd47-e6e2-77de-b218-0620b49a2267,MSC,321,Royal Talon Fighter Jet,extended_art
+019ebd47-ee67-734b-9370-56e3b5f0a61a,MSC,326,"Winter Soldier, Reborn Avenger",extended_art
+019ebd47-fa17-78b4-b6b5-3522e5db0cd6,MSC,327,Council of Reeds,extended_art
+019ebd47-fb7d-7a2d-97ea-178bc878fdca,MSC,328,Extract Power,extended_art
+019ebd47-fe32-75c2-9ca7-c50893b6a5f8,MSC,330,Glorious Purpose,extended_art
+019ebd48-0127-722a-86b5-3c16db0d4d12,MSC,332,"Iron Man, Armored Avenger",extended_art
+019ebd48-0820-70d6-835f-2e3f087f5ab1,MSC,336,"Lockjaw, Slobbering Teleporter",extended_art
+019ebd48-0b46-75cd-b7e0-2fe4674bbd2e,MSC,338,Professor Hulk,extended_art
+019ebd48-1122-797d-a491-19cb68bb3f04,MSC,342,"Valeria Richards, Precocious",extended_art
+019ebd48-1ebd-746f-91f1-b9bf721de1ac,MSC,347,"Damocles Base, Sword of Kang",extended_art
+019ebd48-2207-78f8-9cf8-e5c4ba3d0525,MSC,349,The Frightful Four,extended_art
+019ebd48-23f9-7a18-8658-ba867219750c,MSC,350,"Iron Monger, Sadistic Tycoon",extended_art
+019ebd48-3649-705d-a3f6-a1b9ceed1290,MSC,356,"Alicia Masters, Skilled Sculptor",extended_art
+019ebd48-400a-7a0a-b02c-a119d5768bf1,MSC,362,"Franklin Richards, Ascendant",extended_art
+019ebd48-433c-7e6f-9978-5fb647d546bf,MSC,364,"Killmonger, Ruthless Usurper",extended_art
+019ebd48-44c4-7bf9-ba87-1e168e86123c,MSC,365,"Lady Loki, Agent of Chaos",extended_art
+019ebd48-4674-74a5-9ef4-6b43a3ffee55,MSC,366,Living Laser,extended_art
+019ebd48-4853-77a6-9454-a99805b9eab1,MSC,367,Loki's Scepter,extended_art
+019ebd48-4a4a-7a90-bde9-518521583b87,MSC,368,Nova Flame,extended_art
+019ebd48-4c17-7476-9d28-e8003482afa1,MSC,369,"Photon, Mighty Marvel",extended_art
+019ebd48-4de1-7a60-8581-60009c5097d7,MSC,370,"Puppet Master, String Puller",extended_art
+019ebd48-5166-79de-8407-b3590872bef2,MSC,372,"She-Hulk, Wallbreaker",extended_art
+019ebd48-572c-76c4-b8ed-291388139fc6,MSC,375,"War Machine, Avenging Arsenal",extended_art
+019ebd48-6a44-7dc0-a0c2-d078d149e610,MSC,379,Fight for the Throne,extended_art
+019ebd48-70b4-7b40-8682-48687a21729a,MSC,383,"Medusa, Inhuman Queen",extended_art
+019ebd48-855c-7285-9adf-2b5c4a691807,MSC,390,"Ant-Man, Elusive Avenger",extended_art
+019ebd48-86f8-798e-ab3d-7be52286ac15,MSC,391,Archnemesis,extended_art
+019ebd48-884c-7bff-9072-d7443a9921e7,MSC,392,"Bast, Panther Goddess",extended_art
+019ebd48-8d3d-7cff-a4da-4c72b1ac3b58,MSC,395,"Black Widow, Agile Avenger",extended_art
+019ebd48-8ef7-75b0-a0c7-fa59149f0e8e,MSC,396,"Captain Marvel, Apex Avenger",extended_art
+019ebd48-903b-79e3-8e60-cb840c41e9da,MSC,397,Cosmic Crucible,extended_art
+019ebd48-917d-725c-806e-6a0c6cf5245c,MSC,398,"Crystal, Inhuman Princess",extended_art
+019ebd48-93f6-7886-a536-b785c1726764,MSC,399,Director Nick Fury,extended_art
+019ebd48-a173-7e34-8c6b-1bee0168e773,MSC,407,"Loki, the Deceiver",extended_art
+019ebd48-a4e1-7866-ad3c-7996891ee3fd,MSC,409,"Namor, Atlantean King",extended_art
+019ebd48-a63a-7a58-ba49-b5a801c480af,MSC,410,"Okoye, Mighty and Adored",extended_art
+019ebd48-a7b3-72b1-af43-f56e43722713,MSC,411,Power Pack,extended_art
+019ebd48-a948-708b-bdc9-28776cec2e86,MSC,412,"Quicksilver, Speedster",extended_art
+019ebd48-aa9f-79ba-9e50-4fe802d1ab32,MSC,413,"Red Ghost, Intangible Genius",extended_art
+019ebd48-abe6-7d36-9d7b-c752874777ab,MSC,414,"Scarlet Witch, Chaotic Avenger",extended_art
+019ebd48-ae65-7699-a702-c1a4944d2aed,MSC,415,Shang-Chi and the Ten Rings,extended_art
+019ebd48-b286-78bf-8449-abc56a086cd7,MSC,417,The Squadron Sinister,extended_art
+019ebd48-b43d-7099-af51-77aa887584dd,MSC,418,"Storm, Queen of Wakanda",extended_art
+019ebd48-b92e-70ac-9200-c6fbf4b65485,MSC,421,"Typhoid Mary, Fractured",extended_art
+019ebd48-baf0-7fff-9f07-e4ad961618c0,MSC,422,"Ultron, Unlimited",extended_art
+019ebd48-c002-7ca0-a22b-57d6083815e7,MSC,425,"Willie Lumpkin, Postman",extended_art
+019ebd48-c4ed-7900-8906-5112e730f810,MSC,291,"Galactus, Devourer of Worlds",extended_art
+019ebd48-c687-7a4b-80ce-1833e7980916,MSC,292,Molecule Man,extended_art
+019ebd48-c82a-7280-9c03-a6b68fed941f,MSC,293,"Silver Surfer, Galactus's Herald",extended_art
+019ebd48-e213-7b28-b533-45876a5b631f,MSC,431,Doom's Time Platform,extended_art
+019ebd48-e565-73d7-8252-72bb3ecb59b7,MSC,433,The Fantasticar,extended_art
+019ebd48-ea10-7ff2-ae1c-e356971826f1,MSC,436,"H.E.R.B.I.E., Lovable Robot",extended_art
+019ebd48-ed74-7641-89c1-3d4fad1287aa,MSC,438,Hulkbuster Armor,extended_art
+019ebd48-eeeb-71c6-8ac1-f1436a7500b6,MSC,439,"Jocasta, Automaton Avenger",extended_art
+019ebd48-f03b-75ac-91a6-3c919a6a1308,MSC,440,Kimoyo Beads,extended_art
+019ebd48-f647-7050-a736-af65a6c00705,MSC,444,N'Yami-Class Mother Ship,extended_art
+019ebd48-f960-7cc6-8c6c-2519432bdf98,MSC,446,Panther Habit,extended_art
+019ebd48-fe3e-7820-9392-e713dd6b5853,MSC,448,Panther Robot,extended_art
+019ebd49-0ebd-7a0e-bdc9-e93d60571d75,MSC,456,"Tri-Sentinel, Act of Vengeance",extended_art
+019ebd49-10c0-7804-bfd0-83efb4f3f5a2,MSC,457,Unstable Molecule Suit,extended_art
+019ebd49-1260-7bac-bb2d-7e945296200f,MSC,458,Vibranium Mining Mech,extended_art
+019ebd49-13f1-753d-b7e5-9e906a13a879,MSC,459,Vibranium Strike Gauntlets,extended_art
+019ebd49-405a-7394-b199-2034934f1e86,MSC,479,The Great Mound,extended_art
+019ebd49-4d4c-79be-81c1-585de9c20147,MSC,486,Radiant Summit,extended_art
+019ebd49-583a-7c24-9070-4dcfe69ba96b,MSC,492,Scorched Geyser,extended_art
+019ebd49-5c5d-7d56-a2ce-7c185e49ebf6,MSC,494,Sodden Verdure,extended_art
+019edce7-d2b5-7d94-b050-6a3bce630c79,MSH,364,"Black Widow, Super Spy",borderless
+019edce7-e1ee-72d6-967f-02dfbd7840a1,MSH,359,Bruce Banner,borderless
+019edce7-f845-7519-8d6d-3c6c2fb33de2,MSH,354,"Captain Marvel, Earth's Protector",borderless
+019edce8-bbc3-792a-8e9a-b131fd866d6f,MSH,356,Monica Rambeau,borderless
+019edce8-d630-78c2-993a-9bded075b3ad,MSH,357,"Nick Fury, Agent of S.H.I.E.L.D.",borderless
+019edce9-7bf2-7e3b-8509-1941bb2d79ba,MSH,363,Tony Stark,borderless
+019edce9-b720-7544-b693-178b97f8af11,MSC,77,"Black Widow, Agile Avenger",main_set
+019edceb-94f5-73cd-81c9-a23f3b4d2f1a,MSC,107,Hulkbuster Armor,main_set
+019edceb-e6d3-7576-88c0-1bfe95504b32,MSC,56,Loki's Scepter,main_set
+019edcec-5312-79fb-a9a2-d2ebd334bfe7,MSC,207,Patchwork Banner,main_set
+019f6198-e834-7eef-8140-cee10f2350da,TRK,142,Captain James T. Kirk,main_set
+019f6198-e9af-7f4c-9f44-0ec1e5d167b3,TRK,187,Captain Kathryn Janeway,main_set
+019f6199-9171-7884-a6ca-d7ab023a9e8d,TRK,418,Captain James T. Kirk,classic_enterprise_showcase
+019f6199-92b3-75f3-b423-65a7a19775f4,TRK,386,Captain Kathryn Janeway,lcars_showcase
+019f61a0-ea5f-7363-95d6-949ee6cdcf29,TRK,481,"U.S.S. Enterprise-D, Galaxy-Class",extended_art_cards
+019f61a8-5102-7fd7-8248-e162dc51a42f,TRK,261,Crystalline Entity,main_set
+019f61a8-5235-79f5-9844-51c542d115cf,TRK,366,Dr. Beverly Crusher,lcars_showcase
+019f61a8-531f-7998-855f-0a01012d6a68,TRK,13,Dr. Beverly Crusher,main_set
+019f61a8-566b-7344-a6d2-07e7dd8638d9,TRK,127,Salt Vampire,main_set
+019f61a8-5753-7d09-bf05-afffeadd8436,TRK,417,Salt Vampire,classic_enterprise_showcase
+019f61b3-f1e1-72bf-8706-da673a943bb6,TRC,193,"Picard, Steadfast Captain",welcome_deck_cards
+019f61bf-3002-7a6a-b13c-faadf1432119,TRK,340,Captain Kathryn Janeway,unimatrix_zero_scene
+019f61bf-3b93-7ca7-b0e5-dcac2d938d8b,TRK,478,Crystalline Entity,extended_art_cards
+019f70c5-9d33-70dd-bbfb-b6a16765ef2b,SLD,2801,Stardew Valley,main_set
+019f70f2-8bc9-7fa6-99ff-3ab674569633,FRA,43,"The Theorist, Jace Beleren",main_set
+019f70f5-9199-7e2c-8218-0bdae6dd29c1,FRA,195,Ajani Resolute,main_set
+019f70f5-92c3-7363-99c1-17ee9ac51f02,FRA,242,Ajani Unrelenting,main_set
+019f70fa-6bc6-7922-8be5-b3129f79a790,FRA,200,Liliana the Faultless,main_set
+019f70fc-be0c-715e-8d02-977f3dd86e06,FRA,259,"Garruk, Curse Breaker",main_set
+019f70fc-bfa6-7197-ba65-7b1d99013f0e,FRA,229,"Garruk, Veiled Butcher",main_set
+019f7109-ee5d-7123-971b-95c3fdeed40d,FRA,5,Enlightened Confidant,main_set
+019f710b-a358-7b60-9309-81ad9b2e5876,FRA,78,Craterclaw Colossus,main_set
+019f7111-3e8f-7e48-8c89-abe53a68c25a,FRA,327,Craterclaw Colossus,shattered_mirror
+019f7111-4038-7550-a9a6-f131153017c1,FRA,321,Enlightened Confidant,shattered_mirror
+019f7111-4149-70ec-ad51-c6e9f62f7e75,FRA,297,"Chandra, Chill of Compliance",borderless_echoed_pairs
+019f7131-223c-7fba-bcce-b32c2196eec2,FRA,291,Ajani Resolute,borderless_echoed_pairs
+019f7131-23c6-7d83-ab43-31cb4344353d,FRA,293,Liliana the Faultless,borderless_echoed_pairs
+019f7131-2a77-7fe1-a346-26485e4caaac,FRA,363,"The Theorist, Jace Beleren",braintwister_series
+019f7131-320b-79db-bbab-b1348bd565b4,FRA,303,"Garruk, Veiled Butcher",borderless_echoed_pairs
+019f7131-3361-7c2c-81cf-0cb46f2efccc,FRA,305,Liliana the Repentant,borderless_echoed_pairs
+019f7131-3652-7d7f-a68b-fe2e4fed3941,FRA,93,Stingcaster Mage,main_set
+019f7131-3a28-79a0-a504-cf24a6ed1a2a,FRA,308,Ajani Unrelenting,borderless_echoed_pairs
+019f7131-41c3-7d6e-aae3-bf954045f64d,FRA,314,"Garruk, Curse Breaker",borderless_echoed_pairs
+019f7139-adbe-7775-a1b8-308cf16aa7f9,FRC,13,Darksteel Angel,main_set
+019f7139-aef4-7120-96fa-b1446a87af87,FRC,98,Darksteel Angel,extended_art
+019f75e5-1b66-7034-826e-cdb703cefdaa,HOC,5,Bag End Banquet,borderless
+019f75e5-1ccf-7beb-a703-e71a6d990f2a,HOC,4,"Bilbo, Fellow Conspirator",borderless
+019f75e5-1dd5-747e-bb86-987ac62d5eea,HOC,1,"Fili and Kili, Joyous",borderless
+019f75e5-1ef8-75b4-bb28-09c2bca621bf,HOC,2,"Gandalf, Party Guest",borderless
+019f75e5-200e-7d9c-91f8-e1b1c876b7d7,HOC,6,"Ori, Plate Stacker",borderless
+019f75e5-20db-70eb-ae91-6e2e56fcd177,HOC,3,"Thorin, King of Durin's Folk",borderless
+019f75e9-160d-7050-b054-5d0d8ad6eb61,HOB,248,The Lonely Mountain,showcase
+019f75e9-180d-785c-87d1-30207d7ba5fa,HOB,246,"Thranduil, the Elvenking",showcase
+019f75ef-a088-7ee1-8087-1c2623b0a921,HOB,242,"Gandalf, Goblins' Bane",showcase
+019f75ef-a1e8-7756-a680-316b43b5c8dc,HOB,96,"Gandalf, Goblins' Bane",main_set
+019f75ef-a85e-75ae-88c8-45961c0ba595,HOB,244,"Bard, King of Dale",showcase
+019f75ef-a95d-710f-bc4a-d243a929b04d,HOB,144,"Bard, King of Dale",main_set
+019f75ef-aa57-7375-81df-f162dc3db6d9,HOB,217,The Queen of Dale,showcase
+019f75ef-ab51-76a0-b049-3b16f1589ebe,HOB,24,The Queen of Dale,main_set
+019f75f7-e308-7e06-a908-51066712f905,HOB,226,Desolation of Smaug,showcase
+019f75f7-e55c-7220-b3ad-4b0e6680b365,HOB,241,"Gollum, Riddle Master",showcase
+019f75f7-e650-7e93-a8a9-cff295a75c4a,HOB,70,"Gollum, Riddle Master",main_set
+019f7603-73d4-7b4e-a15e-ee8448f879ee,HOC,12,Necklace of Girion,borderless
+019f7603-7528-75b3-8c22-e6d2ce301bf7,HOC,11,Dragon's Desire,borderless
+019f7603-76db-7be5-b1bd-a16277046206,HOC,9,Smaug the Impenetrable,borderless
+019f7603-7807-78cd-8edc-2631decb4778,HOC,7,Long-Lost Lances,borderless
+019f7603-7907-784a-83e6-1bd281d2bfd7,HOC,8,Dragon-Cursed Halls,borderless
+019f760b-3332-79c8-96b6-0a7cf5f360b4,HOB,205,The Eagles Are Coming!,borderless
+019f760b-36e4-7365-9a8e-9f799bab56f8,HOB,36,"Elrond, Moon-Reader",main_set
+019f760b-3a57-7524-9147-2dbf80c167fa,HOB,290,"Elrond, Moon-Reader",extended_art
+019f760b-677b-79c1-9a7b-2d27ddc49e1d,HOB,207,The Lonely Mountain,borderless
+019f81eb-5446-79c6-9931-24b056b50cd8,HOB,119,Beorn the Fierce,main_set
+019f8534-bf91-7593-9ab7-8780b91904d8,HOB,240,The Lord of the Eagles,showcase
+019f8534-cb10-780d-aac3-6ea8f6db6726,HOB,230,Beorn the Fierce,showcase
+019f8582-540a-7a8a-98a7-3ec7b6bb77b2,HOB,236,"Orcrist, Goblin-cleaver",showcase
+019f8582-558c-7caa-8a66-c0c56ffd34c8,HOB,177,"Orcrist, Goblin-cleaver",main_set
+019f85ad-4018-79c5-b517-d42b40348485,HOB,201,The Great Goblin,borderless
+019f8a6a-f195-7384-9470-dc8572bb8a13,HOB,225,Desert Were-Worm,showcase
+019f8fc2-5083-76d5-82eb-a965a8ae535f,HOB,5,Bilbo's Gambit,main_set
+019f8fc4-e2ff-77d1-a3ad-be8df5491a5c,HOB,285,Bilbo's Gambit,extended_art
+019f8fc4-e443-7672-b557-acd36402024d,HOB,299,The Sackville-Bagginses,extended_art
+019f906d-0830-79cf-902f-5ed01416efdc,HOB,4,Belladonna Took,main_set
+019f906d-09cd-7f7f-beb7-5a9174d16d7d,HOB,214,Belladonna Took,showcase
+019f94a7-530c-7e44-908b-2b015f2b8344,HOB,310,Through the Forest Gate,extended_art
+019fa41f-0041-733d-ba4c-a6e75fea5d40,HOB,76,Inside Information,main_set
+019fa41f-0501-73be-80bf-cd838df39d69,HOB,296,Inside Information,extended_art
+019fa425-589b-7114-8209-221dd4ea66fe,HOB,59,Wizard's Staff,main_set
+019fa425-59dc-7b8c-bd52-f98fd7ce70a8,HOB,294,Wizard's Staff,extended_art
+019fa943-9bf0-72f4-bda7-395e406b381a,HOB,123,Dancing from Dark to Dawn,main_set
+019fa943-a135-73b6-8c1c-63576dbcdf9a,HOB,231,Dancing from Dark to Dawn,showcase
+019fa943-a9ec-7327-a390-6e960d6bb392,HOB,212,Dain's Company,borderless
+019fa9b8-f92c-73fd-aae8-e2ba402b1ff6,HOB,220,Fateful Discovery,showcase
+019fa9b8-fa3b-798b-8c0f-62ed3f052059,HOB,40,Fateful Discovery,main_set
+019fa9b9-9856-7218-a903-9ff417473cfe,HOB,238,Elven Passage,showcase
+019fa9b9-9954-70d5-82d0-3ee73ed4e0bc,HOB,181,Elven Passage,main_set
+019fab3f-a479-785d-af13-65225049d099,HOB,245,"Smaug, Wicked Worm",showcase
+019fae67-443b-7a22-9298-0518890b3d9e,HOB,164,"Smaug, Wicked Worm",main_set
+019fae67-71ca-735b-9c59-039902a28f61,HOC,98,"Bilbo, Unexpected Adventurer",extended_art
+019fae67-7388-7a3e-846f-64d7a47f698c,HOC,99,"Gandalf, Shadow's Foe",extended_art
+019fae67-75e5-7ad7-8ffe-1e1e0fdf1f5f,HOC,100,"Thorin, Company's Leader",extended_art
+019fae67-79ed-79b5-b5a8-83efd401ca94,HOC,101,"Bard, Heir of Girion",extended_art
+019fae67-7b40-7a91-bac3-69d7e063fb09,HOC,102,"Bolg, Erebor's Reckoning",extended_art
+019fae67-7cb4-70c1-be01-646a2f0ea918,HOC,103,Chief of the Wilds,extended_art
+019fae67-7e69-70df-8280-f3254b9490e3,HOC,104,Dain of the Ancient Halls,extended_art
+019fae67-7fe4-7871-b940-c528d3864808,HOC,105,"Great Goblin, Foul-Hearted",extended_art
+019fae67-8196-7eea-ade2-dc8104bb2b5c,HOC,106,Thranduil the Strategist,extended_art
+019fb037-a21b-78c4-b6da-c920f5b53e37,HOB,136,Radagast of Rhosgobel,main_set
+019fb38c-7663-7aa6-9152-f6bcfd00c5a3,HOB,232,The Notary Hobbits,showcase
+019fb464-1b73-7860-a828-e69c05c4ee18,HOB,287,Kili the Resourceful,extended_art
+019fb8b6-64ac-79dc-b83e-7cf07894b7ae,HOB,15,Gleaming Splendor,main_set
+019fb8b6-7558-7000-bb6e-6f379cfea13e,HOB,239,Gleaming Splendor,showcase
+019fb8b6-c5e4-706d-9ba5-2e0d786308a4,HOB,309,Radagast of Rhosgobel,extended_art
+019fb8b6-dba8-7ce7-97e5-4484d3a02afd,HOB,204,"Glamdring, Foe-hammer",borderless
+019fd29e-a94b-7b1f-a84b-a917aaa34d03,TRC,133,Head of Security,welcome_deck_cards
+01a08200-9f17-7dc1-aa1b-c87285847864,FRA,122,Avatar of Burgeoning Echoes,main_set
+01a08209-5dc3-7cff-925c-a06eb8f08d97,FRA,20,Return to the Light Realms,main_set
+01a0820d-0729-7d9b-a5fc-b3c4c977fed7,FRA,159,Uldaros Theorix,main_set
+01a0820d-0840-70e8-8b35-5985e75ad4f4,FRA,140,Kwia Vigorbloom,main_set
+01a0820d-0972-7dbf-94c0-162e7f7e690a,FRA,137,Ingris Stingerquill,main_set
+01a0820d-0aa2-7781-ae37-8394df7eb344,FRA,128,Denzilore Fatehold,main_set
+01a0820d-0b84-7d33-a352-dd9e8e7a292a,FRA,121,Aerid Konstrari,main_set
+01a0820d-0eb3-7904-b21f-f42fa36c47fa,FRA,106,Hexhaven Invigorator,main_set
+01a08210-ea7b-74a6-bb50-0ef1cddcd937,FRA,349,Denzilore Fatehold,sculptor_s_stronghold
+01a08210-ec35-7dea-8668-d9d9c23c411a,FRA,347,Aerid Konstrari,sculptor_s_stronghold
+01a08210-ed77-78ef-b8c7-a7f9adeb23cd,FRA,352,Kwia Vigorbloom,sculptor_s_stronghold
+01a08210-f020-72e9-9f54-bd50fa237f34,FRA,348,Avatar of Burgeoning Echoes,sculptor_s_stronghold
+01a08213-e8c5-7ffc-bf73-a8f140468b70,FRA,330,Hexhaven Invigorator,shattered_mirror
+01a08213-eb70-75d2-8c57-53e47b036fc2,FRA,358,Uldaros Theorix,sculptor_s_stronghold
+01a08213-ec7b-7e58-a9a5-6192463e7d22,FRA,351,Ingris Stingerquill,sculptor_s_stronghold
+01a08237-f869-7433-a6b9-77db8e8a31c7,FRA,323,Return to the Light Realms,shattered_mirror
+01a08237-fde0-7e93-9e1b-0a41fb72a08f,FRA,424,Loyal Tutor,extended_art
+01a086b3-81dc-7324-a937-829cc48014f9,FRA,341,Overwrite the Multiverse,sculptor_s_stronghold
+01a08bdc-78e2-7934-a83e-1ea14d0255f4,FRA,1,"Emrakul, the Exigent Doom",main_set
+01a08c89-3b89-72e5-a4cd-16c1d7121327,FRA,214,Geist of Saint Thalia,main_set
+01a08c89-42e7-7765-b249-e9e7a75e5ab1,FRA,201,"Lyra, Archangel of Dawn",main_set
+01a08c8b-56ca-78b8-97bd-a3316ad6c138,FRA,299,Geist of Saint Thalia,borderless_echoed_pairs
+01a08c8d-4638-7899-9d47-cfc38f74ed9e,FRA,318,"Vraska, Soul of Stone",borderless_echoed_pairs
+01a09105-f818-77c9-8781-4d5f0c328a93,FRA,294,"Lyra, Archangel of Dawn",borderless_echoed_pairs
+01a09106-66de-77dd-81ed-61664d4c035d,FRA,423,"Emrakul, the Exigent Doom",extended_art
+01a09221-a309-7bd1-a961-2fa38f86ec6e,FRA,378,The Echoverse Fulcrum,braintwister_series
+01a09221-a409-76e1-8e26-542110bffa8b,FRA,169,The Echoverse Fulcrum,main_set
+01a0a074-22a4-7832-8357-e0e8ef1f92fd,FRA,52,Dark Matter Manipulator,main_set
+01a0a074-2ad2-7565-a90c-550191619730,FRA,340,Dark Matter Manipulator,sculptor_s_stronghold
+01a0a074-43c1-7b12-a0d7-0f363bc325d3,FRA,430,Carnivorous Cultivator,extended_art
+01a0a160-66dc-7490-92d1-a7e6b56519cb,FRA,110,Omnipresence,main_set
+01a0a160-6826-7f33-b210-31f4db30b622,FRA,331,Omnipresence,shattered_mirror
+01a0a173-1156-7275-8363-916eb4169c54,FRA,359,Flickering Hound,braintwister_series
+01a0a173-127c-7803-b251-d2f7c291575d,FRA,7,Flickering Hound,main_set
+01a0a173-16e3-72a2-9322-843248da4300,FRA,113,Simulacrum Shaper,main_set
+01a0a173-17cd-7f76-9854-4db0de371f0e,FRA,368,Draconic Visitor,braintwister_series
+01a0a173-1a35-7bfc-bbde-acdc95769953,FRA,80,Draconic Visitor,main_set
+01a0a173-1c8b-7a0b-a9c7-f763b7e89663,FRA,324,Seasoned Cryomancer,shattered_mirror
+01a0a173-1d89-7bac-8821-43548217b617,FRA,38,Seasoned Cryomancer,main_set
+01a0a17b-a48a-70f7-a4eb-7c6eef73e547,FRA,322,Kindred Judgment,shattered_mirror
+01a0a17b-a5fe-7834-829f-bd5b552bbbc7,FRA,13,Kindred Judgment,main_set
+01a0a183-5a71-7f82-9d89-b1dbd7367788,FRA,325,Darklight Phoenix,shattered_mirror
+01a0a183-5c48-7085-aa39-0f3ef8263d8f,FRA,53,Darklight Phoenix,main_set
+01a0a236-2a96-7373-972e-1e3d5ccdf433,FRA,72,Ajani's Anguish,main_set
+01a0a236-2bde-72db-9826-6d8ee9847026,FRA,367,Ajani's Anguish,braintwister_series
+01a0aac7-f6c0-7509-b933-55e7ed6f9363,FRA,332,Simulacrum Shaper,shattered_mirror
+01a0aac8-2535-7a02-8262-1163014b6653,FRA,380,Roiling Canopy,braintwister_series
+01a0ab04-0ad1-7862-9f12-e79d3591cee3,FRC,5,"Ob Nixilis, the Ascended",main_set
+01a0ab04-1896-7599-a84b-da2a08c7765b,FRC,7,"Avacyn, Angel of Horror",main_set
+01a0ab04-1fe4-7781-9f7d-90815e8f38a1,FRC,10,"Niv-Mizzet, Ghost Counsel",main_set
+01a0ab04-2f60-7c7e-bc7a-8d6ec5d01fff,FRC,16,Turbulent Crater,main_set
+01a0ab04-2fdb-7934-bad3-48e298d890f8,FRC,17,Turbulent Shore,main_set
+01a0ab04-3079-7d96-841c-16d6b23b1026,FRC,18,Turbulent Wetlands,main_set
+01a0ab1a-8a6d-775e-8dd3-c2b5ae7de924,FRA,57,Lich's Relic,main_set
+01a0ab1a-f7e2-7a3c-8b12-5c0078b5886d,FRA,300,"Jace, Reality Sculptor",borderless_echoed_pairs
+01a0ab1a-fb25-7bfb-b056-88979aaf239d,FRA,379,Hall of Echoes,braintwister_series
+01a0ab1a-fc1e-718a-b125-1e79ce38aa77,FRA,179,Hall of Echoes,main_set
+01a0ab1a-ff19-7c25-ab24-3bb3d2a24af4,FRA,375,Verdant Kraken,braintwister_series
+01a0ab1b-0021-7c86-ac19-31fb731c1ec7,FRA,118,Verdant Kraken,main_set
+01a0afd1-2e70-76ba-b373-5ac51cb5b643,FRA,251,"Samut, Hazoret's Champion",main_set
+01a0afd1-2fdc-708a-be3e-9cfb4e944474,FRA,311,"Samut, Hazoret's Champion",borderless_echoed_pairs
+01a0afd1-3169-721b-990b-6a2c21e41a98,FRA,220,"Samut, Tyrant of Naktamun",main_set
+01a0afd1-32ae-7890-9c1a-62f8897afa23,FRA,302,"Samut, Tyrant of Naktamun",borderless_echoed_pairs
+01a0afef-06ef-7b3e-bf1b-ddd14fd6d75e,FRA,365,Lich's Relic,braintwister_series
+01a0b50e-6c80-754f-b9eb-073f2e765b15,FRC,89,"Dack Fayden, Helping Hand",extended_art
+01a0b50e-6dbf-7750-9382-0bbe70b87737,FRC,90,"Ob Nixilis, the Ascended",extended_art
+01a0b50e-6fef-7f8d-8d17-1fc3fa0755bf,FRC,92,"Avacyn, Angel of Horror",extended_art
+01a0b50e-72cc-74d1-b402-1a0d29769264,FRC,95,"Niv-Mizzet, Ghost Counsel",extended_art
+01a0b50e-7509-7fce-a96d-78f6c1b6f4c6,FRC,88,"Omnath, Locus of the Void",extended_art
+01a0b50e-776c-79ef-a981-62beb16819e8,FRC,100,"Memnarch, the Warden",extended_art
+01a0b50e-7a29-7560-953d-f09343c15636,FRC,101,Turbulent Crater,extended_art
+01a0b50e-7afa-70c3-a2cf-8b58e4fbd730,FRC,102,Turbulent Shore,extended_art
+01a0b50e-7bae-7626-9bc3-9c3a527b5e24,FRC,103,Turbulent Wetlands,extended_art
+01a0da3a-de01-7d49-824d-a159f1a1a38d,SLD,2626,Baxter Building,sld-marvel_spinner_rack_specials
+01a0da3c-6d24-7190-b764-ed3f225f2277,SLD,7127,"Deadpool, Trading Card",sld-marvel_s_deadpool_i_fixed_it_you_re_welcome
+01a0da3c-9e81-7637-b534-81c78bee83d1,SLD,798,"Discord, Lord of Disharmony",sld-ponies_the_galloping_2
+01a0da3e-422c-739d-ac41-b579edaa2c39,SLD,2622,"Hammerhead, Maggia Boss",sld-marvel_spinner_rack_specials
+01a0da3e-5348-73b1-9b28-43f9f688e3eb,SLD,802,Haystack,sld-assassin_s_creed_da_vinci_s_designs
+01a0da3e-5e08-7cc2-9c93-cfaf1d730871,SLD,895,Helpful Hunter,sld-cats_are_better_than_dogs
+01a0da3e-649b-77c6-bd50-2d010041ec14,SLD,2624,Hex Magic,sld-marvel_spinner_rack_specials
+01a0da3f-9e6e-776b-ae6e-e75038e4b5a1,SLD,2697,Long Goodbye,sld-toby_s_journey_by_gary_baseman
+01a12351-1333-7dbf-a434-e18310d3c6d9,MDD,92,The Darkhold,main_set
+01a12351-1844-745c-abc9-c937ff069d73,MDD,107,Hela's Arcanum,main_set
+01a12351-1908-7180-92b1-55fee5adbcd1,MDD,106,"Hela, Mistress of Darkness",main_set
+01a154ca-a341-74ff-99e6-6c3c7b5f6196,SLD,2589,Unstoppable Slasher,sld-marvel_zombies
+01a154d0-27c7-7ac9-9b7a-c16c97d6b286,SLD,2826,Dawn's Truce,sld-kpop_demon_hunters_how_its_done
+01a154d0-2926-7ff5-aa05-aec148640f6e,SLD,2830,Demonic Counsel,sld-kpop_demon_hunters_how_its_done
+01a15a44-ab3d-7539-a554-d2f6e83b8755,TRK,240,Hit It!,main_set
+01a15a51-e907-7b59-b6a4-c1528c47f1de,TRK,43,"U.S.S. Enterprise-A, Free Spirit",main_set
+01a15a51-eafc-7664-9872-af6632ee9d56,TRK,267,Replicator,main_set
+01a15a51-ee0d-79ef-b1a9-510afa84be42,TRK,297,Starfleet Academy,main_set
+01a15a57-f6bb-78c3-9c05-14c318c24ed1,TRK,166,"Quark, Humble Proprietor",main_set
+01a15a57-f7a0-7922-959f-d9f82cdc862b,TRK,165,"Q, Stacking the Deck",main_set
+01a15a57-f893-71d6-951a-1c7933e1121e,TRK,196,Dr. Joseph M'Benga,main_set
+01a15a57-fa61-7d1f-92f9-26cbd8fa0996,TRK,7,Captain Jean-Luc Picard,main_set
+01a15a57-fb78-784c-827c-8ddc1dc4dc5c,TRK,227,Borg Cube,main_set
+01a15a5b-a458-73e5-bf19-62655b2249de,TRK,68,Kobayashi Maru Scenario,main_set
+01a15a5b-a5c4-7be1-8a3a-203f20fe4d2b,TRK,74,"Mr. Spock, Science Officer",main_set
+01a15a5c-bda0-7775-b7ed-c0feecafc77b,TRK,41,Troubling Tribbles,main_set
+01a15a5e-2119-750e-b89b-bfe7d9552d6c,TRK,119,"Khan, Vengeful Heart",main_set
+01a15a6c-cca6-735b-a8ca-8916951358bd,TRC,97,Locutus of Borg,main_set
+01a15a6c-ce41-70c5-8452-cd7bd7e0e839,TRC,1,The Borg Queen,main_set
+01a15a6c-d28a-7448-9ef5-0e6c31bd9d02,TRC,4,"Worf, Defiant Commander",main_set
+01a15a6c-d3c4-7e42-a1ec-0f7522d1e7d3,TRC,29,"Spot, Felis Catus",main_set
+01a15a6c-d809-7f82-8b26-1e9731d1d001,TRC,211,Starship Enterprise,borderless_cards
+01a15a71-26e1-7be2-80bc-44b4b6e3ef7f,TRK,335,Quark's Bar,borderless_lands
+01a15a71-27f7-7fec-a56a-7da1129783db,TRK,336,Starfleet Academy,borderless_lands
+01a15a71-28ff-7766-a069-39d1a5ca3d4b,TRK,337,The Unicomplex,borderless_lands
+01a15a71-29f5-7fae-b979-935cbb52df6d,TRK,332,Federation Outpost,borderless_lands
+01a15a84-eb65-7705-8bce-1b15d0e186ba,TRK,263,Deep Space 9,main_set
+01a15a90-87da-73ba-9f2d-3b6f643cae8b,TRK,363,Captain Jean-Luc Picard,lcars_showcase
+01a15a90-b2ce-7a08-a979-5d27ecffecf8,TRK,408,Troubling Tribbles,classic_enterprise_showcase
+01a15a90-bbfe-7f1b-aedb-0cbedad232e6,TRK,448,"U.S.S. Enterprise-A, Free Spirit",extended_art_cards
+01a15a91-5586-7ec6-a8e7-4cc1c88a4c4a,TRK,69,Lieutenant Commander Data,main_set
+01a15a91-983a-74ee-8dae-e19489919c4c,TRK,80,"Seven of Nine, Unassimilated",main_set
+01a15a91-b548-7725-b303-13cd039b84ac,TRK,353,"Mr. Spock, Science Officer",mirror_mirror_scene
+01a15a91-c461-7204-aace-b5d2aca6e817,TRK,358,"Nyota Uhura, Communications",mirror_mirror_scene
+01a15a91-d00c-7f16-a24c-80482deef401,TRK,359,Lieutenant Commander Data,showdown_at_sector_001_scene
+01a15a91-e6de-79a3-b159-4d1b77e30422,TRK,371,Lieutenant Commander Data,lcars_showcase
+01a15a92-0011-7230-a008-7ff96619350e,TRK,373,"Seven of Nine, Unassimilated",lcars_showcase
+01a15a92-0ba4-7f84-a7ff-458482bf8e07,TRK,410,Kobayashi Maru Scenario,classic_enterprise_showcase
+01a15a92-178f-7fdf-b725-f5b7ff6a2813,TRK,411,"Mr. Spock, Science Officer",classic_enterprise_showcase
+01a15a92-2297-7062-82df-030a60f91732,TRK,412,"Nyota Uhura, Communications",classic_enterprise_showcase
+01a15a93-53e2-7d94-9686-ae9fc0544a8c,TRK,416,"Khan, Vengeful Heart",classic_enterprise_showcase
+01a15a94-98ea-71dd-8754-d0ccbaead3fc,TRK,347,"Quark, Humble Proprietor",deep_space_find_scene
+01a15a94-a615-77fa-b4f9-63b57894a59b,TRK,383,"Q, Stacking the Deck",lcars_showcase
+01a15a95-d5e2-7e67-8344-0cea01124c0e,TRK,469,Dr. Joseph M'Benga,extended_art_cards
+01a15a95-e159-7b66-9404-24c02a66bb11,TRK,474,"U.S.S. Discovery, at Black Alert",extended_art_cards
+01a15a97-ba51-7f96-9709-bb3c34344ca5,TRK,475,Borg Cube,extended_art_cards
+01a15a97-c531-7100-b978-e4bfb19f8911,TRK,476,Hit It!,extended_art_cards
+01a15a98-469b-786b-956f-72730264b321,TRK,391,Replicator,lcars_showcase
+01a15a98-bb8c-7006-8337-61f043324698,TRK,282,Federation Outpost,main_set
+01a15a99-4cd1-77c4-8525-1eeb5c255c04,TRK,304,The Unicomplex,main_set
+01a15a99-de35-71d1-9b12-225c7bd2e172,TRK,350,Quark's Bar,deep_space_find_scene
+01a15aa7-87cf-7fbb-8d28-daacb2c6c11e,TRC,223,"Guinan, Ancient Advisor",extended_art_cards
+01a15aa7-88aa-7718-88f7-fb6268c9b027,TRC,226,Join the Collective,extended_art_cards
+01a15aa7-897b-78a1-890a-92e27f602fdc,TRC,237,"Spot, Felis catus",extended_art_cards
+01a15aa7-8c8c-7950-be21-e9ef6eec4270,TRC,289,"Koloth, Tribble Hunter",extended_art_cards
+01a15aa7-9028-7465-9704-e67a9d9924d0,TRC,2,Commander Spock,main_set
+01a15aa7-99f3-7775-9560-367364df5a87,TRC,209,Locutus of Borg,borderless_cards
+01a15aa7-9e9a-714e-9ec9-d50fbf20145b,TRC,122,Starship Enterprise,main_set
+01a15aa7-a0b6-773e-9838-0bea258322f9,TRC,340,Command Chair,extended_art_cards
+01a15aa7-a18b-7e5c-a00c-0b20af8ff1a1,TRC,356,Starfleet Communicator,extended_art_cards
+01a15aa7-a24a-7bd3-b939-166b677d5052,TRC,357,The Sword of Kahless,extended_art_cards
+01a160a6-077d-7521-bde6-30aae14f1add,TRK,446,Antagonist Incorporator,extended_art_cards
+01a160a6-08db-7f40-a59b-dc3c6c1fc040,TRK,362,Death Is Irrelevant,showdown_at_sector_001_scene
+01a160a6-09f9-7786-b69a-2ac04a6b2474,TRK,375,Death Is Irrelevant,lcars_showcase
+01a160a6-0adb-70b3-a80f-e8f0828e5946,TRK,102,Death Is Irrelevant,main_set
+01a16426-ae31-703d-9c38-94a153c217dc,TRK,479,Deep Space 9,extended_art_cards
+01a1643c-67f4-7b7e-bc94-d98dbe84ad51,TRK,457,"Georgiou, Terran Emperor",extended_art_cards
+01a164d8-0d44-7942-8151-f6422de0b6b8,TRK,527,Excalbian Gamemaster,showcase
+01a1694a-9dff-7e70-b811-07a30dd7de9c,TRK,30,Primary Unimatrix Adjunct,main_set
+01a1694a-a662-7c47-b7f0-cdc7d6185a13,TRK,368,Primary Unimatrix Adjunct,lcars_showcase
+01a1694a-c0b0-7a81-af63-c132f6656991,TRK,110,"Georgiou, Terran Emperor",main_set
+01a16993-4c98-762e-9527-5ac10e5970fa,TRK,413,"Scotty, Miracle Worker",classic_enterprise_showcase
+01a16993-4da3-727c-99ef-9ac038cf500f,TRK,79,"Scotty, Miracle Worker",main_set
+01a17369-acd2-759b-9d95-2c25f6ae58f2,TRK,352,"Jadzia Dax, Living Legacy",deep_space_find_scene
+01a17369-ae15-7f1f-8aed-b8922f7b0ba3,TRK,204,"Jadzia Dax, Living Legacy",main_set
+01a178c2-323d-7c6b-b2dd-d91269f29fcf,TRK,46,Anthropological Mission,main_set
+01a178c2-799e-78f3-bdf3-46e3547457f9,TRK,464,"Lwaxana Troi, Charming Guest",extended_art_cards
+01a17925-eb6b-7e0b-af94-9c48b066a30e,TRK,365,"Deanna Troi, Psychic Counsel",lcars_showcase
+01a1793f-46f0-7f88-b464-a3564217bc6b,TRC,14,Emergency Regeneration,main_set
+01a1793f-84f0-7c41-92ab-401716d0b28b,TRC,100,"One, Borg Evolved",main_set
+01a1793f-8bd3-7497-8d13-da73ce37af9f,TRC,118,Queen's Diamond,main_set
+01a17e0f-c74c-77f6-bfbd-7badce4395ea,SLD,2734,Demand Answers,sld-star_trek_tlhlngan_mah
+01a17e4b-39c8-71b5-b65e-6acda28d1988,TRK,422,Genesis Device,classic_enterprise_showcase
+01a17e4b-3be9-7917-9b3e-3db6ae12fa41,TRK,405,The Needs of the Many,classic_enterprise_showcase
+01a17e4b-3ce3-734b-9ce7-fbc4db8da3cf,TRK,25,The Needs of the Many,main_set
+01a17e5e-75c7-7f1f-a5b5-40a551217ba2,TRC,186,"Worf, Still Not Merry",enterprise_q_scene
+01a17e5e-7715-726f-86a5-c7fb1b909cac,TRC,187,"Q, Your Illustrious Host",enterprise_q_scene
+01a17e5e-782a-7272-95ec-a40bcd027c6e,TRC,188,"La Forge, Thoughtful as Ever",enterprise_q_scene
+01a17e5e-797c-75bb-8b9d-74aa2ee65454,TRC,191,"Troi, Winging It",enterprise_q_scene
+01a17e5e-7a8d-73fd-8f23-16092e9f0536,TRC,190,"Jean-Luc, Mon Capitaine",enterprise_q_scene
+01a17e5e-7bfc-7da6-a002-03883ef96bb7,TRC,189,"Data, Professor of Humanities",enterprise_q_scene
+01a17e5e-7d2e-7efd-959f-1508fc595646,TRC,183,Chekov and McCoy,divergent_timeline_scene
+01a17e5e-7e43-7bd3-b50e-9abe2a7db7b2,TRC,184,"Scotty, Chief Engineer",divergent_timeline_scene
+01a17e5e-7f43-7f17-8ac4-0509ac7d5f0d,TRC,185,"Sulu, Heroic Helmsman",divergent_timeline_scene
+01a17e5e-807a-7e52-80cf-b0b69fd3a377,TRC,182,"Uhura, Xenolinguist",divergent_timeline_scene
+01a17e5e-8174-705e-a245-cf7948168280,TRC,180,"Kirk, Man of Action",divergent_timeline_scene
+01a17e5e-8276-7887-a2df-6d9ac954a383,TRC,181,"Spock, Voice of Reason",divergent_timeline_scene
+01a17e64-f9c9-76e6-b575-3d998c441d2d,TRC,215,Borg Incursion,extended_art_cards
+01a17e64-fa74-78f2-8acd-6b092e6cf751,TRC,219,Emergency Regeneration,extended_art_cards
+01a17e64-fb5c-7bdb-815b-de5abb0f485e,TRC,228,"Korok, Liberated Rage",extended_art_cards
+01a17e64-fc51-76f3-9a06-f064654bb488,TRC,231,Maturation Chamber,extended_art_cards
+01a17e64-fd32-7390-977b-252573958ef9,TRC,238,Stratagem Emulator,extended_art_cards
+01a17e64-fe4d-7efa-a0ff-d3c476159757,TRC,240,Supplementation Node,extended_art_cards
+01a17e64-ffa1-7b59-badb-3f0a5f71c7d9,TRC,243,Type-03 Borg Vessel,extended_art_cards
+01a17e65-16ae-7dc1-91fe-2d561029cbcc,TRC,247,Ambulatory Reactor,extended_art_cards
+01a17e65-1785-7ae2-b660-6fef34ec7239,TRC,248,Borg Scout Sphere,extended_art_cards
+01a17e65-18e8-7f7f-9cf9-ebb0fea35274,TRC,251,Co-Option Adjutant,extended_art_cards
+01a17e65-1a35-7b7e-bae9-9ed386b5be58,TRC,258,Gift of Perfection,extended_art_cards
+01a17e65-1b33-7217-a7b9-f74803faa412,TRC,262,Optimization Annex,extended_art_cards
+01a17e65-1c33-72d3-ab08-8b8683138d02,TRC,264,"Seven of Nine, Tertiary Adjunct",extended_art_cards
+01a17e65-1cf5-743f-aa1e-372335c8cae5,TRC,266,Transwarp Hub,extended_art_cards
+01a17e65-275d-75d8-b35d-a63e06a7e9f9,TRC,203,Battle of Wolf 359,borderless_cards
+01a17e65-2840-7c37-91c2-a9937a3f37ef,TRC,269,Assimilate the Wounded,extended_art_cards
+01a17e65-28e3-7d3d-a0a1-7fcab8b1ec5a,TRC,270,Assimilation Assessor,extended_art_cards
+01a17e65-2996-7b26-9032-aa6fe80352cf,TRC,272,Extraction Integrant,extended_art_cards
+01a17e65-2a75-7595-a35b-fb0ba0e0d69b,TRC,276,Reclamation Specialist,extended_art_cards
+01a17e65-4641-7f59-a7f0-85a0e88b6190,TRC,316,Collective Override,extended_art_cards
+01a17e65-473d-758a-922e-99971aab7918,TRC,318,Deliver from Chaos,extended_art_cards
+01a17e65-4846-7f68-af3a-ef565a90eabb,TRC,321,"Hugh, First of Many",extended_art_cards
+01a17e65-496b-763e-8e55-1d64f5a107df,TRC,322,"Jurati, Cordial Queen",extended_art_cards
+01a17e65-4c12-78b2-ac03-f2a89a5eff33,TRC,324,"One, Borg Evolved",extended_art_cards
+01a17e65-5c7d-79a2-ae27-c866aa3ff674,TRC,339,Class-4 Tactical Cube,extended_art_cards
+01a17e65-6132-7cf2-93ad-110d1f5dd23c,TRC,352,Queen's Diamond,extended_art_cards
+01a17e65-6236-73ef-a66d-2f158383e184,TRC,353,Reconnaissance Partition,extended_art_cards
+01a17e65-7534-74ce-b6dd-5493f9608f5c,TRC,377,Eclipsed Steppe,extended_art_cards
+01a17e65-7f36-7346-b385-bcc0db471767,TRC,401,Shore Leave Planet,extended_art_cards
+01a17e81-2226-7387-b0b7-e680f2b42818,SDS,2,Flare of Fortitude,borderless
+01a182c0-82f0-74cf-885d-011db47cbc72,TRK,404,Federation Resupply,classic_enterprise_showcase
+01a182c0-83ee-7181-86dc-500d1b491be7,TRK,18,Federation Resupply,main_set
+01a18315-b829-70cc-a286-d7b1e7eb2ceb,TRK,200,Genesis Device,main_set
+01a183b5-6f1f-79d1-8eb9-864aa02ae3ee,TRC,214,"Beverly Crusher, Ship's Doctor",extended_art_cards
+01a183b5-70fc-7c99-8069-53d0bb209554,TRC,220,"Ensign Harry Kim, Operations",extended_art_cards
+01a183b5-71cf-7a94-b957-3ab13a72dac4,TRC,221,"Ezri Dax, Newly Joined",extended_art_cards
+01a183b5-73f7-748a-a503-9644a3ee423c,TRC,227,"Julian Bashir, Frontier Doctor",extended_art_cards
+01a183b5-7709-7077-b7c6-b32e69e5c3c9,TRC,244,"U.S.S. Enterprise-E, Sovereign",extended_art_cards
+01a183b5-8c6a-77e7-9329-573f2cba444d,TRC,202,"Data, Exploring Humanity",borderless_cards
+01a183b5-8dba-77f2-a234-1fcc688fd30f,TRC,249,Chief Miles O'Brien,extended_art_cards
+01a183b5-8fc5-751c-9b0b-b685e5bff895,TRC,256,"Geordi La Forge, Innovator",extended_art_cards
+01a183b5-91a1-70d4-bf01-a2386e64c9df,TRC,261,On the Shoulders of Giants,extended_art_cards
+01a183b5-b686-748e-93f8-49290d25ec65,TRC,294,"Rom and Leeta, Unlikely Pair",extended_art_cards
+01a183b5-c120-7e19-a58f-699e7ad05733,TRC,3,"Jean-Luc Picard, Luminary",main_set
+01a183b5-d58e-767c-8298-bb7d0054825f,TRC,205,"Captain Janeway, Endgame",borderless_cards
+01a183b5-d6b1-7d7e-b923-0f8e7113c3d8,TRC,207,Commander William Riker,borderless_cards
+01a183b5-d7d8-7fa1-b1f2-5030b6a86fdb,TRC,311,"B'Elanna Torres, Scrapper",extended_art_cards
+01a183b5-d890-7056-9f5b-f31234cf0b94,TRC,315,"Cmdr. Troi, Outgoing Empath",extended_art_cards
+01a183b5-db2f-7674-a47f-e06b09b7f734,TRC,327,"Reg Barclay, Fidgety Fantasist",extended_art_cards
+01a183b5-dcc2-7d8f-9043-5d39c53c029c,TRC,331,"Tom Paris, Risk-Taker",extended_art_cards
+01a183b5-de5d-7f73-891c-cf5b01212ae1,TRC,336,"Worf, Son of Mogh",extended_art_cards
+01a183b5-e7bf-798c-9c5d-abd07d110092,TRC,483,Warleader's Call,reprinted_cards
+01a183b5-f37c-7b03-b43d-5165f1f57c23,TRC,361,"U.S.S. Defiant, Tough Little Ship",extended_art_cards
+01a183b5-f431-7940-9f29-46e4e132fbc8,TRC,362,"U.S.S. Enterprise-C, Time-Tossed",extended_art_cards
+01a183b5-f4ea-7f94-83de-c57a6c6788e7,TRC,364,"U.S.S. Prometheus, Prototype",extended_art_cards
+01a183b5-f728-726b-9dc5-b05f792edce8,TRC,365,"U.S.S. Stargazer, Here and There",extended_art_cards
+01a18429-ad9d-7703-88d5-7e6dd7528cfa,TRK,140,Brazen Bluff,main_set
+01a18505-8bcf-717b-8e89-a72d2fc6a4a1,TRK,211,"Rok-Tahk, Budding Scientist",main_set
+01a18505-8cfd-7c08-8d5d-5430c84a0cae,TRK,472,"Rok-Tahk, Budding Scientist",extended_art_cards
+01a187fa-745a-74dc-8277-e5e9ba3459ae,TRK,333,Ni'Var Science Academy,borderless_lands
+01a18836-d9a8-7819-976b-cedc3055fd28,TRK,361,Infinite Diversity,showdown_at_sector_001_scene
+01a18836-e117-7826-b11f-04aeb4d4cbea,TRK,382,Infinite Diversity,lcars_showcase
+01a18836-e595-7897-85df-7a19c8bd95d2,TRK,462,Brazen Bluff,extended_art_cards
+01a18836-f457-74de-a62d-27d51a2e8607,TRK,215,Stable Wormhole,main_set
+01a18836-fd2c-7369-8e8e-2c42fbcc57e3,TRK,473,Stable Wormhole,extended_art_cards
+01a18837-185b-761b-bf9e-f51b937157e4,TRK,287,Ni'Var Science Academy,main_set
+01a188ae-bbc2-777f-8f6c-75f3b2d4f948,TRC,232,Merciful Mandate,extended_art_cards
+01a188ae-dcb3-7972-9b1b-bf7de7f00c5c,TRC,273,"Kurn, Son of Mogh",extended_art_cards
+01a188ae-dfd0-732e-af5d-de63e477c96b,TRC,278,"Voq, Torchbearer",extended_art_cards
+01a188ae-e5b3-7200-8a19-aee5555b151d,TRC,279,The Beacon of Kahless,extended_art_cards
+01a188ae-e914-7e6c-96c5-646d64f7e6c0,TRC,284,Gagh Slinger,extended_art_cards
+01a188ae-ee54-771f-9e1f-561f7474c208,TRC,290,Own the Day,extended_art_cards
+01a188af-1d19-73a5-9873-0fee427052f5,TRC,208,"Kor, Cause of Vengeance",borderless_cards
+01a188af-1dc8-77bb-8f53-fa9f72cca585,TRC,309,"Alexander, Ship's Fool",extended_art_cards
+01a188af-2097-778e-b15b-14519f22779a,TRC,326,Pest Control,extended_art_cards
+01a188af-2386-77b7-bbae-1969a47619a2,TRC,335,Warleader's Call,extended_art_cards
+01a188af-2bd6-767e-9f28-830371cdf494,TRC,117,Planet Killer,main_set
+01a188af-2f6e-7540-8d5e-db3a8172c4d0,TRC,124,"U.S.S. Defiant, Mirror Migrant",main_set
+01a188af-333c-7d3e-8c11-3cca72acc9fe,TRC,346,"I.K.S. Negh'Var, Imperial Flagship",extended_art_cards
+01a188af-34f6-7aa4-bc35-73ed5f666daf,TRC,350,K'Vort-Class Raider,extended_art_cards
+01a18d5a-7d0e-7669-8739-b73518e3fbcb,TRK,113,"Gul Dukat, Colonial Prefect",main_set
+01a18d5a-8e35-7d94-8266-bad9c6180ffc,TRK,455,Collation Trimatrix,extended_art_cards
+01a18d5a-90be-7d4b-8b75-1a4b45fbbd9d,TRK,459,"Gul Dukat, Colonial Prefect",extended_art_cards
+01a18d5b-d824-769a-b089-36325f8654b2,TRK,334,Q Continuum,borderless_lands
+01a18d62-5281-71bc-8419-de49883687ed,TRC,233,"M'Ress, Crew Coordinator",extended_art_cards
+01a18d62-54f7-756b-a6ae-ea6f83bfbdcf,TRC,236,Shuttlecraft Galileo,extended_art_cards
+01a18d62-574c-7679-863b-e3f8a6e5899d,TRC,242,Tribble Cluster,extended_art_cards
+01a18d62-618e-73c1-85a0-045e6133b172,TRC,250,Colossal Clone Master,extended_art_cards
+01a18d62-6374-732f-a596-4b5775543556,TRC,255,Fleet Captain Christopher Pike,extended_art_cards
+01a18d62-6751-7e8b-9510-b73087badb66,TRC,263,"Sam Kirk, Xenoanthropologist",extended_art_cards
+01a18d62-7a0b-7f81-9433-d1c658fcb17e,TRC,304,"Janice Rand, Essential Aide",extended_art_cards
+01a18d62-7ace-7f32-97eb-2ac3ad5330b4,TRC,305,Lieutenant Hikaru Sulu,extended_art_cards
+01a18d62-8639-7c6b-9d63-b6aa03676a92,TRC,206,"Captain Kirk, Boldly Going",borderless_cards
+01a18d62-8801-798f-9e4a-c5196d9894cf,TRC,210,"McCoy, Not a Bricklayer",borderless_cards
+01a18d62-890f-724c-8619-1df7d09798f2,TRC,313,"Chief Kyle, Transporter Tech",extended_art_cards
+01a18d62-93c0-7f2d-9cb5-66b7335854c1,TRC,344,The Guardian of Forever,extended_art_cards
+01a18d62-94b2-7c5b-bfba-1efe2ed7f215,TRC,348,Jefferies Tube,extended_art_cards
+01a18d62-95a0-7193-a491-6633fccbd76c,TRC,351,Planet Killer,extended_art_cards
+01a18d62-9716-776d-ae68-51475ad2bead,TRC,355,S.S. Botany Bay,extended_art_cards
+01a18d62-9818-72e5-a525-62f559cef736,TRC,360,"U.S.S. Defiant, Mirror Migrant",extended_art_cards
+01a18d62-98f8-76c8-8989-e58104fe738b,TRC,363,"U.S.S. Farragut, Bold Explorer",extended_art_cards
+01a1f401-2d18-7428-a663-71ca8e451e4d,SLD,2915,Baron Vladimir Harkonnen,sld-dune_balance_of_power
+01a1f401-2e44-785f-9ab9-f684bbd0bc7e,SLD,2916,"Chani, Blade of Sietch Tabr",sld-dune_balance_of_power
+01a1f401-33c6-7435-be09-cbabb37b9544,SLD,2917,"Mohiam, Imperial Truthsayer",sld-dune_balance_of_power
+01a1f401-34e4-7f1f-ba9f-64bdd27612ea,SLD,2918,"Muad'Dib, Prophet Foretold",sld-dune_balance_of_power
+01a1f401-3637-7cd9-8420-a19c11f15beb,SLD,2914,Padishah Emperor Shaddam IV,sld-dune_balance_of_power
+01a1f401-38f3-71db-9807-b7a6a877a728,SLD,2912,"Paul Atreides, Ducal Heir",sld-dune_balance_of_power
+01a1f401-3a15-7b4a-aa9c-dbce8d85a30f,SLD,2919,Princess Irulan Corrino,sld-dune_balance_of_power
+01a1f401-3c9e-71f1-a424-06844ca3a2fd,SLD,2913,Reverend Mother Jessica,sld-dune_balance_of_power
+01a1f401-3fb4-7ccb-9c7b-2b7bdb514839,SLD,2920,Shai-Hulud,sld-dune_deserts_of_arrakis

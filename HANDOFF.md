@@ -1,8 +1,28 @@
-# Handoff — state of the study (2026-12-06)
+# Handoff — state of the study (2026-12-13)
 
 Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude.ai project doc is an older snapshot.
 
-## Where things stand
+## 2026-12-13: data collection is complete (phase D done); next is phase E
+Everything is on `main`. Raw data lives only on chud's laptop under `data/raw/` (gitignored); each pull's SHA-256
+manifest is committed in `data/manifests/`. Check the laptop copy any time with `python scrapers/verify_data.py`.
+
+| Source | Raw folder(s) (laptop) | Manifest | Coverage report |
+|---|---|---|---|
+| Goldfish, 66 ever-listed Game Changers | `goldfish/gc_ever_2026-12-05` | `goldfish_gc_ever_2026-12-05` | `goldfish_gc_ever_findings.md` |
+| Goldfish, donors (124 drawn) | `goldfish/donors_batch1_2026-12-07`, `donors_batch2_2026-12-08` | `goldfish_donors_batch*` | `clean_donors_2026-12-08.md` |
+| Goldfish, Δ reference sample | `goldfish/reference_2026-12-13` | `goldfish_reference_2026-12-13` | `reference_delta_2026-12-13.md` (Δ = 0.2263) |
+| eBay Product Research saves | `ebay/2026-12-06` (GCs + 5 extra), `2026-12-07` (donors b1), `2026-12-08` (donors b2) | `ebay_*` | `ebay_*.csv` |
+| MTGTop8 (Play60) | `mtgtop8/cards_2026-12-07`, `decks_2026-12-10` | `mtgtop8_*` | `mtgtop8_cards_2026-12-07.md`, `mtgtop8_decks_2026-12-10.md` |
+| Scryfall bulk | `scryfall/2026-12-06` | `scryfall_2026-12-06` | donor frame, reveal dates |
+| Wayback EDHREC index (Amendment 1) | `wayback/2026-12-06` | `wayback_2026-12-06` | `edhrec_wayback_summary_*` (G: none) |
+| Mota PDF | `mota/2026-12-07` | `mota_2026-12-07` | design §Sources |
+
+Derived CSVs (`data/derived/`, gitignored) are rebuilt from raw by the scrapers. Phase E order (HANDOFF step 8):
+positive control → placebo power check → H1–H4, H6 → robustness → exploratory.
+
+---
+
+## Earlier state notes (2026-12-06 → 12-08)
 - **Phase A (collection) is done** for the Game Changer side, and nothing has been analyzed. No
   in-study prices or sale counts have been viewed (pre-existing exposures: `prereg/knowledge-log.md`).
   - Goldfish: all 66 ever-listed cards, 1,047 raw files (2026-12-05); `same_card` fix applied.
@@ -112,7 +132,7 @@ confirmatory step. Draft: `prereg/AMENDMENT-1.md` (not filed). Deviation entry p
 **Next, in order (revised 2026-12-07, branch `ws/edhrec-11`):** file first, then evaluate.
 The code for steps 2–3 is written and in the amendment's commit, so nothing waits on the draw to file.
 1. ~~chud fills A8~~ done 2026-12-07: none recalled (AMENDMENT-1 A8, knowledge log).
-2. File: merge, tag `amend-1`, OSF update linked to https://osf.io/2mucp.
+2. ~~File: merge, tag `amend-1`, OSF update linked to https://osf.io/2mucp.~~ done (chud confirmed 2026-12-08).
 3. After phase D step 3 (donor draw), metadata only (draw CSV needs a `card` column; segment comes from the frame;
    path relative to the repo is fine). Writes `prereg/coverage/edhrec_wayback_*_donors.*`; this run decides G:
    ```powershell
