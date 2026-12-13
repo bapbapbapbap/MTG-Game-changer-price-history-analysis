@@ -136,3 +136,16 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   pre-window week minus the 56-day sensitivity window), the same way, as a separate run: own cache tags, raw folder,
   CSVs and manifests. The 2023-09/10 seam is fetched on both sides. Only the placebo power check reads it;
   confirmatory models and the positive control use the main span (reading 2 above). Outcomes seen: none.
+- **Exploratory addition E1 · 2026-12-13 · positive-control diagnostics.** Plan committed before any code for it was
+  written or run. Outcomes seen: the positive-control result (19e: b_pc = +0.035, 95% [−0.090, +0.161], FAILED); no
+  confirmatory outcome. Why: 9 of the 20 treated card-stacks are single-slot The List / Mystery Booster 2 printings
+  whose reveal date is the tier-4 fallback (release − 42 days). The failure may falsify an auxiliary assumption: that
+  these events are supply shocks, and that they are dated right (Lakens 2024, case 5). Two analyses on the same sample,
+  model, bootstrap and seed rule as 19e:
+  1. *Split* (label `pc_explore_split`): Lead and Post terms separately for group A (every treatment event of the
+     card-stack has reveal tier 1–3 and a set other than `plst`/`mb2`) and group B (all others). Report Post_A and
+     Post_B with 95% intervals, and the WCR test of Post_A = Post_B.
+  2. *Event path* (label `pc_explore_path`): one treated indicator per week k = −9…5 (reference: pre-window weeks),
+     each with its 95% interval.
+  Labelled exploratory in the paper and reported whatever they show. They don't change the 19e verdict, and no
+  confirmatory rule is changed on their basis.
