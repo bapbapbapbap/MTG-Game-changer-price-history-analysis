@@ -73,6 +73,31 @@ def brute(y, X, unit, cell, w, cl, v, restrict_col):
     return g[:X.shape[1]], t0, ts
 
 
+def poisson_check():
+    """PPML with fixed effects against Newton's method on the full dummy-variable Poisson likelihood."""
+    s, c, unit, cell, X, y, w = synth(seed=3, effect=0.0)
+    rng = np.random.default_rng(5)
+    lam = np.exp(0.5 + 0.3 * X[:, 0] - 0.1 * X[:, 1] + 0.2 * X[:, 2] + 0.02 * (np.char.str_len(unit.astype(str)) % 3))
+    cnt = rng.poisson(lam).astype(float)
+    keep = E.separation_keep(cnt, s, unit, cell)
+    cnt, X, s, unit, cell, c = cnt[keep], X[keep], s[keep], unit[keep], cell[keep], c[keep]
+    f = E.PoissonFit(cnt, X, ["post", "lead", "x2"], s, unit, cell, c)
+    Z = np.column_stack([X, dummies(unit), dummies(cell)[:, 1:]])
+    b = np.zeros(Z.shape[1])
+    b[3:] = np.log(cnt.mean() + 1e-9) / 2
+    for _ in range(100):
+        mu = np.exp(Z @ b)
+        step = np.linalg.lstsq((Z * mu[:, None]).T @ Z, Z.T @ (cnt - mu), rcond=None)[0]
+        b += step
+        if np.abs(step).max() < 1e-12:
+            break
+    d = np.abs(b[:3] - f.beta).max()
+    sc = f.score_test("post", "ppml_demo", B=999)
+    print(f"PPML: n {f.n}, iters {f.iters}; |slopes - dummy Newton| {d:.2e}; post {f.beta[0]:+.4f} "
+          f"(se {f.se[0]:.4f}), score-bootstrap p {sc['p']:.3f}")
+    return d < 1e-7
+
+
 def main():
     ok = True
     for eff in (0.0, -0.2):
@@ -90,6 +115,7 @@ def main():
         print(f"  post {r['beta']:+.4f}  se {r['se_cr1']:.4f}  p {r['p_two']:.4f}  ci95 "
               f"({r['ci95'][0]:+.4f}, {r['ci95'][1]:+.4f})  ci90 ({r['ci90'][0]:+.4f}, {r['ci90'][1]:+.4f})")
         print(f"  joint post+lead: {f.test(['post', 'lead'], 0.0, label='demo')}")
+    ok &= poisson_check()
     print("ALL OK" if ok else "MISMATCH")
     sys.exit(0 if ok else 1)
 

@@ -199,12 +199,15 @@ class Fit:
         return {"stat": obs, "p": float(p), "q": 1, "kind": kind}
 
     def _invert(self, term, kind, alpha, side, label):
-        """Edge of {theta: p(theta) > alpha} on `side` ('lo'/'hi'), by bracketing then bisection."""
-        b, se = self.coef(term)
+        """Edge of {theta: p(theta) > alpha} on `side` ('lo'/'hi'), by bracketing then bisection. `term` is a
+        name or a restriction row (a linear combination of the coefficients)."""
+        R = self.R_of([term]) if isinstance(term, str) else np.atleast_2d(np.asarray(term, float))
+        b = float((R @ self.beta)[0])
+        se = float(np.sqrt((R @ self.V @ R.T)[0, 0]))
         sgn = -1 if side == "lo" else 1
 
         def p(theta):
-            return self.test([term], theta, kind, label)["p"]
+            return self.test(None, theta, kind, label, R=R)["p"]
 
         inside, step = b, max(se, 1e-8)
         outside = b + sgn * step
@@ -242,3 +245,105 @@ class Fit:
         if "90" in ci:
             out["ci90"] = self.ci90(term, label)
         return out
+
+    def combo(self, R, label):
+        """A linear combination R b (e.g. Post - Lead): estimate, CR1 se, WCR p and 95% interval."""
+        R = np.atleast_2d(np.asarray(R, float))
+        return {"beta": float((R @ self.beta)[0]), "se_cr1": float(np.sqrt((R @ self.V @ R.T)[0, 0])),
+                "p_two": self.test(None, 0.0, "two", label, R=R)["p"],
+                "ci95": (self._invert(R, "two", 0.05, "lo", label), self._invert(R, "two", 0.05, "hi", label))}
+
+
+# ---------------------------------------------------------------------- Poisson (19d volume model)
+def separation_keep(y, stack, unit, cell):
+    """Rows kept for PPML: drop, repeatedly, unit-stacks and cell-stacks whose counts are all zero (their fixed
+    effect would be minus infinity; standard practice, as in ppmlhdfe)."""
+    keep = np.ones(len(y), bool)
+    while True:
+        changed = False
+        for lab in (unit, cell):
+            key = np.char.add(np.char.add(stack.astype(str), "|"), lab.astype(str))
+            u, inv = np.unique(key[keep], return_inverse=True)
+            tot = np.bincount(inv, weights=y[keep])
+            bad = tot[inv] <= 0
+            if bad.any():
+                idx = np.flatnonzero(keep)
+                keep[idx[bad]] = False
+                changed = True
+        if not changed:
+            return keep
+
+
+class PoissonFit:
+    """Poisson pseudo-maximum likelihood (Santos Silva & Tenreyro 2006) with unit x stack and cell x stack fixed
+    effects, by IRLS with the exact fixed-effect algebra above. CR1 sandwich clustered by card; for one coefficient,
+    a wild score bootstrap p-value (Kline & Santos 2012) with Webb weights. Rows must already pass
+    separation_keep()."""
+
+    def __init__(self, y, X, names, stack, unit, cell, cluster, tol=1e-10, maxit=500):
+        y = np.asarray(y, float)
+        X = np.asarray(X, float).reshape(len(y), -1)
+        self.y, self.X, self.names = y, X, list(names)
+        self.stack, self.unit, self.cell = np.asarray(stack), np.asarray(unit), np.asarray(cell)
+        self.cl_labels, self.cl = np.unique(np.asarray(cluster).astype(str), return_inverse=True)
+        self.G, self.n = len(self.cl_labels), len(y)
+        self.groups = [np.flatnonzero(self.stack == s) for s in np.unique(self.stack)]
+        mu = (y + y.mean()) / 2
+        eta = np.log(mu)
+        dev_old = np.inf
+        for it in range(maxit):
+            z = eta + (y - mu) / mu
+            zt, Xt = self._resid(z, X, mu)
+            A = Xt.T @ (mu[:, None] * Xt)
+            beta = np.linalg.solve(A, Xt.T @ (mu * zt))
+            eta = z - (zt - Xt @ beta)
+            mu = np.exp(eta)
+            dev = 2 * np.sum(np.where(y > 0, y * np.log(np.where(y > 0, y, 1) / mu), 0) - (y - mu))
+            if abs(dev - dev_old) < tol * max(1.0, abs(dev)):
+                break
+            dev_old = dev
+        self.iters, self.beta, self.mu = it + 1, beta, mu
+        _, Xt = self._resid(z, X, mu)
+        self.Ainv = np.linalg.inv(Xt.T @ (mu[:, None] * Xt))
+        u = y - mu
+        S = np.zeros((self.G, X.shape[1]))
+        for j in range(X.shape[1]):
+            S[:, j] = np.bincount(self.cl, weights=Xt[:, j] * u, minlength=self.G)
+        self.cf = self.G / (self.G - 1)
+        self.V = self.cf * self.Ainv @ (S.T @ S) @ self.Ainv
+        self.se = np.sqrt(np.diag(self.V))
+
+    def _resid(self, z, X, w):
+        zt, Xt = np.empty_like(z), np.empty_like(X)
+        for ix in self.groups:
+            st = _Stack(self.unit[ix], self.cell[ix], w[ix])
+            zt[ix] = st.resid(z[ix])
+            for j in range(X.shape[1]):
+                Xt[ix, j] = st.resid(X[ix, j])
+        return zt, Xt
+
+    def row(self, term):
+        j = self.names.index(term)
+        b, se = float(self.beta[j]), float(self.se[j])
+        return {"term": term, "beta": b, "se_cr1": se, "ci95_cr1": (b - 1.959964 * se, b + 1.959964 * se),
+                "clusters_with_term": int(len(np.unique(self.cl[np.abs(self.X[:, j]) > 0])))}
+
+    def score_test(self, term, label, B=B_REPS):
+        """Wild score bootstrap of H0: coefficient on `term` = 0 (Kline & Santos 2012). Restricted fit without the
+        term; its score, with fixed effects and the other regressors partialled out at the restricted weights, per
+        card cluster; Webb draws; symmetric two-sided p."""
+        j = self.names.index(term)
+        others = [i for i in range(len(self.names)) if i != j]
+        r = PoissonFit(self.y, self.X[:, others], [self.names[i] for i in others], self.stack, self.unit,
+                       self.cell, self.cl_labels[self.cl])
+        mu = r.mu
+        _, Xt = self._resid(np.zeros_like(self.y), self.X, mu)
+        xo, xj = Xt[:, others], Xt[:, j]
+        if xo.shape[1]:
+            xj = xj - xo @ np.linalg.solve(xo.T @ (mu[:, None] * xo), xo.T @ (mu * xj))
+        s = np.bincount(self.cl, weights=xj * (self.y - mu), minlength=self.G)
+        t = s.sum() / np.sqrt(self.cf * np.sum(s ** 2))
+        rng = np.random.default_rng(seed_for(label))
+        v = WEBB[rng.integers(0, 6, size=(B, self.G))]
+        ts = (v @ s) / np.sqrt(self.cf * ((v ** 2) @ (s ** 2)))
+        return {"stat": float(t), "p": float(np.mean(np.abs(ts) >= abs(t)))}

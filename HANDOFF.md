@@ -18,6 +18,11 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
   ≈ +5–6% above the pre-window baseline from k = −9 through 0 (pre-reprint run-up relative to donors), easing to +2% by
   k = +5; no week significant. Possible E2 (not planned yet): the same path past k = 5 (Mota's effect is through
   release + 30, about weeks 8–10).
+- **Exploratory E2** (plan in DEVIATIONS, committed 15:00 before code): `python analysis/pc_e2.py` (~3 min on synthetic
+  data): late drop (path to k = 12, release windows), baseline (Post − Lead; per-card trends), cheapest printing vs
+  the rest, eBay sales volume (PPML as 19d, wild score bootstrap). A scrape of more reprinted cards was dropped
+  (chud): it serves only the instrument check. `estimate.py` gained `combo()` (intervals for a contrast) and
+  `PoissonFit` (PPML, exact vs dummy Newton in tests); both reused later (19d volume model).
 - **chud, 2026-12-13:** nothing goes to OSF or a paper until every phase E run is done; the record until then is this
   repo (public on GitHub, so pushed results are already visible) and the laptop. He wants the data tested thoroughly:
   every added analysis follows the E1 pattern (plan committed first, labelled exploratory, reported whatever it shows).

@@ -45,16 +45,18 @@ def say(*a):
     print(*a, flush=True)
 
 
-def build(D):
+def build(D, h=H_PC):
     """The 19e sample: candidate reveal dates, stacks, every candidate's fate, and the model rows.
     Each treated row carries `hc` (its post horizon) and `pc_group` (A: every treatment event of the
-    card-stack has reveal tier 1-3 and a set other than plst/mb2; B: the rest; DEVIATIONS E1)."""
+    card-stack has reveal tier 1-3 and a set other than plst/mb2; B: the rest; DEVIATIONS E1). `h`: treated post
+    horizon in weeks (19e: 6; E2 uses 13). Every row also carries its card-stack's window lengths (`pre_n`,
+    `post_n`) and, for treated rows, the treatment event's release date as an ordinal (`release`; 0 for controls)."""
     drawn = set(D.donor_seg)
     events = defaultdict(lambda: defaultdict(list))     # r -> card -> [(supply interval, sets, tier)]
     for r in P.read_csv(P.REVEAL_EVENTS):
         if r["definition"] == "primary" and r["group"] == "donor" and r["card"] in drawn:
             iv = (P.d(r["supply_start"]), P.d(r["supply_end"]))
-            events[P.d(r["reveal_date"])][r["card"]].append((iv, r["sets"], r["reveal_tier"]))
+            events[P.d(r["reveal_date"])][r["card"]].append((iv, r["sets"], r["reveal_tier"], P.d(r["released_at"])))
     cand = sorted(r for r in events if r <= P.DATA_END)
 
     R = S.Rows()
@@ -63,22 +65,23 @@ def build(D):
         tag = f"pc:{r.isoformat()}"
         treated = []
         for card, evs in sorted(events[r].items()):
-            exempt = [iv for iv, _, _ in evs]
-            sets = "+".join(sorted({s for _, s, _ in evs}))
+            exempt = [iv for iv, *_ in evs]
+            sets = "+".join(sorted({s for _, s, _, _ in evs}))
             group = "A" if all(t in ("1", "2", "3") and not ({"plst", "mb2"} & set(s.split("+")))
-                               for _, s, t in evs) else "B"
+                               for _, s, t, _ in evs) else "B"
+            release = min(rel for *_, rel in evs).toordinal()
             w, pp, why = D.clean_donor(card, r, exempt=exempt)
             rows = None
             if not why:
-                rows = D.card_stack_rows(card, r, w, keep_post=H_PC)
+                rows = D.card_stack_rows(card, r, w, keep_post=h)
                 if rows is None:
                     why = "no_printing_enters"
             log.append({"stack": tag, "card": card, "role": "treated", "sets": sets, "pc_group": group,
-                        "tiers": "+".join(sorted({t for _, _, t in evs})), "fate": why or "in",
+                        "tiers": "+".join(sorted({t for _, _, t, _ in evs})), "fate": why or "in",
                         "pre_weeks": len(w["pre"]), "post_weeks": len(w["post"]),
                         "n_printings": rows["n_printings"] if rows else 0})
             if not why:
-                treated.append((card, w, rows, group))
+                treated.append((card, w, rows, group, release))
         if not treated:
             continue
         tcards = {c for c, *_ in treated}
@@ -92,13 +95,15 @@ def build(D):
                     why = "no_printing_enters"
             why_c[why or "clean"] += 1
             if not why:
-                controls.append((card, rows))
-        for card, w, rows, group in treated:
-            hc = min(H_PC, len(w["post"]))
-            R.add(tag, card, D.segment[card], rows, 1, hc=hc, pc_group=group)
-        for card, rows in controls:
-            R.add(tag, card, D.segment[card], rows, 0, hc=0, pc_group="")
-        seg_ctrl = Counter(D.segment[c] for c, _ in controls)
+                controls.append((card, w, rows))
+        for card, w, rows, group, release in treated:
+            hc = min(h, len(w["post"]))
+            R.add(tag, card, D.segment[card], rows, 1, hc=hc, pc_group=group, pre_n=len(w["pre"]),
+                  post_n=len(w["post"]), release=release)
+        for card, w, rows in controls:
+            R.add(tag, card, D.segment[card], rows, 0, hc=0, pc_group="", pre_n=len(w["pre"]),
+                  post_n=len(w["post"]), release=0)
+        seg_ctrl = Counter(D.segment[c] for c, _, _ in controls)
         stacks.append({"stack": tag, "r": r.isoformat(), "next_list_event": str(P.next_event(r)),
                        "treated": sorted(tcards), "treated_segments": sorted({D.segment[c] for c in tcards}),
                        "controls_RL": seg_ctrl["RL"], "controls_nonRL": seg_ctrl["nonRL"],
