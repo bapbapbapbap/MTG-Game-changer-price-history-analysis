@@ -23,6 +23,13 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
   the rest, eBay sales volume (PPML as 19d, wild score bootstrap). A scrape of more reprinted cards was dropped
   (chud): it serves only the instrument check. `estimate.py` gained `combo()` (intervals for a contrast) and
   `PoissonFit` (PPML, exact vs dummy Newton in tests); both reused later (19d volume model).
+  **Ran 2026-12-13** (19e reproduced exactly): path eases from about +6% (lead) to about −4…−6% by weeks 7–11, none
+  significant; release windows +5% / −1% / −4%. Post − Lead = −2.3%, 95% [−6.4%, +1.7%] (much tighter than vs the
+  pre-window). Per-card trends don't remove the lead run-up (+6.1%, p 0.07). Cheapest printing ≈ the rest in weeks 0–5;
+  its path drifts to about −11% by week 12 (n.s.). eBay sold counts +64% in weeks 0–5 (score-bootstrap p 0.0006), but the
+  searches are by card name, so they include the new printing's own sales: the volume confirms the events' timing, not a
+  price response. Reading: the reprint barely moves existing-printing Goldfish prices within 6 weeks; any decline is
+  slower and small.
 - **chud, 2026-12-13:** nothing goes to OSF or a paper until every phase E run is done; the record until then is this
   repo (public on GitHub, so pushed results are already visible) and the laptop. He wants the data tested thoroughly:
   every added analysis follows the E1 pattern (plan committed first, labelled exploratory, reported whatever it shows).
