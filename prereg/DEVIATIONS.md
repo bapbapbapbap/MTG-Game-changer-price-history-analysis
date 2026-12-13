@@ -82,3 +82,22 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   plain ASCII ("Juzam Djinn"); the corrected search caches to `cards/Juzam_Djinn/`, and the unfiltered pages stay in
   `cards/Juz_m_Djinn/` as raw (unused). Rerunning `cards` rewrites `card_decks_2026-12-07.csv` from the cache plus six
   new searches. Rerun 2026-12-13: Juzám reads 0 decks in every format (card-deck rows 580,157 → 371,725; mismatches 25 → 23, the two removed being Juzám's). The denominator still needs all 39 months in all six formats from the real study cards alone, so the `decks` run (255,971 decks, 0 mismatches) was not enlarged by the bad rows.
+- **Clarifications, no change · 2026-12-13 · how `scrapers/reference_sample.py` reads PREREG 20 (Δ reference sample)**
+  (written before the script's first run; no reference-sample value seen). Page structure checked on Goldfish's live
+  `/sets` index and set "All Cards" pages (MKM, BLB, MH3, Secret Lair), reading structure only.
+  1. *Eligible card:* a Scryfall oracle card (2026-12-06 bulk, the frame's own) whose earliest paper printing is on or
+     after 2024-02-01, not in `data/membership/timeline.csv`, not flagged `game_changer`, not a token/emblem/art-series
+     layout (the donor-frame exclusions). Goldfish rows match on the front-face name (ASCII, case and punctuation
+     ignored); a name shared by two oracle cards matches neither.
+  2. *Every Goldfish printing:* read from each set's "All Cards" page, which embeds every printing (uuid, finish,
+     current paper price) in one request. Sets read: Goldfish release date on or after 2024-02-01, or a Goldfish code
+     equal to a Scryfall set code holding a paper printing of an eligible card (Secret Lair, promo sets). Scryfall codes
+     with no Goldfish match are counted in the report.
+  3. *Paper non-foil:* finish `regular`. *Current retail price:* the set page's current paper price on the run date;
+     printings without one are out of the frame. Band [e^F, e^C] inclusive, F and C from `step2_support_2026-12-05.json`.
+  4. *Random draw:* printings in order of SHA-256(seed + card_uuid), seed = SHA-256 of
+     `reference_frame_<run>.csv` (as the donor draw, 13g clarification 7). A printing whose Goldfish component has no
+     Spread row (no buylist) has no `spread` value and is skipped; the draw continues down the order until 200 have
+     one. Skips are listed in `reference_draw_<run>.csv` and counted in the report.
+  5. `scrapers/reference_probe.py` is superseded: it asked for `/sets/Murders+at+Karlov+Manor`, which is not
+     Goldfish's address for that set, and its 2026-12-08 run saved no pages (empty manifest).
