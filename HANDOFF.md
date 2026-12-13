@@ -7,7 +7,11 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
   (Webb, 9,999), test-inversion intervals. Exact; checked against brute force (`python analysis/tests/test_estimate.py`).
 - `analysis/stacks.py` (shared rows/windows/weights/Play60), `analysis/play60.py`.
 - **Step 1, positive control:** `python analysis/positive_control.py` (donors only). Writes `results/phase_e/positive_control_<date>.*`.
-  Not yet run on real data. Readings logged in DEVIATIONS 2026-12-13.
+  **Ran 2026-12-13: FAILED** — b_pc = +0.0349 (+3.5%), 95% [−0.090, +0.161], WCR p 0.57; lead +0.058 (p 0.26). 20 treated
+  card-stacks in 13 stacks, 110 clusters. Under 19e the study proceeds; every main result is flagged as coming from a
+  pipeline that failed validation. Metadata check (no bug found): 9 of the 20 events are The List / Mystery Booster 2
+  single-slot printings whose reveal date is the tier-4 fallback (release − 42 days); the synthetic run through the same
+  code recovers a planted −15%. Any split or rerun from here is exploratory (chosen after seeing this) and logged first.
 - **Step 2, placebo power check: needs the MTGTop8 early span first** (fake dates back to 2023-01-03 / 2022-01-04 need
   Play60 from 2020-09): `python scrapers/mtgtop8.py cards-early`, then `decks-early` (overnight-scale; resumable).
   Placebo script not written yet.
