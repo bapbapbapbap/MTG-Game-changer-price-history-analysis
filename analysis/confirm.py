@@ -133,6 +133,13 @@ def build_h4(D, log):
                 by_cohort[(ea, min(rems))].append(card)
     for (ea, er), cards in sorted(by_cohort.items()):
         tag = f"h4:{P.STACK_TAG[ea]}>{P.STACK_TAG[er]}"
+        if er > P.DATA_END:
+            # Removal after data end (e.g. 2026-12-14): no removal post-window exists (13b/13d), so the cohort has no
+            # estimable card; every card is counted as dropped. Checked before the weekday assert (12-14 is a Monday).
+            for card in sorted(cards):
+                log.append({"unit": tag, "card": card, "change": "add>remove", "role": "treated",
+                            "fate": "removal_after_data_end", "pre_weeks": 0, "post_weeks": 0})
+            continue
         off = (er - ea).days // 7
         assert (er - ea).days % 7 == 0, "addition and removal events on different weekdays"
         for card in sorted(cards):
