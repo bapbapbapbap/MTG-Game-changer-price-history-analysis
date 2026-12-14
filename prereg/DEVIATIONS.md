@@ -216,3 +216,22 @@ One entry per deviation: date · what changed · why · whether any outcome had 
      cards with a 52-week listed window, cut at the card's next supply interval and data end. A fake date with no
      surviving treated card-stack gives no estimate and is counted. SD uses n − 1. The placebo reads the MTGTop8 early
      span (collection entry 2026-12-13); the confirmatory models don't.
+
+- **Exploratory addition E4 · 2026-12-14 · placebo-referenced reading of H6 and H3.** Plan committed before any code
+  for it was written or run. Outcomes seen: 19e, E1–E3, the placebo power check (item 21, every per-date estimate) and
+  the confirmatory results (H1–H4, H6; `results/phase_e/confirmatory_2026-12-14.*`). Why: the H6 placebo estimates
+  are not centred on zero (mean about +0.082; every fake date from 2022-03 on is positive), so the cards later listed
+  were already outgrowing the donors before any listing. Item 21 uses only the SD of the placebo estimates, and the
+  confirmatory H6 (+0.100) cannot tell a listing effect from that pre-listing drift. Consecutive placebo estimates
+  also share most of their weeks (fake dates 4 weeks apart, windows up to 52 weeks), so their SD likely understates
+  the spread. E4 reports, from the item 21 estimates already written and the frozen models:
+  1. *Placebo-referenced estimates:* for H6, post_add (H3) and post_rem, the confirmatory estimate minus the mean of
+     that direction's placebo estimates, and the share of placebo estimates at or above the real one (one-sided
+     placebo p; at or below for a negative estimate).
+  2. *Dependence of the placebo estimates:* lag-1 autocorrelation ρ of each direction's placebo series, the effective
+     count n_eff = n(1 − ρ)/(1 + ρ), and the MDE recomputed with the SD divided by √(1 − 2ρ/(n − 1)) (first-order
+     correction for the downward bias of a sample SD under AR(1)). Descriptive.
+  3. *Pre-listing trend:* model (c2) as frozen plus one linear time trend per treated card, estimated on its
+     pre-listing weeks and extended through its listed weeks (as E2 did for the positive control), with its WCR test
+     and 95% interval on Treat × Listed.
+  Exploratory; no confirmatory test, verdict or rule changes on its basis, and it is reported whatever it shows.
