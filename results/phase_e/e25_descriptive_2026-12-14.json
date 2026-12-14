@@ -1,0 +1,267 @@
+{
+  "rule": "PREREG 25 (exploratory); DEVIATIONS clarifications 2026-12-14 (item 25, descriptive group)",
+  "run_date": "2026-12-14",
+  "flag_19e": "positive control FAILED validation (19e)",
+  "venue": {
+    "windows": {
+      "before": [
+        "2023-02-11",
+        "2025-02-10"
+      ],
+      "after": [
+        "2025-02-11",
+        "2026-12-05"
+      ]
+    },
+    "groups": {
+      "gc_ever": {
+        "label": "Game Changers (ever listed)",
+        "cards": 62,
+        "years": {
+          "before": 2.001368925393566,
+          "after": 1.8151950718685832
+        },
+        "table": {
+          "before": {
+            "Commander precon": {
+              "events": 9,
+              "per_100_card_years": 7.253100039715811,
+              "cards_with_event": 6
+            },
+            "Masterpiece": {
+              "events": 10,
+              "per_100_card_years": 8.059000044128679,
+              "cards_with_event": 10
+            },
+            "Masters": {
+              "events": 17,
+              "per_100_card_years": 13.700300075018754,
+              "cards_with_event": 14
+            },
+            "Promo": {
+              "events": 2,
+              "per_100_card_years": 1.6118000088257358,
+              "cards_with_event": 2
+            },
+            "Secret Lair / box": {
+              "events": 14,
+              "per_100_card_years": 11.282600061780151,
+              "cards_with_event": 14
+            },
+            "(all)": {
+              "events": 52,
+              "per_100_card_years": 41.906800229469134,
+              "cards_with_event": 34
+            }
+          },
+          "after": {
+            "Commander precon": {
+              "events": 2,
+              "per_100_card_years": 1.7771128302437602,
+              "cards_with_event": 2
+            },
+            "Eternal / other product": {
+              "events": 9,
+              "per_100_card_years": 7.99700773609692,
+              "cards_with_event": 9
+            },
+            "Masterpiece": {
+              "events": 17,
+              "per_100_card_years": 15.105459057071961,
+              "cards_with_event": 17
+            },
+            "Promo": {
+              "events": 3,
+              "per_100_card_years": 2.66566924536564,
+              "cards_with_event": 3
+            },
+            "Secret Lair / box": {
+              "events": 21,
+              "per_100_card_years": 18.659684717559482,
+              "cards_with_event": 20
+            },
+            "(all)": {
+              "events": 52,
+              "per_100_card_years": 46.204933586337766,
+              "cards_with_event": 40
+            }
+          }
+        }
+      },
+      "donor": {
+        "label": "Donor frame",
+        "cards": 23943,
+        "years": {
+          "before": 2.001368925393566,
+          "after": 1.8151950718685832
+        },
+        "table": {
+          "before": {
+            "Booster (expansion/core/draft innovation)": {
+              "events": 1506,
+              "per_100_card_years": 3.142818160298973,
+              "cards_with_event": 1308
+            },
+            "Commander precon": {
+              "events": 2487,
+              "per_100_card_years": 5.190032380254678,
+              "cards_with_event": 1523
+            },
+            "Eternal / other product": {
+              "events": 6,
+              "per_100_card_years": 0.012521187889637343,
+              "cards_with_event": 6
+            },
+            "Masterpiece": {
+              "events": 249,
+              "per_100_card_years": 0.5196292974199497,
+              "cards_with_event": 249
+            },
+            "Masters": {
+              "events": 3441,
+              "per_100_card_years": 7.180901254707016,
+              "cards_with_event": 3164
+            },
+            "Promo": {
+              "events": 225,
+              "per_100_card_years": 0.4695445458614003,
+              "cards_with_event": 210
+            },
+            "Secret Lair / box": {
+              "events": 582,
+              "per_100_card_years": 1.2145552252948222,
+              "cards_with_event": 582
+            },
+            "(all)": {
+              "events": 8496,
+              "per_100_card_years": 17.730002051726476,
+              "cards_with_event": 5380
+            }
+          },
+          "after": {
+            "Booster (expansion/core/draft innovation)": {
+              "events": 216,
+              "per_100_card_years": 0.4969948423886822,
+              "cards_with_event": 130
+            },
+            "Commander precon": {
+              "events": 1831,
+              "per_100_card_years": 4.21295165006332,
+              "cards_with_event": 1183
+            },
+            "Eternal / other product": {
+              "events": 145,
+              "per_100_card_years": 0.33363079697388387,
+              "cards_with_event": 137
+            },
+            "Masterpiece": {
+              "events": 299,
+              "per_100_card_years": 0.6879697123806295,
+              "cards_with_event": 289
+            },
+            "Masters": {
+              "events": 566,
+              "per_100_card_years": 1.3023105592221949,
+              "cards_with_event": 566
+            },
+            "Promo": {
+              "events": 130,
+              "per_100_card_years": 0.2991172662524476,
+              "cards_with_event": 123
+            },
+            "Secret Lair / box": {
+              "events": 823,
+              "per_100_card_years": 1.8936423855828028,
+              "cards_with_event": 759
+            },
+            "(all)": {
+              "events": 4010,
+              "per_100_card_years": 9.22661721286396,
+              "cards_with_event": 2443
+            }
+          }
+        }
+      }
+    }
+  },
+  "cheapest": {
+    "short_window": {
+      "H": {
+        "add": 17,
+        "rem": 6
+      },
+      "all_printings": {
+        "post_add": {
+          "term": "post_add",
+          "beta": 0.049029456027531185,
+          "se_cr1": 0.047991074956366654,
+          "p_two": 0.31843184318431844,
+          "clusters_with_term": 18,
+          "ci95": [
+            -0.04966702521349856,
+            0.14776410766013354
+          ]
+        },
+        "post_rem": {
+          "term": "post_rem",
+          "beta": -0.12290767048665531,
+          "se_cr1": 0.07395613833672147,
+          "p_two": 0.1347134713471347,
+          "clusters_with_term": 9,
+          "ci95": [
+            -0.29244908624119487,
+            0.043475267687818384
+          ]
+        }
+      },
+      "cheapest": {
+        "post_add": {
+          "term": "post_add",
+          "beta": 0.04353522791260943,
+          "se_cr1": 0.06819538862465689,
+          "p_two": 0.5542554255425542,
+          "clusters_with_term": 18,
+          "ci95": [
+            -0.10523300951048718,
+            0.21825388093940812
+          ]
+        },
+        "post_rem": {
+          "term": "post_rem",
+          "beta": -0.30788395741316227,
+          "se_cr1": 0.16775262518607434,
+          "p_two": 0.1000100010001,
+          "clusters_with_term": 9,
+          "ci95": [
+            -0.7003312968720025,
+            0.03293579408467383
+          ]
+        }
+      }
+    },
+    "h6": {
+      "all_printings": {
+        "term": "listed",
+        "beta": 0.10798124005172127,
+        "se_cr1": 0.05133647125554612,
+        "p_two": 0.040104010401040106,
+        "clusters_with_term": 58,
+        "ci95": [
+          0.005428220833113754,
+          0.21226801863214206
+        ]
+      },
+      "cheapest": {
+        "term": "listed",
+        "beta": 0.16303507415978738,
+        "se_cr1": 0.06474784433838518,
+        "p_two": 0.0176017601760176,
+        "clusters_with_term": 58,
+        "ci95": [
+          0.02857132886336209,
+          0.29716970071772963
+        ]
+      }
+    }
+  }
+}
