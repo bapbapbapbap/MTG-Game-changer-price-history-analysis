@@ -275,3 +275,19 @@ One entry per deviation: date · what changed · why · whether any outcome had 
      replacement); two-sided p = share with |mean| ≥ |real mean|. Seed: estimate.seed_for("rob_permutation").
   10. *Reproduction:* the script also reruns the confirmatory models unchanged (`base`) and checks the estimates
       equal confirmatory_<date>.json; bootstrap p-values differ slightly (different draw labels).
+- **Clarifications, no change · 2026-12-14 · item 25, eBay group (`analysis/e25_volume.py`).** Written before the
+  script ran on real data; no eBay count or volume estimate for any Game Changer has been computed (E2 used donor
+  reprints only). Exploratory throughout.
+  1. *Volume model (19d):* the addition card-stacks and donors that enter model (b) (stacks apr25 and feb26, 13b and
+     13f as there); rows are calendar Monday weeks, week k = the Monday of e's week + 7k, with the windows' pre, lead
+     and post week indices carried over; treated weeks past min(H_add, H_c) left out; Lead and Post × Treat; PPML with
+     card × stack and week × stack effects, CR1 by card, wild score bootstrap p (as E2). Cards are matched to eBay
+     series by the search phrase, front face for double-faced cards, case ignored. Sensitivity: approximate-count cards
+     dropped.
+  2. *All-MTG market control:* the same rows with the week × stack effects replaced by the log weekly count of the
+     all-MTG search; card × stack effects kept.
+  3. *Ban benchmark:* the four 2024-09-23 bans as one stack at 2024-09-23, 13b windows (its next list event is the
+     launch, so the post-window ends at the launch's lead window), donors clean at that date (13b + 13f); stacked with
+     the addition stacks of (1) and the launch stack (1-week horizon), one Lead/Post pair per event type; reported:
+     each Post term and post_ban − post_add with its CR1 se. The banned cards are outside the reveal-date table, so
+     their supply intervals are unknown and none is applied (limitation).
