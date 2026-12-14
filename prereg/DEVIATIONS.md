@@ -303,3 +303,16 @@ One entry per deviation: date · what changed · why · whether any outcome had 
      pre-window prices are banned-card prices: the estimate is legality and label together (item 11).
   4. *Lutri / Biorhythm:* each card alone as the treated card in the February stack, same model as 3; the difference
      of the two Post estimates with an independence-based CR1 se; one pair, descriptive (item 11).
+- **Clarifications, no change · 2026-12-14 · item 25, descriptive group (`analysis/e25_descriptive.py`).** Written
+  before the script ran. Outcomes seen: everything through the item 25 event group; no cheapest-printing estimate for
+  a Game Changer and no reprint count by product type had been computed.
+  1. *Cheapest tournament-legal printing (design series 2):* panel printings are tournament-legal already (13a drops
+     memorabilia: WCD, CE/IE, 30A, oversized). Per card-stack, the non-foil panel printing (foil only if none) with
+     the lowest median weekly log price over the pre-window, fixed for the stack (as E2). Model (b) without
+     moderators (Lead, Post, Play60) and (c2) without moderators (Listed, Play60) on those printings only, next to
+     the same models on all panel printings. Estimates only.
+  2. *Reprints by product type (reprint-venue confound):* paper printings in the 2026-12-06 bulk table
+     (`reveal_printings`), memorabilia excluded, one event per card × set; ever-listed Game Changers vs. the donor
+     frame, each restricted to cards first printed before 2023-02-11; windows 2023-02-11..2025-02-10 and
+     2025-02-11..2026-12-05; events per 100 card-years by product bucket (Secret Lair/box, Commander precon, Masters,
+     boosters, promo, masterpiece, other). Descriptive, no test.
