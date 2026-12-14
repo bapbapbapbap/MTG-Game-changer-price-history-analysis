@@ -241,3 +241,37 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   √(1 − 2/(n(n − 1)) · Σₖ (n − k) ρᵏ), next to the planned one; the planned one stays in the table. Exposure: while
   writing the function it was checked on the H6 placebo estimates already printed by item 21 (ρ₁ ≈ 0.83,
   n_eff ≈ 2.4, MDE 0.130 → 0.135 planned, 0.156 exact).
+- **Clarifications, no change · 2026-12-14 · how `analysis/robustness.py` reads item 24.** Written before the script
+  ran on real data. Outcomes seen: everything through E4. Every variant reruns the frozen models it touches with one
+  change; H_dir is recomputed by the 19b rule in each; models (b), (c) and (c2) keep their moderators and Play60
+  unless the variant removes them; intervals are 90% WCR (what H3, H4b and H6b read).
+  1. *October reference cut:* October-stack pre-window weeks whose first day is after 2025-04-22, for treated cards
+     and donors, primary models only; the 13b nine-week drop is applied again after the cut.
+  2. *Post-windows not cut at the next list event:* the next-list-event cut is removed from 13b in every model that
+     uses it; the card's own next status change still cuts.
+  3. *Plain printings:* run twice. `plain_literal` as written (no `promo_types`, no `frame_effects`). `plain_regular`
+     does not count Scryfall values that mark every regular printing of a card type or IP — `frame_effects`
+     legendary, enchantment, companion and `promo_types` universesbeyond — because read literally the rule removes
+     every printing of many legendary and Universes Beyond cards (for example Kinnan, Winota, Urza, Yuriko, The One
+     Ring), which restricts by card type rather than by printing. Both are reported.
+  4. *Wing et al. (2024) weights:* sub-experiment = stack (H4/H6: cohort); treated card-stacks weight 1, donor
+     card-stacks (N^D_s/N^D)/(N^C_s/N^C) with N counted in card-stacks, multiplied by the item 16 weights so each
+     card's printings still share one card-stack weight.
+  5. *Play60 dropped:* it leaves the control set and the moderator family, as in contingency 23.
+  6. *Last-point weekly price:* the last daily point of the week; a week is kept only where the median rule keeps it
+     (≥ 3 daily points), so only the statistic changes.
+  7. *Launch stack added to H1–H3:* its post-window ends 2025-04-21 (13b's next-list cut placed on the April event
+     itself); the cards' own status-change cuts still apply.
+  8. *Rambachan & Roth (2023):* from model (a), θ = mean of the post weeks 0…H_dir − 1 minus week −1. Largest
+     pre-period step D = max |β_k − β_(k−1)| over k = −9…−1, with the pre-window reference as 0 before week −9.
+     Bias bound B = M̄ · D · mean(j + 1) over the post weeks j (relative magnitudes, deviations accumulating from week
+     −1); identified set θ ± B; robust interval = WCR 95% interval widened by B. A plug-in bound: the estimation error
+     in D is ignored, so it is not the conditional interval of the honestDiD package.
+  9. *Placebo-permutation inference:* per segment where at least 39 donors give an estimate. Each donor in turn is
+     the only treated card, in every stack or cohort where it is clean (real treated cards removed), in the
+     moderator-free model — (b): Lead, Post (k < min(H_dir, H_c)), Play60; (c): Treat × PostRemoval; (c2):
+     Treat × Listed, Play60. Each real treated card is estimated alone the same way. Statistic: the mean of the real
+     cards' single-card estimates; null: 9,999 random same-size subsets of the segment's donor estimates (without
+     replacement); two-sided p = share with |mean| ≥ |real mean|. Seed: estimate.seed_for("rob_permutation").
+  10. *Reproduction:* the script also reruns the confirmatory models unchanged (`base`) and checks the estimates
+      equal confirmatory_<date>.json; bootstrap p-values differ slightly (different draw labels).
