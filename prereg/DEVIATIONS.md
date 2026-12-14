@@ -235,3 +235,9 @@ One entry per deviation: date · what changed · why · whether any outcome had 
      pre-listing weeks and extended through its listed weeks (as E2 did for the positive control), with its WCR test
      and 95% interval on Treat × Listed.
   Exploratory; no confirmatory test, verdict or rule changes on its basis, and it is reported whatever it shows.
+- **Clarification to E4 · 2026-12-14 · SD correction in E4 part 2.** Added after the plan commit (f90d3eb) and before
+  `analysis/e4.py` ran on the laptop. The planned factor √(1 − 2ρ/(n − 1)) is first order in ρ and understates the
+  downward bias of a sample SD when ρ is high. E4 also reports the exact AR(1) factor
+  √(1 − 2/(n(n − 1)) · Σₖ (n − k) ρᵏ), next to the planned one; the planned one stays in the table. Exposure: while
+  writing the function it was checked on the H6 placebo estimates already printed by item 21 (ρ₁ ≈ 0.83,
+  n_eff ≈ 2.4, MDE 0.130 → 0.135 planned, 0.156 exact).
