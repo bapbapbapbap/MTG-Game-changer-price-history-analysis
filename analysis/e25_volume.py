@@ -73,6 +73,8 @@ def ebay():
         market = sold.pop(key(f'search: {MARKET}'), {})
     for f in sorted((P.REPO / "prereg/coverage").glob("ebay_2*.csv")):
         for r in P.read_csv(f):
+            if r.get("status") != "ok":                     # later batch files list earlier cards as missing
+                continue
             kk = key(r["card"])
             exact[kk] = r.get("exact") == "yes"
             if r.get("titles_other_game") not in (None, "", "0"):
@@ -137,8 +139,16 @@ def ppml(a, cols, names, label, cell=None, score=("post_add",)):
     X = np.column_stack(cols)
     keep = E.separation_keep(a["y"], a["stack"], a["card"], cell)
     keep &= np.isfinite(X).all(axis=1)
-    f = E.PoissonFit(a["y"][keep], X[keep], names, a["stack"][keep], a["card"][keep], cell[keep], a["card"][keep])
-    out = {"n": f.n, "G": f.G, "iters": f.iters, "terms": {nm: f.row(nm) for nm in names},
+    live = [j for j in range(X.shape[1]) if np.abs(X[keep, j]).max() > 0]   # a term with no treated rows left
+    dead = [names[j] for j in range(len(names)) if j not in live]
+    X, names = X[:, live], [names[j] for j in live]
+    try:
+        f = E.PoissonFit(a["y"][keep], X[keep], names, a["stack"][keep], a["card"][keep], cell[keep], a["card"][keep])
+    except np.linalg.LinAlgError as ex:
+        say(f"  {label}: not estimable ({ex}); terms {names}, dropped as empty {dead}")
+        return {"error": f"not estimable: {ex}", "terms": {}, "dropped_empty_terms": dead, "n": int(keep.sum()),
+                "G": 0, "treated_card_stacks": {}}, None
+    out = {"n": f.n, "G": f.G, "iters": f.iters, "terms": {nm: f.row(nm) for nm in names}, "dropped_empty_terms": dead,
            "treated_card_stacks": {kd: int(len({(s, c) for s, c, t, kk in zip(a["stack"][keep], a["card"][keep],
                                                                                 a["treat"][keep], a["kind"][keep])
                                                 if t and kk == kd})) for kd in ("add", "launch", "ban")}}
@@ -193,7 +203,8 @@ def main():
         if cc[1].any():
             cols, names = cols + cc, names + nn
     out["ban_benchmark"], fb = ppml(b, cols, names, "e25_ban", score=("post_ban", "post_add", "post_launch"))
-    if "post_ban" in names and "post_add" in names:
+    if fb is not None and "post_ban" in fb.names and "post_add" in fb.names:
+        names = fb.names
         R = np.zeros(len(names))
         R[names.index("post_ban")], R[names.index("post_add")] = 1, -1
         out["ban_benchmark"]["ban_minus_add"] = {"beta": float(R @ fb.beta), "se_cr1": float(math.sqrt(R @ fb.V @ R))}
@@ -206,7 +217,10 @@ def main():
     pct = lambda x: f"{100 * (math.exp(x) - 1):+.1f}%"  # noqa: E731
 
     def tbl(r, title):
-        L = [f"### {title}", "", f"Rows {r['n']:,}, card clusters {r['G']}, treated card-stacks {r['treated_card_stacks']}.", "",
+        if "error" in r:
+            return [f"### {title}", "", f"Not estimable: {r['error']} (empty terms: {r['dropped_empty_terms']}).", ""]
+        L = [f"### {title}", "", f"Rows {r['n']:,}, card clusters {r['G']}, treated card-stacks {r['treated_card_stacks']}"
+             + (f"; terms with no treated rows left out: {r['dropped_empty_terms']}" if r["dropped_empty_terms"] else "") + ".", "",
              "| Term | b (log count) | % | CR1 se | 95% (CR1) | score-bootstrap p |", "|---|---|---|---|---|---|"]
         for nm, x in r["terms"].items():
             sb = x.get("score_bootstrap", {}).get("p")
@@ -225,8 +239,11 @@ def main():
         x = out["ban_benchmark"]["ban_minus_add"]
         L.append(f"post_ban − post_add: {x['beta']:+.4f} (CR1 se {x['se_cr1']:.4f}).")
     (C.OUT / f"e25_volume_{day}.md").write_text("\n".join(L) + "\n", encoding="utf-8", newline="\n")
-    v = out["volume"]["terms"]["post_add"]
-    say(f"Volume post_add {v['beta']:+.4f} ({pct(v['beta'])}), score p {v['score_bootstrap']['p']:.4f}")
+    for sec in ("volume", "volume_exact_only", "market_control", "ban_benchmark"):
+        for nm, v in out[sec]["terms"].items():
+            if nm.startswith("post_"):
+                sb = v.get("score_bootstrap", {}).get("p")
+                say(f"{sec}: {nm} {v['beta']:+.4f} ({pct(v['beta'])})" + ("" if sb is None else f", score p {sb:.4f}"))
     say(f"Wrote results/phase_e/e25_volume_{day}.md and .json (commit both).")
 
 
