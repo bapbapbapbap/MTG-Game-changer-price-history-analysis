@@ -1,0 +1,614 @@
+{
+  "rule": "PREREG 19d, 25 (exploratory); DEVIATIONS clarifications 2026-12-14 (item 25, eBay group)",
+  "run_date": "2026-12-14",
+  "ebay_files": [
+    "weekly_sold_2026-12-06.csv",
+    "weekly_sold_2026-12-07.csv",
+    "weekly_sold_2026-12-08.csv"
+  ],
+  "horizons": {
+    "apr25": 17,
+    "feb26": 35,
+    "launch": 1,
+    "ban24": 11
+  },
+  "H": {
+    "add": 17,
+    "launch": 1,
+    "ban": 11
+  },
+  "cards_without_ebay_series": [],
+  "flag_19e": "positive control FAILED validation (19e)",
+  "volume": {
+    "n": 17530,
+    "G": 117,
+    "iters": 8,
+    "terms": {
+      "lead_add": {
+        "term": "lead_add",
+        "beta": 0.053465140360076956,
+        "se_cr1": 0.06970271580301722,
+        "ci95_cr1": [
+          -0.08314967331606787,
+          0.1900799540362218
+        ],
+        "clusters_with_term": 15
+      },
+      "post_add": {
+        "term": "post_add",
+        "beta": 0.03813832164818419,
+        "se_cr1": 0.08534450609791769,
+        "ci95_cr1": [
+          -0.12913383790151495,
+          0.20541048119788335
+        ],
+        "clusters_with_term": 15,
+        "score_bootstrap": {
+          "stat": 0.4502128804187934,
+          "p": 0.6680668066806681
+        }
+      }
+    },
+    "dropped_empty_terms": [],
+    "treated_card_stacks": {
+      "add": 15,
+      "launch": 0,
+      "ban": 0
+    }
+  },
+  "volume_exact_only": {
+    "n": 17530,
+    "G": 117,
+    "iters": 8,
+    "terms": {
+      "lead_add": {
+        "term": "lead_add",
+        "beta": 0.053465140360076956,
+        "se_cr1": 0.06970271580301722,
+        "ci95_cr1": [
+          -0.08314967331606787,
+          0.1900799540362218
+        ],
+        "clusters_with_term": 15
+      },
+      "post_add": {
+        "term": "post_add",
+        "beta": 0.03813832164818419,
+        "se_cr1": 0.08534450609791769,
+        "ci95_cr1": [
+          -0.12913383790151495,
+          0.20541048119788335
+        ],
+        "clusters_with_term": 15,
+        "score_bootstrap": {
+          "stat": 0.4502128804187934,
+          "p": 0.6771677167716772
+        }
+      }
+    },
+    "dropped_empty_terms": [],
+    "treated_card_stacks": {
+      "add": 15,
+      "launch": 0,
+      "ban": 0
+    },
+    "approx_cards_dropped": []
+  },
+  "market_control": {
+    "n": 17530,
+    "G": 117,
+    "iters": 8,
+    "terms": {
+      "lead_add": {
+        "term": "lead_add",
+        "beta": 0.02537586723076557,
+        "se_cr1": 0.0653207451288887,
+        "ci95_cr1": [
+          -0.10265044167503165,
+          0.1534021761365628
+        ],
+        "clusters_with_term": 15
+      },
+      "post_add": {
+        "term": "post_add",
+        "beta": 0.023709069568849273,
+        "se_cr1": 0.07984600355139612,
+        "ci95_cr1": [
+          -0.13278622293575928,
+          0.18020436207345783
+        ],
+        "clusters_with_term": 15,
+        "score_bootstrap": {
+          "stat": 0.3001370912410613,
+          "p": 0.7833783378337834
+        }
+      },
+      "log_market": {
+        "term": "log_market",
+        "beta": 0.5085934180204958,
+        "se_cr1": 0.08323130032513129,
+        "ci95_cr1": [
+          0.34546306571005025,
+          0.6717237703309414
+        ],
+        "clusters_with_term": 117
+      }
+    },
+    "dropped_empty_terms": [],
+    "treated_card_stacks": {
+      "add": 15,
+      "launch": 0,
+      "ban": 0
+    },
+    "weeks_with_market": 17530
+  },
+  "ban_benchmark": {
+    "n": 30067,
+    "G": 159,
+    "iters": 8,
+    "terms": {
+      "lead_add": {
+        "term": "lead_add",
+        "beta": 0.05346514036007731,
+        "se_cr1": 0.06962348885354852,
+        "ci95_cr1": [
+          -0.08299439134727905,
+          0.1899246720674337
+        ],
+        "clusters_with_term": 15
+      },
+      "post_add": {
+        "term": "post_add",
+        "beta": 0.03813832164818431,
+        "se_cr1": 0.08524750005168044,
+        "ci95_cr1": [
+          -0.1289437095431075,
+          0.20522035283947612
+        ],
+        "clusters_with_term": 15,
+        "score_bootstrap": {
+          "stat": 0.4507251930551521,
+          "p": 0.6712671267126713
+        }
+      },
+      "lead_launch": {
+        "term": "lead_launch",
+        "beta": 0.06354610814337734,
+        "se_cr1": 0.04938779024944299,
+        "ci95_cr1": [
+          -0.033252182785081935,
+          0.16034439907183662
+        ],
+        "clusters_with_term": 38
+      },
+      "post_launch": {
+        "term": "post_launch",
+        "beta": 0.15631512431672964,
+        "se_cr1": 0.11111523499175482,
+        "ci95_cr1": [
+          -0.06146673611865011,
+          0.3740969847521094
+        ],
+        "clusters_with_term": 38,
+        "score_bootstrap": {
+          "stat": 1.4532544993778087,
+          "p": 0.14641464146414643
+        }
+      },
+      "lead_ban": {
+        "term": "lead_ban",
+        "beta": 0.1036624685035798,
+        "se_cr1": 0.07937590208274461,
+        "ci95_cr1": [
+          -0.05191144204612466,
+          0.2592363790532842
+        ],
+        "clusters_with_term": 4
+      },
+      "post_ban": {
+        "term": "post_ban",
+        "beta": -0.06965745061383416,
+        "se_cr1": 0.17361731271473194,
+        "ci95_cr1": [
+          -0.40994113331145104,
+          0.2706262320837827
+        ],
+        "clusters_with_term": 4,
+        "score_bootstrap": {
+          "stat": -0.3998001841939222,
+          "p": 0.7171717171717171
+        }
+      }
+    },
+    "dropped_empty_terms": [],
+    "treated_card_stacks": {
+      "add": 15,
+      "launch": 38,
+      "ban": 4
+    },
+    "ban_minus_add": {
+      "beta": -0.10779577226201847,
+      "se_cr1": 0.1919083835155244
+    }
+  },
+  "sample_log": [
+    {
+      "unit": "apr25",
+      "card": "Aura Shards",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "apr25",
+      "card": "Consecrated Sphinx",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "apr25",
+      "card": "Crop Rotation",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "apr25",
+      "card": "Deflecting Swat",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "apr25",
+      "card": "Field of the Dead",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "apr25",
+      "card": "Food Chain",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "apr25",
+      "card": "Gamble",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "apr25",
+      "card": "Humility",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "apr25",
+      "card": "Intuition",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "apr25",
+      "card": "Mishra's Workshop",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "apr25",
+      "card": "Narset, Parter of Veils",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "apr25",
+      "card": "Natural Order",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "apr25",
+      "card": "Necropotence",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "apr25",
+      "card": "Notion Thief",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "apr25",
+      "card": "Orcish Bowmasters",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "apr25",
+      "card": "Seedborn Muse",
+      "role": "treated",
+      "fate": "supply_overlaps_event_or_lead"
+    },
+    {
+      "unit": "apr25",
+      "card": "Teferi's Protection",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "apr25",
+      "card": "Worldly Tutor",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "feb26",
+      "card": "Farewell",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Ad Nauseam",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Ancient Tomb",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Bolas's Citadel",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Chrome Mox",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Cyclonic Rift",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Demonic Tutor",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Drannith Magistrate",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Enlightened Tutor",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Expropriate",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Fierce Guardianship",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Force of Will",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Gaea's Cradle",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Glacial Chasm",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Grand Arbiter Augustin IV",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Grim Monolith",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Imperial Seal",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Jeska's Will",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Jin-Gitaxias, Core Augur",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Kinnan, Bonder Prodigy",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Lion's Eye Diamond",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Mana Vault",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Mox Diamond",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Mystical Tutor",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Opposition Agent",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Rhystic Study",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Serra's Sanctum",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Smothering Tithe",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Survival of the Fittest",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Tergrid, God of Fright // Tergrid's Lantern",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Thassa's Oracle",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "The One Ring",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "The Tabernacle at Pendrell Vale",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Trinisphere",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Trouble in Pairs",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Underworld Breach",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Urza, Lord High Artificer",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Vampiric Tutor",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Vorinclex, Voice of Hunger",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Winota, Joiner of Forces",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "launch",
+      "card": "Yuriko, the Tiger's Shadow",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "ban24",
+      "card": "Mana Crypt",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "ban24",
+      "card": "Jeweled Lotus",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "ban24",
+      "card": "Dockside Extortionist",
+      "role": "treated",
+      "fate": "in"
+    },
+    {
+      "unit": "ban24",
+      "card": "Nadu, Winged Wisdom",
+      "role": "treated",
+      "fate": "in"
+    }
+  ]
+}

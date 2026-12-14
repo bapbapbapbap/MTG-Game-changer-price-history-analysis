@@ -291,3 +291,15 @@ One entry per deviation: date · what changed · why · whether any outcome had 
      the addition stacks of (1) and the launch stack (1-week horizon), one Lead/Post pair per event type; reported:
      each Post term and post_ban − post_add with its CR1 se. The banned cards are outside the reveal-date table, so
      their supply intervals are unknown and none is applied (limitation).
+- **Clarifications, no change · 2026-12-14 · item 25, event group (`analysis/e25_events.py`).** Written before the
+  script ran on real data. Outcomes seen: everything through robustness, the eBay group, and model (a)'s addition lags
+  past H_add (in confirmatory_2026-12-14.json, written by confirm.py; not looked at term by term before this entry).
+  1. *Launch short window:* the launch stack alone, 13b windows (horizon 1 week), model (b) without moderators.
+  2. *Paths beyond H_dir:* additions from model (a) as already run (no new fit). Removals: model (a)'s removal windows
+     end at H_rem = 6, so the removal path is refitted with post-windows not cut at the next list event (robustness
+     reading 2), lags to week 51 at most.
+  3. *Unban-to-list cards:* every `unban_to_gc` event dated on a primary stack's event (2025-04-22, 2026-02-09), as
+     one treated group against each stack's clean donors; Lead, Post (k < min(H_add = 17, H_c)), Play60. Their
+     pre-window prices are banned-card prices: the estimate is legality and label together (item 11).
+  4. *Lutri / Biorhythm:* each card alone as the treated card in the February stack, same model as 3; the difference
+     of the two Post estimates with an independence-based CR1 se; one pair, descriptive (item 11).
