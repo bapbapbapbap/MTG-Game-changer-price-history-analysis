@@ -148,6 +148,9 @@ def study_cards():
         names += [r["card"] for r in csv.DictReader(fh) if r["change"] != "unban_not_gc"]
     for f in sorted((REPO / "prereg/coverage").glob("donor_draw_batch*_*.txt")):
         names += [l.strip() for l in f.read_text(encoding="utf-8").splitlines() if l.strip()]
+    # item 25 bucket-mates (exploratory GC x reprint model); appended last, so earlier cards keep their order
+    for f in sorted((REPO / "prereg/coverage").glob("reprint_mates_*.txt")):
+        names += [l.strip() for l in f.read_text(encoding="utf-8").splitlines() if l.strip()]
     return list(dict.fromkeys(names))
 
 

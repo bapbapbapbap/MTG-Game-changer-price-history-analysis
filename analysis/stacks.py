@@ -51,7 +51,7 @@ class Data:
     """Everything a phase E model reads, loaded once."""
 
     def __init__(self, gc=True, donors=True, supply_definition="primary", play60_days=28, play60_early=False,
-                 say=print):
+                 say=print, extra_tags=()):
         st2 = json.loads(STEP2.read_text(encoding="utf-8"))
         self.F, self.C = st2["F_log"], st2["C_log"]
         self.donor_seg = {r["card"]: r["segment"] for r in P.read_csv(DRAW)}
@@ -72,6 +72,13 @@ class Data:
             if not ds:
                 sys.exit("No data/derived/goldfish/donors_batch*/series_*.csv. Run this on the laptop copy.")
             series += ds
+        for tag in extra_tags:                  # item 25 extra card sets (e.g. reprint_mates); none in confirmatory runs
+            mf = COV / f"scryfall_map_{tag}.csv"
+            xs = sorted((GOLD / tag).glob("series_*.csv"))
+            if not mf.exists() or not xs:
+                sys.exit(f"Extra card set `{tag}`: need {mf.relative_to(P.REPO)} and data/derived/goldfish/{tag}/series_*.csv.")
+            maps += P.read_csv(mf)
+            series += xs
         self.series = series
         self.panel, self.panel_log = P.panel_printings(maps)
         self.urls = sorted(self.panel)

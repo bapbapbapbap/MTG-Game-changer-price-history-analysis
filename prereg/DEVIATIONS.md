@@ -316,3 +316,39 @@ One entry per deviation: date · what changed · why · whether any outcome had 
      frame, each restricted to cards first printed before 2023-02-11; windows 2023-02-11..2025-02-10 and
      2025-02-11..2026-12-05; events per 100 card-years by product bucket (Secret Lair/box, Commander precon, Masters,
      boosters, promo, masterpiece, other). Descriptive, no test.
+- **Clarifications, no change · 2026-12-14 · item 25, Game Changer × reprint interaction (`analysis/e25_reprint_buckets.py`,
+  `analysis/e25_reprint.py`, `scrapers/mtgjson_sets.py`).** Written before any of the three ran on real data; no pack-odds
+  table, bucket-mate list or estimate existed. Outcomes seen: everything through the item 25 descriptive group (which
+  counted Game Changer reprints by product type; no reprint estimate). Exploratory throughout.
+  1. *Treated events:* `primary` supply events (`reveal_events_2026-12-06.csv`) of ever-listed Game Changers revealed on
+     or after the launch and by the data end while the card is on the list (timeline.csv: last change on or before the
+     reveal is add_launch, add or unban_to_gc). Ever-listed cards reprinted while off the list are neither treated nor
+     controls (named in the output).
+  2. *Pack odds (design 3; "product × booster type × pack-odds buckets"):* MTGJSON v5 booster data (per-sheet card weights;
+     Hughes 2022's odds_i). Files: each treated event's set, its parent set, sets whose parent is either, and sets named
+     in a saved booster's `sourceSetCodes`; token and memorabilia sets skipped. Expected copies of card c per booster of
+     type b, by finish = Σ_configs (weight / total) × Σ_sheets count × (weight of c / sheet total weight), sheets split
+     by `foil`; uuids of one Scryfall printing count once per sheet (max weight); summed over c's printings in the files.
+  3. *Bucket:* product (event sets + release date) × c's MTGJSON rarities in those sets × the vector of expected copies over
+     every (set file, booster type, finish), equal to 12 significant digits. Equal copies in every booster type means the
+     unknown print runs cancel within the bucket (design 3). A card in no booster sheet has no odds: a treated event of
+     that kind forms no stack, and such cards are not controls. Copies sold through preconstructed decks or other
+     non-booster channels are not in MTGJSON booster data and are not counted (limitation).
+  4. *Samples:* controls = donor-frame cards (13e frame file; never listed) with a `primary` event in the same bucket.
+     Every card is aligned on its own reveal date (design 3); its own reprint's supply interval is exempt from 13b (as
+     19e). Treated card-stacks: 13b and a pre-price; controls: 13b + 13f (as donors). Bucket-mates with no Goldfish
+     series are collected with the existing scrapers (goldfish.py and map_scryfall.py, tag `reprint_mates`) and added to
+     the MTGTop8 card search for Play60 (`study_cards` reads `reprint_mates_*.txt`; `cards` and `decks` rerun on the same
+     run ids, saved pages reused). Existing cards' Play60 can change only if a mate's top-8 deck was missing from the deck
+     index (Play60 `n_added`); the Data summary line prints it. Cards already scraped are reused, not refetched.
+  5. *Model:* one stack per treated event; a bucket's controls repeat across its stacks (Cengiz et al. 2019). Week k counts
+     from each card's own reveal; cells k × segment within stack. Model (b) without moderators: printing × stack and
+     k × stack × segment effects, Treat × Lead (k −9..−1), Treat × Post (every post-window week), Play60; CR1 by card, WCR
+     p and 95% interval (estimate.Fit; seed labels `e25_reprint*`). Post estimates Game Changer status × reprint, not the
+     main effect. Also post − lead, and an event path k −9..12 (weeks no treated card reaches left out; CR1 se).
+  6. *Sensitivities, fixed now:* (i) post-windows not cut at the next list event (as robustness reading 2); (ii) controls
+     limited to prior paper printing count (distinct earlier sets, memorabilia excluded) within [0.5×, 2×] of the stack's
+     treated card (design 3: "also match on prior printing count"). A coarser bucket (product × rarity, odds ignored) was
+     considered and not run: it would need about 150 more cards collected for no prereg analysis.
+  7. *Inference:* few treated clusters make WCR p-values unreliable (MacKinnon & Webb 2017); estimates are reported as
+     descriptive with treated and control counts per stack.
