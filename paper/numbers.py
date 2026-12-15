@@ -1,0 +1,181 @@
+"""Keeps paper/draft.md tied to results/phase_e/*.json. No prices are read.
+
+  python paper/numbers.py           check: every table and every listed prose number matches the results files
+  python paper/numbers.py --write   rebuild the tables between <!-- table:NAME --> and <!-- /table --> first
+
+Percentages are exp(b) - 1. Exit code 1 if anything is missing.
+"""
+import json
+import math
+import re
+import sys
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent
+RES, DRAFT = REPO / "results/phase_e", REPO / "paper/draft.md"
+
+
+def load(n):
+    return json.loads((RES / n).read_text(encoding="utf-8"))
+
+
+def m(s):
+    return s.replace("-", "−")
+
+
+def pc(b, d=1):
+    return m(f"{100 * (math.exp(b) - 1):+.{d}f}%")
+
+
+def iv(ci):
+    return f"{pc(ci[0])} to {pc(ci[1])}"
+
+
+def lo(b, d=3):
+    return m(f"{b:+.{d}f}")
+
+
+def pv(p):
+    return "<.001" if p < 0.001 else f"{p:.3f}"
+
+
+CF, RB, PL = load("confirmatory_2026-12-14.json"), load("robustness_2026-12-14.json"), load("placebo_power_2026-12-14.json")
+E4, PCN = load("e4_2026-12-14.json"), load("positive_control_2026-12-13.json")
+EV = load("e25_events_2026-12-14.json")
+E2, DS, VO = load("pc_e2_2026-12-13.json"), load("e25_descriptive_2026-12-14.json"), load("e25_volume_2026-12-14.json")
+RP, PC = load("e25_reprint_2026-12-15.json"), load("e25_pricecharting_2026-12-15.json")
+B, C2, H4 = CF["model_b"]["terms"], CF["model_c2"]["terms"], CF["model_c"]["H4a"]
+D = CF["delta"]
+
+
+def t_main():
+    L = ["| Question | Test | Estimate | 95% interval | p | Result |", "|---|---|---|---|---|---|"]
+    h1 = CF["model_b"]["H1"]
+    L.append(f"| Any effect in the short window? | H1, joint test of {h1['q']} terms | | | {pv(h1['p'])} | Not rejected |")
+    L.append("| Does the effect vary by card? | H2, 11 moderator terms | | | " +
+             f"{pv(min(v['p_bh'] for v in CF['H2_BH'].values()))} (smallest adjusted) | None rejected |")
+    a, r, l = B["post_add"], B["post_rem"], C2["treat_x_listed"]
+    L.append(f"| Addition, weeks 0–16 | H3, below +Δ | {pc(a['beta'])} | {iv(a['ci95'])} | {pv(CF['model_b']['H3_p_less']['delta'])} | Supported |")
+    L.append(f"| Removal, weeks 0–5 | Estimate only | {pc(r['beta'])} | {iv(r['ci95'])} | {pv(r['p_two'])} | |")
+    L.append(f"| Added then removed, net | H4a, equals 0 | {pc(H4['beta'])} | {iv(H4['ci95'])} | {pv(H4['p_two'])} | Not rejected |")
+    t = CF["model_c"]["H4b_TOST"]["delta"]
+    L.append(f"| | H4b, inside ±Δ | | {iv(H4['ci90'])} (90%) | {pv(max(t['p_upper'], t['p_lower']))} | Supported |")
+    L.append(f"| Whole time on the list | H6a, equals 0 | {pc(l['beta'])} | {iv(l['ci95'])} | {pv(l['p_two'])} | Not rejected |")
+    L.append(f"| | H6b, below +Δ | | | {pv(CF['model_c2']['H6b_p_less']['delta'])} | Supported |")
+    return L
+
+
+def t_placebo():
+    L = ["| Window | Estimate | Fake dates | Mean at fake dates | Estimate − mean | Share of fake dates as extreme | MDE ÷ Δ |",
+         "|---|---|---|---|---|---|---|"]
+    for nm, real, pl, up in (("Addition, weeks 0–16", B["post_add"]["beta"], PL["short"]["add"], True),
+                             ("Removal, weeks 0–5", B["post_rem"]["beta"], PL["short"]["rem"], False),
+                             ("Whole time on the list", C2["treat_x_listed"]["beta"], PL["h6"], True)):
+        est = [r["beta"] for r in pl["dates"] if "beta" in r]
+        sh = sum((e >= real) if up else (e <= real) for e in est) / len(est)
+        L.append(f"| {nm} | {pc(real)} | {len(est)} | {pc(pl['mean'])} | {pc(real - pl['mean'])} | {sh:.2f} | {pl['mde_over_delta']:.2f} |")
+    return L
+
+
+NAMES = {"base": "As registered", "oct_ref_cut": "October baseline cut to weeks after April 22", "no_next_list_cut": "Post-windows not cut at the next list update",
+         "every_printing": "Every printing counts as a supply event", "plain_literal": "Plain printings only, literal", "plain_regular": "Plain printings only, regular frames kept",
+         "unweighted": "Unweighted", "wing": "Wing et al. stacked weights", "pooled_segment": "One pooled market segment", "play60_dropped": "Without Play60",
+         "play60_8wk": "Play60 over 8 weeks", "last_point": "Last daily price of the week", "min80": "Printings with ≥ 80% of weeks", "drop_sway": "Without Sway of the Stars",
+         "h4_no_short": "H4 without two short listings", "launch_added": "Launch stack added", "h6_no_launch": "H6 without the launch cohort"}
+
+
+def t_robust():
+    L = ["| Run | Addition | p(< Δ) | Added then removed | Inside ±Δ | On the list | p(= 0) | p(< Δ) |", "|---|---|---|---|---|---|---|---|"]
+    for k, v in RB["variants"].items():
+        b, c, h = v.get("b"), v.get("c"), v.get("h6")
+        L.append(f"| {NAMES[k]} | " + (f"{pc(b['post_add']['beta'])} | {pv(b['post_add']['p_less_delta'])} | " if b else "— | — | ") +
+                 (f"{pc(c['net']['beta'])} | {'yes' if c['net']['tost_delta']['equivalent'] else 'no'} | " if c else "— | — | ") +
+                 (f"{pc(h['listed']['beta'])} | {pv(h['listed']['p_two'])} | {pv(h['listed']['p_less_delta'])} |" if h else "— | — | — |"))
+    return L
+
+
+TABLES = {"main": t_main, "placebo": t_placebo, "robustness": t_robust}
+
+
+def prose():
+    """(what it is, the text the draft must contain)."""
+    rem, add = PL["short"]["rem"], PL["short"]["add"]
+    late = [v for k, v in EV["rem_path_no_next_list_cut"]["terms"].items() if int(k.split("_k")[1]) >= 10]
+    A, perm, rr = CF["model_a"]["terms"], RB["permutation"], RB["rr"]["add"]["mbar"]
+    def year(y):
+        x = [q["beta"] for q in PL["short"]["rem"]["dates"] if q["date"].startswith(y) and "beta" in q]
+        return pc(sum(x) / len(x))
+
+    pr = lambda p, d=2: f"p = {p:.{d}f}"
+    e2pl = E2["baseline"]["post_minus_lead"]
+    ch, un, vo = DS["cheapest"]["h6"], EV["unban"]["post"], VO["ban_benchmark"]["terms"]
+    out, me, rp, ls = PC["outlier"], PC["measurement"]["all"], RP["main"]["post_minus_lead"], EV["launch_short"]
+    return [
+        ("E2 post-lead", pc(e2pl["beta"])), ("E2 post-lead 95%", iv(e2pl["ci95"])),
+        ("E4 trend", pc(E4["trend"]["with_trends"]["beta"])), ("E4 trend p", pr(E4["trend"]["with_trends"]["p_two"])),
+        ("launch week", pc(ls["post"]["beta"])), ("launch lead", pc(ls["lead"]["beta"])), ("launch p", pr(ls["post"]["p_two"])),
+        ("cheapest", pc(ch["cheapest"]["beta"])), ("cheapest p", pr(ch["cheapest"]["p_two"], 3)), ("all, no moderators", pc(ch["all_printings"]["beta"])),
+        ("unban", pc(un["beta"], 0)), ("unban p", pr(un["p_two"], 3)),
+        ("volume", pc(vo["post_add"]["beta"])), ("volume p", pr(vo["post_add"]["score_bootstrap"]["p"])), ("ban volume", pc(vo["post_ban"]["beta"])),
+        ("outlier", pc(out["all"]["beta"])), ("outlier p", pr(out["all"]["p_two"])), ("outlier 95%", iv(out["all"]["ci95"])),
+        ("outlier sales", f"{out['all']['sales']} recorded sales"), ("outlier own", pc(out["gc_only"]["beta"])), ("outlier own p", pr(out["gc_only"]["p_two"])),
+        ("reprint", pc(rp["beta"])), ("reprint p", pr(rp["p_two"])),
+        ("goldfish gap", f"{-100 * (math.exp(me['mean_log_pc_minus_gf']) - 1):.1f}% below"), ("slope", f"slope {me['slope']['beta']:.2f}"),
+        ("slope 95%", "{:.2f} to {:.2f}".format(*me["slope"]["ci95_cr1"])),
+        ("Δ", f"Δ = {D}"), ("Δ up", pc(D)), ("Δ down", pc(-D)),
+        ("H3 estimate", pc(B["post_add"]["beta"])), ("H3 95%", iv(B["post_add"]["ci95"])), ("H3 90% upper", pc(B["post_add"]["ci90"][1])),
+        ("H3 at half Δ", f"p = {CF['model_b']['H3_p_less']['half_delta']:.3f}"),
+        ("removal", pc(B["post_rem"]["beta"])), ("removal 95%", iv(B["post_rem"]["ci95"])),
+        ("H4", pc(H4["beta"])), ("H4 90%", iv(H4["ci90"])),
+        ("H6", pc(C2["treat_x_listed"]["beta"])), ("H6 95%", iv(C2["treat_x_listed"]["ci95"])), ("H6 p", f"p = {C2['treat_x_listed']['p_two']:.3f}"),
+        ("H6b half Δ", f"p = {CF['model_c2']['H6b_p_less']['half_delta']:.2f}"),
+        ("H1 p", f"p = {CF['model_b']['H1']['p']:.3f}"),
+        ("placebo add", pc(add["mean"])), ("placebo rem", pc(rem["mean"])), ("placebo H6", pc(PL["h6"]["mean"])),
+        ("MDE rem", pc(rem["mde"])), ("fake removals 2023", year("2023")), ("fake removals 2024", year("2024")),
+        ("leads add p", f"p = {CF['model_a']['joint_leads']['add']['p']:.2f}"), ("leads rem p", f"p = {CF['model_a']['joint_leads']['rem']['p']:.2f}"),
+        ("rem wk -8", pc(A["rem_k-8"]["beta"])), ("rem wk -7", pc(A["rem_k-7"]["beta"])),
+        ("without Sway", pc(RB["variants"]["drop_sway"]["b"]["post_rem"]["beta"])),
+        ("late path low", pc(min(v["beta"] for v in late), 0)), ("late path high", pc(max(v["beta"] for v in late), 0)),
+        ("positive control", pc(PCN["beta_pc"])), ("positive control 95%", iv(PCN["ci95"])),
+        ("perm H6 RL", f"p = {perm['h6']['segments']['RL']['p_perm_two']:.3f}"),
+        ("perm H6 nonRL", f"p = {perm['h6']['segments']['nonRL']['p_perm_two']:.3f}"),
+        ("RR 0.5", iv(rr["0.5"]["robust_ci95"])), ("RR 1", iv(rr["1.0"]["robust_ci95"])),
+        ("launch added", pc(RB["variants"]["launch_added"]["b"]["post_add"]["beta"])),
+        ("launch added p", f"p = {RB['variants']['launch_added']['b']['post_add']['p_two']:.3f}"),
+        ("rows b", f"{CF['model_b']['n']:,}"), ("rows c", f"{CF['model_c']['n']:,}"), ("rows c2", f"{CF['model_c2']['n']:,}"),
+    ]
+
+
+def main():
+    s = DRAFT.read_text(encoding="utf-8")
+    bad = 0
+    for nm, fn in TABLES.items():
+        rx = re.compile(rf"(<!-- table:{nm} -->\n)((?:(?!<!--).)*?)(\n<!-- /table -->)", re.S)
+        x = rx.search(s)
+        if not x:
+            print(f"MISSING table marker {nm}")
+            bad += 1
+            continue
+        want = "\n".join(fn())
+        if x.group(2) != want:
+            if "--write" in sys.argv:
+                s = s[:x.start(2)] + want + s[x.end(2):]
+                print(f"rebuilt table {nm}")
+            else:
+                print(f"STALE table {nm}")
+                bad += 1
+    if "--write" in sys.argv:
+        DRAFT.write_text(s, encoding="utf-8", newline="\n")
+    text = re.sub(r"<!-- table:.*?<!-- /table -->", "", s, flags=re.S)
+    text = re.sub(r"\s+", " ", text)
+    checks = prose()
+    for what, want in checks:
+        if want not in text:
+            print(f"NOT IN PROSE  {what}: {want}")
+            bad += 1
+    print(f"{len(TABLES)} tables, {len(checks)} prose numbers; {bad} problem(s).")
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == "__main__":
+    main()

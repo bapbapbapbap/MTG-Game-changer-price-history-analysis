@@ -24,7 +24,7 @@ Every preregistered analysis (items 19e, 21, H1–H6, 24) and every item 25 expl
 - Events (`e25_events_2026-12-14`): launch short window +3.7% (p 0.26); addition path past H flat (−4…0%), but
   from week 17 it is one card (Farewell); removal path without the next-list cut falls to about −20% by week 10 and
   −19 to −29% after (8 cards; pointwise p between 0.004 and 0.07, above 0.05 in weeks 23, 25, 29 and 31), while fake removal
-  dates on the same cards average −0.161 (item 21); unban-to-list +466%
+  dates on the same cards average −0.161 (item 21; 2023 dates about −0.25, 2024 dates −0.029, so this doesn't settle it; E5 tests it); unban-to-list +466%
   (p 0.009, 6 cards); Lutri vs Biorhythm one pair, uninformative.
 - Descriptive (`e25_descriptive_2026-12-14`): cheapest printing (c2) listed +17.7% (p 0.018) vs all printings +11.4%;
   Game Changer reprints shifted from Masters (13.7 → 0 per 100 card-years) to Masterpiece / Secret Lair / Eternal after
