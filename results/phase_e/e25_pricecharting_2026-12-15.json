@@ -5,104 +5,104 @@
   "flag_19e": "positive control FAILED validation (19e)",
   "measurement": {
     "all": {
-      "pairs": 6486,
-      "printings": 250,
-      "cards": 50,
-      "mean_log_pc_minus_gf": -0.14130635774776049,
-      "median_log_pc_minus_gf": -0.11025604841402825,
-      "median_abs_log_diff": 0.15630518826356798,
-      "within_printing_corr": 0.3942013829142527,
+      "pairs": 8419,
+      "printings": 322,
+      "cards": 65,
+      "mean_log_pc_minus_gf": -0.15170447603584825,
+      "median_log_pc_minus_gf": -0.11256109167523176,
+      "median_abs_log_diff": 0.1601731333592873,
+      "within_printing_corr": 0.3444923724405211,
       "slope": {
-        "beta": 0.6010066933523589,
-        "se_cr1": 0.042520620455634386,
+        "beta": 0.501182914157672,
+        "se_cr1": 0.10622069483575514,
         "ci95_cr1": [
-          0.5176678080016519,
-          0.6843455787030659
+          0.29299417622460605,
+          0.709371652090738
         ],
-        "n": 6486,
-        "G": 50
+        "n": 8419,
+        "G": 65
       }
     },
     "ebay": {
-      "pairs": 4608,
-      "printings": 249,
-      "cards": 50,
-      "mean_log_pc_minus_gf": -0.15379558778359503,
-      "median_log_pc_minus_gf": -0.13732126305355763,
-      "median_abs_log_diff": 0.19763325571713253,
-      "within_printing_corr": 0.3836966106541934,
+      "pairs": 5824,
+      "printings": 321,
+      "cards": 65,
+      "mean_log_pc_minus_gf": -0.16569401422245944,
+      "median_log_pc_minus_gf": -0.14617852834551348,
+      "median_abs_log_diff": 0.21216543870330473,
+      "within_printing_corr": 0.36995248895538396,
       "slope": {
-        "beta": 0.5986131221245048,
-        "se_cr1": 0.04524783269572609,
+        "beta": 0.5483189210433331,
+        "se_cr1": 0.06351939978153584,
         "ci95_cr1": [
-          0.5099289989628587,
-          0.6872972452861509
+          0.42382318416991505,
+          0.6728146579167512
         ],
-        "n": 4608,
-        "G": 50
+        "n": 5824,
+        "G": 65
       }
     },
     "tcgplayer": {
-      "pairs": 2787,
-      "printings": 218,
-      "cards": 50,
-      "mean_log_pc_minus_gf": -0.10925412841696598,
-      "median_log_pc_minus_gf": -0.0852031839940075,
-      "median_abs_log_diff": 0.11201663613561985,
-      "within_printing_corr": 0.23818706690025324,
+      "pairs": 3758,
+      "printings": 287,
+      "cards": 65,
+      "mean_log_pc_minus_gf": -0.11778663309777977,
+      "median_log_pc_minus_gf": -0.08340117880784503,
+      "median_abs_log_diff": 0.11024416138050963,
+      "within_printing_corr": 0.1419620757376195,
       "slope": {
-        "beta": 0.4249235420501431,
-        "se_cr1": 0.0977082205575411,
+        "beta": 0.2366135731471023,
+        "se_cr1": 0.18867785619543634,
         "ci95_cr1": [
-          0.23341894725330262,
-          0.6164281368469836
+          -0.1331882325931299,
+          0.6064153788873345
         ],
-        "n": 2787,
-        "G": 50
+        "n": 3758,
+        "G": 65
       }
     }
   },
   "outlier": {
     "sales_by_group_period": {
-      "donor_after": 55,
-      "donor_before": 16,
-      "gc_after": 179,
-      "gc_before": 61
+      "donor_after": 73,
+      "donor_before": 19,
+      "gc_after": 189,
+      "gc_before": 76
     },
-    "units": 105,
+    "units": 129,
     "cards": {
-      "gc": 19,
-      "donor": 8
+      "gc": 21,
+      "donor": 13
     },
     "all": {
       "term": "listed",
-      "beta": 0.21356644450837528,
-      "se_cr1": 0.1304466945975095,
-      "p_two": 0.254025402540254,
-      "clusters_with_term": 15,
+      "beta": 0.19049256265701045,
+      "se_cr1": 0.10631032419376372,
+      "p_two": 0.1861186118611861,
+      "clusters_with_term": 16,
       "ci95": [
-        -0.12645184143068994,
-        0.7407930840415374
+        -0.07793939390397352,
+        0.6042178437698387
       ],
-      "n": 311,
-      "G": 27,
-      "sales": 311,
-      "listed_sales": 148
+      "n": 357,
+      "G": 34,
+      "sales": 357,
+      "listed_sales": 158
     },
     "gc_only": {
       "term": "listed",
-      "beta": 0.06648047899612573,
-      "se_cr1": 0.11647585123038436,
-      "p_two": 0.6582658265826583,
-      "clusters_with_term": 15,
+      "beta": 0.04445223476763967,
+      "se_cr1": 0.09462818157812557,
+      "p_two": 0.6731673167316732,
+      "clusters_with_term": 16,
       "ci95": [
-        -0.23011413661254015,
-        0.7697647358669142
+        -0.19722014496219398,
+        0.6188492839473865
       ],
-      "n": 240,
-      "G": 19,
-      "sales": 240,
-      "listed_sales": 148
+      "n": 265,
+      "G": 21,
+      "sales": 265,
+      "listed_sales": 158
     }
   }
 }
