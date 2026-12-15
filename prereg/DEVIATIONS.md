@@ -398,3 +398,28 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   data end, so in H6 both donors stay controls through their own lead window (from 2026-10-12; at most the last 8 weeks of
   data). Run as frozen. Any anticipation in their prices would bias the listed-period estimate toward a smaller effect if
   they rose. Found on 2026-12-15, after all phase E results had been seen; checked in E5 part 3.
+- **Exploratory addition E5 · 2026-12-15 · removal path and H6 donor checks.** Plan committed before any code for it was
+  written or run. Outcomes seen: every phase E result (19e, E1–E4, 21, H1–H4, H6, 24, 25). Why: (i) the removal path
+  without the next-list cut (item 25) sits at −19 to −29% from week 10, the largest negative number in the study, but
+  fake removal dates on the same cards average −0.161 at the 6-week horizon (item 21), no placebo exists for the long
+  window, and the removal leads fall by 0.172 between weeks −8 and −7, before the announcement; (ii) two donors joined
+  the list on 2026-12-14 (disclosure above). All fits: WLS, effects, weights and CR1 as frozen; no moderators.
+  1. *Leave one removal card out.* (a) Model (b) without moderators on the primary stacks: Post_rem (k < min(6, H_c)) and
+     Lead_rem with all removal cards, then without each in turn. (b) Model (a), same samples: the lead step
+     β(−7) − β(−8). (c) Per removal card, the number of entering printings observed in week −8, in week −7, and in both.
+     Estimates with CR1 se; no tests.
+  2. *Long removal window against placebos.* Late = weeks 8–51. Model: Lead, Early (weeks 0–7), Late, Play60; treated =
+     the October removal cards that enter model (b); donors clean in the stack; post-windows not cut at the next list
+     event (24). Reported: Late and Late − Lead with WCR p and 95% interval.
+     (a) *Fake dates:* the same model and cards at fake dates every 4 weeks from 2023-01-03 to the last date whose 52-week
+     window ends before 2024-12-10 (item 21's rule at this horizon), with item 21's data (MTGTop8 early span). Reported:
+     every estimate, the number of treated cards with a week in the late window, mean, SD, and the share of placebo
+     estimates at or below the real one. The fake windows overlap heavily, so the share is descriptive.
+     (b) *Donor permutation:* each nonRL donor clean in the October stack, with a week in the late window, alone as the
+     treated card (real treated cards removed); each real removal card alone the same way. Statistic: mean of the real
+     cards' single-card estimates; null: 9,999 random same-size donor subsets without replacement; two-sided p = share
+     with |mean| ≥ |real mean|; seed estimate.seed_for("e5_permutation"). Done for Late and for Late − Lead.
+  3. *H6 and the two newly listed donors.* Model (c2) with its moderators, (a) as frozen (must reproduce the confirmatory
+     estimate), (b) Tainted Pact's and Gemstone Caverns' weeks cut at the day before their own lead window (ending
+     2026-10-11), (c) both donors dropped. Treat × Listed with WCR p, 90% interval and p(< Δ).
+  Exploratory; no confirmatory test, verdict or rule changes on its basis, and it is reported whatever it shows.
