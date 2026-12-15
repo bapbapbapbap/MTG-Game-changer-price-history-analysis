@@ -385,3 +385,9 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   maps to the card's only printing in the matching set (judge gifts: its only judge-gift printing), and is ambiguous if
   there are several; (c) a leading "the-" is ignored on both sides. No other set-name aliases are added (no rule gives
   them); those products stay unmatched and listed. Both runs are reported; v1 is the as-run result.
+- **Deviation · 2026-12-15 (2) · item 25, PriceCharting judge-gift map (`scrapers/pricecharting.py`).** *Outcomes seen:*
+  yes — v2 results (`e25_pricecharting_2026-12-15.md` as committed in 69159e5, kept as `_v2`). *Reason:* PriceCharting
+  numbers judge gifts by the original set's collector number (judge foil Gaea's Cradle = 321), Scryfall by the judge
+  set's own (jgp #3), so judge gifts with a number never matched — including the design's motivating example
+  (`docs/design.md`). Found from product URLs, not prices. *Change:* a judge-gift product whose number matches no
+  printing maps to the card's only judge-gift printing; with several, it stays unmatched. v1, v2 and v3 are all reported.

@@ -119,7 +119,9 @@ def match(setslug, number, prs):
     hit = [r for r in same_set if num(r["collector_number"]) == n]
     if not hit:
         hit = [r for r in judge if num(r["collector_number"]) == n]
-    return hit
+    if not hit and len({(r["set"], r["collector_number"]) for r in judge}) == 1:
+        hit = judge                                 # DEVIATIONS 2026-12-15 (2): PriceCharting numbers judge gifts by
+    return hit                                      # the original set's collector number; take the only judge gift
 
 
 def sales(page):
