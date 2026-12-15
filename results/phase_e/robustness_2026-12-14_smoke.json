@@ -1,0 +1,1228 @@
+{
+  "rule": "PREREG 24 (prereg-v1); DEVIATIONS clarifications 2026-12-14 (robustness)",
+  "run_date": "2026-12-14",
+  "delta": 0.2263,
+  "flag_19e": "positive control FAILED validation (19e)",
+  "variants": {
+    "base": {
+      "options": {},
+      "models": "bc6",
+      "b": {
+        "horizons": {
+          "apr25": 17,
+          "oct25": 6,
+          "feb26": 35
+        },
+        "H_dir": {
+          "add": 17,
+          "rem": 6
+        },
+        "n": 98922,
+        "G": 136,
+        "treated_card_stacks": {
+          "add": 18,
+          "rem": 9
+        },
+        "H1": {
+          "stat": 89.32451337963711,
+          "p": 0.06480648064806481,
+          "q": 9,
+          "kind": "wald"
+        },
+        "post_add": {
+          "term": "post_add",
+          "beta": 0.04826084857506758,
+          "se_cr1": 0.044160800885303185,
+          "p_two": 0.3142314231423142,
+          "clusters_with_term": 18,
+          "ci90": [
+            -0.029961423614183885,
+            0.1278762435637012
+          ],
+          "p_less_delta": 0.0005000500050005
+        },
+        "post_rem": {
+          "term": "post_rem",
+          "beta": -0.12254454321011472,
+          "se_cr1": 0.06721699030563624,
+          "p_two": 0.13011301130113012,
+          "clusters_with_term": 9,
+          "ci90": [
+            -0.2606273053085584,
+            0.01167504452541275
+          ]
+        }
+      },
+      "c": {
+        "net": {
+          "term": "treat_x_postremoval",
+          "beta": -0.012744986289071801,
+          "se_cr1": 0.08054488496331488,
+          "p_two": 0.885988598859886,
+          "clusters_with_term": 10,
+          "ci90": [
+            -0.15959900915213757,
+            0.1380835252498475
+          ],
+          "tost_delta": {
+            "p_upper": 0.012001200120012,
+            "p_lower": 0.014001400140014001,
+            "equivalent": true
+          }
+        },
+        "n": 62544,
+        "G": 114,
+        "treated_cards": [
+          "Expropriate",
+          "Food Chain",
+          "Jin-Gitaxias, Core Augur",
+          "Kinnan, Bonder Prodigy",
+          "Trinisphere",
+          "Trouble in Pairs",
+          "Urza, Lord High Artificer",
+          "Vorinclex, Voice of Hunger",
+          "Winota, Joiner of Forces",
+          "Yuriko, the Tiger's Shadow"
+        ]
+      },
+      "h6": {
+        "listed": {
+          "term": "treat_x_listed",
+          "beta": 0.10042527218563925,
+          "se_cr1": 0.04953499484111368,
+          "p_two": 0.050405040504050404,
+          "clusters_with_term": 58,
+          "ci90": [
+            0.016746652739504146,
+            0.18343359969127543
+          ],
+          "p_less_delta": 0.008000800080008
+        },
+        "n": 174180,
+        "G": 168,
+        "treated_card_stacks": 58
+      },
+      "sample_log": [
+        {
+          "unit": "apr25",
+          "card": "Aura Shards",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "Consecrated Sphinx",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "Crop Rotation",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "Deflecting Swat",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "Field of the Dead",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "Food Chain",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "Gamble",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "Humility",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "Intuition",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "Mishra's Workshop",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "Narset, Parter of Veils",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "Natural Order",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "Necropotence",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "Notion Thief",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "Orcish Bowmasters",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "Seedborn Muse",
+          "change": "add",
+          "role": "treated",
+          "fate": "supply_overlaps_event_or_lead"
+        },
+        {
+          "unit": "apr25",
+          "card": "Teferi's Protection",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "Trinisphere",
+          "change": "remove",
+          "role": "treated",
+          "fate": "pre_window_under_9_weeks"
+        },
+        {
+          "unit": "apr25",
+          "card": "Trouble in Pairs",
+          "change": "remove",
+          "role": "treated",
+          "fate": "pre_window_under_9_weeks"
+        },
+        {
+          "unit": "apr25",
+          "card": "Worldly Tutor",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "apr25",
+          "card": "(donors)",
+          "role": "donors",
+          "fate": {
+            "outside_common_support": 13,
+            "clean": 104,
+            "supply_overlaps_event_or_lead": 4,
+            "pre_window_under_9_weeks": 2,
+            "no_pre_price": 1
+          }
+        },
+        {
+          "unit": "oct25",
+          "card": "Deflecting Swat",
+          "change": "remove",
+          "role": "treated",
+          "fate": "supply_overlaps_event_or_lead"
+        },
+        {
+          "unit": "oct25",
+          "card": "Expropriate",
+          "change": "remove",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "oct25",
+          "card": "Food Chain",
+          "change": "remove",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "oct25",
+          "card": "Jin-Gitaxias, Core Augur",
+          "change": "remove",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "oct25",
+          "card": "Kinnan, Bonder Prodigy",
+          "change": "remove",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "oct25",
+          "card": "Sway of the Stars",
+          "change": "remove",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "oct25",
+          "card": "Urza, Lord High Artificer",
+          "change": "remove",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "oct25",
+          "card": "Vorinclex, Voice of Hunger",
+          "change": "remove",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "oct25",
+          "card": "Winota, Joiner of Forces",
+          "change": "remove",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "oct25",
+          "card": "Yuriko, the Tiger's Shadow",
+          "change": "remove",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "oct25",
+          "card": "(donors)",
+          "role": "donors",
+          "fate": {
+            "outside_common_support": 13,
+            "clean": 107,
+            "supply_overlaps_event_or_lead": 3,
+            "no_pre_price": 1
+          }
+        },
+        {
+          "unit": "feb26",
+          "card": "Farewell",
+          "change": "add",
+          "role": "treated",
+          "fate": "in"
+        },
+        {
+          "unit": "feb26",
+          "card": "(donors)",
+          "role": "donors",
+          "fate": {
+            "outside_common_support": 13,
+            "clean": 106,
+            "supply_overlaps_event_or_lead": 4,
+            "no_pre_price": 1
+          }
+        },
+        {
+          "unit": "h4:launch>apr25",
+          "card": "Trinisphere",
+          "change": "add>remove",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 17
+        },
+        {
+          "unit": "h4:launch>apr25",
+          "card": "Trouble in Pairs",
+          "change": "add>remove",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 39,
+          "post_weeks": 17
+        },
+        {
+          "unit": "h4:launch>apr25",
+          "card": "(donors)",
+          "role": "donors",
+          "fate": {
+            "addition_supply_overlaps_event_or_lead": 6,
+            "clean": 104,
+            "removal_supply_overlaps_event_or_lead": 1,
+            "addition_outside_common_support": 12,
+            "addition_no_pre_price": 1
+          }
+        },
+        {
+          "unit": "h4:launch>oct25",
+          "card": "Expropriate",
+          "change": "add>remove",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 6
+        },
+        {
+          "unit": "h4:launch>oct25",
+          "card": "Jin-Gitaxias, Core Augur",
+          "change": "add>remove",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 6
+        },
+        {
+          "unit": "h4:launch>oct25",
+          "card": "Kinnan, Bonder Prodigy",
+          "change": "add>remove",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 6
+        },
+        {
+          "unit": "h4:launch>oct25",
+          "card": "Urza, Lord High Artificer",
+          "change": "add>remove",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 14,
+          "post_weeks": 6
+        },
+        {
+          "unit": "h4:launch>oct25",
+          "card": "Vorinclex, Voice of Hunger",
+          "change": "add>remove",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 6
+        },
+        {
+          "unit": "h4:launch>oct25",
+          "card": "Winota, Joiner of Forces",
+          "change": "add>remove",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 6
+        },
+        {
+          "unit": "h4:launch>oct25",
+          "card": "Yuriko, the Tiger's Shadow",
+          "change": "add>remove",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 6
+        },
+        {
+          "unit": "h4:launch>oct25",
+          "card": "(donors)",
+          "role": "donors",
+          "fate": {
+            "addition_supply_overlaps_event_or_lead": 6,
+            "clean": 102,
+            "removal_supply_overlaps_event_or_lead": 3,
+            "addition_outside_common_support": 12,
+            "addition_no_pre_price": 1
+          }
+        },
+        {
+          "unit": "h4:apr25>oct25",
+          "card": "Deflecting Swat",
+          "change": "add>remove",
+          "role": "treated",
+          "fate": "removal_supply_overlaps_event_or_lead",
+          "pre_weeks": 52,
+          "post_weeks": 6
+        },
+        {
+          "unit": "h4:apr25>oct25",
+          "card": "Food Chain",
+          "change": "add>remove",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 6
+        },
+        {
+          "unit": "h4:apr25>oct25",
+          "card": "(donors)",
+          "role": "donors",
+          "fate": {
+            "addition_outside_common_support": 13,
+            "clean": 102,
+            "addition_supply_overlaps_event_or_lead": 4,
+            "addition_pre_window_under_9_weeks": 2,
+            "addition_no_pre_price": 1,
+            "removal_supply_overlaps_event_or_lead": 2
+          }
+        },
+        {
+          "unit": "h4:apr25>dec26",
+          "card": "Consecrated Sphinx",
+          "change": "add>remove",
+          "role": "treated",
+          "fate": "removal_after_data_end",
+          "pre_weeks": 0,
+          "post_weeks": 0
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Ad Nauseam",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Ancient Tomb",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Bolas's Citadel",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 14,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Chrome Mox",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Cyclonic Rift",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 43,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Demonic Tutor",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Drannith Magistrate",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 29
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Enlightened Tutor",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 17
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Expropriate",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 27
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Fierce Guardianship",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 17
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Force of Will",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Gaea's Cradle",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Glacial Chasm",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Grand Arbiter Augustin IV",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Grim Monolith",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Imperial Seal",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Jeska's Will",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 39,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Jin-Gitaxias, Core Augur",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 27
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Kinnan, Bonder Prodigy",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 27
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Lion's Eye Diamond",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Mana Vault",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Mox Diamond",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Mystical Tutor",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 17
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Opposition Agent",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Rhystic Study",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Serra's Sanctum",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Smothering Tithe",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Survival of the Fittest",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Tergrid, God of Fright // Tergrid's Lantern",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Thassa's Oracle",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 14,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "The One Ring",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 65
+        },
+        {
+          "unit": "h6:launch",
+          "card": "The Tabernacle at Pendrell Vale",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Trinisphere",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 1
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Trouble in Pairs",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 39,
+          "post_weeks": 1
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Underworld Breach",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 14,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Urza, Lord High Artificer",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 14,
+          "post_weeks": 27
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Vampiric Tutor",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 94
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Vorinclex, Voice of Hunger",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 27
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Winota, Joiner of Forces",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 27
+        },
+        {
+          "unit": "h6:launch",
+          "card": "Yuriko, the Tiger's Shadow",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 27
+        },
+        {
+          "unit": "h6:launch",
+          "card": "(donors)",
+          "role": "donors",
+          "fate": {
+            "supply_overlaps_event_or_lead": 6,
+            "clean": 105,
+            "outside_common_support": 12,
+            "no_pre_price": 1
+          }
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Aura Shards",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 84
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Consecrated Sphinx",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 76
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Crop Rotation",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 84
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Deflecting Swat",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 17
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Field of the Dead",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 84
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Food Chain",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 17
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Gamble",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 7
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Humility",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 84
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Intuition",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 84
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Mishra's Workshop",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 84
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Narset, Parter of Veils",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 24,
+          "post_weeks": 84
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Natural Order",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 24,
+          "post_weeks": 84
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Necropotence",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 84
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Notion Thief",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 84
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Orcish Bowmasters",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 55
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Seedborn Muse",
+          "change": "add",
+          "role": "treated",
+          "fate": "supply_overlaps_event_or_lead",
+          "pre_weeks": 0,
+          "post_weeks": 0
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Teferi's Protection",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 18
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "Worldly Tutor",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 52,
+          "post_weeks": 7
+        },
+        {
+          "unit": "h6:apr25",
+          "card": "(donors)",
+          "role": "donors",
+          "fate": {
+            "outside_common_support": 13,
+            "clean": 104,
+            "supply_overlaps_event_or_lead": 4,
+            "pre_window_under_9_weeks": 2,
+            "no_pre_price": 1
+          }
+        },
+        {
+          "unit": "h6:feb26",
+          "card": "Farewell",
+          "change": "add",
+          "role": "treated",
+          "fate": "in",
+          "pre_weeks": 21,
+          "post_weeks": 42
+        },
+        {
+          "unit": "h6:feb26",
+          "card": "(donors)",
+          "role": "donors",
+          "fate": {
+            "outside_common_support": 13,
+            "clean": 106,
+            "supply_overlaps_event_or_lead": 4,
+            "no_pre_price": 1
+          }
+        }
+      ]
+    }
+  },
+  "reproduction": {
+    "file": "confirmatory_2026-12-14.json",
+    "result": "identical estimates"
+  },
+  "rr": {
+    "add": {
+      "H": 17,
+      "lags_used": 17,
+      "theta_rel_k-1": {
+        "beta": 0.02239104077873348,
+        "se_cr1": 0.029377234236185417,
+        "p_two": 0.46324632463246324,
+        "ci95": [
+          -0.03809826788356178,
+          0.08199262452265582
+        ]
+      },
+      "max_pre_step": 0.01710444783529423,
+      "mbar": {
+        "0.5": {
+          "bias_bound": 0.07697001525882405,
+          "identified_set": [
+            -0.05457897448009057,
+            0.09936105603755753
+          ],
+          "robust_ci95": [
+            -0.11506828314238582,
+            0.15896263978147987
+          ]
+        },
+        "1.0": {
+          "bias_bound": 0.1539400305176481,
+          "identified_set": [
+            -0.1315489897389146,
+            0.1763310712963816
+          ],
+          "robust_ci95": [
+            -0.19203829840120987,
+            0.23593265504030392
+          ]
+        }
+      }
+    },
+    "rem": {
+      "H": 6,
+      "lags_used": 6,
+      "theta_rel_k-1": {
+        "beta": -0.012519058202531488,
+        "se_cr1": 0.02908297469198743,
+        "p_two": 0.7076707670767076,
+        "ci95": [
+          -0.07845420314060392,
+          0.05061866544472953
+        ]
+      },
+      "max_pre_step": 0.17194313581797963,
+      "mbar": {
+        "0.5": {
+          "bias_bound": 0.3009004876814643,
+          "identified_set": [
+            -0.3134195458839958,
+            0.28838142947893286
+          ],
+          "robust_ci95": [
+            -0.37935469082206824,
+            0.35151915312619386
+          ]
+        },
+        "1.0": {
+          "bias_bound": 0.6018009753629286,
+          "identified_set": [
+            -0.6143200335654602,
+            0.5892819171603971
+          ],
+          "robust_ci95": [
+            -0.6802551785035326,
+            0.6524196408076581
+          ]
+        }
+      }
+    }
+  },
+  "permutation": {
+    "add": {
+      "H": 17,
+      "fits_failed": {
+        "treated": [],
+        "donors": 0
+      },
+      "segments": {
+        "RL": {
+          "n_treated": 0,
+          "J": 2,
+          "note": "not run: needs >= 1 donor estimates and >= 1 treated card in the segment"
+        },
+        "nonRL": {
+          "n_treated": 3,
+          "J": 1,
+          "note": "not run: needs >= 1 donor estimates and >= 1 treated card in the segment"
+        }
+      }
+    },
+    "rem": {
+      "H": 6,
+      "fits_failed": {
+        "treated": [],
+        "donors": 0
+      },
+      "segments": {
+        "RL": {
+          "n_treated": 0,
+          "J": 2,
+          "note": "not run: needs >= 1 donor estimates and >= 1 treated card in the segment"
+        },
+        "nonRL": {
+          "n_treated": 3,
+          "J": 1,
+          "note": "not run: needs >= 1 donor estimates and >= 1 treated card in the segment"
+        }
+      }
+    },
+    "h4": {
+      "fits_failed": {
+        "treated": [],
+        "donors": 0
+      },
+      "segments": {
+        "RL": {
+          "n_treated": 0,
+          "J": 2,
+          "note": "not run: needs >= 1 donor estimates and >= 1 treated card in the segment"
+        },
+        "nonRL": {
+          "n_treated": 3,
+          "J": 1,
+          "note": "not run: needs >= 1 donor estimates and >= 1 treated card in the segment"
+        }
+      }
+    },
+    "h6": {
+      "fits_failed": {
+        "treated": [],
+        "donors": 0
+      },
+      "segments": {
+        "RL": {
+          "n_treated": 0,
+          "J": 2,
+          "note": "not run: needs >= 1 donor estimates and >= 1 treated card in the segment"
+        },
+        "nonRL": {
+          "n_treated": 3,
+          "J": 1,
+          "note": "not run: needs >= 1 donor estimates and >= 1 treated card in the segment"
+        }
+      }
+    }
+  }
+}

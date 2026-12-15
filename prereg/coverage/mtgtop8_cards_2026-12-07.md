@@ -1,10 +1,10 @@
 # MTGTop8 card searches (2026-12-07)
 
-189 cards x 6 formats, events 2023-10-01..2026-12-05, all levels, main or side. Counts only.
+288 cards x 6 formats, events 2023-10-01..2026-12-05, all levels, main or side. Counts only.
 
-- Deck rows read: 371,725
-- Cards with ≥ 1 deck, by format: {'PI': 27, 'MO': 40, 'LE': 85, 'VI': 75, 'PAU': 8, 'ST': 13}
-- Searches where rows read ≠ site count: 23
+- Deck rows read: 501,965
+- Cards with ≥ 1 deck, by format: {'PI': 42, 'MO': 74, 'LE': 126, 'VI': 92, 'PAU': 14, 'ST': 18}
+- Searches where rows read ≠ site count: 39
   - Drannith Magistrate · MO · site 3797 · read 3712
   - Thassa's Oracle · MO · site 1703 · read 1679
   - Underworld Breach · MO · site 2131 · read 2122
@@ -12,12 +12,15 @@
   - Trinisphere · MO · site 5393 · read 5375
   - Narset, Parter of Veils · MO · site 1805 · read 1803
   - Orcish Bowmasters · MO · site 10669 · read 10634
+  - Mox Opal · MO · site 4103 · read 4096
+  - Mox Amber · MO · site 2277 · read 2274
+  - Gemstone Caverns · MO · site 6287 · read 6252
+  - Griselbrand · MO · site 2825 · read 2817
   - Boseiju, Who Shelters All · MO · site 266 · read 265
   - Breeding Pool · ST · site 2468 · read 2447
   - Breeding Pool · MO · site 10855 · read 10814
   - Damnation · MO · site 819 · read 813
   - Elesh Norn, Grand Cenobite · MO · site 712 · read 711
-  - Gemstone Caverns · MO · site 6287 · read 6252
   - Ragavan, Nimble Pilferer · MO · site 14328 · read 14298
   - Solitude · MO · site 10863 · read 10831
   - Temple of Abandon · ST · site 9 · read 8
@@ -28,3 +31,16 @@
   - Overgrown Tomb · MO · site 5547 · read 5532
   - Shatterskull Smashing // Shatterskull, the Hammer Pass · MO · site 187 · read 186
   - Wooded Foothills · MO · site 13791 · read 13756
+  - Cityscape Leveler · MO · site 3051 · read 3042
+  - Fabled Passage · ST · site 3672 · read 3559
+  - Flame of Anor · MO · site 3317 · read 3300
+  - Force of Negation · MO · site 16168 · read 16107
+  - Lightning Bolt · MO · site 15201 · read 15163
+  - Lightning Bolt · LE · site 5302 · read 325
+  - Lightning Bolt · PAU · site 15183 · read 13575
+  - Rending Volley · MO · site 67 · read 63
+  - Reprieve · MO · site 1489 · read 1484
+  - Shattering Spree · MO · site 387 · read 379
+  - Sunbaked Canyon · MO · site 1963 · read 1956
+  - Valakut, the Molten Pinnacle · MO · site 1998 · read 1995
+  - Visions of Beyond · MO · site 456 · read 455
