@@ -52,6 +52,7 @@ def fold(s):
 
 
 def slug(s):
+    s = urllib.parse.unquote(s)                     # PriceCharting writes apostrophes as %27 in its URLs
     s = fold(s).lower().replace("'", "").replace("’", "")
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
@@ -97,23 +98,27 @@ def parse_product(p, name_slug):
     m = re.match(r"/game/magic-([^/]+)/(.+)$", p)
     if not m:
         return None
-    setslug, rest = m.group(1), m.group(2)
+    setslug, rest = slug(m.group(1)), slug(m.group(2))
     if not rest.startswith(name_slug + "-") and rest != name_slug:
         return None
     toks = rest[len(name_slug):].strip("-").split("-") if rest != name_slug else []
-    if not toks:
-        return setslug, [], ""
+    if not toks or not re.search(r"\d", toks[-1]):  # no collector number in the product URL
+        return setslug, toks, ""
     return setslug, toks[:-1], toks[-1]
 
 
 def match(setslug, number, prs):
     """Scryfall printings this product can be: set-name slug and number, or judge gift by number."""
     n = num(number)
-    if not n:
-        return []
-    hit = [r for r in prs if slug(r["set_name"]) == setslug and num(r["collector_number"]) == n]
-    if not hit and "judge" in setslug:
-        hit = [r for r in prs if "judgegift" in r["promo_types"] and num(r["collector_number"]) == n]
+    bare = lambda x: x[4:] if x.startswith("the-") else x   # noqa: E731  "The Brothers' War" vs "brothers-war"
+    same_set = [r for r in prs if bare(slug(r["set_name"])) == bare(setslug)]
+    judge = [r for r in prs if "judgegift" in r["promo_types"]] if "judge" in setslug else []
+    if not n:                                       # DEVIATIONS 2026-12-15: no number -> the only printing there
+        cand = same_set or judge
+        return cand if len({(r["set"], r["collector_number"]) for r in cand}) == 1 else cand * 2
+    hit = [r for r in same_set if num(r["collector_number"]) == n]
+    if not hit:
+        hit = [r for r in judge if num(r["collector_number"]) == n]
     return hit
 
 

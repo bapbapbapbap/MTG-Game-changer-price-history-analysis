@@ -375,3 +375,13 @@ One entry per deviation: date · what changed · why · whether any outcome had 
      (timeline.csv; donors 0); unit effects and month × segment effects (one stack); CR1 by card, WCR p and 95% interval
      (estimate.Fit, seed label `e25_pc_outlier`). Also Game Changers only (identification from list timing). Counts of
      sales per group before and after the launch, descriptive. Few clusters: descriptive.
+- **Deviation · 2026-12-15 · item 25, PriceCharting product map (`scrapers/pricecharting.py`).** *Outcomes seen:* yes —
+  the first run's results (`results/phase_e/e25_pricecharting_2026-12-15_v1.md`, coverage `pricecharting_2026-12-14_v1.*`,
+  kept). *Reason:* the coverage file showed three map failures, found from product URLs, not from prices: (a) a bug
+  against the stated rule — PriceCharting writes apostrophes as `%27`, so every card or set with an apostrophe failed to
+  match (9 Game Changers found no product at all, incl. Gaea's Cradle, Mishra's Workshop, Serra's Sanctum, Lion's Eye
+  Diamond, Yawgmoth's Will); (b) many products carry no collector number (older sets, most judge gifts); (c) Scryfall
+  set names with a leading "The". *Change:* (a) URLs are percent-decoded before slugging; (b) a product with no number
+  maps to the card's only printing in the matching set (judge gifts: its only judge-gift printing), and is ambiguous if
+  there are several; (c) a leading "the-" is ignored on both sides. No other set-name aliases are added (no rule gives
+  them); those products stay unmatched and listed. Both runs are reported; v1 is the as-run result.
