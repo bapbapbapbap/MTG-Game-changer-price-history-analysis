@@ -1,6 +1,47 @@
-# Handoff — state of the study (2026-12-13)
+# Handoff — state of the study (2026-12-15)
 
 Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude.ai project doc is an older snapshot.
+
+## 2026-12-15: phase E complete — every run done, `ws/phase-e` merged to `main`
+Every preregistered analysis (items 19e, 21, H1–H6, 24) and every item 25 exploratory line has a committed result in
+`results/phase_e/`. All carry the 19e flag (positive control failed). Readings and deviations: `prereg/DEVIATIONS.md`
+(each plan committed before its run; post-result changes marked "outcomes seen"). Δ = 0.2263 log points.
+
+**Preregistered** (`placebo_power_2026-12-14`, `confirmatory_2026-12-14`, `robustness_2026-12-14`):
+- Placebo power (21): MDE/Δ add 0.60, rem 1.52, H6 0.58; H6 placebo mean +0.082 (pre-listing drift).
+- H1 not rejected (p 0.067). H3 supported (post_add +4.9%, 90% upper 0.130 < Δ). H4a not rejected, H4b equivalence at Δ
+  (full reversal). H6a +10.6% (p 0.051); H6b supported. H2 0/11.
+- Robustness (24): H3 holds in all 17 variants; H4 near zero (TOST fails only with 6 cards / no next-list cut, −13.5%);
+  H6 rejects in 6 variants (+11–18%), vanishes unweighted (+6.3%) and without the launch cohort (+6.9%). R&R: H3 survives
+  M̄ = 0.5, not M̄ = 1.
+- E4: real − placebo add −1.0%, rem +3.9%, H6 +1.9%; H6 with per-card trends +3.9% (p 0.39).
+
+**Item 25, exploratory** (all descriptive; few clusters where noted):
+- eBay (`e25_volume_2026-12-14`): volume 19d post_add +3.9% (p 0.67); with the all-MTG market control +2.4%; ban
+  benchmark post_ban −6.7% vs post_add +3.9% (difference −10.8%, se 19.2%); launch +16.9% (p 0.15).
+- Events (`e25_events_2026-12-14`): launch short window +3.7% (p 0.26); addition path past H flat (−3…0%); removal path
+  without the next-list cut falls to about −20% by week 10 (p < 0.01 from week 8; 8–9 cards); unban-to-list +466%
+  (p 0.009, 6 cards); Lutri vs Biorhythm one pair, uninformative.
+- Descriptive (`e25_descriptive_2026-12-14`): cheapest printing (c2) listed +17.7% (p 0.018) vs all printings +11.4%;
+  Game Changer reprints shifted from Masters (13.7 → 0 per 100 card-years) to Masterpiece / Secret Lair / Eternal after
+  the launch, while donor-frame reprint rates halved.
+- GC × reprint (`e25_reprint_2026-12-15`; MTGJSON pack-odds buckets, `reprint_buckets_2026-12-14`): 4 treated cards
+  (Bowmasters, One Ring, Drannith, Teferi's Protection), 55 controls; post +7.1% (p 0.41), post − lead −1.0%; the 7
+  August Avatar cards drop under 13b; no next-list cut (7 cards) post +0.8%. Pre-reveal drift; no interaction seen.
+- PriceCharting (`e25_pricecharting_2026-12-15`; v1 and v2 kept): map fixed twice after results (apostrophes /
+  number-less products / leading "The"; then judge gifts by original number) — both logged "outcomes seen". v2:
+  Goldfish ≈ 14% above realized sales, within-printing r 0.34, slope 0.50 [0.29, 0.71]; outlier model Listed +21.0%
+  (p 0.19), Game Changers only +4.5% (p 0.67). v3 (final; judge Cradle now matched; measurement unchanged): outlier
+  model 22 Game Changers + 13 donors, 372 sales; Listed +21.7% (p 0.15, 95% [−5.3%, +79.1%]), Game Changers only +4.5%
+  (p 0.68).
+
+**Data added in phase E** (raw on the laptop, manifests committed): MTGJSON set files (`mtgjson_2026-12-14`), Goldfish
+bucket-mates (`goldfish_reprint_mates_2026-12-14`; loaded via `stacks.Data(extra_tags=("reprint_mates",))`), MTGTop8
+card searches for the mates (same run ids), PriceCharting (`pricecharting_2026-12-14`; never commit its data).
+`docs/source-terms.md` covers every source used.
+
+**Next:** the paper. Nothing goes to OSF until it is written (chud, 2026-12-13). Report every exploratory result as
+labelled, with its DEVIATIONS entry.
 
 ## 2026-12-13 (later): phase E started — branch `ws/phase-e`
 - `analysis/estimate.py`: weighted FE regression (printing × stack, week × stack × segment), CR1 by card, WCR bootstrap
