@@ -1,6 +1,91 @@
-# Handoff — state of the study (2026-12-13)
+# Handoff — state of the study (2026-12-15)
 
 Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude.ai project doc is an older snapshot.
+
+## 2026-12-15: phase E complete — every run done, `ws/phase-e` merged to `main`
+Every preregistered analysis (items 19e, 21, H1–H6, 24) and every item 25 exploratory line has a committed result in
+`results/phase_e/`. All carry the 19e flag (positive control failed). Readings and deviations: `prereg/DEVIATIONS.md`
+(each plan committed before its run; post-result changes marked "outcomes seen"). Δ = 0.2263 log points.
+
+**Preregistered** (`placebo_power_2026-12-14`, `confirmatory_2026-12-14`, `robustness_2026-12-14`):
+- Placebo power (21): MDE/Δ add 0.60, rem 1.52, H6 0.58; H6 placebo mean +0.082 (pre-listing drift).
+- H1 not rejected (p 0.067). H3 supported (post_add +4.9%, 90% upper 0.130 < Δ). H4a not rejected, H4b equivalence at Δ
+  (full reversal). H6a +10.6% (p 0.051); H6b supported. H2 0/11.
+- Robustness (24): H3 holds in all 17 variants; H4 near zero (TOST fails only with 6 cards / no next-list cut, −13.5%);
+  H6 rejects in 6 variants (+11–18%), vanishes unweighted (+6.3%) and without the launch cohort (+6.9%). R&R: H3 survives
+  M̄ = 0.5, not M̄ = 1.
+- E4: real − placebo add −1.0%, rem +3.9%, H6 +1.9%; H6 with per-card trends +3.9% (p 0.39).
+
+**Item 25, exploratory** (all descriptive; few clusters where noted):
+- eBay (`e25_volume_2026-12-14`): volume 19d post_add +3.9% (p 0.67); with the all-MTG market control +2.4%; ban
+  benchmark post_ban −6.7% vs post_add +3.9% (difference −10.8%, se 19.2%); launch +16.9% (p 0.15).
+- Events (`e25_events_2026-12-14`): launch short window +3.7% (p 0.26); addition path past H flat (−3…0%); removal path
+  without the next-list cut falls to about −20% by week 10 (p < 0.01 from week 8; 8–9 cards); unban-to-list +466%
+  (p 0.009, 6 cards); Lutri vs Biorhythm one pair, uninformative.
+- Descriptive (`e25_descriptive_2026-12-14`): cheapest printing (c2) listed +17.7% (p 0.018) vs all printings +11.4%;
+  Game Changer reprints shifted from Masters (13.7 → 0 per 100 card-years) to Masterpiece / Secret Lair / Eternal after
+  the launch, while donor-frame reprint rates halved.
+- GC × reprint (`e25_reprint_2026-12-15`; MTGJSON pack-odds buckets, `reprint_buckets_2026-12-14`): 4 treated cards
+  (Bowmasters, One Ring, Drannith, Teferi's Protection), 55 controls; post +7.1% (p 0.41), post − lead −1.0%; the 7
+  August Avatar cards drop under 13b; no next-list cut (7 cards) post +0.8%. Pre-reveal drift; no interaction seen.
+- PriceCharting (`e25_pricecharting_2026-12-15`; v1 and v2 kept): map fixed twice after results (apostrophes /
+  number-less products / leading "The"; then judge gifts by original number) — both logged "outcomes seen". v2:
+  Goldfish ≈ 14% above realized sales, within-printing r 0.34, slope 0.50 [0.29, 0.71]; outlier model Listed +21.0%
+  (p 0.19), Game Changers only +4.5% (p 0.67). v3 (final; judge Cradle now matched; measurement unchanged): outlier
+  model 22 Game Changers + 13 donors, 372 sales; Listed +21.7% (p 0.15, 95% [−5.3%, +79.1%]), Game Changers only +4.5%
+  (p 0.68).
+
+**Data added in phase E** (raw on the laptop, manifests committed): MTGJSON set files (`mtgjson_2026-12-14`), Goldfish
+bucket-mates (`goldfish_reprint_mates_2026-12-14`; loaded via `stacks.Data(extra_tags=("reprint_mates",))`), MTGTop8
+card searches for the mates (same run ids), PriceCharting (`pricecharting_2026-12-14`; never commit its data).
+`docs/source-terms.md` covers every source used.
+
+**Next:** the paper. Nothing goes to OSF until it is written (chud, 2026-12-13). Report every exploratory result as
+labelled, with its DEVIATIONS entry.
+
+## 2026-12-13 (later): phase E started — branch `ws/phase-e`
+- `analysis/estimate.py`: weighted FE regression (printing × stack, week × stack × segment), CR1 by card, WCR bootstrap
+  (Webb, 9,999), test-inversion intervals. Exact; checked against brute force (`python analysis/tests/test_estimate.py`).
+- `analysis/stacks.py` (shared rows/windows/weights/Play60), `analysis/play60.py`.
+- **Step 1, positive control:** `python analysis/positive_control.py` (donors only). Writes `results/phase_e/positive_control_<date>.*`.
+  **Ran 2026-12-13: FAILED** — b_pc = +0.0349 (+3.5%), 95% [−0.090, +0.161], WCR p 0.57; lead +0.058 (p 0.26). 20 treated
+  card-stacks in 13 stacks, 110 clusters. Under 19e the study proceeds; every main result is flagged as coming from a
+  pipeline that failed validation. Metadata check (no bug found): 9 of the 20 events are The List / Mystery Booster 2
+  single-slot printings whose reveal date is the tier-4 fallback (release − 42 days); the synthetic run through the same
+  code recovers a planted −15%. Any split or rerun from here is exploratory (chosen after seeing this) and logged first.
+- **Exploratory E1** (plan in DEVIATIONS, committed 14:47 before code): `python analysis/pc_explore.py` — split by event
+  type (A: reveal tier 1–3, not The List/MB2; B: rest) and week-by-week path k = −9…5. Exploratory; 19e verdict stands.
+  **Ran 2026-12-13:** no drop in either group (A +0.006, 95% [−0.117, +0.146]; B +0.070; A − B p 0.59). Path: treated
+  ≈ +5–6% above the pre-window baseline from k = −9 through 0 (pre-reprint run-up relative to donors), easing to +2% by
+  k = +5; no week significant. Possible E2 (not planned yet): the same path past k = 5 (Mota's effect is through
+  release + 30, about weeks 8–10).
+- **Exploratory E2** (plan in DEVIATIONS, committed 15:00 before code): `python analysis/pc_e2.py` (~3 min on synthetic
+  data): late drop (path to k = 12, release windows), baseline (Post − Lead; per-card trends), cheapest printing vs
+  the rest, eBay sales volume (PPML as 19d, wild score bootstrap). A scrape of more reprinted cards was dropped
+  (chud): it serves only the instrument check. `estimate.py` gained `combo()` (intervals for a contrast) and
+  `PoissonFit` (PPML, exact vs dummy Newton in tests); both reused later (19d volume model).
+  **Ran 2026-12-13** (19e reproduced exactly): path eases from about +6% (lead) to about −4…−6% by weeks 7–11, none
+  significant; release windows +5% / −1% / −4%. Post − Lead = −2.3%, 95% [−6.4%, +1.7%] (much tighter than vs the
+  pre-window). Per-card trends don't remove the lead run-up (+6.1%, p 0.07). Cheapest printing ≈ the rest in weeks 0–5;
+  its path drifts to about −11% by week 12 (n.s.). eBay sold counts +64% in weeks 0–5 (score-bootstrap p 0.0006), but the
+  searches are by card name, so they include the new printing's own sales: the volume confirms the events' timing, not a
+  price response. Reading: the reprint barely moves existing-printing Goldfish prices within 6 weeks; any decline is
+  slower and small.
+- **chud, 2026-12-13:** nothing goes to OSF or a paper until every phase E run is done; the record until then is this
+  repo (public on GitHub, so pushed results are already visible) and the laptop. He wants the data tested thoroughly:
+  every added analysis follows the E1 pattern (plan committed first, labelled exploratory, reported whatever it shows).
+- **Step 2, placebo power check: needs the MTGTop8 early span first** (fake dates back to 2023-01-03 / 2022-01-04 need
+  Play60 from 2020-09): `python scrapers/mtgtop8.py cards-early`, then `decks-early` (overnight-scale; resumable).
+  Placebo script not written yet.
+- **E3** (exploratory, plan committed 15:11 before any confirmatory code): Post − Lead per direction in model (b); runs
+  inside `confirm.py`.
+- **Step 2, placebo power:** `python analysis/placebo_power.py` (written; needs `cards-early` + `decks-early` first).
+  Report before the main results.
+- **Step 3, confirmatory:** `python analysis/confirm.py` (written; ~8 min on synthetic data). **Run only after the
+  2026-12-14 Commander update is entered in `data/membership/timeline.csv`** (if it changes the list). Run order:
+  placebo, then confirm. Readings: DEVIATIONS clarifications 2026-12-13 (confirm/placebo).
+- Then robustness (item 24), exploratory (item 25): not written yet.
+- Needs numpy on the laptop: `python -m pip install numpy`.
 
 ## 2026-12-13: data collection is complete (phase D done); next is phase E
 Everything is on `main`. Raw data lives only on chud's laptop under `data/raw/` (gitignored); each pull's SHA-256

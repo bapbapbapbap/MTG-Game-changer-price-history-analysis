@@ -1,0 +1,108 @@
+{
+  "rule": "PREREG 25 (exploratory); DEVIATIONS clarifications 2026-12-14 (item 25, PriceCharting pair)",
+  "run_date": "2026-12-15",
+  "sales_file": "sales_2026-12-14.csv",
+  "flag_19e": "positive control FAILED validation (19e)",
+  "measurement": {
+    "all": {
+      "pairs": 6486,
+      "printings": 250,
+      "cards": 50,
+      "mean_log_pc_minus_gf": -0.14130635774776049,
+      "median_log_pc_minus_gf": -0.11025604841402825,
+      "median_abs_log_diff": 0.15630518826356798,
+      "within_printing_corr": 0.3942013829142527,
+      "slope": {
+        "beta": 0.6010066933523589,
+        "se_cr1": 0.042520620455634386,
+        "ci95_cr1": [
+          0.5176678080016519,
+          0.6843455787030659
+        ],
+        "n": 6486,
+        "G": 50
+      }
+    },
+    "ebay": {
+      "pairs": 4608,
+      "printings": 249,
+      "cards": 50,
+      "mean_log_pc_minus_gf": -0.15379558778359503,
+      "median_log_pc_minus_gf": -0.13732126305355763,
+      "median_abs_log_diff": 0.19763325571713253,
+      "within_printing_corr": 0.3836966106541934,
+      "slope": {
+        "beta": 0.5986131221245048,
+        "se_cr1": 0.04524783269572609,
+        "ci95_cr1": [
+          0.5099289989628587,
+          0.6872972452861509
+        ],
+        "n": 4608,
+        "G": 50
+      }
+    },
+    "tcgplayer": {
+      "pairs": 2787,
+      "printings": 218,
+      "cards": 50,
+      "mean_log_pc_minus_gf": -0.10925412841696598,
+      "median_log_pc_minus_gf": -0.0852031839940075,
+      "median_abs_log_diff": 0.11201663613561985,
+      "within_printing_corr": 0.23818706690025324,
+      "slope": {
+        "beta": 0.4249235420501431,
+        "se_cr1": 0.0977082205575411,
+        "ci95_cr1": [
+          0.23341894725330262,
+          0.6164281368469836
+        ],
+        "n": 2787,
+        "G": 50
+      }
+    }
+  },
+  "outlier": {
+    "sales_by_group_period": {
+      "donor_after": 55,
+      "donor_before": 16,
+      "gc_after": 179,
+      "gc_before": 61
+    },
+    "units": 105,
+    "cards": {
+      "gc": 19,
+      "donor": 8
+    },
+    "all": {
+      "term": "listed",
+      "beta": 0.21356644450837528,
+      "se_cr1": 0.1304466945975095,
+      "p_two": 0.254025402540254,
+      "clusters_with_term": 15,
+      "ci95": [
+        -0.12645184143068994,
+        0.7407930840415374
+      ],
+      "n": 311,
+      "G": 27,
+      "sales": 311,
+      "listed_sales": 148
+    },
+    "gc_only": {
+      "term": "listed",
+      "beta": 0.06648047899612573,
+      "se_cr1": 0.11647585123038436,
+      "p_two": 0.6582658265826583,
+      "clusters_with_term": 15,
+      "ci95": [
+        -0.23011413661254015,
+        0.7697647358669142
+      ],
+      "n": 240,
+      "G": 19,
+      "sales": 240,
+      "listed_sales": 148
+    }
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "rule": "PREREG 19e (prereg-v1); readings in DEVIATIONS 2026-12-13",
+  "run_date": "2026-12-13",
+  "series_files": [
+    "data/derived/goldfish/donors_batch1/series_2026-12-07.csv",
+    "data/derived/goldfish/donors_batch2/series_2026-12-08.csv"
+  ],
+  "play60_files": [
+    "decks_2026-12-10.csv",
+    "card_decks_2026-12-07.csv"
+  ],
+  "n_candidate_reveal_dates": 139,
+  "n_stacks": 13,
+  "treated_card_stack_fates": {
+    "supply_overlaps_event_or_lead": 88,
+    "pre_window_under_9_weeks": 177,
+    "in": 20,
+    "outside_common_support": 2,
+    "no_full_post_week": 5
+  },
+  "n_rows": 298629,
+  "n_clusters": 110,
+  "controls_per_stack": {
+    "min": 92,
+    "median": 102,
+    "max": 106
+  },
+  "beta_pc": 0.03488037233219915,
+  "beta_pc_pct": 0.03549582743909774,
+  "se_cr1": 0.058054584220469184,
+  "p_wcr_two_sided": 0.5691569156915691,
+  "ci95": [
+    -0.08998875570846206,
+    0.16076290436987295
+  ],
+  "ci95_pct": [
+    -0.0860585381623028,
+    0.17440648915544954
+  ],
+  "passed": false,
+  "lead": {
+    "term": "lead",
+    "beta": 0.057767108176715945,
+    "se_cr1": 0.04807716904606312,
+    "p_two": 0.26222622262226225,
+    "clusters_with_term": 18,
+    "ci95": [
+      -0.04613355795624649,
+      0.1631742206389644
+    ]
+  },
+  "play60_coef": [
+    0.23234868158452784,
+    0.13388304195154327
+  ],
+  "mota_2026_draft": {
+    "announcement_CAP_0_2_days": -0.147,
+    "pre_announcement_drift": -0.083,
+    "through_release_plus_30": -0.402
+  },
+  "stacks": [
+    {
+      "stack": "pc:2024-03-27",
+      "r": "2024-03-27",
+      "next_list_event": "2025-02-11",
+      "treated": [
+        "Terror of the Peaks"
+      ],
+      "treated_segments": [
+        "nonRL"
+      ],
+      "controls_RL": 40,
+      "controls_nonRL": 52,
+      "control_reasons": {
+        "outside_common_support": 13,
+        "clean": 92,
+        "supply_overlaps_event_or_lead": 10,
+        "no_pre_price": 2,
+        "pre_window_under_9_weeks": 6
+      }
+    },
+    {
+      "stack": "pc:2024-05-21",
+      "r": "2024-05-21",
+      "next_list_event": "2025-02-11",
+      "treated": [
+        "Ragavan, Nimble Pilferer",
+        "Solitude"
+      ],
+      "treated_segments": [
+        "nonRL"
+      ],
+      "controls_RL": 40,
+      "controls_nonRL": 52,
+      "control_reasons": {
+        "outside_common_support": 13,
+        "clean": 92,
+        "pre_window_under_9_weeks": 3,
+        "supply_overlaps_event_or_lead": 12,
+        "no_pre_price": 2
+      }
+    },
+    {
+      "stack": "pc:2024-06-08",
+      "r": "2024-06-08",
+      "next_list_event": "2025-02-11",
+      "treated": [
+        "Sword of Feast and Famine"
+      ],
+      "treated_segments": [
+        "nonRL"
+      ],
+      "controls_RL": 40,
+      "controls_nonRL": 52,
+      "control_reasons": {
+        "outside_common_support": 12,
+        "clean": 92,
+        "pre_window_under_9_weeks": 5,
+        "no_pre_price": 2,
+        "supply_overlaps_event_or_lead": 12
+      }
+    },
+    {
+      "stack": "pc:2024-06-21",
+      "r": "2024-06-21",
+      "next_list_event": "2025-02-11",
+      "treated": [
+        "City of Brass",
+        "Hunting Cheetah",
+        "Lotus Petal",
+        "Show and Tell"
+      ],
+      "treated_segments": [
+        "nonRL"
+      ],
+      "controls_RL": 40,
+      "controls_nonRL": 52,
+      "control_reasons": {
+        "outside_common_support": 12,
+        "clean": 92,
+        "pre_window_under_9_weeks": 5,
+        "no_pre_price": 2,
+        "supply_overlaps_event_or_lead": 9
+      }
+    },
+    {
+      "stack": "pc:2024-07-09",
+      "r": "2024-07-09",
+      "next_list_event": "2025-02-11",
+      "treated": [
+        "Liliana of the Dark Realms"
+      ],
+      "treated_segments": [
+        "nonRL"
+      ],
+      "controls_RL": 40,
+      "controls_nonRL": 53,
+      "control_reasons": {
+        "outside_common_support": 12,
+        "clean": 93,
+        "pre_window_under_9_weeks": 4,
+        "no_pre_price": 2,
+        "supply_overlaps_event_or_lead": 12
+      }
+    },
+    {
+      "stack": "pc:2024-10-21",
+      "r": "2024-10-21",
+      "next_list_event": "2025-02-11",
+      "treated": [
+        "Forbidden Orchard",
+        "Halo Fountain"
+      ],
+      "treated_segments": [
+        "nonRL"
+      ],
+      "controls_RL": 40,
+      "controls_nonRL": 57,
+      "control_reasons": {
+        "supply_overlaps_event_or_lead": 8,
+        "clean": 97,
+        "no_pre_price": 2,
+        "outside_common_support": 10,
+        "pre_window_under_9_weeks": 5
+      }
+    },
+    {
+      "stack": "pc:2025-06-20",
+      "r": "2025-06-20",
+      "next_list_event": "2025-10-21",
+      "treated": [
+        "Breeding Pool"
+      ],
+      "treated_segments": [
+        "nonRL"
+      ],
+      "controls_RL": 39,
+      "controls_nonRL": 66,
+      "control_reasons": {
+        "outside_common_support": 13,
+        "clean": 105,
+        "supply_overlaps_event_or_lead": 3,
+        "pre_window_under_9_weeks": 1,
+        "no_pre_price": 1
+      }
+    },
+    {
+      "stack": "pc:2026-02-17",
+      "r": "2026-02-17",
+      "next_list_event": "None",
+      "treated": [
+        "City of Brass"
+      ],
+      "treated_segments": [
+        "nonRL"
+      ],
+      "controls_RL": 40,
+      "controls_nonRL": 66,
+      "control_reasons": {
+        "outside_common_support": 13,
+        "clean": 106,
+        "supply_overlaps_event_or_lead": 3,
+        "no_pre_price": 1
+      }
+    },
+    {
+      "stack": "pc:2026-07-20",
+      "r": "2026-07-20",
+      "next_list_event": "None",
+      "treated": [
+        "Delighted Halfling"
+      ],
+      "treated_segments": [
+        "nonRL"
+      ],
+      "controls_RL": 40,
+      "controls_nonRL": 63,
+      "control_reasons": {
+        "outside_common_support": 13,
+        "clean": 103,
+        "supply_overlaps_event_or_lead": 5,
+        "pre_window_under_9_weeks": 1,
+        "no_pre_price": 1
+      }
+    },
+    {
+      "stack": "pc:2026-07-24",
+      "r": "2026-07-24",
+      "next_list_event": "None",
+      "treated": [
+        "Sauron, the Lidless Eye"
+      ],
+      "treated_segments": [
+        "nonRL"
+      ],
+      "controls_RL": 40,
+      "controls_nonRL": 63,
+      "control_reasons": {
+        "outside_common_support": 13,
+        "clean": 103,
+        "supply_overlaps_event_or_lead": 5,
+        "pre_window_under_9_weeks": 1,
+        "no_pre_price": 1
+      }
+    },
+    {
+      "stack": "pc:2026-08-17",
+      "r": "2026-08-17",
+      "next_list_event": "None",
+      "treated": [
+        "Approach of the Second Sun"
+      ],
+      "treated_segments": [
+        "nonRL"
+      ],
+      "controls_RL": 40,
+      "controls_nonRL": 62,
+      "control_reasons": {
+        "outside_common_support": 13,
+        "clean": 102,
+        "pre_window_under_9_weeks": 1,
+        "no_full_post_week": 2,
+        "supply_overlaps_event_or_lead": 4,
+        "no_pre_price": 1
+      }
+    },
+    {
+      "stack": "pc:2026-09-07",
+      "r": "2026-09-07",
+      "next_list_event": "None",
+      "treated": [
+        "Greymond, Avacyn's Stalwart",
+        "Sigil of Sleep"
+      ],
+      "treated_segments": [
+        "nonRL"
+      ],
+      "controls_RL": 40,
+      "controls_nonRL": 62,
+      "control_reasons": {
+        "outside_common_support": 13,
+        "clean": 102,
+        "pre_window_under_9_weeks": 1,
+        "supply_overlaps_event_or_lead": 5,
+        "no_pre_price": 1
+      }
+    },
+    {
+      "stack": "pc:2026-10-21",
+      "r": "2026-10-21",
+      "next_list_event": "None",
+      "treated": [
+        "Breeding Pool",
+        "Overgrown Tomb"
+      ],
+      "treated_segments": [
+        "nonRL"
+      ],
+      "controls_RL": 40,
+      "controls_nonRL": 63,
+      "control_reasons": {
+        "outside_common_support": 13,
+        "clean": 103,
+        "supply_overlaps_event_or_lead": 5,
+        "no_pre_price": 1
+      }
+    }
+  ]
+}

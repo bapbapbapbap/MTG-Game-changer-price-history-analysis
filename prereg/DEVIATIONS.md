@@ -101,3 +101,293 @@ One entry per deviation: date · what changed · why · whether any outcome had 
      one. Skips are listed in `reference_draw_<run>.csv` and counted in the report.
   5. `scrapers/reference_probe.py` is superseded: it asked for `/sets/Murders+at+Karlov+Manor`, which is not
      Goldfish's address for that set, and its 2026-12-08 run saved no pages (empty manifest).
+- **Clarifications, no change · 2026-12-13 · phase E machinery and the positive control** (written before any phase E
+  script ran on real data; no outcome seen; synthetic-data checks only).
+  1. *Estimator (item 22), `analysis/estimate.py`.* CR1 cluster-robust variance (factor G/(G−1)). WCR bootstrap as
+     defined: restricted residuals, one Webb draw per card cluster, fixed effects and slopes re-estimated in every
+     replication (the week × stack × segment effects cross clusters, so each replication's residuals are re-projected;
+     done exactly and checked draw by draw against a brute-force dummy-variable bootstrap, `analysis/tests/`).
+     Two-sided p = share of |t*| ≥ |t| (symmetric); one-sided tests compare t* with t on the stated side; joint tests
+     (H1) use the bootstrap Wald statistic. Intervals by inverting the bootstrap test with one fixed set of draws: 95% from
+     the symmetric test, 90% equal-tailed from the two one-sided tests at 5% (the interval item 22 reads for H3, H4b, H6b).
+     Seed for each analysis = first 16 hex digits of SHA-256("prereg-v1:<frozen commit>:<analysis label>"); draws are
+     assigned to clusters in sorted order of card name. Fixed in advance, not tunable.
+  2. *Data window (`analysis/stacks.py`).* A week is in a window only if every model input exists for it. Goldfish
+     ends at the data end (item 8, already a 13b rule); Play60 needs its trailing window inside the MTGTop8 collection,
+     whose main run starts with events on 2023-10-01. Pre-window weeks before that are not in the window, and the 13b
+     drop rules apply as written. No confirmatory card-stack changes: the earliest pre-window (launch stack, week −61)
+     starts 2023-12-12, and its Play60 window starts 2023-11-15.
+  3. *Item 14 entry rule* reads "the post-window" as the full 13b post-window. Treated weeks past min(H, H_c) leave
+     the model (19b) but don't change which printings enter or their weight (item 16).
+  4. *Play60 denominator.* A top-8 deck that a card search found but the deck index lacks is counted in the
+     denominator: a deck containing the card is a deck. The count added is printed on every run.
+  5. *Positive control (19e), `analysis/positive_control.py`.* Candidate events: the `primary` supply events of the drawn
+     donors (phase D step 5 table, group `donor`). One stack per distinct reveal date r; every donor revealed that day
+     is treated in it, and its supply intervals with reveal date r are the exempt treatment. The treated card-stack
+     must pass every other 13b check and 13f, as a clean donor would. "The windows of 13b" are applied as written,
+     including the post-window cut at the day before the next list event's lead window, so a positive-control stack,
+     like a confirmatory one, contains no list update. "Inside the data window" is the window of reading 2 (main
+     MTGTop8 span only). Controls: the other drawn donors clean at r. The model is (b) without moderators: Lead,
+     Post (k < min(6, H_c)) and Play60; treated weeks past that are dropped. No Game Changer is in this step.
+- **Collection, no rule change · 2026-12-13 · MTGTop8 early span for the placebo power check (item 21).** Item 21's
+  placebo dates start 2023-01-03 (H6: 2022-01-04), and model (b) includes Play60. The phase D collection starts with
+  events on 2023-10-01, chosen from the launch stack's needs, so the placebo windows had no Play60 before then.
+  `scrapers/mtgtop8.py cards-early` / `decks-early` collect 2020-09-01..2023-09-30 (back to the earliest H6 placebo
+  pre-window week minus the 56-day sensitivity window), the same way, as a separate run: own cache tags, raw folder,
+  CSVs and manifests. The 2023-09/10 seam is fetched on both sides. Only the placebo power check reads it;
+  confirmatory models and the positive control use the main span (reading 2 above). Outcomes seen: none.
+- **Exploratory addition E1 · 2026-12-13 · positive-control diagnostics.** Plan committed before any code for it was
+  written or run. Outcomes seen: the positive-control result (19e: b_pc = +0.035, 95% [−0.090, +0.161], FAILED); no
+  confirmatory outcome. Why: 9 of the 20 treated card-stacks are single-slot The List / Mystery Booster 2 printings
+  whose reveal date is the tier-4 fallback (release − 42 days). The failure may falsify an auxiliary assumption: that
+  these events are supply shocks, and that they are dated right (Lakens 2024, case 5). Two analyses on the same sample,
+  model, bootstrap and seed rule as 19e:
+  1. *Split* (label `pc_explore_split`): Lead and Post terms separately for group A (every treatment event of the
+     card-stack has reveal tier 1–3 and a set other than `plst`/`mb2`) and group B (all others). Report Post_A and
+     Post_B with 95% intervals, and the WCR test of Post_A = Post_B.
+  2. *Event path* (label `pc_explore_path`): one treated indicator per week k = −9…5 (reference: pre-window weeks),
+     each with its 95% interval.
+  Labelled exploratory in the paper and reported whatever they show. They don't change the 19e verdict, and no
+  confirmatory rule is changed on their basis.
+- **Exploratory addition E2 · 2026-12-13 · positive-control diagnostics, second set.** Plan committed before any code
+  for it was written or run. Outcomes seen: the 19e result and E1 (no drop in either event group; treated about +5–6%
+  above the pre-window baseline from k = −9 through 0, easing to +2% by k = +5). Why: E1 leaves four live explanations
+  for the null: the drop comes after week 5; the pre-window baseline is too low (a pre-reprint run-up); the drop is
+  concentrated in the cheapest, most substitutable printing; Goldfish listing prices lag. One analysis per explanation,
+  on the 19e sample (cards, stacks, windows, weights, Play60), with the 19e WCR bootstrap and seed rule (label given
+  per analysis) unless stated. A new scrape of more reprinted cards was considered and dropped (chud, 2026-12-13): it
+  serves only the instrument check, not the study question.
+  1. *Late drop* (`pc_e2_late`). (a) Event path, one treated indicator per week k = −9…12, treated post rows kept to
+     k < min(13, H_c); each week with its 95% interval and the number of treated card-stacks observed. (b) Release
+     windows: Lead plus three post terms for k < min(13, H_c): before the release (week ends before the treatment
+     event's `released_at`, the earliest if several), around it (week overlaps [release, release + 30 days]), after it
+     (week starts after release + 30); each with its 95% interval.
+  2. *Baseline* (`pc_e2_base`). (a) In the 19e model, Post − Lead (the effect measured against the lead weeks) with its
+     WCR test and 95% interval. (b) The 19e model plus one linear trend in k per treated card-stack; Post and Lead with
+     95% intervals.
+  3. *Cheapest printing* (`pc_e2_cheap`). Per card-stack, treated and control, the cheapest entering printing = the
+     non-foil printing (foil if the card has none) with the lowest median weekly price over its pre-window weeks; ties
+     by URL. The 19e model on cheapest-printing rows only (weight 1 per card-stack), and on the other printings
+     (weight 1 / their number); Post and Lead with 95% intervals; plus the event path of 1a on cheapest rows.
+  4. *Sales volume* (`pc_e2_volume`). eBay weekly sold counts (card level, saved donor pages) for the 19e cards, as in
+     model 19d: calendar Monday weeks, week 0 = the week containing r, lead −9…−1, and pre- and post-windows of the
+     card-stack's 19e lengths placed on that grid; the partial first bucket of each page is dropped; cards whose saved
+     listings include another game's card leave. Poisson pseudo-maximum likelihood with card × stack and week × stack
+     fixed effects, Lead and Post (k < min(6, H_c)). Inference: CR1 by card and a wild score bootstrap p-value (Kline &
+     Santos 2012; Webb weights, 9,999 draws). A supply shock predicts more sales, so this asks whether the reprint shows
+     up in volume when it doesn't in Goldfish prices.
+  All labelled exploratory and reported whatever they show. None changes the 19e verdict, and no confirmatory rule
+  changes on their basis.
+- **Exploratory addition E3 · 2026-12-13 · lead-referenced Game Changer estimates.** Plan committed before any
+  confirmatory code was written and before any Game Changer outcome was computed. Outcomes seen: 19e, E1, E2
+  (donor reprints only). Why: in E2 the reprint effect measured against the lead weeks (Post − Lead) was about three
+  times more precise than against the pre-window (se 0.019 vs 0.058), because card-level drift over the long pre-window
+  adds noise. The confirmatory reference stays the pre-window (19a–b). E3 reports alongside it, in model (b) as frozen:
+  Post_add − Lead_add and Post_rem − Lead_rem, each with its WCR test (label `e3_lead_ref`) and 95% interval, and the
+  same contrast in the main moderator-free fit used for the positive-control comparison. Exploratory; no confirmatory
+  test or rule changes on its basis, and it is reported whatever it shows.
+- **Clarifications, no change · 2026-12-13 · how `analysis/confirm.py` and `analysis/placebo_power.py` read 19a–c2, 21
+  and 22.** Written before either script ran on real data; no Game Changer outcome computed (synthetic checks only).
+  1. *List events* are the dates in `data/membership/timeline.csv`, so a Game Changers change on 2026-12-14, once
+     entered, is the "next list event" of 13b (HANDOFF flag). H_dir = the shortest stack horizon among the primary
+     stacks holding a treated card-stack of that direction in model (b); the run prints it next to the frozen 17 / 6.
+  2. *Model (a):* one indicator per direction × week from −9 to the last observed lag; pre-window weeks are the
+     reference; treated rows keep their full post-window; the lead diagnostic is the bootstrap Wald test of the nine
+     leads. Event-time interval edges are found to 0.001 × se (numerical precision only).
+  3. *Moderators (19b):* a binary moderator is estimable in a direction when each level has ≥ 2 treated cards among
+     that direction's Post rows (for foil, a card counts at a level if it has a printing at that level); a continuous
+     one when it takes ≥ 2 distinct values across treated card-stacks. Centring is the w-weighted mean over the treated
+     Post printing-weeks after the H cut. Play60 pre-window mean = mean of the weekly Play60 over pre-window weeks.
+     A treated card-stack without a pre-price (no non-foil printing observed in the pre-window) has no pre-price
+     moderator; its Post rows leave model (b), and the run counts them.
+  4. *Tests:* H1 = bootstrap Wald on every Post term and interaction in (b). H2 uses each term's two-sided WCR p;
+     Benjamini–Hochberg runs over the estimable terms of (b) and (c2) together. H3 and H6b report the one-sided p at
+     Δ/2, Δ and 2Δ (p < .05 ⇔ the 90% upper bound lies below the bound). H4b = TOST: both one-sided p < .05.
+  5. *H4 (19c):* each cohort uses the addition stack's week grid (the events are whole weeks apart); the calendar week
+     cell is week × segment. A printing enters with ≥ 1 observed pre-window week in the addition stack and ≥ 1
+     observed post-window week in the removal stack (item 14); weight 1 / entering printings (item 16). Cohorts are
+     pooled by stacking with those weights. 19c names fixed effects and the one coefficient only, so Play60 is not in
+     (c) (unlike 19a and 19c2, which name it).
+  6. *H6 (19c2):* donors' weeks run from week 0 to the cohort's longest treated listed window, cut at the day before
+     the donor's next supply interval and at data end; the lead window is left out for every unit. Cohort-specific and
+     months-since-listing estimates (month = ⌊7k / 30.4375⌋) come from the same rows without moderators.
+  7. *Placebo (21):* one fit per fake date and direction. Treated = the cards whose primary card-stack enters model (b),
+     each passing the 13b checks at the fake date; donors clean at the fake date (13b + 13f). The H6 placebo uses the H6
+     cards with a 52-week listed window, cut at the card's next supply interval and data end. A fake date with no
+     surviving treated card-stack gives no estimate and is counted. SD uses n − 1. The placebo reads the MTGTop8 early
+     span (collection entry 2026-12-13); the confirmatory models don't.
+
+- **Exploratory addition E4 · 2026-12-14 · placebo-referenced reading of H6 and H3.** Plan committed before any code
+  for it was written or run. Outcomes seen: 19e, E1–E3, the placebo power check (item 21, every per-date estimate) and
+  the confirmatory results (H1–H4, H6; `results/phase_e/confirmatory_2026-12-14.*`). Why: the H6 placebo estimates
+  are not centred on zero (mean about +0.082; every fake date from 2022-03 on is positive), so the cards later listed
+  were already outgrowing the donors before any listing. Item 21 uses only the SD of the placebo estimates, and the
+  confirmatory H6 (+0.100) cannot tell a listing effect from that pre-listing drift. Consecutive placebo estimates
+  also share most of their weeks (fake dates 4 weeks apart, windows up to 52 weeks), so their SD likely understates
+  the spread. E4 reports, from the item 21 estimates already written and the frozen models:
+  1. *Placebo-referenced estimates:* for H6, post_add (H3) and post_rem, the confirmatory estimate minus the mean of
+     that direction's placebo estimates, and the share of placebo estimates at or above the real one (one-sided
+     placebo p; at or below for a negative estimate).
+  2. *Dependence of the placebo estimates:* lag-1 autocorrelation ρ of each direction's placebo series, the effective
+     count n_eff = n(1 − ρ)/(1 + ρ), and the MDE recomputed with the SD divided by √(1 − 2ρ/(n − 1)) (first-order
+     correction for the downward bias of a sample SD under AR(1)). Descriptive.
+  3. *Pre-listing trend:* model (c2) as frozen plus one linear time trend per treated card, estimated on its
+     pre-listing weeks and extended through its listed weeks (as E2 did for the positive control), with its WCR test
+     and 95% interval on Treat × Listed.
+  Exploratory; no confirmatory test, verdict or rule changes on its basis, and it is reported whatever it shows.
+- **Clarification to E4 · 2026-12-14 · SD correction in E4 part 2.** Added after the plan commit (f90d3eb) and before
+  `analysis/e4.py` ran on the laptop. The planned factor √(1 − 2ρ/(n − 1)) is first order in ρ and understates the
+  downward bias of a sample SD when ρ is high. E4 also reports the exact AR(1) factor
+  √(1 − 2/(n(n − 1)) · Σₖ (n − k) ρᵏ), next to the planned one; the planned one stays in the table. Exposure: while
+  writing the function it was checked on the H6 placebo estimates already printed by item 21 (ρ₁ ≈ 0.83,
+  n_eff ≈ 2.4, MDE 0.130 → 0.135 planned, 0.156 exact).
+- **Clarifications, no change · 2026-12-14 · how `analysis/robustness.py` reads item 24.** Written before the script
+  ran on real data. Outcomes seen: everything through E4. Every variant reruns the frozen models it touches with one
+  change; H_dir is recomputed by the 19b rule in each; models (b), (c) and (c2) keep their moderators and Play60
+  unless the variant removes them; intervals are 90% WCR (what H3, H4b and H6b read).
+  1. *October reference cut:* October-stack pre-window weeks whose first day is after 2025-04-22, for treated cards
+     and donors, primary models only; the 13b nine-week drop is applied again after the cut.
+  2. *Post-windows not cut at the next list event:* the next-list-event cut is removed from 13b in every model that
+     uses it; the card's own next status change still cuts.
+  3. *Plain printings:* run twice. `plain_literal` as written (no `promo_types`, no `frame_effects`). `plain_regular`
+     does not count Scryfall values that mark every regular printing of a card type or IP — `frame_effects`
+     legendary, enchantment, companion and `promo_types` universesbeyond — because read literally the rule removes
+     every printing of many legendary and Universes Beyond cards (for example Kinnan, Winota, Urza, Yuriko, The One
+     Ring), which restricts by card type rather than by printing. Both are reported.
+  4. *Wing et al. (2024) weights:* sub-experiment = stack (H4/H6: cohort); treated card-stacks weight 1, donor
+     card-stacks (N^D_s/N^D)/(N^C_s/N^C) with N counted in card-stacks, multiplied by the item 16 weights so each
+     card's printings still share one card-stack weight.
+  5. *Play60 dropped:* it leaves the control set and the moderator family, as in contingency 23.
+  6. *Last-point weekly price:* the last daily point of the week; a week is kept only where the median rule keeps it
+     (≥ 3 daily points), so only the statistic changes.
+  7. *Launch stack added to H1–H3:* its post-window ends 2025-04-21 (13b's next-list cut placed on the April event
+     itself); the cards' own status-change cuts still apply.
+  8. *Rambachan & Roth (2023):* from model (a), θ = mean of the post weeks 0…H_dir − 1 minus week −1. Largest
+     pre-period step D = max |β_k − β_(k−1)| over k = −9…−1, with the pre-window reference as 0 before week −9.
+     Bias bound B = M̄ · D · mean(j + 1) over the post weeks j (relative magnitudes, deviations accumulating from week
+     −1); identified set θ ± B; robust interval = WCR 95% interval widened by B. A plug-in bound: the estimation error
+     in D is ignored, so it is not the conditional interval of the honestDiD package.
+  9. *Placebo-permutation inference:* per segment where at least 39 donors give an estimate. Each donor in turn is
+     the only treated card, in every stack or cohort where it is clean (real treated cards removed), in the
+     moderator-free model — (b): Lead, Post (k < min(H_dir, H_c)), Play60; (c): Treat × PostRemoval; (c2):
+     Treat × Listed, Play60. Each real treated card is estimated alone the same way. Statistic: the mean of the real
+     cards' single-card estimates; null: 9,999 random same-size subsets of the segment's donor estimates (without
+     replacement); two-sided p = share with |mean| ≥ |real mean|. Seed: estimate.seed_for("rob_permutation").
+  10. *Reproduction:* the script also reruns the confirmatory models unchanged (`base`) and checks the estimates
+      equal confirmatory_<date>.json; bootstrap p-values differ slightly (different draw labels).
+- **Clarifications, no change · 2026-12-14 · item 25, eBay group (`analysis/e25_volume.py`).** Written before the
+  script ran on real data; no eBay count or volume estimate for any Game Changer has been computed (E2 used donor
+  reprints only). Exploratory throughout.
+  1. *Volume model (19d):* the addition card-stacks and donors that enter model (b) (stacks apr25 and feb26, 13b and
+     13f as there); rows are calendar Monday weeks, week k = the Monday of e's week + 7k, with the windows' pre, lead
+     and post week indices carried over; treated weeks past min(H_add, H_c) left out; Lead and Post × Treat; PPML with
+     card × stack and week × stack effects, CR1 by card, wild score bootstrap p (as E2). Cards are matched to eBay
+     series by the search phrase, front face for double-faced cards, case ignored. Sensitivity: approximate-count cards
+     dropped.
+  2. *All-MTG market control:* the same rows with the week × stack effects replaced by the log weekly count of the
+     all-MTG search; card × stack effects kept.
+  3. *Ban benchmark:* the four 2024-09-23 bans as one stack at 2024-09-23, 13b windows (its next list event is the
+     launch, so the post-window ends at the launch's lead window), donors clean at that date (13b + 13f); stacked with
+     the addition stacks of (1) and the launch stack (1-week horizon), one Lead/Post pair per event type; reported:
+     each Post term and post_ban − post_add with its CR1 se. The banned cards are outside the reveal-date table, so
+     their supply intervals are unknown and none is applied (limitation).
+- **Clarifications, no change · 2026-12-14 · item 25, event group (`analysis/e25_events.py`).** Written before the
+  script ran on real data. Outcomes seen: everything through robustness, the eBay group, and model (a)'s addition lags
+  past H_add (in confirmatory_2026-12-14.json, written by confirm.py; not looked at term by term before this entry).
+  1. *Launch short window:* the launch stack alone, 13b windows (horizon 1 week), model (b) without moderators.
+  2. *Paths beyond H_dir:* additions from model (a) as already run (no new fit). Removals: model (a)'s removal windows
+     end at H_rem = 6, so the removal path is refitted with post-windows not cut at the next list event (robustness
+     reading 2), lags to week 51 at most.
+  3. *Unban-to-list cards:* every `unban_to_gc` event dated on a primary stack's event (2025-04-22, 2026-02-09), as
+     one treated group against each stack's clean donors; Lead, Post (k < min(H_add = 17, H_c)), Play60. Their
+     pre-window prices are banned-card prices: the estimate is legality and label together (item 11).
+  4. *Lutri / Biorhythm:* each card alone as the treated card in the February stack, same model as 3; the difference
+     of the two Post estimates with an independence-based CR1 se; one pair, descriptive (item 11).
+- **Clarifications, no change · 2026-12-14 · item 25, descriptive group (`analysis/e25_descriptive.py`).** Written
+  before the script ran. Outcomes seen: everything through the item 25 event group; no cheapest-printing estimate for
+  a Game Changer and no reprint count by product type had been computed.
+  1. *Cheapest tournament-legal printing (design series 2):* panel printings are tournament-legal already (13a drops
+     memorabilia: WCD, CE/IE, 30A, oversized). Per card-stack, the non-foil panel printing (foil only if none) with
+     the lowest median weekly log price over the pre-window, fixed for the stack (as E2). Model (b) without
+     moderators (Lead, Post, Play60) and (c2) without moderators (Listed, Play60) on those printings only, next to
+     the same models on all panel printings. Estimates only.
+  2. *Reprints by product type (reprint-venue confound):* paper printings in the 2026-12-06 bulk table
+     (`reveal_printings`), memorabilia excluded, one event per card × set; ever-listed Game Changers vs. the donor
+     frame, each restricted to cards first printed before 2023-02-11; windows 2023-02-11..2025-02-10 and
+     2025-02-11..2026-12-05; events per 100 card-years by product bucket (Secret Lair/box, Commander precon, Masters,
+     boosters, promo, masterpiece, other). Descriptive, no test.
+- **Clarifications, no change · 2026-12-14 · item 25, Game Changer × reprint interaction (`analysis/e25_reprint_buckets.py`,
+  `analysis/e25_reprint.py`, `scrapers/mtgjson_sets.py`).** Written before any of the three ran on real data; no pack-odds
+  table, bucket-mate list or estimate existed. Outcomes seen: everything through the item 25 descriptive group (which
+  counted Game Changer reprints by product type; no reprint estimate). Exploratory throughout.
+  1. *Treated events:* `primary` supply events (`reveal_events_2026-12-06.csv`) of ever-listed Game Changers revealed on
+     or after the launch and by the data end while the card is on the list (timeline.csv: last change on or before the
+     reveal is add_launch, add or unban_to_gc). Ever-listed cards reprinted while off the list are neither treated nor
+     controls (named in the output).
+  2. *Pack odds (design 3; "product × booster type × pack-odds buckets"):* MTGJSON v5 booster data (per-sheet card weights;
+     Hughes 2022's odds_i). Files: each treated event's set, its parent set, sets whose parent is either, and sets named
+     in a saved booster's `sourceSetCodes`; token and memorabilia sets skipped. Expected copies of card c per booster of
+     type b, by finish = Σ_configs (weight / total) × Σ_sheets count × (weight of c / sheet total weight), sheets split
+     by `foil`; uuids of one Scryfall printing count once per sheet (max weight); summed over c's printings in the files.
+  3. *Bucket:* product (event sets + release date) × c's MTGJSON rarities in those sets × the vector of expected copies over
+     every (set file, booster type, finish), equal to 12 significant digits. Equal copies in every booster type means the
+     unknown print runs cancel within the bucket (design 3). A card in no booster sheet has no odds: a treated event of
+     that kind forms no stack, and such cards are not controls. Copies sold through preconstructed decks or other
+     non-booster channels are not in MTGJSON booster data and are not counted (limitation).
+  4. *Samples:* controls = donor-frame cards (13e frame file; never listed) with a `primary` event in the same bucket.
+     Every card is aligned on its own reveal date (design 3); its own reprint's supply interval is exempt from 13b (as
+     19e). Treated card-stacks: 13b and a pre-price; controls: 13b + 13f (as donors). Bucket-mates with no Goldfish
+     series are collected with the existing scrapers (goldfish.py and map_scryfall.py, tag `reprint_mates`) and added to
+     the MTGTop8 card search for Play60 (`study_cards` reads `reprint_mates_*.txt`; `cards` and `decks` rerun on the same
+     run ids, saved pages reused). Existing cards' Play60 can change only if a mate's top-8 deck was missing from the deck
+     index (Play60 `n_added`); the Data summary line prints it. Cards already scraped are reused, not refetched.
+  5. *Model:* one stack per treated event; a bucket's controls repeat across its stacks (Cengiz et al. 2019). Week k counts
+     from each card's own reveal; cells k × segment within stack. Model (b) without moderators: printing × stack and
+     k × stack × segment effects, Treat × Lead (k −9..−1), Treat × Post (every post-window week), Play60; CR1 by card, WCR
+     p and 95% interval (estimate.Fit; seed labels `e25_reprint*`). Post estimates Game Changer status × reprint, not the
+     main effect. Also post − lead, and an event path k −9..12 (weeks no treated card reaches left out; CR1 se).
+  6. *Sensitivities, fixed now:* (i) post-windows not cut at the next list event (as robustness reading 2); (ii) controls
+     limited to prior paper printing count (distinct earlier sets, memorabilia excluded) within [0.5×, 2×] of the stack's
+     treated card (design 3: "also match on prior printing count"). A coarser bucket (product × rarity, odds ignored) was
+     considered and not run: it would need about 150 more cards collected for no prereg analysis.
+  7. *Inference:* few treated clusters make WCR p-values unreliable (MacKinnon & Webb 2017); estimates are reported as
+     descriptive with treated and control counts per stack.
+- **Clarifications, no change · 2026-12-14 · item 25, PriceCharting pair (`scrapers/pricecharting.py`,
+  `analysis/e25_pricecharting.py`).** Written before either ran; no PriceCharting sale for an in-study card had been
+  parsed or summarized (the 2026-12-05 pilot logged tab row counts and date ranges only; source cleared in
+  `docs/source-terms.md`, 2026-12-05). Outcomes seen: everything through the item 25 descriptive group. Exploratory.
+  1. *Collection:* every ever-listed Game Changer (timeline.csv, `unban_not_gc` excluded) and every drawn donor
+     (`donor_draw_all_2026-12-08.csv`). Per card: the PriceCharting search for its front-face name; a product is fetched
+     only if it maps to a wanted Scryfall printing — for Game Changers every printing in `scryfall_printings_gc_ever`
+     (memorabilia excluded), for donors their outlier printings (13c) only. Map rule: product set slug = slug of the
+     Scryfall set name and the product's trailing number = the collector number (letters and symbols ignored); judge
+     gifts: set slug contains "judge" and the number agrees; finish from the slug ("foil", "etched"). Unmatched or
+     ambiguous products are listed, not guessed. Pilot pages saved 2026-12-05 are reused (that pull date is the data
+     end). Sale rows: date, price, venue (eBay / TCGplayer), condition tab; rows after 2026-12-05 dropped. A tab with
+     fewer than 30 rows holds PriceCharting's full record (pilot rule); 30 or more = capped.
+  2. *Measurement check (Game Changers' regular printings):* printings in the 13a panel matched to a PriceCharting
+     product; the ungraded (`used`) tab; calendar Monday weeks from the first full week of the tab's record to the data
+     end; week value = median log sale price (≥ 1 sale) vs. the Goldfish weekly price (median of ≥ 3 daily points, item
+     12). Reported: printing-weeks; mean and median of log PC − log GF; within-printing correlation; slope of log PC on
+     log GF with printing effects (CR1 by card); the same by venue. Descriptive.
+  3. *Outlier-printing model (13c):* outlier products of Game Changers and donors, under-cap tabs only; sales
+     2024-02-11..2026-12-05. y = log sale price; unit = product × tab; Listed = the card is on the list on the sale date
+     (timeline.csv; donors 0); unit effects and month × segment effects (one stack); CR1 by card, WCR p and 95% interval
+     (estimate.Fit, seed label `e25_pc_outlier`). Also Game Changers only (identification from list timing). Counts of
+     sales per group before and after the launch, descriptive. Few clusters: descriptive.
+- **Deviation · 2026-12-15 · item 25, PriceCharting product map (`scrapers/pricecharting.py`).** *Outcomes seen:* yes —
+  the first run's results (`results/phase_e/e25_pricecharting_2026-12-15_v1.md`, coverage `pricecharting_2026-12-14_v1.*`,
+  kept). *Reason:* the coverage file showed three map failures, found from product URLs, not from prices: (a) a bug
+  against the stated rule — PriceCharting writes apostrophes as `%27`, so every card or set with an apostrophe failed to
+  match (9 Game Changers found no product at all, incl. Gaea's Cradle, Mishra's Workshop, Serra's Sanctum, Lion's Eye
+  Diamond, Yawgmoth's Will); (b) many products carry no collector number (older sets, most judge gifts); (c) Scryfall
+  set names with a leading "The". *Change:* (a) URLs are percent-decoded before slugging; (b) a product with no number
+  maps to the card's only printing in the matching set (judge gifts: its only judge-gift printing), and is ambiguous if
+  there are several; (c) a leading "the-" is ignored on both sides. No other set-name aliases are added (no rule gives
+  them); those products stay unmatched and listed. Both runs are reported; v1 is the as-run result.
+- **Deviation · 2026-12-15 (2) · item 25, PriceCharting judge-gift map (`scrapers/pricecharting.py`).** *Outcomes seen:*
+  yes — v2 results (`e25_pricecharting_2026-12-15.md` as committed in 69159e5, kept as `_v2`). *Reason:* PriceCharting
+  numbers judge gifts by the original set's collector number (judge foil Gaea's Cradle = 321), Scryfall by the judge
+  set's own (jgp #3), so judge gifts with a number never matched — including the design's motivating example
+  (`docs/design.md`). Found from product URLs, not prices. *Change:* a judge-gift product whose number matches no
+  printing maps to the card's only judge-gift printing; with several, it stays unmatched. v1, v2 and v3 are all reported.

@@ -1,0 +1,579 @@
+{
+  "rule": "PREREG 25 (exploratory); DEVIATIONS clarifications 2026-12-14 (item 25, GC x reprint interaction)",
+  "run_date": "2026-12-15",
+  "flag_19e": "positive control FAILED validation (19e)",
+  "buckets_file": "reprint_buckets_2026-12-14.csv",
+  "log": [
+    {
+      "stack": "rp:Orcish Bowmasters|hoc|2026-07-20",
+      "card": "Orcish Bowmasters",
+      "role": "treated",
+      "fate": "in",
+      "prior_sets": 2,
+      "pre_weeks": 52,
+      "post_weeks": 12
+    },
+    {
+      "stack": "rp:The One Ring|hoc|2026-07-20",
+      "card": "The One Ring",
+      "role": "treated",
+      "fate": "in",
+      "prior_sets": 2,
+      "pre_weeks": 52,
+      "post_weeks": 12
+    },
+    {
+      "stack": "rp:Drannith Magistrate|tle|2025-11-05",
+      "card": "Drannith Magistrate",
+      "role": "treated",
+      "fate": "in",
+      "prior_sets": 2,
+      "pre_weeks": 29,
+      "post_weeks": 4
+    },
+    {
+      "stack": "rp:Teferi's Protection|tle|2025-11-03",
+      "card": "Teferi's Protection",
+      "role": "treated",
+      "fate": "in",
+      "prior_sets": 6,
+      "pre_weeks": 18,
+      "post_weeks": 5
+    },
+    {
+      "stack": "rp:Enlightened Tutor|tle|2025-08-14",
+      "card": "Enlightened Tutor",
+      "role": "treated",
+      "fate": "no_full_post_week",
+      "prior_sets": 7,
+      "pre_weeks": 17,
+      "post_weeks": 0
+    },
+    {
+      "stack": "rp:Fierce Guardianship|tle|2025-08-14",
+      "card": "Fierce Guardianship",
+      "role": "treated",
+      "fate": "no_full_post_week",
+      "prior_sets": 3,
+      "pre_weeks": 17,
+      "post_weeks": 0
+    },
+    {
+      "stack": "rp:Gamble|tle|2025-08-14",
+      "card": "Gamble",
+      "role": "treated",
+      "fate": "pre_window_under_9_weeks",
+      "prior_sets": 8,
+      "pre_weeks": 7,
+      "post_weeks": 0
+    },
+    {
+      "stack": "rp:Mystical Tutor|tle|2025-08-14",
+      "card": "Mystical Tutor",
+      "role": "treated",
+      "fate": "no_full_post_week",
+      "prior_sets": 8,
+      "pre_weeks": 17,
+      "post_weeks": 0
+    },
+    {
+      "stack": "rp:Worldly Tutor|tle|2025-08-14",
+      "card": "Worldly Tutor",
+      "role": "treated",
+      "fate": "pre_window_under_9_weeks",
+      "prior_sets": 4,
+      "pre_weeks": 7,
+      "post_weeks": 0
+    }
+  ],
+  "stacks": [
+    {
+      "stack": "rp:Orcish Bowmasters|hoc|2026-07-20",
+      "treated": "Orcish Bowmasters",
+      "product": "hoc 2026-08-14",
+      "bucket": "c32953dfe5",
+      "rarity": "mythic",
+      "reveal": "2026-07-20",
+      "controls": 33,
+      "controls_pc_ok": 33,
+      "control_fates": {
+        "no_goldfish_series": 4,
+        "clean": 33,
+        "supply_overlaps_event_or_lead": 1
+      }
+    },
+    {
+      "stack": "rp:The One Ring|hoc|2026-07-20",
+      "treated": "The One Ring",
+      "product": "hoc 2026-08-14",
+      "bucket": "c32953dfe5",
+      "rarity": "mythic",
+      "reveal": "2026-07-20",
+      "controls": 33,
+      "controls_pc_ok": 33,
+      "control_fates": {
+        "no_goldfish_series": 4,
+        "clean": 33,
+        "supply_overlaps_event_or_lead": 1
+      }
+    },
+    {
+      "stack": "rp:Drannith Magistrate|tle|2025-11-05",
+      "treated": "Drannith Magistrate",
+      "product": "tle 2025-11-21",
+      "bucket": "9688dab420",
+      "rarity": "mythic",
+      "reveal": "2025-11-05",
+      "controls": 22,
+      "controls_pc_ok": 20,
+      "control_fates": {
+        "clean": 22,
+        "no_full_post_week": 14,
+        "supply_overlaps_event_or_lead": 3,
+        "outside_common_support": 13,
+        "pre_window_under_9_weeks": 1
+      }
+    },
+    {
+      "stack": "rp:Teferi's Protection|tle|2025-11-03",
+      "treated": "Teferi's Protection",
+      "product": "tle 2025-11-21",
+      "bucket": "9688dab420",
+      "rarity": "mythic",
+      "reveal": "2025-11-03",
+      "controls": 22,
+      "controls_pc_ok": 15,
+      "control_fates": {
+        "clean": 22,
+        "no_full_post_week": 14,
+        "supply_overlaps_event_or_lead": 3,
+        "outside_common_support": 13,
+        "pre_window_under_9_weeks": 1
+      }
+    }
+  ],
+  "main": {
+    "post": {
+      "term": "post",
+      "beta": 0.06887569349739006,
+      "se_cr1": 0.060672756538882835,
+      "p_two": 0.40924092409240925,
+      "clusters_with_term": 4,
+      "ci95": [
+        -0.19498858995720736,
+        0.2358779801008346
+      ]
+    },
+    "lead": {
+      "term": "lead",
+      "beta": 0.07852752479242159,
+      "se_cr1": 0.0791980892676239,
+      "p_two": 0.48714871487148714,
+      "clusters_with_term": 4,
+      "ci95": [
+        -0.13724806126262445,
+        0.5962412189000814
+      ]
+    },
+    "post_minus_lead": {
+      "beta": -0.009651831295031527,
+      "se_cr1": 0.05695715271672078,
+      "p_two": 0.8338833883388339,
+      "ci95": [
+        -0.4408224844467299,
+        0.2967749680697579
+      ]
+    },
+    "n": 46808,
+    "G": 59,
+    "treated_cards": [
+      "Drannith Magistrate",
+      "Orcish Bowmasters",
+      "Teferi's Protection",
+      "The One Ring"
+    ],
+    "control_cards": 55
+  },
+  "path": {
+    "k-9": {
+      "beta": 0.04155766840559762,
+      "se_cr1": 0.06509270730470454,
+      "clusters_with_term": 4
+    },
+    "k-8": {
+      "beta": 0.054602781433670824,
+      "se_cr1": 0.06726902460959555,
+      "clusters_with_term": 4
+    },
+    "k-7": {
+      "beta": 0.08748229421918445,
+      "se_cr1": 0.06942160650683751,
+      "clusters_with_term": 4
+    },
+    "k-6": {
+      "beta": 0.08827092772366836,
+      "se_cr1": 0.078762104793602,
+      "clusters_with_term": 4
+    },
+    "k-5": {
+      "beta": 0.1246507654245057,
+      "se_cr1": 0.09919967028359028,
+      "clusters_with_term": 4
+    },
+    "k-4": {
+      "beta": 0.09020837266689095,
+      "se_cr1": 0.09672344097239784,
+      "clusters_with_term": 4
+    },
+    "k-3": {
+      "beta": 0.07242767525974819,
+      "se_cr1": 0.09338636427790285,
+      "clusters_with_term": 4
+    },
+    "k-2": {
+      "beta": 0.08139693601837604,
+      "se_cr1": 0.08904424804589955,
+      "clusters_with_term": 4
+    },
+    "k-1": {
+      "beta": 0.062072637327531835,
+      "se_cr1": 0.08149775909944498,
+      "clusters_with_term": 4
+    },
+    "k+0": {
+      "beta": 0.047709275291452705,
+      "se_cr1": 0.07598219898741584,
+      "clusters_with_term": 4
+    },
+    "k+1": {
+      "beta": 0.02908455021207157,
+      "se_cr1": 0.07123738535838234,
+      "clusters_with_term": 4
+    },
+    "k+2": {
+      "beta": 0.005877367733164363,
+      "se_cr1": 0.06483467888115066,
+      "clusters_with_term": 4
+    },
+    "k+3": {
+      "beta": -0.00913485926073172,
+      "se_cr1": 0.06514078196763415,
+      "clusters_with_term": 4
+    },
+    "k+4": {
+      "beta": 0.03473452289737767,
+      "se_cr1": 0.05861542978499667,
+      "clusters_with_term": 3
+    },
+    "k+5": {
+      "beta": 0.12173754015088509,
+      "se_cr1": 0.060310447091297514,
+      "clusters_with_term": 2
+    },
+    "k+6": {
+      "beta": 0.1151294547347505,
+      "se_cr1": 0.06596272142983416,
+      "clusters_with_term": 2
+    },
+    "k+7": {
+      "beta": 0.12301949661912102,
+      "se_cr1": 0.08429847168545739,
+      "clusters_with_term": 2
+    },
+    "k+8": {
+      "beta": 0.1437707114045013,
+      "se_cr1": 0.0796111608686444,
+      "clusters_with_term": 2
+    },
+    "k+9": {
+      "beta": 0.14947528614046351,
+      "se_cr1": 0.06989604951467905,
+      "clusters_with_term": 2
+    },
+    "k+10": {
+      "beta": 0.15296871299596987,
+      "se_cr1": 0.07186823207593321,
+      "clusters_with_term": 2
+    },
+    "k+11": {
+      "beta": 0.14896513035901807,
+      "se_cr1": 0.0736525283815181,
+      "clusters_with_term": 2
+    }
+  },
+  "sens_prior_printings": {
+    "post": {
+      "term": "post",
+      "beta": 0.07651789362674566,
+      "se_cr1": 0.058351320456372945,
+      "p_two": 0.3489348934893489,
+      "clusters_with_term": 4,
+      "ci95": [
+        -0.18677631866194616,
+        0.23502490373811852
+      ]
+    },
+    "lead": {
+      "term": "lead",
+      "beta": 0.08642254487553365,
+      "se_cr1": 0.07864596224568024,
+      "p_two": 0.40564056405640564,
+      "clusters_with_term": 4,
+      "ci95": [
+        -0.13434662159757582,
+        0.6816189621834305
+      ]
+    },
+    "post_minus_lead": {
+      "beta": -0.00990465124878799,
+      "se_cr1": 0.05725600229945532,
+      "p_two": 0.8247824782478248,
+      "ci95": [
+        -0.4111556377270248,
+        0.30252596972386214
+      ]
+    },
+    "n": 44708,
+    "G": 59,
+    "treated_cards": [
+      "Drannith Magistrate",
+      "Orcish Bowmasters",
+      "Teferi's Protection",
+      "The One Ring"
+    ],
+    "control_cards": 55
+  },
+  "sens_no_next_cut": {
+    "log": [
+      {
+        "stack": "rp:Orcish Bowmasters|hoc|2026-07-20",
+        "card": "Orcish Bowmasters",
+        "role": "treated",
+        "fate": "in",
+        "prior_sets": 2,
+        "pre_weeks": 52,
+        "post_weeks": 19
+      },
+      {
+        "stack": "rp:The One Ring|hoc|2026-07-20",
+        "card": "The One Ring",
+        "role": "treated",
+        "fate": "in",
+        "prior_sets": 2,
+        "pre_weeks": 52,
+        "post_weeks": 19
+      },
+      {
+        "stack": "rp:Drannith Magistrate|tle|2025-11-05",
+        "card": "Drannith Magistrate",
+        "role": "treated",
+        "fate": "in",
+        "prior_sets": 2,
+        "pre_weeks": 29,
+        "post_weeks": 56
+      },
+      {
+        "stack": "rp:Teferi's Protection|tle|2025-11-03",
+        "card": "Teferi's Protection",
+        "role": "treated",
+        "fate": "in",
+        "prior_sets": 6,
+        "pre_weeks": 18,
+        "post_weeks": 56
+      },
+      {
+        "stack": "rp:Enlightened Tutor|tle|2025-08-14",
+        "card": "Enlightened Tutor",
+        "role": "treated",
+        "fate": "in",
+        "prior_sets": 7,
+        "pre_weeks": 17,
+        "post_weeks": 68
+      },
+      {
+        "stack": "rp:Fierce Guardianship|tle|2025-08-14",
+        "card": "Fierce Guardianship",
+        "role": "treated",
+        "fate": "in",
+        "prior_sets": 3,
+        "pre_weeks": 17,
+        "post_weeks": 68
+      },
+      {
+        "stack": "rp:Gamble|tle|2025-08-14",
+        "card": "Gamble",
+        "role": "treated",
+        "fate": "pre_window_under_9_weeks",
+        "prior_sets": 8,
+        "pre_weeks": 7,
+        "post_weeks": 68
+      },
+      {
+        "stack": "rp:Mystical Tutor|tle|2025-08-14",
+        "card": "Mystical Tutor",
+        "role": "treated",
+        "fate": "in",
+        "prior_sets": 8,
+        "pre_weeks": 17,
+        "post_weeks": 68
+      },
+      {
+        "stack": "rp:Worldly Tutor|tle|2025-08-14",
+        "card": "Worldly Tutor",
+        "role": "treated",
+        "fate": "pre_window_under_9_weeks",
+        "prior_sets": 4,
+        "pre_weeks": 7,
+        "post_weeks": 68
+      }
+    ],
+    "stacks": [
+      {
+        "stack": "rp:Orcish Bowmasters|hoc|2026-07-20",
+        "treated": "Orcish Bowmasters",
+        "product": "hoc 2026-08-14",
+        "bucket": "c32953dfe5",
+        "rarity": "mythic",
+        "reveal": "2026-07-20",
+        "controls": 33,
+        "controls_pc_ok": 33,
+        "control_fates": {
+          "no_goldfish_series": 4,
+          "clean": 33,
+          "supply_overlaps_event_or_lead": 1
+        }
+      },
+      {
+        "stack": "rp:The One Ring|hoc|2026-07-20",
+        "treated": "The One Ring",
+        "product": "hoc 2026-08-14",
+        "bucket": "c32953dfe5",
+        "rarity": "mythic",
+        "reveal": "2026-07-20",
+        "controls": 33,
+        "controls_pc_ok": 33,
+        "control_fates": {
+          "no_goldfish_series": 4,
+          "clean": 33,
+          "supply_overlaps_event_or_lead": 1
+        }
+      },
+      {
+        "stack": "rp:Drannith Magistrate|tle|2025-11-05",
+        "treated": "Drannith Magistrate",
+        "product": "tle 2025-11-21",
+        "bucket": "9688dab420",
+        "rarity": "mythic",
+        "reveal": "2025-11-05",
+        "controls": 35,
+        "controls_pc_ok": 29,
+        "control_fates": {
+          "clean": 35,
+          "supply_overlaps_event_or_lead": 3,
+          "outside_common_support": 14,
+          "pre_window_under_9_weeks": 1
+        }
+      },
+      {
+        "stack": "rp:Teferi's Protection|tle|2025-11-03",
+        "treated": "Teferi's Protection",
+        "product": "tle 2025-11-21",
+        "bucket": "9688dab420",
+        "rarity": "mythic",
+        "reveal": "2025-11-03",
+        "controls": 35,
+        "controls_pc_ok": 24,
+        "control_fates": {
+          "clean": 35,
+          "supply_overlaps_event_or_lead": 3,
+          "outside_common_support": 14,
+          "pre_window_under_9_weeks": 1
+        }
+      },
+      {
+        "stack": "rp:Enlightened Tutor|tle|2025-08-14",
+        "treated": "Enlightened Tutor",
+        "product": "tle 2025-11-21",
+        "bucket": "c10754c256",
+        "rarity": "rare",
+        "reveal": "2025-08-14",
+        "controls": 3,
+        "controls_pc_ok": 1,
+        "control_fates": {
+          "clean": 3
+        }
+      },
+      {
+        "stack": "rp:Fierce Guardianship|tle|2025-08-14",
+        "treated": "Fierce Guardianship",
+        "product": "tle 2025-11-21",
+        "bucket": "c10754c256",
+        "rarity": "rare",
+        "reveal": "2025-08-14",
+        "controls": 3,
+        "controls_pc_ok": 3,
+        "control_fates": {
+          "clean": 3
+        }
+      },
+      {
+        "stack": "rp:Mystical Tutor|tle|2025-08-14",
+        "treated": "Mystical Tutor",
+        "product": "tle 2025-11-21",
+        "bucket": "c10754c256",
+        "rarity": "rare",
+        "reveal": "2025-08-14",
+        "controls": 3,
+        "controls_pc_ok": 1,
+        "control_fates": {
+          "clean": 3
+        }
+      }
+    ],
+    "fit": {
+      "post": {
+        "term": "post",
+        "beta": 0.008043223513461178,
+        "se_cr1": 0.0864900776323605,
+        "p_two": 0.9421942194219421,
+        "clusters_with_term": 7,
+        "ci95": [
+          -0.2273782830162663,
+          0.23475052742773342
+        ]
+      },
+      "lead": {
+        "term": "lead",
+        "beta": 0.06952029937798626,
+        "se_cr1": 0.05861754298292242,
+        "p_two": 0.34073407340734074,
+        "clusters_with_term": 7,
+        "ci95": [
+          -0.09937389453929948,
+          0.22485908585678976
+        ]
+      },
+      "post_minus_lead": {
+        "beta": -0.06147707586452508,
+        "se_cr1": 0.05006815615380238,
+        "p_two": 0.3394339433943394,
+        "ci95": [
+          -0.19029076479560217,
+          0.09322429491424472
+        ]
+      },
+      "n": 98566,
+      "G": 78,
+      "treated_cards": [
+        "Drannith Magistrate",
+        "Enlightened Tutor",
+        "Fierce Guardianship",
+        "Mystical Tutor",
+        "Orcish Bowmasters",
+        "Teferi's Protection",
+        "The One Ring"
+      ],
+      "control_cards": 71
+    }
+  }
+}
