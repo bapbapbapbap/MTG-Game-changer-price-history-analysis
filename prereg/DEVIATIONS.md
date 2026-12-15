@@ -352,3 +352,26 @@ One entry per deviation: date · what changed · why · whether any outcome had 
      considered and not run: it would need about 150 more cards collected for no prereg analysis.
   7. *Inference:* few treated clusters make WCR p-values unreliable (MacKinnon & Webb 2017); estimates are reported as
      descriptive with treated and control counts per stack.
+- **Clarifications, no change · 2026-12-14 · item 25, PriceCharting pair (`scrapers/pricecharting.py`,
+  `analysis/e25_pricecharting.py`).** Written before either ran; no PriceCharting sale for an in-study card had been
+  parsed or summarized (the 2026-12-05 pilot logged tab row counts and date ranges only; source cleared in
+  `docs/source-terms.md`, 2026-12-05). Outcomes seen: everything through the item 25 descriptive group. Exploratory.
+  1. *Collection:* every ever-listed Game Changer (timeline.csv, `unban_not_gc` excluded) and every drawn donor
+     (`donor_draw_all_2026-12-08.csv`). Per card: the PriceCharting search for its front-face name; a product is fetched
+     only if it maps to a wanted Scryfall printing — for Game Changers every printing in `scryfall_printings_gc_ever`
+     (memorabilia excluded), for donors their outlier printings (13c) only. Map rule: product set slug = slug of the
+     Scryfall set name and the product's trailing number = the collector number (letters and symbols ignored); judge
+     gifts: set slug contains "judge" and the number agrees; finish from the slug ("foil", "etched"). Unmatched or
+     ambiguous products are listed, not guessed. Pilot pages saved 2026-12-05 are reused (that pull date is the data
+     end). Sale rows: date, price, venue (eBay / TCGplayer), condition tab; rows after 2026-12-05 dropped. A tab with
+     fewer than 30 rows holds PriceCharting's full record (pilot rule); 30 or more = capped.
+  2. *Measurement check (Game Changers' regular printings):* printings in the 13a panel matched to a PriceCharting
+     product; the ungraded (`used`) tab; calendar Monday weeks from the first full week of the tab's record to the data
+     end; week value = median log sale price (≥ 1 sale) vs. the Goldfish weekly price (median of ≥ 3 daily points, item
+     12). Reported: printing-weeks; mean and median of log PC − log GF; within-printing correlation; slope of log PC on
+     log GF with printing effects (CR1 by card); the same by venue. Descriptive.
+  3. *Outlier-printing model (13c):* outlier products of Game Changers and donors, under-cap tabs only; sales
+     2024-02-11..2026-12-05. y = log sale price; unit = product × tab; Listed = the card is on the list on the sale date
+     (timeline.csv; donors 0); unit effects and month × segment effects (one stack); CR1 by card, WCR p and 95% interval
+     (estimate.Fit, seed label `e25_pc_outlier`). Also Game Changers only (identification from list timing). Counts of
+     sales per group before and after the launch, descriptive. Few clusters: descriptive.
