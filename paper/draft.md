@@ -95,7 +95,7 @@ Every departure, reading of an ambiguous rule and added analysis is logged with 
 
 An amendment filed on OSF before the analysis added Commander deck counts from archived EDHREC pages. Its own coverage rule failed for the donors, so that analysis was not run and no deck count was read.
 
-Two donors, Tainted Pact and Gemstone Caverns, were added to the list on December 14, 2026. The registered H6 rule does not remove a donor's weeks for that reason, so both serve as controls through the weeks just before their own addition.
+Two donors, Tainted Pact and Gemstone Caverns, were added to the list on December 14, 2026. The registered H6 rule does not remove a donor's weeks for that reason, so both serve as controls through the weeks just before their own addition. Cutting those weeks, or dropping both cards, moves the H6 estimate by less than 0.2 percentage points (E5).
 
 Five sets of analyses, E1 to E5, were added after earlier results were known. Each plan was committed before its code, and each is labeled exploratory.
 
@@ -124,7 +124,7 @@ Donor reprints did not lower the price of existing printings within six weeks. T
 
 **Additions.** Cards added to the list cost 4.9% more over the next 17 weeks than donors would predict (+4.9%, 95% interval −4.5% to +15.7%). The estimate is below Δ, so H3 is supported. The upper end of the 90% interval is +13.9%, so the data cannot exclude an increase of Δ/2 (p = 0.094).
 
-**Removals.** Cards removed from the list cost less in the next six weeks (−11.5%, 95% interval −25.9% to +4.0%), but most of that gap was there before the announcement (Figure 1). The estimate moves from +10.2% eight weeks before to −7.3% seven weeks before. Without one card, Sway of the Stars, the six-week removal estimate is also −7.3%.
+**Removals.** Cards removed from the list cost less in the next six weeks (−11.5%, 95% interval −25.9% to +4.0%), but most of that gap was there before the announcement (Figure 1). The estimate moves from +10.2% eight weeks before to −7.3% seven weeks before. That jump is one card: without Winota, Joiner of Forces, the change between those two weeks is −1.3% instead of −15.8% (E5). Without another card, Sway of the Stars, the six-week removal estimate is also −7.3%.
 
 **Reversal.** For the 10 cards added and later removed, the net change is −1.3%, and the 90% interval, −14.7% to +14.8%, lies inside ±Δ. That supports a return to the starting price to within Δ, measured in the first six weeks after the October removals and the first 17 after the April ones.
 
@@ -200,7 +200,12 @@ Allowing the trend after an addition to depart from its path by up to half the l
 
 None of these tests a registered hypothesis.
 
-**Removed cards over a longer window.** Followed past the next update, removed cards sit between −19% and −29% relative to donors from week 10 to week 51, with 8 cards. This is the largest negative estimate in the study, and I do not read it as an effect of removal yet. The cards were already below donors in each of the seven weeks before the announcement, and no registered check covers a window this long. *[E5 tests the longer window against fake dates and against donors; result to be added.]*
+**Removed cards over a longer window.** Followed past the next update, removed cards sit between −19% and −29% relative to donors from week 10 to week 51, with 8 cards. Averaged over weeks 8 to 51 the estimate is −23.1% (p = 0.007). Measured from the nine weeks before the announcement instead, it is −19.6% (95% interval −35.4% to −0.9%, p = 0.040). This is the strongest sign in the study that the list moves prices, so E5 tested it in two ways. They disagree.
+
+- *Against other cards in the same weeks*, the fall is unusual. Random sets of eight donors rarely move that far (p = 0.015, or p = 0.013 measured from the weeks before).
+- *Against the same cards in earlier years*, it is not. At 13 fake dates in 2023 these cards went on to average −29.4%, and 11 of the 13 fell at least as far as they did after the real removal. Measured from the weeks before, 3 of the 13 did.
+
+The falls at fake dates shrink through 2023, and from the last two dates the cards no longer drop below their own preceding weeks. A new fall after removal fits that pattern, and so does a long decline that paused and resumed. With 8 cards, and a window chosen after the first results were seen, I cannot separate the two.
 
 **Added cards over a longer window.** After week 16 the path rests on a single card, Farewell, and says nothing general.
 

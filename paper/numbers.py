@@ -43,7 +43,9 @@ CF, RB, PL = load("confirmatory_2026-12-14.json"), load("robustness_2026-12-14.j
 E4, PCN = load("e4_2026-12-14.json"), load("positive_control_2026-12-13.json")
 EV = load("e25_events_2026-12-14.json")
 E2, DS, VO = load("pc_e2_2026-12-13.json"), load("e25_descriptive_2026-12-14.json"), load("e25_volume_2026-12-14.json")
-RP, PC = load("e25_reprint_2026-12-15.json"), load("e25_pricecharting_2026-12-15.json")
+PC, E5 = load("e25_pricecharting_2026-12-15.json"), load("e5_2026-12-15.json")
+_rp = sorted(f.name for f in RES.glob("e25_reprint_*.json"))
+RP = load(([f for f in _rp if "_v" not in f] or _rp)[-1])          # the rerun once it exists, else _v1
 B, C2, H4 = CF["model_b"]["terms"], CF["model_c2"]["terms"], CF["model_c"]["H4a"]
 D = CF["delta"]
 
@@ -110,6 +112,7 @@ def prose():
     e2pl = E2["baseline"]["post_minus_lead"]
     ch, un, vo = DS["cheapest"]["h6"], EV["unban"]["post"], VO["ban_benchmark"]["terms"]
     out, me, rp, ls = PC["outlier"], PC["measurement"]["all"], RP["main"]["post_minus_lead"], EV["launch_short"]
+    p1, re, fk, pe = E5["part1"], E5["part2"]["real"], E5["part2"]["fake_dates"], E5["part2"]["permutation"]
     return [
         ("E2 post-lead", pc(e2pl["beta"])), ("E2 post-lead 95%", iv(e2pl["ci95"])),
         ("E4 trend", pc(E4["trend"]["with_trends"]["beta"])), ("E4 trend p", pr(E4["trend"]["with_trends"]["p_two"])),
@@ -119,6 +122,12 @@ def prose():
         ("volume", pc(vo["post_add"]["beta"])), ("volume p", pr(vo["post_add"]["score_bootstrap"]["p"])), ("ban volume", pc(vo["post_ban"]["beta"])),
         ("outlier", pc(out["all"]["beta"])), ("outlier p", pr(out["all"]["p_two"])), ("outlier 95%", iv(out["all"]["ci95"])),
         ("outlier sales", f"{out['all']['sales']} recorded sales"), ("outlier own", pc(out["gc_only"]["beta"])), ("outlier own p", pr(out["gc_only"]["p_two"])),
+        ("Winota step", pc(p1["without"]["Winota, Joiner of Forces"]["step_-8_to_-7"][0])), ("step, all", pc(p1["all"]["step_-8_to_-7"][0])),
+        ("late", pc(re["late"]["beta"])), ("late p", pr(re["late"]["p_two"], 3)), ("late-lead", pc(re["late_minus_lead"]["beta"])),
+        ("late-lead 95%", iv(re["late_minus_lead"]["ci95"])), ("late-lead p", pr(re["late_minus_lead"]["p_two"], 3)),
+        ("perm late p", pr(pe["late"]["p_perm_two"], 3)), ("perm late-lead p", pr(pe["late_minus_lead"]["p_perm_two"], 3)),
+        ("fake late", pc(fk["late"]["mean"])), ("fake late count", f"{round(13 * fk['late']['share_at_or_below_real'])} of the 13 fell at least"),
+        ("fake late-lead count", f"{round(13 * fk['late_minus_lead']['share_at_or_below_real'])} of the 13 did"),
         ("reprint", pc(rp["beta"])), ("reprint p", pr(rp["p_two"])),
         ("goldfish gap", f"{-100 * (math.exp(me['mean_log_pc_minus_gf']) - 1):.1f}% below"), ("slope", f"slope {me['slope']['beta']:.2f}"),
         ("slope 95%", "{:.2f} to {:.2f}".format(*me["slope"]["ci95_cr1"])),

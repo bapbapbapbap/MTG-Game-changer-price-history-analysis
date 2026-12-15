@@ -423,3 +423,17 @@ One entry per deviation: date · what changed · why · whether any outcome had 
      estimate), (b) Tainted Pact's and Gemstone Caverns' weeks cut at the day before their own lead window (ending
      2026-10-11), (c) both donors dropped. Treat × Listed with WCR p, 90% interval and p(< Δ).
   Exploratory; no confirmatory test, verdict or rule changes on its basis, and it is reported whatever it shows.
+- **Note on E5's reproduction check · 2026-12-15.** E5 (run 2026-12-15) prints that its frozen H6 does not reproduce the
+  confirmatory estimate: difference 9.4e-7 log points, same rows (174,180) and clusters (168), against a 1e-8 tolerance.
+  Cause, checked in `data/derived/mtgtop8/` (counts only): the item 25 reprint step added bucket-mates to the MTGTop8 card
+  search on 2026-12-15, after the confirmatory run. Two of their top-8 decks (Cityscape Leveler, Pioneer, 2026-12-05;
+  Lightning Bolt, Pauper, 2026-11-16) are missing from the deck index and so join the Play60 denominator (196,057 decks).
+  The reprint clarification (point 4, 2026-12-14) named this as the one way existing cards' Play60 could change. No
+  confirmatory result is rerun or restated.
+- **Collection fix, no rule change · 2026-12-15 · truncated MTGTop8 searches for Lightning Bolt.** *Outcomes seen:* yes, the
+  reprint result (`e25_reprint_2026-12-15`, now kept as `_v1`). *Found from* the coverage file's mismatch list (counts, not
+  prices): a network error ended the Legacy search after 325 of 5,302 decks and the Pauper search after 13,575 of 15,183.
+  Pages are read newest first, so the missing play is the older part. *Reach:* Lightning Bolt is a reprint bucket-mate and a
+  control candidate for the two November 2025 stacks of item 25's reprint analysis; it is in no other analysis. *Fix:*
+  `python scrapers/mtgtop8.py cards` fetches only the missing pages; `analysis/e25_reprint.py` is then rerun unchanged. Both
+  results are reported. Any new top-8 deck can enter the Play60 denominator as in the note above.
