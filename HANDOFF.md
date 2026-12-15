@@ -11,16 +11,20 @@ Every preregistered analysis (items 19e, 21, H1–H6, 24) and every item 25 expl
 - Placebo power (21): MDE/Δ add 0.60, rem 1.52, H6 0.58; H6 placebo mean +0.082 (pre-listing drift).
 - H1 not rejected (p 0.067). H3 supported (post_add +4.9%, 90% upper 0.130 < Δ). H4a not rejected, H4b equivalence at Δ
   (full reversal). H6a +10.6% (p 0.051); H6b supported. H2 0/11.
-- Robustness (24): H3 holds in all 17 variants; H4 near zero (TOST fails only with 6 cards / no next-list cut, −13.5%);
-  H6 rejects in 6 variants (+11–18%), vanishes unweighted (+6.3%) and without the launch cohort (+6.9%). R&R: H3 survives
-  M̄ = 0.5, not M̄ = 1.
+- Robustness (24) (corrected 2026-12-15 against `robustness_2026-12-14.json`): H3 holds in all 15 runs that test it (base
+  included). H4 near zero; TOST at Δ fails in 3 of 11 runs (`every_printing` and `plain_literal`, 6 cards each;
+  `no_next_list_cut`, −12.6%). H6a rejects in 6 variants (+11–18%), vanishes unweighted (+6.3%) and without the launch
+  cohort (+6.9%); H6b fails in `every_printing` (p 0.108) and `plain_literal` (p 0.080). Placebo permutation: H6 p 0.021
+  in each segment (bootstrap p 0.051); additions, removals and H4 not significant. R&R: H3 survives M̄ = 0.5, not M̄ = 1.
 - E4: real − placebo add −1.0%, rem +3.9%, H6 +1.9%; H6 with per-card trends +3.9% (p 0.39).
 
 **Item 25, exploratory** (all descriptive; few clusters where noted):
 - eBay (`e25_volume_2026-12-14`): volume 19d post_add +3.9% (p 0.67); with the all-MTG market control +2.4%; ban
   benchmark post_ban −6.7% vs post_add +3.9% (difference −10.8%, se 19.2%); launch +16.9% (p 0.15).
-- Events (`e25_events_2026-12-14`): launch short window +3.7% (p 0.26); addition path past H flat (−3…0%); removal path
-  without the next-list cut falls to about −20% by week 10 (p < 0.01 from week 8; 8–9 cards); unban-to-list +466%
+- Events (`e25_events_2026-12-14`): launch short window +3.7% (p 0.26); addition path past H flat (−4…0%), but
+  from week 17 it is one card (Farewell); removal path without the next-list cut falls to about −20% by week 10 and
+  −19 to −29% after (8 cards; pointwise p between 0.004 and 0.07, above 0.05 in weeks 23, 25, 29 and 31), while fake removal
+  dates on the same cards average −0.161 (item 21); unban-to-list +466%
   (p 0.009, 6 cards); Lutri vs Biorhythm one pair, uninformative.
 - Descriptive (`e25_descriptive_2026-12-14`): cheapest printing (c2) listed +17.7% (p 0.018) vs all printings +11.4%;
   Game Changer reprints shifted from Masters (13.7 → 0 per 100 card-years) to Masterpiece / Secret Lair / Eternal after
@@ -38,7 +42,7 @@ Every preregistered analysis (items 19e, 21, H1–H6, 24) and every item 25 expl
 **Data added in phase E** (raw on the laptop, manifests committed): MTGJSON set files (`mtgjson_2026-12-14`), Goldfish
 bucket-mates (`goldfish_reprint_mates_2026-12-14`; loaded via `stacks.Data(extra_tags=("reprint_mates",))`), MTGTop8
 card searches for the mates (same run ids), PriceCharting (`pricecharting_2026-12-14`; never commit its data).
-`docs/source-terms.md` covers every source used.
+`docs/source-terms.md` covers every source used (MTGJSON row added 2026-12-15).
 
 **Next:** the paper. Nothing goes to OSF until it is written (chud, 2026-12-13). Report every exploratory result as
 labelled, with its DEVIATIONS entry.

@@ -391,3 +391,10 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   set's own (jgp #3), so judge gifts with a number never matched — including the design's motivating example
   (`docs/design.md`). Found from product URLs, not prices. *Change:* a judge-gift product whose number matches no
   printing maps to the card's only judge-gift printing; with several, it stays unmatched. v1, v2 and v3 are all reported.
+- **Disclosure, no rule change · 2026-12-15 · two donors joined the list after the data end.** Tainted Pact and Gemstone
+  Caverns, drawn as donors (batch 1) on 2026-12-07, were added to the Game Changers list on 2026-12-14. The frame rule (13e,
+  "never on the list") was applied on the frame date and was met. 13b cuts a donor's window at its own next status change's
+  lead window, so the primary stacks are unaffected. 19c2 (H6) cuts a donor's weeks only at its next supply interval and the
+  data end, so in H6 both donors stay controls through their own lead window (from 2026-10-12; at most the last 8 weeks of
+  data). Run as frozen. Any anticipation in their prices would bias the listed-period estimate toward a smaller effect if
+  they rose. Found on 2026-12-15, after all phase E results had been seen; checked in E5 part 3.
