@@ -508,3 +508,11 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   3. *Limits, stated with it:* an average of estimates, not a refit. The covariances between months were not saved, so it has no
      interval. A refit of 19c2 cut at 52 weeks would need prices.
   Exploratory; no verdict changes; reported whatever it shows.
+- **Reporting, no rule change · 2026-12-15 · second check of the paper draft against the registration.** The entry above called the
+  draft complete; it was not. Still missing, and now in the paper: the 11 H2 estimates with intervals (item 22), that H2 was an
+  expectation and went unsupported (item 4), H6b failing in `every_printing` and `plain_literal` (item 24; it was only in Table A1),
+  the tests at 2Δ (items 20, 24), the removal bounds after Rambachan and Roth (item 24), E3, the E1 and E2 control follow-ups
+  (including the +64.2% eBay sales response to reprints), PriceCharting v1 and v2, dropped card-stacks by name (13b, 23), and
+  printings without a Goldfish series per card (item 14). Also corrected: the AI statement (E6, E8 and E9 ran in Claude's
+  workspace, not on the author's computer), and the December 14 prediction (eight cards can test it; two of the ten were unbanned).
+  Nothing was rerun. H2 estimates are shown rescaled (per price doubling, per point of 60-card play); p-values are as run.

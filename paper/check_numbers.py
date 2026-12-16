@@ -5,6 +5,7 @@
 
 Percentages are exp(b) - 1. Exit code 1 if anything is missing.
 """
+import csv
 import json
 import math
 import re
@@ -47,6 +48,8 @@ PC, E5 = load("e25_pricecharting_2026-12-15.json"), load("e5_2026-12-15.json")
 _rp = sorted(f.name for f in RES.glob("e25_reprint_*.json"))
 RP = load(([f for f in _rp if "_v" not in f] or _rp)[-1])          # the rerun once it exists, else _v1
 E6, E7, E8 = load("e6_2026-12-15.json"), load("e7_2026-12-15.json"), load("e8_2026-12-15.json")
+E1, E9 = load("pc_explore_2026-12-13.json"), load("e9_2026-12-15.json")
+PCV = [load(f"e25_pricecharting_2026-12-15_{v}.json") for v in ("v1", "v2")]
 B, C2, H4 = CF["model_b"]["terms"], CF["model_c2"]["terms"], CF["model_c"]["H4a"]
 D = CF["delta"]
 
@@ -108,7 +111,34 @@ def t_growth():
     return L
 
 
-TABLES = {"main": t_main, "growth": t_growth, "placebo": t_placebo, "robustness": t_robust}
+def t_moderators():
+    L = ["| Window | Card characteristic | Difference in effect | 95% interval | p | Adjusted p |", "|---|---|---|---|---|---|"]
+    for win, T, pre in (("Addition, weeks 0–16", B, "post_add"), ("Removal, weeks 0–5", B, "post_rem"), ("Whole time on the list", C2, "listed")):
+        for k, nm, u in (("preprice", "Price before, per doubling", math.log(2)), ("foil", "Foil", 1), ("rl", "Reserved List", 1),
+                         ("p60pre", "60-card play, per point", 0.01)):
+            t = T.get(f"{pre}_x_{k}")
+            if t:
+                h = CF["H2_BH"][f"{pre}_x_{k}"]
+                L.append(f"| {win} | {nm} | {pc(u * t['beta'])} | {iv([u * x for x in t['ci95']])} | {pv(h['p'])} | {pv(h['p_bh'])} |")
+    assert len(L) - 2 == len(CF["H2_BH"]) == 11
+    return L
+
+
+def t_missing():
+    def part(tags):
+        c = {}
+        for t in tags:
+            with open(REPO / f"prereg/coverage/scryfall_untracked_{t}.csv", newline="", encoding="utf-8") as f:
+                for q in csv.DictReader(f):
+                    if q["set_type"] != "memorabilia":
+                        n = q["card"].split(" // ")[0]
+                        c[n] = c.get(n, 0) + 1
+        return sum(c.values()), len(c), "; ".join(f"{n} {c[n]}" for n in sorted(c))
+    a, b = part(["gc_ever"]), part(["donors_batch1", "donors_batch2"])
+    return [f"*Listed cards and Lutri ({a[0]} printings of {a[1]} cards):* {a[2]}.", "", f"*Donors ({b[0]} printings of {b[1]} cards):* {b[2]}."]
+
+
+TABLES = {"moderators": t_moderators, "missing": t_missing, "main": t_main, "growth": t_growth, "placebo": t_placebo, "robustness": t_robust}
 
 
 def prose():
@@ -134,7 +164,26 @@ def prose():
     out, me, rp, ls = PC["outlier"], PC["measurement"]["all"], RP["main"]["post_minus_lead"], EV["launch_short"]
     yr = {g: {y: v["mean"] for y, v in E6["placebo_by_date"][g]["by_year"].items()} for g in ("add", "h6")}
     re, fk, pe = E5["part2"]["real"], E5["part2"]["fake_dates"], E5["part2"]["permutation"]
+    e3, rl, v6 = CF["model_b"]["E3_post_minus_lead"], C2["listed_x_rl"], RB["variants"]
+    vol, rr_rem = E2["volume"], RB["rr"]["rem"]["mbar"]
+    assert vol["post_score_bootstrap"]["p"] < 0.001 and not any(v["reject"] for v in CF["H2_BH"].values())
+    assert [k for k, v in v6.items() if v.get("h6") and v["h6"]["listed"]["p_less_delta"] >= 0.05] == ["every_printing", "plain_literal"]
+    assert max(CF["model_b"]["H3_p_less"]["two_delta"], CF["model_c2"]["H6b_p_less"]["two_delta"],
+               CF["model_c"]["H4b_TOST"]["two_delta"]["p_upper"], CF["model_c"]["H4b_TOST"]["two_delta"]["p_lower"]) < 0.05
     return [
+        ("control, dated reprints", f"gives {pc(E1['split']['post_A']['beta'])}, each"),
+        ("control, cheapest", f"cheapest printing gives {pc(E2['cheapest']['cheapest']['post']['beta'])}"),
+        ("control, after release", f"{pc(E2['late']['release_windows']['post_after_30']['beta'])} (95% interval {iv(E2['late']['release_windows']['post_after_30']['ci95'])})"),
+        ("control, eBay sales", f"rose by {pc(vol['post']['beta'])[1:]}"),
+        ("additions from lead", f"{pc(e3['add']['beta'])} (95% interval {iv(e3['add']['ci95'])})"),
+        ("removals from lead", f"{pc(e3['rem']['beta'])} (95% interval {iv(e3['rem']['ci95'])})"),
+        ("H2 Reserved List", f"{pc(rl['beta'])} above that for other cards, with a 95% interval from {pc(rl['ci95'][0])} to {pc(rl['ci95'][1])}"),
+        ("H6b fails, every printing", "({}, p = {:.3f})".format(pc(v6["every_printing"]["h6"]["listed"]["beta"]), v6["every_printing"]["h6"]["listed"]["p_less_delta"])),
+        ("H6b fails, plain", "({}, p = {:.3f})".format(pc(v6["plain_literal"]["h6"]["listed"]["beta"]), v6["plain_literal"]["h6"]["listed"]["p_less_delta"])),
+        ("first year", f"averages {pc(E9['first_year_weighted'])}, still close to the {pc(E9['fake_mean'])} at fake dates"),
+        ("RR removals", f"{iv(rr_rem['0.5']['robust_ci95'])} and {iv(rr_rem['1.0']['robust_ci95'])}"),
+        ("outlier versions", f"was {pc(PCV[0]['outlier']['all']['beta'])}, and between them {pc(PCV[1]['outlier']['all']['beta'])}"),
+        ("abstract, removals", f"about {-100 * (math.exp(E5['part2']['real']['late']['beta']) - 1):.0f}% lower"),
         ("real − fake 95%", f"from {pc(E8['h6']['a']['ci95'][0])} to {pc(E8['h6']['a']['ci95'][1])}"),
         ("real − fake 95%, 3.3", f"as low as {pc(E8['h6']['a']['ci95'][0])} or as high as {pc(E8['h6']['a']['ci95'][1])}"),
         ("real − fake below Δ", f"{pr(E8['add']['a']['p_less_delta'], 3)} and {pr(E8['h6']['a']['p_less_delta'], 3)}"),
@@ -205,7 +254,7 @@ def main():
     s = DRAFT.read_text(encoding="utf-8")
     bad = 0
     for nm, fn in TABLES.items():
-        rx = re.compile(rf"(<!-- table:{nm} -->\n)((?:(?!<!--).)*?)(\n<!-- /table -->)", re.S)
+        rx = re.compile(rf"(<!-- table:{nm} -->\n)((?:(?!<!--).)*?)(\n?<!-- /table -->)", re.S)
         x = rx.search(s)
         if not x:
             print(f"MISSING table marker {nm}")
@@ -214,7 +263,7 @@ def main():
         want = "\n".join(fn())
         if x.group(2) != want:
             if "--write" in sys.argv:
-                s = s[:x.start(2)] + want + s[x.end(2):]
+                s = s[:x.start(2)] + want + "\n<!-- /table -->" + s[x.end(3):]
                 print(f"rebuilt table {nm}")
             else:
                 print(f"STALE table {nm}")

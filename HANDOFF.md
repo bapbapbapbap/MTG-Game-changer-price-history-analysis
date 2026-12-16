@@ -20,6 +20,11 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
   rejected for the first two (p 0.004, 0.007). Treats real and fake estimates as independent; a paired interval would need prices.
 - **Necessary-and-sufficient pass** (2026-12-15): claims cut to what the results support, the December 14 prediction restated as
   one that can count against the paper but not prove it, every registered line reported (DEVIATIONS).
+- **E9** (exploratory; `e9_2026-12-15`, from committed estimates): first 12 months on the list +9.7% against +8.5% at the 52-week fake
+  windows. An average of monthly estimates, no interval.
+- **Second pass** (2026-12-15): the first one missed registered lines. Added: all H2 estimates (Table A2), H6b's two failures in the
+  text, removals in the abstract and conclusion, E1–E3, Appendix C (dropped cards, missing printings), corrected AI statement.
+  Full list in DEVIATIONS.
 - **Optional, on the laptop** (the paper discloses the gap and stands without it): finish the truncated Lightning Bolt searches, rerun `e25_reprint.py` (DEVIATIONS 2026-12-15; the
   first result is kept as `_v1`).
 

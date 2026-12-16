@@ -8,7 +8,7 @@ December 2026 · ORCID [0009-0003-3482-9888](https://orcid.org/0009-0003-3482-98
 
 ## Abstract
 
-On February 11, 2025, Wizards of the Coast published a list of Magic: The Gathering cards it calls Game Changers. No card was altered. Under a plan registered in advance, I compared the paper prices of 58 listed cards with those of randomly drawn unlisted cards. Over their time on the list, the listed cards ran 10.6% ahead (95% interval −0.1% to +22.2%). At dates set before the list existed, those of the same cards that could be measured (38 to 52 of them) ran 8.5% ahead. That comparison, which was added after the main results were known, is the center of this paper: as a group, these cards held about the same lead before they were named as after. The difference is +1.9%, with a 95% interval from −12.1% to +18.2%. A lead of this size is therefore not evidence that the list caused it. Nor is the list cleared. The method failed a registered control, it would miss a small effect, and the cards may have been chosen partly because they had been rising.
+On February 11, 2025, Wizards of the Coast published a list of Magic: The Gathering cards it calls Game Changers. No card was altered. Under a plan registered in advance, I compared the paper prices of 58 listed cards with those of randomly drawn unlisted cards. Over their time on the list, the listed cards ran 10.6% ahead (95% interval −0.1% to +22.2%). At dates set before the list existed, those of the same cards that could be measured (38 to 52 of them) ran 8.5% ahead. That comparison, which was added after the main results were known, is the center of this paper: as a group, these cards held about the same lead before they were named as after. The difference is +1.9%, with a 95% interval from −12.1% to +18.2%. A lead of this size is therefore not evidence that the list caused it. Nor is the list cleared. Cards taken off it stood about 23% lower against unlisted cards over weeks 8 to 51, and two checks on whether the removal did that disagree. The method failed a registered control, it would miss a modest effect, and the cards may have been chosen partly because they had been rising.
 
 ## 1. Introduction
 
@@ -26,7 +26,7 @@ I filed my predictions and methods before analyzing a single outcome, and compar
 
 **What this paper claims.** As a group, listed cards led comparable unlisted cards by about as much before the list existed as while they were on it. A rise in their prices after the announcement is not, by itself, evidence that the list caused it.
 
-**What it does not claim.** It does not show that the list had no effect. A rise of a quarter or more from being listed looks unlikely; a smaller one, up or down, could have been missed. What happened to cards taken off the list is left open. The paper says nothing about any single card. It covers paper prices on one site from 2022 to 2026. It does not cover sales or online play.
+**What it does not claim.** It does not show that the list had no effect. A rise of a quarter or more from being listed looks unlikely, although two of the registered variations do not exclude it. A smaller change, up or down, could have been missed. What happened to cards taken off the list is left open. The paper says nothing about any single card. It covers paper prices on one site from 2022 to 2026. It does not cover sales or online play.
 
 ## 2. Methods
 
@@ -48,7 +48,7 @@ A fifth update, on December 14, 2026, came nine days after the data end. The lis
 The hypotheses, sample, models and decision rules were frozen and filed with the Open Science Framework on December 6, 2026, before any outcome was analyzed (https://osf.io/2mucp). The plan follows the template of van den Akker et al. (2021) for secondary data, and it includes a log of every relevant price that I or the AI assistant had already seen. Δ is the smallest effect of interest, defined in section 2.7.
 
 - **H1.** Status has some effect in the weeks after an announcement.
-- **H2.** The effect varies with card characteristics.
+- **H2.** The effect varies with card characteristics. This was also my expectation.
 - **H3.** The average effect of an addition is below +Δ. This was my expectation.
 - **H4.** For cards added and later removed, the net change is zero (H4a) or within ±Δ (H4b).
 - **H6.** Over a card's whole time on the list, the average effect is zero (H6a) or below +Δ (H6b).
@@ -89,7 +89,7 @@ Because few cards are treated, p-values and intervals come from a wild cluster r
 
 ### 2.7 Smallest effect of interest
 
-A quoted price is only pinned down to within the gap between what stores charge and what they pay. Δ is half that gap, the usual one-way cost of trading (Roll 1984), taken as the median over 200 randomly drawn printings outside the study. This gave Δ = 0.2263 log points, or +25.4% upward and −20.3% downward. That is a wide margin. An effect "below Δ" may still be a moderate one, so the tests are also reported at Δ/2, about 12%.
+A quoted price is only pinned down to within the gap between what stores charge and what they pay. Δ is half that gap, the usual one-way cost of trading (Roll 1984), taken as the median over 200 randomly drawn printings outside the study. This gave Δ = 0.2263 log points, or +25.4% upward and −20.3% downward. That is a wide margin. An effect "below Δ" may still be a moderate one, so the tests are also reported at Δ/2, about 12%. Every test that passes at Δ also passes at 2Δ.
 
 ### 2.8 Validation
 
@@ -101,11 +101,11 @@ Two checks were registered in advance.
 
 ### 2.9 Departures from the plan
 
-Two rules for dating reprints were corrected before any price had been seen, because some set codes in the source data span several releases and produced reprint periods that ended before they began. A planned analysis of Commander deck counts was not run, because archived coverage of the donors fell short of its own threshold. The matching of PriceCharting products to printings was corrected twice after results had been seen; it affects only the sales comparisons in Appendix B.
+Two rules for dating reprints were corrected before any price had been seen, because some set codes in the source data span several releases and produced reprint periods that ended before they began. An analysis of Commander deck counts, added in an amendment filed after the registration, was not run, because archived coverage of the donors fell short of its own threshold. The matching of PriceCharting products to printings was corrected twice after results had been seen; it affects only the sales comparisons in Appendix B, which gives all three versions.
 
 Two donors, Tainted Pact and Gemstone Caverns, were themselves added to the list on December 14, 2026. Dropping them moves the H6 estimate by less than 0.2 percentage points.
 
-Several analyses were added after earlier results were known. Each was planned in writing before it was run, and each is labeled exploratory where it appears.
+Several analyses were added after earlier results were known. Each was planned in writing before it was run, and each is labeled exploratory where it appears. For two of them, the intervals in Table 2 and the first-year average in section 3.3, a rough version had been worked out before the plan was written.
 
 ## 3. Results
 
@@ -113,7 +113,7 @@ Several analyses were added after earlier results were known. Each was planned i
 
 Reprints of donor cards did not lower the price of existing printings within six weeks. The estimate was +3.5% (95% interval −8.6% to +17.4%, 20 reprints of 18 cards), and the rule required an interval entirely below zero. **Every result below therefore comes from a method that failed its own validation.** Either reprints do not move these prices within six weeks, or the method cannot see it when they do.
 
-Exploratory follow-ups did not settle which. Measured from the nine weeks before the reveal, the estimate is −2.3% (95% interval −6.2% to +1.7%). An unpublished study of 2,847 earlier reprints reports a drop of about 15% within days of the announcement (Mota 2026). Nothing of that size appears here.
+Exploratory follow-ups did not settle which. Measured from the nine weeks before the reveal, the estimate is −2.3% (95% interval −6.2% to +1.7%). Leaving out reprints in The List and Mystery Booster 2 and those with an estimated reveal date gives +0.6%, each card's cheapest printing gives −0.6%, and the weeks more than 30 days after release give −4.0% (95% interval −16.0% to +7.8%). Yet eBay sales of the same cards, with all their printings counted together, rose by 64.2% in the six weeks after the reveal (p < .001). Something happened in this market that the listed prices do not clearly show. An unpublished study of 2,847 earlier reprints reports a drop of about 15% within days of the announcement (Mota 2026). Nothing of that size appears here.
 
 ### 3.2 Registered tests
 
@@ -132,17 +132,19 @@ Exploratory follow-ups did not settle which. Measured from the nine weeks before
 
 *Table 1. Registered tests. Estimates are relative to donors and to each card's own baseline. P-values for "below Δ" are one-sided. The models use 98,922 weekly prices for the short window, 62,544 for H4 and 174,180 for H6.*
 
-**Additions.** Cards added to the list rose +4.9% relative to donors over 17 weeks (95% interval −4.5% to +15.7%). That is below Δ, as I expected. It is not clearly below Δ/2 (p = 0.094), and the 90% interval reaches +13.9%.
+**Additions.** Cards added to the list rose +4.9% relative to donors over 17 weeks (95% interval −4.5% to +15.7%). That is below Δ, as I expected. It is not clearly below Δ/2 (p = 0.094), and the 90% interval reaches +13.9%. Measured from the nine weeks before the announcement instead (exploratory), the rise is +4.3% (95% interval −2.4% to +11.3%).
 
-**Removals.** Removed cards were −11.5% relative to donors over six weeks (95% interval −25.9% to +4.0%). Most of that gap was there before the announcement (Figure 1). The sharp step in the lead window, from +10.2% to −7.3%, is the work of one card, Winota, Joiner of Forces. Without another, Sway of the Stars, the estimate for the six weeks after removal is also −7.3%.
+**Removals.** Removed cards were −11.5% relative to donors over six weeks (95% interval −25.9% to +4.0%). Most of that gap was there before the announcement (Figure 1). The sharp step in the lead window, from +10.2% to −7.3%, is the work of one card, Winota, Joiner of Forces. Without another, Sway of the Stars, the estimate for the six weeks after removal is also −7.3%. Measured from the nine weeks before (exploratory), it is −6.7% (95% interval −17.0% to +4.3%).
 
 **Added, then removed.** The 10 cards that went on the list and came off again ended −1.3% from where they began. The 90% interval, −14.7% to +14.8%, lies within ±Δ. It does not lie within ±Δ/2 (p = 0.117).
 
 **Whole time on the list.** Listed cards averaged +10.6% relative to donors (95% interval −0.1% to +22.2%, p = 0.051). That is below Δ but not below Δ/2 (p = 0.40).
 
-**Any effect, and variation.** The joint test of all effects does not reject (p = 0.067), and no card characteristic predicts the size of the effect after correction.
+**Any effect.** The joint test of all effects does not reject (p = 0.067).
 
-**How firm these are.** The result for additions holds in all 15 models that test it. The result for whole time on the list is the least stable: it differs from zero in six variations and fades in others. Appendix A gives all of them.
+**Variation between cards.** I expected the effect to depend on the card, and the tests do not support that. None of the 11 terms differs from zero after correction (Table A2). They do not show that the effect is the same for every card either, because some are very imprecise. Over whole time on the list, the estimate for Reserved List cards is +31.5% above that for other cards, with a 95% interval from −5.5% to +90.6%.
+
+**How firm these are.** The result for additions holds in all 15 models that test it. The result for whole time on the list is the least stable: it differs from zero in six variations and fades in others. In two variations it is no longer clearly below Δ: when every new printing is treated as a reprint (+17.9%, p = 0.108), and when only plain printings are kept under the strict definition (+15.9%, p = 0.080). Appendix A gives all of them.
 
 ![Weekly price of added and removed cards relative to donors](figures/fig1_event_paths.png)
 
@@ -166,7 +168,7 @@ Exploratory follow-ups did not settle which. Measured from the nine weeks before
 
 This is the comparison the paper turns on. The fake dates were registered. Setting the results beside them was not, and was decided after the main results were known. If the list lifted these cards, they should do better with it than without it.
 
-The cards that would later be listed were already outgrowing donors. Over 52-week windows at fake dates they averaged +8.5%, close to the +10.6% of their actual time on the list. Over 17 weeks they averaged +6.0%, slightly more than the real additions. Net of their own history, the estimates for additions and for whole time on the list become −1.0% and +1.9%. Those differences are not measured finely. The second could be as low as −12.1% or as high as +18.2%, so "about as much" means that no difference was found, not that a modest one was ruled out. A gain of Δ, about a quarter, is rejected for both (p = 0.007 and p = 0.004). The comparison is also not quite like for like: a fake window lasts 52 weeks, and a card's real time on the list up to 95. Letting each card keep its own earlier trend lowers the second from +10.6% to +3.9% (p = 0.39).
+The cards that would later be listed were already outgrowing donors. Over 52-week windows at fake dates they averaged +8.5%, close to the +10.6% of their actual time on the list. Over 17 weeks they averaged +6.0%, slightly more than the real additions. Net of their own history, the estimates for additions and for whole time on the list become −1.0% and +1.9%. Those differences are not measured finely. The second could be as low as −12.1% or as high as +18.2%, so "about as much" means that no difference was found, not that a modest one was ruled out. A gain of Δ, about a quarter, is rejected for both (p = 0.007 and p = 0.004). The comparison is also not quite like for like: a fake window lasts 52 weeks, and a card's real time on the list up to 95. Over the first twelve months alone the real lead averages +9.7%, still close to the +8.5% at fake dates. That figure is exploratory, an average of monthly estimates with no interval. Letting each card keep its own earlier trend lowers the second from +10.6% to +3.9% (p = 0.39).
 
 Their lead was also growing. Over 17 weeks the added cards averaged +3.3% at fake dates in 2023 and +10.2% at fake dates in 2024. That matters for how the results are read, because the cards were chosen knowing how they had done. If cards are listed partly because they have been rising, their earlier growth overstates what they would have gone on to do. Two readings mark the ends. If the growth would have stopped on its own, the list is worth the full estimates, +4.9% for additions and +10.6% for whole time on the list. If it would have continued at its latest pace, the list is worth −4.8% and +0.2%. For additions, the two ends differ in sign.
 
@@ -215,11 +217,11 @@ Two objections matter most.
 
 *The growth was about to end, and the list kept it going.* This is the strongest case for the list, and I cannot rule it out. Cards picked after a good run often slow down. But then the list would have had to make up what was lost and stop there, leaving the cards with about the lead they already had. That is possible. It asks more of the list than the other account does.
 
-*The method could not have seen an effect if there was one.* It could have seen a large rise. When six banned cards became legal, the same method recorded a rise of several hundred percent. It would not reliably have seen a small one, and a tenth of a card's price is not small to the person holding the card.
+*The method could not have seen an effect if there was one.* It could have seen a large rise. When six banned cards became legal, the same method recorded a rise of several hundred percent. It would not reliably have seen a rise of a tenth, and a tenth of a card's price is not small to the person holding the card.
 
 So the list may be better understood as a reading of the market than as a force on it. Wizards set out to name the cards that decide games, and it named cards that buyers, as a group, had already been marking up.
 
-That is an interpretation, and the next cards can count against it. On December 14, 2026, ten more went on the list. If I am right, those ten, measured as in section 3.4, were already ahead of unlisted cards that had been rising as fast, and their lead over the next 17 weeks will be about what it was before. If they had no such lead, or if it changes sharply, I am wrong about them. If it holds, that will not prove me right. A list that only keeps prices climbing would leave the same trace, and ten cards can show only a large change. No price from after that date is used here.
+That is an interpretation, and the next cards can count against it. On December 14, 2026, ten more went on the list. Two of them were unbanned the same day and cannot test it. If I am right, the other eight, measured as in section 3.4, were already ahead of unlisted cards that had been rising as fast, and their lead over the next 17 weeks will be about what it was before. If they had no such lead, or if it changes sharply, I am wrong about them. If it holds, that will not prove me right. A list that only keeps prices climbing would leave the same trace, and eight cards can show only a large change. No price from after that date is used here.
 
 ### 4.2 Removal
 
@@ -245,13 +247,13 @@ They would not settle every doubt: no sales record can say why Wizards chose the
 
 ## 5. Conclusion
 
-Listed cards ran ahead of the market, by about as much as they had been running ahead of it before anyone gave them a name. The list may still have done something too small for this method to see. But whoever says that it made these cards expensive has to explain why, as a group, they were already on their way.
+Listed cards ran ahead of the market, by about as much as they had been running ahead of it before anyone gave them a name. The list may still have moved them by a modest amount that this method could not see, and the fall of the cards taken off it is unexplained. But whoever says that the list made these cards expensive has to explain why, as a group, they were already on their way.
 
 ## Statements
 
 **Data and code.** The registration, code, file hashes, coverage tables and all estimates are at https://github.com/bapbapbapbap/MTG-Game-changer-price-history-analysis. The price data belong to their sources and are not redistributed.
 
-**AI assistance.** Claude (Anthropic) helped design the study, wrote the code and drafted the text under my direction. I collected the data, ran the analyses on my own computer, and am responsible for the content.
+**AI assistance.** Claude (Anthropic) helped design the study, wrote the code and drafted the text under my direction. I collected the data, ran every analysis of price and sales data on my own computer, and am responsible for the content. Four later exploratory calculations use only public card data and the estimates from those runs, and Claude ran them in its own workspace: the history of precon reprints, the averages of fake-date estimates by year, the intervals in Table 2, and the first-year average in section 3.3.
 
 **Competing interests.** I play Commander, own and trade some of the cards studied, and would like one of them, Rhystic Study, to be banned.
 
@@ -281,13 +283,13 @@ Listed cards ran ahead of the market, by about as much as they had been running 
 
 The result for additions holds in all 15 models that test it, the registered one included (Table A1). In the one that adds the launch cards, the estimate is +7.1% and distinguishable from zero (p = 0.042).
 
-The estimate for whole time on the list is the least stable. It differs from zero in six variations, and shrinks to +6.3% when printings are unweighted and to +6.9% without the launch cards. A test that treats random donors as if they had been listed gives p = 0.021 in each market segment, so listed cards did do better than chance would pick. Section 3.3 shows that they also did before the list. The same test finds nothing unusual for additions, removals, or cards added and then removed.
+The estimate for whole time on the list is the least stable. It differs from zero in six variations, is not clearly below Δ in the two named in section 3.2, and shrinks to +6.3% when printings are unweighted and to +6.9% without the launch cards. A test that treats random donors as if they had been listed gives p = 0.021 in each market segment, so listed cards did do better than chance would pick. Section 3.3 shows that they also did before the list. The same test finds nothing unusual for additions, removals, or cards added and then removed.
 
 By date of listing, the estimate is +13.6% for the 40 launch cards (95% interval +1.1% to +27.3%) and +7.7% for the 17 added in April 2025 (−8.3% to +26.9%). The one card added in February 2026 allows no usable interval. The launch figure includes whatever the bracket system did. By time since listing, the lead grew from +5.5% in the first month to a peak of +20.4% in the fourteenth, then fell to +7.1% by the twenty-second. Fewer cards are left in the later months (58 at the start, 26 at the end), so part of that path may be a change in which cards are counted.
 
 The result for cards added and then removed fails in three variations: two that keep only six of the ten cards, and one that follows removed cards for longer.
 
-If the trend after an addition may depart from its path by half the largest step seen before it, the interval for additions is −10.9% to +17.2%, still below Δ. If it may depart by a full step, the interval is −17.5% to +26.6%, which is not (after Rambachan and Roth 2023).
+If the trend after an addition may depart from its path by half the largest step seen before it, the interval for additions is −10.9% to +17.2%, still below Δ. If it may depart by a full step, the interval is −17.5% to +26.6%, which is not (after Rambachan and Roth 2023). For removals the same two intervals are −31.6% to +42.1% and −49.4% to +92.0%, too wide to say anything.
 
 <!-- table:robustness -->
 | Run | Addition | p(< Δ) | Added then removed | Inside ±Δ | On the list | p(= 0) | p(< Δ) |
@@ -313,6 +315,24 @@ If the trend after an addition may depart from its path by half the largest step
 
 *Table A1. Registered variations of the models. "Inside ±Δ" is the test of H4b. Bootstrap draws differ from Table 1, so p-values can differ in the third decimal. The stacked weights follow Wing et al. (2024).*
 
+<!-- table:moderators -->
+| Window | Card characteristic | Difference in effect | 95% interval | p | Adjusted p |
+|---|---|---|---|---|---|
+| Addition, weeks 0–16 | Price before, per doubling | +3.1% | −3.9% to +8.3% | 0.294 | 0.418 |
+| Addition, weeks 0–16 | Foil | −5.3% | −12.5% to +2.2% | 0.146 | 0.378 |
+| Addition, weeks 0–16 | Reserved List | −16.7% | −35.3% to +12.9% | 0.220 | 0.403 |
+| Addition, weeks 0–16 | 60-card play, per point | −0.3% | −0.7% to +0.1% | 0.095 | 0.378 |
+| Removal, weeks 0–5 | Price before, per doubling | +10.8% | −7.8% to +30.1% | 0.172 | 0.378 |
+| Removal, weeks 0–5 | Foil | −4.7% | −17.4% to +11.3% | 0.462 | 0.508 |
+| Removal, weeks 0–5 | 60-card play, per point | +9.3% | −17.2% to +70.1% | 0.390 | 0.477 |
+| Whole time on the list | Price before, per doubling | −3.0% | −9.5% to +3.0% | 0.304 | 0.418 |
+| Whole time on the list | Foil | +0.7% | −4.7% to +6.3% | 0.798 | 0.798 |
+| Whole time on the list | Reserved List | +31.5% | −5.5% to +90.6% | 0.103 | 0.378 |
+| Whole time on the list | 60-card play, per point | −0.1% | −0.4% to +0.1% | 0.168 | 0.378 |
+<!-- /table -->
+
+*Table A2. How the effect varies by card (H2). Each estimate is the difference in the effect for a doubling of the price before the event, for foil printings over others, for Reserved List cards over others, or for one more percentage point of 60-card play, summed over formats. The adjusted p-values correct for all 11 tests. No Reserved List card was removed, so removals have no such term. The removed cards were hardly played in 60-card formats, which is why that term is so imprecise.*
+
 ## Appendix B. Other exploratory results
 
 None of these tests a registered hypothesis. The paper's argument uses only one, the unbanned cards, to show that the method can see a large change.
@@ -325,10 +345,22 @@ None of these tests a registered hypothesis. The paper's argument uses only one,
 
 **Additions after week 17.** Only one added card is left, between −4.2% and +0.3% relative to donors.
 
-**Sales.** eBay sales of added cards changed by +3.9% (p = 0.67), or +2.4% when sales of all Magic cards are used as the control (p = 0.78). Sales of the launch cards changed by +16.9% in the first week (p = 0.15). Sales of the four cards banned in September 2024, meant as a benchmark, changed by −6.7%, too imprecisely to compare. Across 372 recorded sales of serialized, judge-gift and masterpiece printings, listing went with +21.7% (95% interval −5.3% to +79.1%, p = 0.15), or +4.5% with only listed cards in the model (p = 0.68).
+**Sales.** eBay sales of added cards changed by +3.9% (p = 0.67), or +2.4% when sales of all Magic cards are used as the control (p = 0.78). No card in that model had approximate counts, so the planned check without them changes nothing. Sales of the launch cards changed by +16.9% in the first week (p = 0.15). Sales of the four cards banned in September 2024, meant as a benchmark, changed by −6.7%, too imprecisely to compare. Across 372 recorded sales of serialized, judge-gift and masterpiece printings, listing went with +21.7% (95% interval −5.3% to +79.1%, p = 0.15), or +4.5% with only listed cards in the model (p = 0.68). Before the two corrections to the product matching, the first figure was +23.8%, and between them +21.0%.
 
 **The launch.** In the single week after the launch that no later update touches, listed cards stood at +3.7% (p = 0.26), the same distance above donors as in the weeks before.
 
 **Reprinted alongside unlisted cards.** Four listed cards were reprinted in products where unlisted cards had identical odds per pack. Their prices moved no differently after the reveal (−1.0%, p = 0.83). The 60-card play data for one possible comparison card, Lightning Bolt, is incomplete.
 
 **Price quality.** On regular printings, sales recorded by [PriceCharting](https://www.pricecharting.com) averaged 14.1% below the MTGGoldfish price in the same week. Within a printing, a 10% move in the MTGGoldfish price went with a move of about 5% in sales (slope 0.50, 95% interval 0.29 to 0.71).
+
+## Appendix C. What was left out
+
+**Cards.** Seedborn Muse was dropped from the additions and from whole time on the list, because a reprint overlapped its announcement. For the same reason Deflecting Swat was dropped from the removals and from the cards added and then removed. Trinisphere and Trouble in Pairs were dropped from the removals, because ten weeks on the list left too short a baseline. Consecrated Sphinx was removed on December 14, 2026, after the data end.
+
+**Printings.** MTGGoldfish has no price history for some paper printings, and nothing was filled in for them. Below is the number missing for each card, with foil and nonfoil counted separately and collectors' editions that are not tournament legal left out. The repository identifies each printing.
+
+<!-- table:missing -->
+*Listed cards and Lutri (136 printings of 43 cards):* Ad Nauseam 1; Ancient Tomb 4; Aura Shards 3; Biorhythm 2; Bolas's Citadel 7; Chrome Mox 4; Consecrated Sphinx 3; Crop Rotation 7; Cyclonic Rift 4; Deflecting Swat 1; Demonic Tutor 4; Drannith Magistrate 2; Enlightened Tutor 1; Farewell 6; Field of the Dead 4; Fierce Guardianship 3; Force of Will 1; Gamble 1; Grand Arbiter Augustin IV 2; Jeska's Will 3; Jin-Gitaxias, Core Augur 2; Kinnan, Bonder Prodigy 2; Lutri, the Spellchaser 2; Mana Vault 4; Narset, Parter of Veils 5; Natural Order 2; Notion Thief 2; Opposition Agent 4; Orcish Bowmasters 1; Panoptic Mirror 3; Rhystic Study 2; Smothering Tithe 2; Sway of the Stars 1; Teferi's Protection 7; Thassa's Oracle 3; The One Ring 3; Trinisphere 5; Underworld Breach 6; Urza, Lord High Artificer 3; Vampiric Tutor 1; Vorinclex, Voice of Hunger 5; Winota, Joiner of Forces 4; Yuriko, the Tiger's Shadow 4.
+
+*Donors (155 printings of 54 cards):* Aminatou, the Fateshifter 2; Animate Dead 9; Approach of the Second Sun 5; Badlands 2; Bayou 2; Boseiju, Who Shelters All 6; Breeding Pool 6; Casal, Lurkwood Pathfinder 2; City of Brass 6; Copy Artifact 2; Damnation 5; Darksteel Monolith 3; Delighted Halfling 2; Elesh Norn, Grand Cenobite 2; Eternity Vessel 3; Gandalf the White 1; Gemstone Caverns 2; God-Eternal Rhonas 1; Greymond, Avacyn's Stalwart 2; Halo Fountain 4; Hermit Druid 2; Hunting Cheetah 2; Juzám Djinn 1; Liliana of the Dark Realms 3; Lotus Petal 10; Lu Bu, Master-at-Arms 2; Overgrown Tomb 5; Plateau 2; Portal to Phyrexia 2; Ragavan, Nimble Pilferer 6; Reki, the History of Kamigawa 1; Sakashima the Impostor 4; Sauron, the Lidless Eye 1; Savannah 2; Scrubland 2; Show and Tell 2; Sigil of Sleep 1; Solitude 4; Strip Mine 8; Sword of Feast and Famine 1; Taiga 2; Tainted Pact 2; Teferi's Puzzle Box 1; Temple of Abandon 1; Terror of the Peaks 5; The Celestial Toymaker 1; The Seedcore 2; Tribute to the World Tree 4; Ulamog, the Infinite Gyre 1; Underground Sea 2; Urborg 1; Vogar, Necropolis Tyrant 2; Wheel of Fortune 2; Wooded Foothills 1.
+<!-- /table -->
