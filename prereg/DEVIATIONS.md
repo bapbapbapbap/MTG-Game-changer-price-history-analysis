@@ -456,3 +456,22 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   4. *Fake-date estimates by date* (item 21: additions and H6): mean by calendar year of the fake date, and the OLS slope per
      year. Description only: the windows overlap, so no test.
   Exploratory; reported whatever it shows; no verdict changes.
+- **Exploratory addition E7 · 2026-12-15 · listed cards against donors that had been growing as fast.** Plan committed before
+  any code for it was written or run. Outcomes seen: every result to date, E6 included; no price growth of any group of cards
+  before its event has been computed. Why: at fake dates the later-listed cards outgrow donors, and by more in 2024 than in
+  2023 (E6). Subtracting that assumes the growth would have gone on; ignoring it assumes it would have stopped. Donors with the
+  same earlier growth show what such cards do without a listing.
+  1. *Growth G* of a card-stack: the within-printing OLS slope of log weekly price on week over the baseline (weeks before −9),
+     times 52. Card-stacks with fewer than 26 distinct baseline weeks are left out of every E7 fit, treated and donors alike.
+  2. *Samples:* (i) additions, primary stacks, post = k < min(17, H_c), with Lead; (ii) H6 as 19c2. No moderators. Play60,
+     fixed effects, weights, CR1 and bootstrap as frozen.
+  3. *Fits on each sample:* (a) the model as it stands; (b) adding G × Post for treated and donors alike, one coefficient per
+     stack (and G × Lead in sample i), so the listing estimate is the gap to donors with the same G; (c) the model of (a) with
+     donors matched instead: for each treated card-stack, the 5 donors of its stack and segment nearest in G, each donor's
+     weight multiplied by its number of matches divided by 5, unmatched donors left out. Reported: estimate, WCR p, 95% and 90%
+     intervals, p(< Δ) and p(< Δ/2); mean G of treated and donors, by stack; the G coefficients with CR1 se.
+  4. *Check:* (a) and (b) at item 21's fake dates, with its data and windows (sample i: 22 dates; H6: 26). If G does its job,
+     the placebo mean moves toward zero in (b). Reported: means, SDs and means by year; no test.
+  How it will be read, fixed now: (b) and (c) are the listing estimate net of earlier growth. If they stay near (a), the growth
+  of listed cards is not what donors with the same past go on to do. If they fall toward zero, it is. Neither replaces a
+  confirmatory result, and the 19e flag applies. Reported whatever it shows.
