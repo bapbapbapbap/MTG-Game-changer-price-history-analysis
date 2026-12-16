@@ -490,3 +490,10 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   4. *Limits, stated with it:* real and fake estimates are treated as independent. They share cards: a card whose drift lasts
      makes the true interval narrower, one whose drift reverses makes it wider. It is not a bootstrap interval.
   Exploratory; no verdict changes; reported whatever it shows.
+- **Note on E8 · 2026-12-15, after it ran.** The plan calls (a) the wider rule. That holds for additions and H6, not for
+  removals, where the fake dates differ from each other by more than their own se's allow for: (a) −22.7% to +39.6%, (b) −39.9%
+  to +79.5%. The paper's table gives (a) for all three, as planned, and its note gives (b) for removals.
+- **Reporting, no rule change · 2026-12-15 · registered lines missing from the paper draft.** A check of the draft against items
+  19c2, 24 and 25 found committed results it did not report: H4b at Δ/2, H6 by cohort and by month, permutation results other
+  than H6, the Lutri / Biorhythm pair, the addition path past week 17, reprints by product type other than precons, the all-MTG
+  volume control and launch volume. All are now in the paper. Nothing was rerun.

@@ -46,7 +46,7 @@ E2, DS, VO = load("pc_e2_2026-12-13.json"), load("e25_descriptive_2026-12-14.jso
 PC, E5 = load("e25_pricecharting_2026-12-15.json"), load("e5_2026-12-15.json")
 _rp = sorted(f.name for f in RES.glob("e25_reprint_*.json"))
 RP = load(([f for f in _rp if "_v" not in f] or _rp)[-1])          # the rerun once it exists, else _v1
-E6, E7 = load("e6_2026-12-15.json"), load("e7_2026-12-15.json")
+E6, E7, E8 = load("e6_2026-12-15.json"), load("e7_2026-12-15.json"), load("e8_2026-12-15.json")
 B, C2, H4 = CF["model_b"]["terms"], CF["model_c2"]["terms"], CF["model_c"]["H4a"]
 D = CF["delta"]
 
@@ -69,14 +69,14 @@ def t_main():
 
 
 def t_placebo():
-    L = ["| Window | Estimate | Fake dates | Mean at fake dates | Estimate − mean | Share of fake dates as extreme | MDE ÷ Δ |",
-         "|---|---|---|---|---|---|---|"]
-    for nm, real, pl, up in (("Addition, weeks 0–16", B["post_add"]["beta"], PL["short"]["add"], True),
-                             ("Removal, weeks 0–5", B["post_rem"]["beta"], PL["short"]["rem"], False),
-                             ("Whole time on the list", C2["treat_x_listed"]["beta"], PL["h6"], True)):
+    L = ["| Window | Estimate | Fake dates | Mean at fake dates | Estimate − mean | 95% interval | Share of fake dates as extreme | MDE ÷ Δ |",
+         "|---|---|---|---|---|---|---|---|"]
+    for nm, real, pl, up, k in (("Addition, weeks 0–16", B["post_add"]["beta"], PL["short"]["add"], True, "add"),
+                                ("Removal, weeks 0–5", B["post_rem"]["beta"], PL["short"]["rem"], False, "rem"),
+                                ("Whole time on the list", C2["treat_x_listed"]["beta"], PL["h6"], True, "h6")):
         est = [r["beta"] for r in pl["dates"] if "beta" in r]
         sh = sum((e >= real) if up else (e <= real) for e in est) / len(est)
-        L.append(f"| {nm} | {pc(real)} | {len(est)} | {pc(pl['mean'])} | {pc(real - pl['mean'])} | {sh:.2f} | {pl['mde_over_delta']:.2f} |")
+        L.append(f"| {nm} | {pc(real)} | {len(est)} | {pc(pl['mean'])} | {pc(real - pl['mean'])} | {iv(E8[k]['a']['ci95'])} | {sh:.2f} | {pl['mde_over_delta']:.2f} |")
     return L
 
 
@@ -121,12 +121,35 @@ def prose():
         return pc(sum(x) / len(x))
 
     pr = lambda p, d=2: f"p = {p:.{d}f}"
+    co, mo = CF["model_c2"]["by_cohort"], [CF["model_c2"]["by_month"][f"listed_month{i}"] for i in range(22)]
+    top = max(range(22), key=lambda i: mo[i]["beta"])
+    assert top == 13, "the peak month in the prose is the fourteenth"
+    ap = [v["beta"] for v in EV["add_path_from_confirmatory"]["terms"].values()]
+    ev = {g: {w: {k: v["events"] for k, v in DS["venue"]["groups"][g]["table"][w].items()} for w in ("before", "after")} for g in DS["venue"]["groups"]}
+    gc = ev["gc_ever"]
+    tot = lambda w: sum(v for k, v in gc[w].items() if not k.startswith("("))
+    assert tot("before") == tot("after") == 52 and gc["after"].get("Masters", 0) == 0
     e2pl = E2["baseline"]["post_minus_lead"]
     ch, un, vo = DS["cheapest"]["h6"], EV["unban"]["post"], VO["ban_benchmark"]["terms"]
     out, me, rp, ls = PC["outlier"], PC["measurement"]["all"], RP["main"]["post_minus_lead"], EV["launch_short"]
     yr = {g: {y: v["mean"] for y, v in E6["placebo_by_date"][g]["by_year"].items()} for g in ("add", "h6")}
     re, fk, pe = E5["part2"]["real"], E5["part2"]["fake_dates"], E5["part2"]["permutation"]
     return [
+        ("real − fake 95%", f"from {pc(E8['h6']['a']['ci95'][0])} to {pc(E8['h6']['a']['ci95'][1])}"),
+        ("real − fake 95%, 3.3", f"as low as {pc(E8['h6']['a']['ci95'][0])} or as high as {pc(E8['h6']['a']['ci95'][1])}"),
+        ("real − fake below Δ", f"{pr(E8['add']['a']['p_less_delta'], 3)} and {pr(E8['h6']['a']['p_less_delta'], 3)}"),
+        ("removal, rule b", iv(E8["rem"]["b"]["ci95"])),
+        ("H4b half Δ", pr(max(CF["model_c"]["H4b_TOST"]["half_delta"][k] for k in ("p_upper", "p_lower")), 3)),
+        ("launch cohort", f"{pc(co['listed_launch']['beta'])} for the {co['listed_launch']['clusters_with_term']} launch cards (95% interval {iv(co['listed_launch']['ci95'])})"),
+        ("April cohort", f"{pc(co['listed_apr25']['beta'])} for the {co['listed_apr25']['clusters_with_term']} added in April 2025 ({iv(co['listed_apr25']['ci95'])})"),
+        ("by month", f"from {pc(mo[0]['beta'])} in the first month to a peak of {pc(mo[top]['beta'])} in the fourteenth, then fell to {pc(mo[21]['beta'])}"),
+        ("by month, cards", f"{mo[0]['clusters_with_term']} at the start, {mo[21]['clusters_with_term']} at the end"),
+        ("pair", f"Biorhythm rose {pc(EV['pair']['Biorhythm']['post']['beta'], 0)} and Lutri {pc(EV['pair']['Lutri, the Spellchaser']['post']['beta'], 0)}"),
+        ("addition path", f"between {pc(min(ap))} and {pc(max(ap))}"),
+        ("market control", f"{pc(VO['market_control']['terms']['post_add']['beta'])} when"), ("market control p", pr(VO["market_control"]["terms"]["post_add"]["score_bootstrap"]["p"])),
+        ("launch volume", pc(vo["post_launch"]["beta"])), ("launch volume p", pr(vo["post_launch"]["score_bootstrap"]["p"])),
+        ("venues", f"masterpiece series ({gc['before']['Masterpiece']} to {gc['after']['Masterpiece']}), in Secret Lair and other box sets ({gc['before']['Secret Lair / box']} to {gc['after']['Secret Lair / box']})"),
+        ("Masters", f"Masters sets stopped ({gc['before']['Masters']}, then none)"),
         ("E2 post-lead", pc(e2pl["beta"])), ("E2 post-lead 95%", iv(e2pl["ci95"])),
         ("E4 trend", pc(E4["trend"]["with_trends"]["beta"])), ("E4 trend p", pr(E4["trend"]["with_trends"]["p_two"])),
         ("launch week", pc(ls["post"]["beta"])), ("launch lead", pc(ls["lead"]["beta"])), ("launch p", pr(ls["post"]["p_two"])),

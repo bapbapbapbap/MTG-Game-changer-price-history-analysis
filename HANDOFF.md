@@ -15,6 +15,11 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
 - **E7** (exploratory; `e7_2026-12-15`): against donors with the same earlier growth, whole time on the list +12.1% → +6.8%
   (matched +6.7%), additions +6.9% → +4.6% (+1.2%); none of the adjusted estimates differs from zero. The built-in check failed:
   at fake dates the adjustment barely moves the lead (+9.2% → +8.2%; +6.9% → +6.8%). In the paper, section 3.4.
+- **E8** (exploratory; `e8_2026-12-15`, from committed estimates): real minus fake dates now has an interval: whole time on the list
+  +1.9% (95% −12.1% to +18.2%), additions −1.0% (−17.0% to +18.1%), removals +3.9% (−22.7% to +39.6%). A net gain of Δ is
+  rejected for the first two (p 0.004, 0.007). Treats real and fake estimates as independent; a paired interval would need prices.
+- **Necessary-and-sufficient pass** (2026-12-15): claims cut to what the results support, the December 14 prediction restated as
+  one that can count against the paper but not prove it, every registered line reported (DEVIATIONS).
 - **Optional, on the laptop** (the paper discloses the gap and stands without it): finish the truncated Lightning Bolt searches, rerun `e25_reprint.py` (DEVIATIONS 2026-12-15; the
   first result is kept as `_v1`).
 
