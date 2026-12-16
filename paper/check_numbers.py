@@ -46,7 +46,7 @@ E2, DS, VO = load("pc_e2_2026-12-13.json"), load("e25_descriptive_2026-12-14.jso
 PC, E5 = load("e25_pricecharting_2026-12-15.json"), load("e5_2026-12-15.json")
 _rp = sorted(f.name for f in RES.glob("e25_reprint_*.json"))
 RP = load(([f for f in _rp if "_v" not in f] or _rp)[-1])          # the rerun once it exists, else _v1
-E6 = load("e6_2026-12-15.json")
+E6, E7 = load("e6_2026-12-15.json"), load("e7_2026-12-15.json")
 B, C2, H4 = CF["model_b"]["terms"], CF["model_c2"]["terms"], CF["model_c"]["H4a"]
 D = CF["delta"]
 
@@ -97,7 +97,18 @@ def t_robust():
     return L
 
 
-TABLES = {"main": t_main, "placebo": t_placebo, "robustness": t_robust}
+def t_growth():
+    L = ["| Comparison | Additions | 95% interval | At fake dates | Whole time on the list | 95% interval | At fake dates |", "|---|---|---|---|---|---|---|"]
+    for k, nm in (("a", "All donors"), ("b", "Adjusted for earlier growth"), ("c", "Donors matched on earlier growth")):
+        c = []
+        for s in ("add", "h6"):
+            r, f = E7[s][k], E7[s]["fake"].get(k)
+            c += [pc(r["beta"]), iv(r["ci95"]), pc(f["mean"]) if f else "—"]
+        L.append(f"| {nm} | " + " | ".join(c) + " |")
+    return L
+
+
+TABLES = {"main": t_main, "growth": t_growth, "placebo": t_placebo, "robustness": t_robust}
 
 
 def prose():
@@ -131,6 +142,11 @@ def prose():
         ("fake late", pc(fk["late"]["mean"])), ("fake late count", f"{round(13 * fk['late']['share_at_or_below_real'])} of the 13 fell at least"),
         ("fake late-lead count", f"{round(13 * fk['late_minus_lead']['share_at_or_below_real'])} of the 13 did"),
         ("reprint", pc(rp["beta"])), ("reprint p", pr(rp["p_two"])),
+        ("growth kept", "between {:.0f}% and {:.0f}%".format(*[100 * g(v["beta"] for s in ("add", "h6") for n, v in E7[s]["b_growth"].items() if n.startswith("growth_post")) for g in (min, max)])),
+        ("listed, adjusted", f"from {pc(E7['h6']['a']['beta'])} to {pc(E7['h6']['b']['beta'])}, or {pc(E7['h6']['c']['beta'])} with matched"),
+        ("fake additions, adjusted", f"{pc(E7['add']['fake']['a']['mean'])} became {pc(E7['add']['fake']['b']['mean'])}"),
+        ("fake listed, adjusted", f"{pc(E7['h6']['fake']['a']['mean'])} became {pc(E7['h6']['fake']['b']['mean'])}"),
+        ("growth sample", f"{E7['add']['a']['clusters_with_term']} additions and {E7['h6']['a']['clusters_with_term']} cards on the list"),
         ("precon test", pr(E6["test"]["p_binom_two"])), ("fake additions 2023", pc(yr["add"]["2023"])), ("fake additions 2024", pc(yr["add"]["2024"])),
         ("additions, growth continues", pc(B["post_add"]["beta"] - yr["add"]["2024"])), ("listed, growth continues", pc(C2["treat_x_listed"]["beta"] - yr["h6"]["2023"])),
         ("precon history", ", ".join(("zero", "one", "two")[r["gc_ever"]["events"]] for r in E6["history"][:3]) + " and " + ("zero", "one", "two")[E6["history"][3]["gc_ever"]["events"]]),

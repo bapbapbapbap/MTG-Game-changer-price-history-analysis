@@ -6,7 +6,7 @@ December 2026 · ORCID [0009-0003-3482-9888](https://orcid.org/0009-0003-3482-98
 
 ## Abstract
 
-In February 2025 Wizards of the Coast began labeling certain Magic: The Gathering cards "Game Changers," a list that limits which Commander decks may play them. Nothing printed on the card changes, so any effect on its price has to come from the label and from where the card may be played. I compared weekly paper prices of listed cards with those of randomly drawn unlisted cards through four updates of the list, under a plan registered before any outcome was analyzed. Cards added to the list rose 4.9% over the next 17 weeks relative to unlisted cards (95% interval −4.5% to +15.7%), which rules out a rise of 25% but not one of 13%. Across their whole time on the list they averaged 10.6% above unlisted cards (−0.1% to +22.2%), but the same cards ran 8.5% ahead at dates set before the list existed. For cards added and later removed, the net change was −1.3%. Removed cards fell 23% relative to unlisted cards over the following year, and the data cannot say whether removal caused it. The registered positive control, which should have shown reprints lowering prices, failed, so all of these results come from a method that did not pass its own validation. Listed cards were outgrowing the market before there was a list, so even the direction of its effect depends on how long that growth would have lasted without it.
+In February 2025 Wizards of the Coast began labeling certain Magic: The Gathering cards "Game Changers," a list that limits which Commander decks may play them. Nothing printed on the card changes, so any effect on its price has to come from the label and from where the card may be played. I compared weekly paper prices of listed cards with those of randomly drawn unlisted cards through four updates of the list, under a plan registered before any outcome was analyzed. Cards added to the list rose 4.9% over the next 17 weeks relative to unlisted cards (95% interval −4.5% to +15.7%), which rules out a rise of 25% but not one of 13%. Across their whole time on the list they averaged 10.6% above unlisted cards (−0.1% to +22.2%), but the same cards ran 8.5% ahead at dates set before the list existed. For cards added and later removed, the net change was −1.3%. Removed cards fell 23% relative to unlisted cards over the following year, and the data cannot say whether removal caused it. The registered positive control, which should have shown reprints lowering prices, failed, so all of these results come from a method that did not pass its own validation. Listed cards led unlisted cards by about as much before the list existed as after, and they did so even against cards that had been rising as fast. I find no sign that the list added to prices, though a modest effect in either direction cannot be excluded.
 
 ## 1. Introduction
 
@@ -91,7 +91,7 @@ Two checks were registered in advance.
 
 ### 2.9 Departures from the plan
 
-Two rules for dating reprints were corrected before any price had been seen, because some set codes in the source data span several releases and produced reprint periods that ended before they began. A planned analysis of Commander deck counts was not run, because archived coverage of the donors fell short of its own threshold. The matching of PriceCharting products to printings was corrected twice after results had been seen; it affects only the sales comparisons in section 3.5.
+Two rules for dating reprints were corrected before any price had been seen, because some set codes in the source data span several releases and produced reprint periods that ended before they began. A planned analysis of Commander deck counts was not run, because archived coverage of the donors fell short of its own threshold. The matching of PriceCharting products to printings was corrected twice after results had been seen; it affects only the sales comparisons in section 3.6.
 
 Two donors, Tainted Pact and Gemstone Caverns, were themselves added to the list on December 14, 2026. Dropping them moves the H6 estimate by less than 0.2 percentage points.
 
@@ -160,7 +160,27 @@ Removals are less clear. The cards later removed averaged −14.9% at fake dates
 
 The fake windows overlap, so each set of 22 to 26 estimates carries no more information than two or three independent ones. They show that drift of this size happens without a list. They do not measure it precisely.
 
-### 3.4 Robustness
+### 3.4 Against cards that had been rising as fast
+
+To narrow that range, I compared listed cards with donors that had grown as fast in the year before (exploratory). This needs at least 26 baseline weeks, which 15 additions and 51 cards on the list have.
+
+<!-- table:growth -->
+| Comparison | Additions | 95% interval | At fake dates | Whole time on the list | 95% interval | At fake dates |
+|---|---|---|---|---|---|---|
+| All donors | +6.9% | −4.0% to +19.2% | +6.9% | +12.1% | +0.5% to +25.1% | +9.2% |
+| Adjusted for earlier growth | +4.6% | −4.7% to +14.8% | +6.8% | +6.8% | −3.5% to +18.0% | +8.2% |
+| Donors matched on earlier growth | +1.2% | −10.2% to +13.8% | — | +6.7% | −5.1% to +20.0% | — |
+<!-- /table -->
+
+*Table 3. Listed cards against donors with the same earlier growth. "Adjusted" gives every card a term for its earlier growth. "Matched" uses the five donors nearest in growth to each listed card. The models have no moderators, so the first row differs slightly from Table 1. Matching was not run at fake dates.*
+
+Fast risers do not simply keep rising. A donor that had held all its gains would stand above its baseline average by about half of one year's growth. Donors kept between 23% and 43%. Allowing for this takes away part of the listed cards' lead: over their whole time on the list it falls from +12.1% to +6.8%, or +6.7% with matched donors, and neither is distinguishable from zero.
+
+The adjustment did badly on its own check. At fake dates, where there was no list, it should have removed most of the lead that these cards had. It removed almost none: +6.9% became +6.8% for additions, and +9.2% became +8.2% for whole time on the list. The cards that would later be listed were beating unlisted cards with the same recent past. Either something was lifting them that past prices do not show, or growth measured this way is too noisy to capture it.
+
+The comparison that matters survives the change of method. With the adjustment or without it, these cards led donors by about as much before the list as after.
+
+### 3.5 Robustness
 
 The result for additions holds in all 15 models that test it, the registered one included (appendix, Table A1). In the one that adds the launch cards, the estimate is +7.1% and distinguishable from zero (p = 0.042).
 
@@ -170,7 +190,7 @@ The result for cards added and then removed fails in three variations: two that 
 
 If the trend after an addition may depart from its path by half the largest step seen before it, the interval for additions is −10.9% to +17.2%, still below Δ. If it may depart by a full step, the interval is −17.5% to +26.6%, which is not (after Rambachan and Roth 2023).
 
-### 3.5 Exploratory results
+### 3.6 Other exploratory results
 
 **Removed cards over a year.** Followed past the next update, the eight removed cards that remain sit between −19% and −29% relative to donors from the tenth week on. Over weeks 8 to 51 the estimate is −23.1% (p = 0.007), or −19.6% measured from the nine weeks before removal (95% interval −35.4% to −0.9%, p = 0.040). This is the strongest sign in the study that the list moves prices, and two checks on it disagree.
 
@@ -199,7 +219,7 @@ A new fall caused by removal fits these numbers. So does a long decline that pau
 
 It is easy to look at a Game Changer that has gone up and conclude that the list raised it. These results give little support to that. Listed cards did rise relative to comparable cards, and they had been doing so at about the same pace before there was a list. A chart that starts on the day of listing shows the rise and hides the history.
 
-That is what one would expect from how the list is made. Wizards names strong cards, and strong cards are in demand. Listing came after the growth. Whether it added to the growth, or arrived as it was ending, is a question about what these cards would have done unlisted, and section 3.3 shows that the answer sets the sign of the effect.
+That is what one would expect from how the list is made. Wizards names strong cards, and strong cards are in demand. Listing came after the growth. The obvious next thought, that these were simply cards on a run, explains only part of it: before the list existed, they also beat unlisted cards that were on the same run (section 3.4). Whatever lifted them seems particular to the kind of card that gets listed. It was there before the list, and the list did not visibly add to it.
 
 The results do not show that the label does nothing. They rule out a rise of a quarter over the first 17 weeks. They leave room for one of a tenth, which would matter to anyone holding these cards. A loss of demand from players and a gain from the label could also cancel, and this design sees only the sum.
 
@@ -208,6 +228,8 @@ Removal is the open question. Wizards gave reasons that had to do with play: som
 ### 4.2 Limits
 
 The failed positive control comes first. The method sees an unbanning, which multiplies a price, and it does not see a reprint. An effect the size of a reprint's could pass unnoticed, so the absence of a large effect here is weaker evidence than its interval suggests.
+
+The comparison with fake dates has a weakness that no adjustment here removes. The list was drawn up in 2025 and 2026 by people who knew how these cards had done in 2022 to 2024. If that helped to get them chosen, their lead at fake dates is partly built in, and measuring the list against it makes the list look weaker than it was.
 
 The main prediction risked little. Δ is 25%, and a label would have had to do something dramatic to exceed it. The test at Δ/2 was the harder one, and neither additions nor whole time on the list passed it.
 
@@ -225,7 +247,7 @@ I think this is wrong. The people who make this market are its players. They lis
 
 ## 5. Conclusion
 
-Being named a Game Changer was not followed by a large rise in price. Listed cards did outgrow the market, but they had been outgrowing it already. Cards that left the list fell over the next year, and it remains unknown whether leaving was the reason. The method behind these findings failed its own control, so they need testing on better data, or on the cards in the newest update.
+Being named a Game Changer was not followed by a large rise in price. Listed cards did outgrow the market, but they had been outgrowing it by about as much before there was a list. Cards that left the list fell over the next year, and it remains unknown whether leaving was the reason. The method behind these findings failed its own control, so they need testing on better data, or on the cards in the newest update.
 
 ## Statements
 
