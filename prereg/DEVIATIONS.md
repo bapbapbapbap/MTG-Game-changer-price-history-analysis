@@ -475,3 +475,18 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   How it will be read, fixed now: (b) and (c) are the listing estimate net of earlier growth. If they stay near (a), the growth
   of listed cards is not what donors with the same past go on to do. If they fall toward zero, it is. Neither replaces a
   confirmatory result, and the 19e flag applies. Reported whatever it shows.
+- **Exploratory addition E8 · 2026-12-15 · an interval for real minus fake-date estimates.** Plan committed before any code for
+  it was written or run. Outcomes seen: every result to date, and a rough version of this interval for H6 (about −9% to +14%),
+  worked out in conversation by rule (b) below; that is why (a), the wider rule, is the one reported in the paper's tables. Why:
+  the paper turns on real − mean(fake dates) (E4), which was published as a point estimate with no interval.
+  1. *Inputs:* committed estimates only (`confirmatory_2026-12-14`, `placebo_power_2026-12-14`, `e4_2026-12-14`); no prices.
+     Three windows: additions, removals, H6. d = real − mean of the fake-date estimates, in log points, as in E4.
+  2. *Standard error of d* = sqrt(se_real² + se_mean²), se_real = the CR1 se of the real estimate.
+     (a) *Reported:* se_mean = the mean of the fake dates' own CR1 se, as if all fake dates were one draw of the same cards
+     (perfect correlation). This is the largest se the mean can have given those se's.
+     (b) *Comparison:* se_mean = SD of the fake-date estimates × the exact AR(1) correction (E4) / sqrt(max(n_eff, 1)).
+  3. *Interval:* d ± t × se at 95% and 90%, t with (fewest treated cards at any fake date − 1) degrees of freedom. Also the
+     one-sided p for d < +Δ (additions, H6), from the same t.
+  4. *Limits, stated with it:* real and fake estimates are treated as independent. They share cards: a card whose drift lasts
+     makes the true interval narrower, one whose drift reverses makes it wider. It is not a bootstrap interval.
+  Exploratory; no verdict changes; reported whatever it shows.
