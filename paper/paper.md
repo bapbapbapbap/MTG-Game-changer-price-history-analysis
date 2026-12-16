@@ -311,7 +311,7 @@ If the trend after an addition may depart from its path by half the largest step
 
 ## Appendix B. Other exploratory results
 
-These are reported for completeness. None tests a registered hypothesis, and the argument of the paper does not rest on them.
+These are reported for completeness. None tests a registered hypothesis. The paper's argument uses only one of them, the unbanned cards, to show that the method can see a large change.
 
 **Reprints of listed cards.** A label could also move prices through supply, if Wizards stopped putting listed cards in preconstructed Commander decks, whose average it first used to describe a bracket that allows no Game Changers (Wizards of the Coast 2025a). At first sight it did: reprints there fell from nine in the two years before the launch to two in the 22 months after, and neither of the two cards had been listed yet when its deck came out. The history says otherwise. In the four 22-month periods before those nine, the same cards were reprinted in such decks zero, one, two and zero times. The nine were the exception, and the fall is within chance (p = 0.13).
 
