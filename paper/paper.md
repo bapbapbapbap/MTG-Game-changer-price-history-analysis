@@ -8,7 +8,7 @@ December 2026 · ORCID [0009-0003-3482-9888](https://orcid.org/0009-0003-3482-98
 
 ## Abstract
 
-On February 11, 2025, Wizards of the Coast published a list of Magic: The Gathering cards it calls Game Changers. No card was altered. Over their time on the list, these cards ran 10.6% ahead of comparable unlisted cards (95% interval −0.1% to +22.2%), which looks like the price of a label. But the same cards had run 8.5% ahead at dates set before the list existed, and they had done it even against cards that were rising as fast. Under a plan registered before any outcome was analyzed, cards added to the list rose 4.9% over 17 weeks (−4.5% to +15.7%), well short of the 25% margin set in advance, and cards added and later removed ended 1.3% below where they began. Removed cards fell 23% over the following year, and I cannot say whether the list caused it. One registered control failed: the method did not detect the price drop that reprints should cause, so a modest effect of the list, in either direction, could have escaped it. What the evidence does show is an order of events. The lead came first. The list came second.
+On February 11, 2025, Wizards of the Coast published a list of Magic: The Gathering cards it calls Game Changers. No card was altered. Under a plan registered in advance, I compared the paper prices of 58 listed cards with those of randomly drawn unlisted cards. Over their time on the list, the listed cards ran 10.6% ahead (95% interval −0.1% to +22.2%). At dates set before the list existed, those of the same cards that could be measured (38 to 52 of them) ran 8.5% ahead. That comparison, which was added after the main results were known, is the center of this paper: as a group, these cards held about the same lead before they were named as after. The list is therefore not needed to explain the lead. It is not cleared either. The method failed a registered control, it would miss a small effect, and the cards may have been chosen partly because they had been rising.
 
 ## 1. Introduction
 
@@ -22,9 +22,11 @@ There are good reasons to think the list should matter, and they point in opposi
 
 It is also where it is easiest to be fooled. Nobody draws up a list of the strongest cards in a format by lot. They pick cards that players already fear, and players tend to want the cards they fear. If those cards were already climbing, then a chart that starts on the day of the announcement will show a rise, and the rise will be real, and the list will have had nothing to do with it.
 
-So I asked the question in a form that could embarrass the answer. I filed my predictions and my methods before analyzing a single outcome. I compared listed cards with unlisted ones drawn at random. Then I moved the announcement to dates when there was no list to announce, and ran everything again. The cards did nearly as well without it.
+I filed my predictions and methods before analyzing a single outcome, and compared listed cards with unlisted ones drawn at random. Then I moved the announcement to dates when there was no list to announce, and ran it again. The cards did nearly as well without it. I found no earlier study that tests the list against a comparison group.
 
-I found no earlier study that tests the list's effect on prices against a comparison group.
+**What this paper claims.** As a group, listed cards led comparable unlisted cards by about as much before the list existed as while they were on it. A rise in their prices after the announcement is not, by itself, evidence that the list caused it.
+
+**What it does not claim.** It does not show that the list had no effect, only that a large one is unlikely and a small one would have been missed. It says nothing about any single card. It covers paper prices on one site from 2022 to 2026. It does not cover sales or online play.
 
 ## 2. Methods
 
@@ -99,7 +101,7 @@ Two checks were registered in advance.
 
 ### 2.9 Departures from the plan
 
-Two rules for dating reprints were corrected before any price had been seen, because some set codes in the source data span several releases and produced reprint periods that ended before they began. A planned analysis of Commander deck counts was not run, because archived coverage of the donors fell short of its own threshold. The matching of PriceCharting products to printings was corrected twice after results had been seen; it affects only the sales comparisons in section 3.6.
+Two rules for dating reprints were corrected before any price had been seen, because some set codes in the source data span several releases and produced reprint periods that ended before they began. A planned analysis of Commander deck counts was not run, because archived coverage of the donors fell short of its own threshold. The matching of PriceCharting products to printings was corrected twice after results had been seen; it affects only the sales comparisons in Appendix B.
 
 Two donors, Tainted Pact and Gemstone Caverns, were themselves added to the list on December 14, 2026. Dropping them moves the H6 estimate by less than 0.2 percentage points.
 
@@ -140,6 +142,8 @@ Exploratory follow-ups did not settle which. Measured from the nine weeks before
 
 **Any effect, and variation.** The joint test of all effects does not reject (p = 0.067), and no card characteristic predicts the size of the effect after correction.
 
+**How firm these are.** The result for additions holds in all 15 models that test it. The result for whole time on the list is the least stable: it differs from zero in six variations and fades in others. Appendix A gives all of them.
+
 ![Weekly price of added and removed cards relative to donors](figures/fig1_event_paths.png)
 
 *Figure 1. Weekly effects around announcements, with 95% intervals. The nine weeks before are not jointly different from zero for additions (p = 0.11) or removals (p = 0.33). Source: MTGGoldfish; author's estimates.*
@@ -154,13 +158,13 @@ Exploratory follow-ups did not settle which. Measured from the nine weeks before
 | Whole time on the list | +10.6% | 26 | +8.5% | +1.9% | 0.38 | 0.58 |
 <!-- /table -->
 
-*Table 2. Estimates next to the same cards at fake dates before the list existed. "As extreme" means at least as large in the direction of the estimate. MDE is the smallest effect the design could reliably detect. The fake dates were registered; this comparison is exploratory.*
+*Table 2. Estimates next to the same cards at fake dates before the list existed. "As extreme" means at least as large in the direction of the estimate. MDE is the smallest effect the design could reliably detect. Not every card has usable prices at every fake date: 38 to 52 of the 58 do for whole time on the list, 11 to 16 of the 18 for additions, and 6 to 9 of the 9 for removals.*
 
 ![Estimates next to the same cards at fake dates](figures/fig2_placebo.png)
 
 *Figure 2. Each estimate next to those the same cards give at fake dates. Dashed lines mark ±Δ. Source: MTGGoldfish; author's estimates.*
 
-This is the test the paper turns on. If the list lifted these cards, they should do better with it than without it.
+This is the comparison the paper turns on. The fake dates were registered. Setting the results beside them was not, and was decided after the main results were known. If the list lifted these cards, they should do better with it than without it.
 
 The cards that would later be listed were already outgrowing donors. Over 52-week windows at fake dates they averaged +8.5%, close to the +10.6% of their actual time on the list. Over 17 weeks they averaged +6.0%, slightly more than the real additions. Net of their own history, the estimates for additions and for whole time on the list become −1.0% and +1.9%. Letting each card keep its own earlier trend lowers the second from +10.6% to +3.9% (p = 0.39).
 
@@ -190,66 +194,34 @@ The adjustment did badly on its own check. At fake dates, where there was no lis
 
 The comparison that matters survives the change of method. With the adjustment or without it, these cards led donors by about as much before the list as after.
 
-### 3.5 Robustness
+### 3.5 Cards that were removed
 
-The result for additions holds in all 15 models that test it, the registered one included (appendix, Table A1). In the one that adds the launch cards, the estimate is +7.1% and distinguishable from zero (p = 0.042).
-
-The estimate for whole time on the list is the least stable. It differs from zero in six variations, and shrinks to +6.3% when printings are unweighted and to +6.9% without the launch cards. A test that treats random donors as if they had been listed gives p = 0.021 in each market segment, so listed cards did do better than chance would pick. Section 3.3 shows that they also did before the list.
-
-The result for cards added and then removed fails in three variations: two that keep only six of the ten cards, and one that follows removed cards for longer.
-
-If the trend after an addition may depart from its path by half the largest step seen before it, the interval for additions is −10.9% to +17.2%, still below Δ. If it may depart by a full step, the interval is −17.5% to +26.6%, which is not (after Rambachan and Roth 2023).
-
-### 3.6 Other exploratory results
-
-**Removed cards over a year.** Followed past the next update, the eight removed cards that remain sit between −19% and −29% relative to donors from the tenth week on. Over weeks 8 to 51 the estimate is −23.1% (p = 0.007), or −19.6% measured from the nine weeks before removal (95% interval −35.4% to −0.9%, p = 0.040). This is the strongest sign in the study that the list moves prices, and two checks on it disagree.
+This analysis is exploratory. Followed past the next update, the eight removed cards that remain sit between −19% and −29% relative to donors from the tenth week on. Over weeks 8 to 51 the estimate is −23.1% (p = 0.007), or −19.6% measured from the nine weeks before removal (95% interval −35.4% to −0.9%, p = 0.040). This is the strongest sign in the study that the list moves prices, and two checks on it disagree.
 
 - *Against other cards in the same weeks*, the fall is unusual. Random sets of eight donors rarely move that far (p = 0.015, or p = 0.013 from the weeks before).
 - *Against the same cards in 2023*, it is not. At 13 fake dates they went on to average −29.4%, and 11 of the 13 fell at least as far as they did after the real removal. Measured from the weeks before, 3 of the 13 did.
 
 A new fall caused by removal fits these numbers. So does a long decline that paused and resumed. Eight cards cannot separate the two.
 
-**Reprints of listed cards.** A label could also move prices through supply, if Wizards stopped putting listed cards in preconstructed Commander decks, whose average it first used to describe a bracket that allows no Game Changers (Wizards of the Coast 2025a). At first sight it did: reprints there fell from nine in the two years before the launch to two in the 22 months after, and neither of the two cards had been listed yet when its deck came out. The history says otherwise. In the four 22-month periods before those nine, the same cards were reprinted in such decks zero, one, two and zero times. The nine were the exception, and the fall is within chance (p = 0.13).
-
-**Cheapest printing.** On each card's cheapest printing, the estimate for time on the list is +17.7% (p = 0.018), against +11.4% for all printings in the same model.
-
-**Unbanned cards.** The six cards unbanned straight onto the list rose by +466% (p = 0.009). Legality and the label arrived together, so this says nothing about the label alone. It does show that the method is not blind: when demand for a card changes sharply on a known day, it sees it.
-
-**Sales.** eBay sales of added cards changed by +3.9% (p = 0.67). Sales of the four cards banned in September 2024, meant as a benchmark, changed by −6.7%, too imprecisely to compare. Across 372 recorded sales of serialized, judge-gift and masterpiece printings, listing went with +21.7% (95% interval −5.3% to +79.1%, p = 0.15), or +4.5% with only listed cards in the model (p = 0.68).
-
-**The launch.** In the single week after the launch that no later update touches, listed cards stood at +3.7% (p = 0.26), the same distance above donors as in the weeks before.
-
-**Reprinted alongside unlisted cards.** Four listed cards were reprinted in products where unlisted cards had identical odds per pack. Their prices moved no differently after the reveal (−1.0%, p = 0.83). The 60-card play data for one possible comparison card, Lightning Bolt, is incomplete.
-
-**Price quality.** On regular printings, sales recorded by [PriceCharting](https://www.pricecharting.com) averaged 14.1% below the MTGGoldfish price in the same week. Within a printing, a 10% move in the MTGGoldfish price went with a move of about 5% in sales (slope 0.50, 95% interval 0.29 to 0.71).
-
 ## 4. Discussion
 
 ### 4.1 The list came second
 
-These cards had been pulling ahead of the market since at least 2022. In 2025, Wizards wrote down their names.
+As a group, these cards had been pulling ahead of the market since 2022. In 2025, Wizards wrote down their names.
 
-That is the simplest account of what section 3 found, and it reverses the usual one. The usual one starts from the announcement, sees the price go up, and calls the first the cause of the second. It is a natural mistake, because the announcement is the part that makes news. The years before it, when the same cards were pulling away and nobody had a name for them, made none.
+The usual account starts from the announcement, sees prices go up, and calls the first the cause of the second. It is a natural mistake, because the announcement is the part that makes news. The years before it, when the same cards were pulling away and nobody had a name for them, made none.
 
-Three objections deserve an answer.
+Two objections matter most.
 
-*These were simply cards on a run, and runs continue.* Partly. Allowing for earlier growth takes away almost half of the lead that listed cards held while listed. But it takes away almost nothing from the lead they held before. Set beside unlisted cards that were rising just as fast, the cards that would be named still did better. Something set them apart that the price chart alone did not show, and the people who wrote the list seem to have been looking at the same thing.
+*The growth was about to end, and the list kept it going.* This is the strongest case for the list, and I cannot rule it out. Cards picked after a good run often slow down. But then the list would have had to make up what was lost and stop there, leaving the cards with about the lead they already had. That is possible. It asks more of the list than the other account does.
 
-*The growth was about to end, and the list kept it going.* This is the strongest case for the list, and I cannot rule it out. Cards picked after a good run often slow down, so an end to the growth would have been no surprise. But then the list would have had to make up what was lost and stop there, leaving the cards with about the lead they already had. That is possible. It asks more of the list than the other account does.
+*The method could not have seen an effect if there was one.* It could have seen a large one. When six banned cards became legal, the same method recorded a rise of several hundred percent. It would not reliably have seen a small one, and a tenth of a card's price is not small to the person holding the card.
 
-*The method could not have seen an effect if there was one.* It could have seen a large one. When six banned cards became legal, the same method recorded a rise of several hundred percent. It would not reliably have seen a small one, and a tenth of a card's price is not small to the person holding the card. What I can say is that being named did not send prices up by a quarter, and that the rise people can see on a chart is one these cards were already making.
+So the list may be better understood as a reading of the market than as a force on it. Wizards set out to name the cards that decide games, and it named cards that buyers, as a group, had already been marking up. That is an interpretation, and it can be tested. On December 14, 2026, ten more cards went on the list. If the interpretation is right, those ten, measured as in section 3.4, were already ahead of unlisted cards that had been rising as fast, and their lead over the next 17 weeks will be about what it was before. If the list moves prices, the lead will change. No price from after that date is used here.
 
-What is a list like this, then, if it is not a cause? It may be a reading. Wizards set out to name the cards that decide games, and it named cards that the market had been marking up for years. Two judgments, one made by a panel and one made by thousands of buyers, landed on the same cards, and the buyers got there first.
+### 4.2 Removal
 
-That account can be wrong, and it makes a prediction that could show it. On December 14, 2026, ten more cards went on the list. Two of them served as comparison cards in this study, but the ten are not examined as a group here, and no price from after that date is used. If the list reads the market, those ten were already beating unlisted cards that had been rising as fast, and they will go on at about the same pace. If the list moves the market, they will break from that pace after December 14. Anyone can check.
-
-### 4.2 The cards that were let go
-
-If the list has a grip on prices, the place to look is where it let go.
-
-Wizards removed ten cards in October 2025 for reasons that had to do with play. Some cost too much to cast to belong on a list about early turns. Some matter mainly as commanders, which a table can decline to face (Wizards of the Coast 2025b). Removal opened more decks to these cards, and a card that more decks can play should be worth more. Over the next year they fell by a fifth or more against the market.
-
-If removal did that, then the label had been worth something after all, as a mark of strength that buyers paid for and stopped paying for when it was taken away. If it did not, these were cards whose moment was passing, and the list let them go for the same reason that buyers did. The second fits the rest of this paper better. Eight cards are not enough to choose, and I have not pretended that they are.
+Removal is where this account is weakest. Wizards took ten cards off in October 2025 for reasons that had to do with play (Wizards of the Coast 2025b). More decks could then use them, which should have helped their prices, and over the next year they fell by a fifth or more against the market. If removal did that, the label had been worth something after all. If it did not, these were cards in a long decline, of the kind they had already shown in 2023. Eight cards cannot decide it, and I leave it open.
 
 ### 4.3 Limits
 
@@ -265,19 +237,13 @@ The sample is everything there was to study, and it is small: 18 additions, 9 re
 
 ### 4.4 Who may look
 
-This study measured prices and not sales, because the sales are closed.
+The failed control asks whether a listed price responds when the market does. Sales records might have answered that, and they are closed. eBay completed its purchase of TCGplayer on October 31, 2022 (eBay 2022), which put two of the main venues for single cards under one owner. eBay forbids automated access without its permission (eBay 2026), and its research tool offers no export. TCGplayer forbids scraping without permission and no longer grants new access to its data interface (TCGplayer 2023, 2026). I collected the eBay counts in this paper by saving pages by hand.
 
-eBay completed its purchase of TCGplayer on October 31, 2022 (eBay 2022), which put two of the main venues for single cards under one owner. eBay's user agreement forbids any automated access without its permission (eBay 2026). Its research tool shows three years of sales and offers no export. TCGplayer's terms forbid scraping without permission, and the company no longer grants new access to its data interface (TCGplayer 2023, 2026). I collected the eBay counts in this paper by saving pages by hand, one card at a time. TCGplayer's own sales history is missing.
-
-That has a cost, and this paper shows what it is. The control that failed is the one that asks whether a listed price responds when the market does. Sales might have answered it. Because the sales are closed, the most important doubt about these findings is one that I cannot resolve, and neither can a reader.
-
-It is also wrong. The players make this market. They list the cards, they buy them, and every price in it is something one of them agreed to. The players make the price, and the company keeps the record. That record is the best evidence there is of whether a price is fair, whether a spike is real, or what a decision in a boardroom did to the value of something on your shelf. I did not ask for an exception. A question about a public market should not need the permission of the company that owns the building. Totals by card and by week would expose no buyer and no seller. eBay should publish them.
+So the most important doubt about these findings is one that neither I nor a reader can resolve. That is wrong. The players make the price, and the company keeps the record. I did not ask for an exception, because a question about a public market should not need the permission of the company that owns the building. Totals by card and by week would expose no buyer and no seller. eBay should publish them.
 
 ## 5. Conclusion
 
-It is easy to believe that a company can raise the price of a thing by naming it. Here was a rare chance to see it happen: the same cards, a new name, a known date. The cards did run ahead of the market, by about as much as they had been running ahead of it before anyone gave them a name.
-
-A modest effect could be hiding in that, in either direction, and the control that failed is a reason to keep looking. But whoever says that the list made these cards expensive has to explain why they were already on their way.
+Listed cards ran ahead of the market, by about as much as they had been running ahead of it before anyone gave them a name. The list may still have done something too small for this method to see. But whoever says that it made these cards expensive has to explain why, as a group, they were already on their way.
 
 ## Statements
 
@@ -309,7 +275,15 @@ A modest effect could be hiding in that, in either direction, and the control th
 - Wizards of the Coast. (2025a, February 11). *Introducing Commander Brackets beta.* https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta
 - Wizards of the Coast. (2025b, October 21). *Commander Brackets beta update.* https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025
 
-## Appendix
+## Appendix A. Variations of the registered models
+
+The result for additions holds in all 15 models that test it, the registered one included (Table A1). In the one that adds the launch cards, the estimate is +7.1% and distinguishable from zero (p = 0.042).
+
+The estimate for whole time on the list is the least stable. It differs from zero in six variations, and shrinks to +6.3% when printings are unweighted and to +6.9% without the launch cards. A test that treats random donors as if they had been listed gives p = 0.021 in each market segment, so listed cards did do better than chance would pick. Section 3.3 shows that they also did before the list.
+
+The result for cards added and then removed fails in three variations: two that keep only six of the ten cards, and one that follows removed cards for longer.
+
+If the trend after an addition may depart from its path by half the largest step seen before it, the interval for additions is −10.9% to +17.2%, still below Δ. If it may depart by a full step, the interval is −17.5% to +26.6%, which is not (after Rambachan and Roth 2023).
 
 <!-- table:robustness -->
 | Run | Addition | p(< Δ) | Added then removed | Inside ±Δ | On the list | p(= 0) | p(< Δ) |
@@ -334,3 +308,21 @@ A modest effect could be hiding in that, in either direction, and the control th
 <!-- /table -->
 
 *Table A1. Registered variations of the models. "Inside ±Δ" is the test of H4b. Bootstrap draws differ from Table 1, so p-values can differ in the third decimal. The stacked weights follow Wing et al. (2024).*
+
+## Appendix B. Other exploratory results
+
+These are reported for completeness. None tests a registered hypothesis, and the argument of the paper does not rest on them.
+
+**Reprints of listed cards.** A label could also move prices through supply, if Wizards stopped putting listed cards in preconstructed Commander decks, whose average it first used to describe a bracket that allows no Game Changers (Wizards of the Coast 2025a). At first sight it did: reprints there fell from nine in the two years before the launch to two in the 22 months after, and neither of the two cards had been listed yet when its deck came out. The history says otherwise. In the four 22-month periods before those nine, the same cards were reprinted in such decks zero, one, two and zero times. The nine were the exception, and the fall is within chance (p = 0.13).
+
+**Cheapest printing.** On each card's cheapest printing, the estimate for time on the list is +17.7% (p = 0.018), against +11.4% for all printings in the same model.
+
+**Unbanned cards.** The six cards unbanned straight onto the list rose by +466% (p = 0.009). Legality and the label arrived together, so this says nothing about the label alone. It does show that the method is not blind: when demand for a card changes sharply on a known day, it sees it.
+
+**Sales.** eBay sales of added cards changed by +3.9% (p = 0.67). Sales of the four cards banned in September 2024, meant as a benchmark, changed by −6.7%, too imprecisely to compare. Across 372 recorded sales of serialized, judge-gift and masterpiece printings, listing went with +21.7% (95% interval −5.3% to +79.1%, p = 0.15), or +4.5% with only listed cards in the model (p = 0.68).
+
+**The launch.** In the single week after the launch that no later update touches, listed cards stood at +3.7% (p = 0.26), the same distance above donors as in the weeks before.
+
+**Reprinted alongside unlisted cards.** Four listed cards were reprinted in products where unlisted cards had identical odds per pack. Their prices moved no differently after the reveal (−1.0%, p = 0.83). The 60-card play data for one possible comparison card, Lightning Bolt, is incomplete.
+
+**Price quality.** On regular printings, sales recorded by [PriceCharting](https://www.pricecharting.com) averaged 14.1% below the MTGGoldfish price in the same week. Within a printing, a 10% move in the MTGGoldfish price went with a move of about 5% in sales (slope 0.50, 95% interval 0.29 to 0.71).

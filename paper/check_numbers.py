@@ -147,6 +147,8 @@ def prose():
         ("fake additions, adjusted", f"{pc(E7['add']['fake']['a']['mean'])} became {pc(E7['add']['fake']['b']['mean'])}"),
         ("fake listed, adjusted", f"{pc(E7['h6']['fake']['a']['mean'])} became {pc(E7['h6']['fake']['b']['mean'])}"),
         ("growth sample", f"{E7['add']['a']['clusters_with_term']} additions and {E7['h6']['a']['clusters_with_term']} cards on the list"),
+        ("fake-date cards", "{} to {} of the 58 do for whole time on the list, {} to {} of the 18 for additions, and {} to {} of the 9 for removals".format(
+            *[g(q["treated"] for q in r["dates"] if "beta" in q) for r in (PL["h6"], PL["short"]["add"], PL["short"]["rem"]) for g in (min, max)])),
         ("precon test", pr(E6["test"]["p_binom_two"])), ("fake additions 2023", pc(yr["add"]["2023"])), ("fake additions 2024", pc(yr["add"]["2024"])),
         ("additions, growth continues", pc(B["post_add"]["beta"] - yr["add"]["2024"])), ("listed, growth continues", pc(C2["treat_x_listed"]["beta"] - yr["h6"]["2023"])),
         ("precon history", ", ".join(("zero", "one", "two")[r["gc_ever"]["events"]] for r in E6["history"][:3]) + " and " + ("zero", "one", "two")[E6["history"][3]["gc_ever"]["events"]]),
