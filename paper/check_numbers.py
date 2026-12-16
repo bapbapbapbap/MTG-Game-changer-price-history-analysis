@@ -46,6 +46,7 @@ E2, DS, VO = load("pc_e2_2026-12-13.json"), load("e25_descriptive_2026-12-14.jso
 PC, E5 = load("e25_pricecharting_2026-12-15.json"), load("e5_2026-12-15.json")
 _rp = sorted(f.name for f in RES.glob("e25_reprint_*.json"))
 RP = load(([f for f in _rp if "_v" not in f] or _rp)[-1])          # the rerun once it exists, else _v1
+E6 = load("e6_2026-12-15.json")
 B, C2, H4 = CF["model_b"]["terms"], CF["model_c2"]["terms"], CF["model_c"]["H4a"]
 D = CF["delta"]
 
@@ -112,9 +113,7 @@ def prose():
     e2pl = E2["baseline"]["post_minus_lead"]
     ch, un, vo = DS["cheapest"]["h6"], EV["unban"]["post"], VO["ban_benchmark"]["terms"]
     out, me, rp, ls = PC["outlier"], PC["measurement"]["all"], RP["main"]["post_minus_lead"], EV["launch_short"]
-    def vt(g, w):
-        return f"{DS['venue']['groups'][g]['table'][w]['Commander precon']['per_100_card_years']:.1f}"
-
+    yr = {g: {y: v["mean"] for y, v in E6["placebo_by_date"][g]["by_year"].items()} for g in ("add", "h6")}
     re, fk, pe = E5["part2"]["real"], E5["part2"]["fake_dates"], E5["part2"]["permutation"]
     return [
         ("E2 post-lead", pc(e2pl["beta"])), ("E2 post-lead 95%", iv(e2pl["ci95"])),
@@ -132,7 +131,9 @@ def prose():
         ("fake late", pc(fk["late"]["mean"])), ("fake late count", f"{round(13 * fk['late']['share_at_or_below_real'])} of the 13 fell at least"),
         ("fake late-lead count", f"{round(13 * fk['late_minus_lead']['share_at_or_below_real'])} of the 13 did"),
         ("reprint", pc(rp["beta"])), ("reprint p", pr(rp["p_two"])),
-        ("precon, listed", f"from {vt('gc_ever', 'before')} to {vt('gc_ever', 'after')} reprints"), ("precon, other", f"from {vt('donor', 'before')} to {vt('donor', 'after')}"),
+        ("precon test", pr(E6["test"]["p_binom_two"])), ("fake additions 2023", pc(yr["add"]["2023"])), ("fake additions 2024", pc(yr["add"]["2024"])),
+        ("additions, growth continues", pc(B["post_add"]["beta"] - yr["add"]["2024"])), ("listed, growth continues", pc(C2["treat_x_listed"]["beta"] - yr["h6"]["2023"])),
+        ("precon history", ", ".join(("zero", "one", "two")[r["gc_ever"]["events"]] for r in E6["history"][:3]) + " and " + ("zero", "one", "two")[E6["history"][3]["gc_ever"]["events"]]),
         ("goldfish gap", f"{-100 * (math.exp(me['mean_log_pc_minus_gf']) - 1):.1f}% below"), ("slope", f"slope {me['slope']['beta']:.2f}"),
         ("slope 95%", "{:.2f} to {:.2f}".format(*me["slope"]["ci95_cr1"])),
         ("Δ", f"Δ = {D}"), ("Δ up", pc(D)), ("Δ down", pc(-D)),

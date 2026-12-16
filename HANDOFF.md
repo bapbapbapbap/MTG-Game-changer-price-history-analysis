@@ -3,13 +3,17 @@
 Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude.ai project doc is an older snapshot.
 
 ## 2026-12-15 (later): the paper, branch `ws/paper`
-- **Paper:** `paper/paper.md` (complete, for the author's signature; PDF beside it). `python paper/check_numbers.py`
+- **Paper:** `paper/paper.md` (complete except for E7; PDF is rebuilt at signature). `python paper/check_numbers.py`
   checks its tables and prose numbers against `results/phase_e/`; `--write` rebuilds the tables. `paper/make_figures.py` draws
   the figures from committed estimates.
 - **E5** (exploratory; `e5_2026-12-15`): removal, weeks 8–51: −23.1% (p 0.007); from the lead weeks −19.6% (p 0.040). Unusual
   against random donors (permutation p 0.015 / 0.013), not against the same cards at 2023 fake dates (mean −29.4%; 11 of 13 at
   or below the real one; 3 of 13 from the lead weeks). Unresolved, 8 cards. The jump 8 → 7 weeks before the October update is
   Winota alone. H6 is unchanged by the two donors listed on 2026-12-14 (+10.4 to +10.6%).
+- **E6** (exploratory; `e6_2026-12-15`): the precon reprint fall (9 → 2) is within chance (p 0.13; four earlier windows 0, 1, 2, 0).
+  Fake-date additions grow from +3.3% (2023) to +10.2% (2024), so subtracting earlier growth or not sets the sign.
+- **E7** (exploratory; `analysis/e7.py`): listed cards against donors with the same earlier growth. Pending on the laptop; the
+  paper's sections 3.3 and 4.1 wait on it. Do not sign before it is in.
 - **Optional, on the laptop** (the paper discloses the gap and stands without it): finish the truncated Lightning Bolt searches, rerun `e25_reprint.py` (DEVIATIONS 2026-12-15; the
   first result is kept as `_v1`).
 
