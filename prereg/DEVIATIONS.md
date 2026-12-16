@@ -497,3 +497,14 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   19c2, 24 and 25 found committed results it did not report: H4b at Δ/2, H6 by cohort and by month, permutation results other
   than H6, the Lutri / Biorhythm pair, the addition path past week 17, reprints by product type other than precons, the all-MTG
   volume control and launch volume. All are now in the paper. Nothing was rerun.
+- **Exploratory addition E9 · 2026-12-15 · the first year on the list against the 52-week fake windows.** Plan committed before
+  any code for it was committed. Outcomes seen: every result to date, and this number itself, worked out in conversation from the
+  committed monthly estimates (+9.7% weighted, +9.9% unweighted). Why: the fake windows of H6 last 52 weeks (item 21), a card's
+  real time on the list up to 95, and the paper named that mismatch without measuring it.
+  1. *Input:* the months-since-listing estimates of `confirmatory_2026-12-14` (19c2; no moderators) and the H6 fake-date mean of
+     `placebo_power_2026-12-14`. No prices.
+  2. *Statistic:* the mean of months 0–11 in log points, each month weighted by its number of listed cards; beside it the
+     unweighted mean, the same weighted mean over all 22 months, and the difference from the fake-date mean.
+  3. *Limits, stated with it:* an average of estimates, not a refit. The covariances between months were not saved, so it has no
+     interval. A refit of 19c2 cut at 52 weeks would need prices.
+  Exploratory; no verdict changes; reported whatever it shows.
