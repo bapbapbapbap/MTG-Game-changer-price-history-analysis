@@ -1,4 +1,4 @@
-"""Figures for paper/draft.md, drawn only from the committed estimates in results/phase_e/ (no prices).
+"""Figures for paper/paper.md, drawn only from the committed estimates in results/phase_e/ (no prices).
 
   python paper/make_figures.py        (needs matplotlib)
 

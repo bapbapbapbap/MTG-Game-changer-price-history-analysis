@@ -1,7 +1,7 @@
-"""Keeps paper/draft.md tied to results/phase_e/*.json. No prices are read.
+"""Keeps paper/paper.md tied to results/phase_e/*.json. No prices are read.
 
-  python paper/numbers.py           check: every table and every listed prose number matches the results files
-  python paper/numbers.py --write   rebuild the tables between <!-- table:NAME --> and <!-- /table --> first
+  python paper/check_numbers.py           check: every table and every listed prose number matches the results files
+  python paper/check_numbers.py --write   rebuild the tables between <!-- table:NAME --> and <!-- /table --> first
 
 Percentages are exp(b) - 1. Exit code 1 if anything is missing.
 """
@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-RES, DRAFT = REPO / "results/phase_e", REPO / "paper/draft.md"
+RES, DRAFT = REPO / "results/phase_e", REPO / "paper/paper.md"
 
 
 def load(n):
@@ -80,10 +80,10 @@ def t_placebo():
 
 
 NAMES = {"base": "As registered", "oct_ref_cut": "October baseline cut to weeks after April 22", "no_next_list_cut": "Post-windows not cut at the next list update",
-         "every_printing": "Every printing counts as a supply event", "plain_literal": "Plain printings only, literal", "plain_regular": "Plain printings only, regular frames kept",
-         "unweighted": "Unweighted", "wing": "Wing et al. stacked weights", "pooled_segment": "One pooled market segment", "play60_dropped": "Without Play60",
-         "play60_8wk": "Play60 over 8 weeks", "last_point": "Last daily price of the week", "min80": "Printings with ≥ 80% of weeks", "drop_sway": "Without Sway of the Stars",
-         "h4_no_short": "H4 without two short listings", "launch_added": "Launch stack added", "h6_no_launch": "H6 without the launch cohort"}
+         "every_printing": "Every new printing treated as a reprint", "plain_literal": "Plain printings only, strict definition", "plain_regular": "Plain printings only, regular frames kept",
+         "unweighted": "Unweighted", "wing": "Stacked weights", "pooled_segment": "One pooled market segment", "play60_dropped": "Without the 60-card play control",
+         "play60_8wk": "60-card play over 8 weeks", "last_point": "Last daily price of the week", "min80": "Printings with ≥ 80% of weeks", "drop_sway": "Without Sway of the Stars",
+         "h4_no_short": "H4 without two short listings", "launch_added": "Launch cards added", "h6_no_launch": "H6 without the launch cards"}
 
 
 def t_robust():
@@ -112,7 +112,10 @@ def prose():
     e2pl = E2["baseline"]["post_minus_lead"]
     ch, un, vo = DS["cheapest"]["h6"], EV["unban"]["post"], VO["ban_benchmark"]["terms"]
     out, me, rp, ls = PC["outlier"], PC["measurement"]["all"], RP["main"]["post_minus_lead"], EV["launch_short"]
-    p1, re, fk, pe = E5["part1"], E5["part2"]["real"], E5["part2"]["fake_dates"], E5["part2"]["permutation"]
+    def vt(g, w):
+        return f"{DS['venue']['groups'][g]['table'][w]['Commander precon']['per_100_card_years']:.1f}"
+
+    re, fk, pe = E5["part2"]["real"], E5["part2"]["fake_dates"], E5["part2"]["permutation"]
     return [
         ("E2 post-lead", pc(e2pl["beta"])), ("E2 post-lead 95%", iv(e2pl["ci95"])),
         ("E4 trend", pc(E4["trend"]["with_trends"]["beta"])), ("E4 trend p", pr(E4["trend"]["with_trends"]["p_two"])),
@@ -122,13 +125,14 @@ def prose():
         ("volume", pc(vo["post_add"]["beta"])), ("volume p", pr(vo["post_add"]["score_bootstrap"]["p"])), ("ban volume", pc(vo["post_ban"]["beta"])),
         ("outlier", pc(out["all"]["beta"])), ("outlier p", pr(out["all"]["p_two"])), ("outlier 95%", iv(out["all"]["ci95"])),
         ("outlier sales", f"{out['all']['sales']} recorded sales"), ("outlier own", pc(out["gc_only"]["beta"])), ("outlier own p", pr(out["gc_only"]["p_two"])),
-        ("Winota step", pc(p1["without"]["Winota, Joiner of Forces"]["step_-8_to_-7"][0])), ("step, all", pc(p1["all"]["step_-8_to_-7"][0])),
+        
         ("late", pc(re["late"]["beta"])), ("late p", pr(re["late"]["p_two"], 3)), ("late-lead", pc(re["late_minus_lead"]["beta"])),
         ("late-lead 95%", iv(re["late_minus_lead"]["ci95"])), ("late-lead p", pr(re["late_minus_lead"]["p_two"], 3)),
         ("perm late p", pr(pe["late"]["p_perm_two"], 3)), ("perm late-lead p", pr(pe["late_minus_lead"]["p_perm_two"], 3)),
         ("fake late", pc(fk["late"]["mean"])), ("fake late count", f"{round(13 * fk['late']['share_at_or_below_real'])} of the 13 fell at least"),
         ("fake late-lead count", f"{round(13 * fk['late_minus_lead']['share_at_or_below_real'])} of the 13 did"),
         ("reprint", pc(rp["beta"])), ("reprint p", pr(rp["p_two"])),
+        ("precon, listed", f"from {vt('gc_ever', 'before')} to {vt('gc_ever', 'after')} reprints"), ("precon, other", f"from {vt('donor', 'before')} to {vt('donor', 'after')}"),
         ("goldfish gap", f"{-100 * (math.exp(me['mean_log_pc_minus_gf']) - 1):.1f}% below"), ("slope", f"slope {me['slope']['beta']:.2f}"),
         ("slope 95%", "{:.2f} to {:.2f}".format(*me["slope"]["ci95_cr1"])),
         ("Δ", f"Δ = {D}"), ("Δ up", pc(D)), ("Δ down", pc(-D)),
@@ -140,7 +144,7 @@ def prose():
         ("H6b half Δ", f"p = {CF['model_c2']['H6b_p_less']['half_delta']:.2f}"),
         ("H1 p", f"p = {CF['model_b']['H1']['p']:.3f}"),
         ("placebo add", pc(add["mean"])), ("placebo rem", pc(rem["mean"])), ("placebo H6", pc(PL["h6"]["mean"])),
-        ("MDE rem", pc(rem["mde"])), ("fake removals 2023", year("2023")), ("fake removals 2024", year("2024")),
+        ("fake removals 2023", year("2023")), ("fake removals 2024", year("2024")),
         ("leads add p", f"p = {CF['model_a']['joint_leads']['add']['p']:.2f}"), ("leads rem p", f"p = {CF['model_a']['joint_leads']['rem']['p']:.2f}"),
         ("rem wk -8", pc(A["rem_k-8"]["beta"])), ("rem wk -7", pc(A["rem_k-7"]["beta"])),
         ("without Sway", pc(RB["variants"]["drop_sway"]["b"]["post_rem"]["beta"])),

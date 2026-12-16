@@ -24,7 +24,7 @@
 
 ## Volume / realized-sales layer
 - Goldfish has no volume. Sale counts and realized prices come from:
-  - **eBay Product Research (ex-Terapeak):** individual sales over the last 3 years, including accepted Best Offer prices; free in Seller Hub; needs chud's eBay login. **The window slides, so pull and archive the pre-Feb-2025 data soon.** Results come from keyword search: clean graded vs. raw, printing, proxies. Coverage is incomplete, so treat counts as a lower bound (consistent enough for before/after comparisons).
+  - **eBay Product Research (ex-Terapeak):** individual sales over the last 3 years, including accepted Best Offer prices; free in Seller Hub; needs the author's eBay login. **The window slides, so pull and archive the pre-Feb-2025 data soon.** Results come from keyword search: clean graded vs. raw, printing, proxies. Coverage is incomplete, so treat counts as a lower bound (consistent enough for before/after comparisons).
   - **PriceCharting:** logs individual eBay sales for years; added TCGplayer sales Dec 2025. Covers judge promos (e.g. "Magic Judge Gift" Cradle page).
   - **TCGplayer:** product-page sales history (a scraper exists); how far back it goes is unverified. The main venue for raw singles in series 1–2.
   - **PSA/CGC/BGS auction records** for graded copies.

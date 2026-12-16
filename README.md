@@ -12,7 +12,7 @@ failed, so every result carries that flag (`results/phase_e/`).
 - `prereg/DEVIATIONS.md`: every deviation, clarification and exploratory addition since the freeze
 - `prereg/OPEN.md`: design decisions and how each was settled
 - `results/phase_e/`: results (estimates only, no prices)
-- `paper/`: the paper draft
+- `paper/`: the paper
 - `prereg/knowledge-log.md`: dated log of every exposure to outcome data before the prereg was frozen
 - `data/manifests/`: SHA-256 manifests of raw pulls. The raw data itself is not redistributed.
 - `STATUS.md`: who is working on what
