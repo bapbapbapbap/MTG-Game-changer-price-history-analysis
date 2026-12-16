@@ -437,3 +437,22 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   control candidate for the two November 2025 stacks of item 25's reprint analysis; it is in no other analysis. *Fix:*
   `python scrapers/mtgtop8.py cards` fetches only the missing pages; `analysis/e25_reprint.py` is then rerun unchanged. Both
   results are reported. Any new top-8 deck can enter the Play60 denominator as in the note above.
+- **Exploratory addition E6 · 2026-12-15 · precon reprints over time; placebo estimates by date.** Plan committed before any
+  code for it was written or run. Outcomes seen: every result to date, including item 25's reprint counts (ever-listed cards in
+  Commander precons: 9 in the two years before the launch, 2 after; donor frame 2,487 and 1,831) and every fake-date estimate
+  of item 21. Why: (i) the 9 → 2 fall has no test and no history behind it; (ii) the fake-date comparison uses cards that were
+  later listed, so growth that helped get a card listed sits in its placebo estimates. Committed metadata and estimates only;
+  no prices.
+  1. *History.* Item 25's definitions (card × set events, memorabilia excluded, `set_type` = commander), in consecutive windows
+     as long as the post-launch one (663 days), back from the launch while the window starts on or after 2015-01-01. In each
+     window, cards first printed before it starts. Reported: events and rates per 100 card-years for ever-listed cards and for
+     the donor frame, and the ratio of the two rates.
+  2. *Test.* Item 25's two windows. (a) Exact binomial: given the ever-listed cards' 11 events, the chance of 2 or fewer after
+     the launch if each falls after with the donor frame's share (two-sided: sum of outcomes no likelier). (b) The same
+     question by card, because a card can be reprinted more than once: draw as many donor-frame cards with at least one precon
+     event in either window as there are such ever-listed cards, 9,999 times; p = share of draws whose after-share is at or below
+     the real one. Seed estimate.seed_for("e6_precon").
+  3. *What the post-launch events are:* card, set, release date, and whether the card was on the list at release.
+  4. *Fake-date estimates by date* (item 21: additions and H6): mean by calendar year of the fake date, and the OLS slope per
+     year. Description only: the windows overlap, so no test.
+  Exploratory; reported whatever it shows; no verdict changes.
