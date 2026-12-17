@@ -25,6 +25,9 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
 - **Second pass** (2026-12-15): the first one missed registered lines. Added: all H2 estimates (Table A2), H6b's two failures in the
   text, removals in the abstract and conclusion, E1–E3, Appendix C (dropped cards, missing printings), corrected AI statement.
   Full list in DEVIATIONS.
+- **Third pass** (2026-12-17): the argument rewritten. Every estimate is a gain from the card's own baseline, not a "lead" (never use
+  "lead" for the result; it is only the nine-week lead window). Section 1 states the necessary and sufficient conditions, section 2.6
+  how to read an estimate; section 3.3's "growth would have stopped" reading corrected. No number changed. DEVIATIONS 2026-12-17.
 - **Optional, on the laptop** (the paper discloses the gap and stands without it): finish the truncated Lightning Bolt searches, rerun `e25_reprint.py` (DEVIATIONS 2026-12-15; the
   first result is kept as `_v1`).
 

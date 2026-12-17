@@ -170,7 +170,14 @@ def prose():
     assert [k for k, v in v6.items() if v.get("h6") and v["h6"]["listed"]["p_less_delta"] >= 0.05] == ["every_printing", "plain_literal"]
     assert max(CF["model_b"]["H3_p_less"]["two_delta"], CF["model_c2"]["H6b_p_less"]["two_delta"],
                CF["model_c"]["H4b_TOST"]["two_delta"]["p_upper"], CF["model_c"]["H4b_TOST"]["two_delta"]["p_lower"]) < 0.05
+    fake = {"add": [q["beta"] for q in PL["short"]["add"]["dates"] if "beta" in q], "h6": [q["beta"] for q in PL["h6"]["dates"] if "beta" in q]}
+    real = {"add": B["post_add"]["beta"], "h6": C2["treat_x_listed"]["beta"]}
+    best = {k: f"{sum(b >= real[k] for b in v)} of the {len(v)}" for k, v in fake.items()}
+    assert abs(ls["post"]["beta"] - ls["lead"]["beta"]) < 0.001, "the launch cards stood in the same place the week after"
     return [
+        ("fake dates at or above, list", f"at {best['h6']} fake dates they gained at least as much"), ("fake dates at or above, additions", f"{best['add']} did at least as well"),
+        ("before the launch", f"already stood {pc(ls['lead']['beta'])} above"), ("before later additions", f"stood only {pc(B['lead_add']['beta'])} above"),
+        ("abstract, fake dates", f"at {len(fake['h6'])} dates before the list existed"), ("abstract, fake mean", f"gives an average of {pc(PL['h6']['mean'])}"),
         ("control, dated reprints", f"gives {pc(E1['split']['post_A']['beta'])}, each"),
         ("control, cheapest", f"cheapest printing gives {pc(E2['cheapest']['cheapest']['post']['beta'])}"),
         ("control, after release", f"{pc(E2['late']['release_windows']['post_after_30']['beta'])} (95% interval {iv(E2['late']['release_windows']['post_after_30']['ci95'])})"),
@@ -227,9 +234,9 @@ def prose():
         ("goldfish gap", f"{-100 * (math.exp(me['mean_log_pc_minus_gf']) - 1):.1f}% below"), ("slope", f"slope {me['slope']['beta']:.2f}"),
         ("slope 95%", "{:.2f} to {:.2f}".format(*me["slope"]["ci95_cr1"])),
         ("Δ", f"Δ = {D}"), ("Δ up", pc(D)), ("Δ down", pc(-D)),
-        ("H3 estimate", pc(B["post_add"]["beta"])), ("H3 95%", iv(B["post_add"]["ci95"])), ("H3 90% upper", pc(B["post_add"]["ci90"][1])),
+        ("H3 estimate", pc(B["post_add"]["beta"])), ("H3 90% upper", pc(B["post_add"]["ci90"][1])),
         ("H3 at half Δ", f"p = {CF['model_b']['H3_p_less']['half_delta']:.3f}"),
-        ("removal", pc(B["post_rem"]["beta"])), ("removal 95%", iv(B["post_rem"]["ci95"])),
+        ("removal", pc(B["post_rem"]["beta"])),
         ("H4", pc(H4["beta"])), ("H4 90%", iv(H4["ci90"])),
         ("H6", pc(C2["treat_x_listed"]["beta"])), ("H6 95%", iv(C2["treat_x_listed"]["ci95"])), ("H6 p", f"p = {C2['treat_x_listed']['p_two']:.3f}"),
         ("H6b half Δ", f"p = {CF['model_c2']['H6b_p_less']['half_delta']:.2f}"),

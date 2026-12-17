@@ -516,3 +516,12 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   printings without a Goldfish series per card (item 14). Also corrected: the AI statement (E6, E8 and E9 ran in Claude's
   workspace, not on the author's computer), and the December 14 prediction (eight cards can test it; two of the ten were unbanned).
   Nothing was rerun. H2 estimates are shown rescaled (per price doubling, per point of 60-card play); p-values are as run.
+- **Wording corrections, no rule change · 2026-12-17 · what the paper's estimates mean.** Outcomes seen: every result to date.
+  Nothing was rerun and no number changed. (i) The draft called the main result a "lead" that was the same before and after the
+  list. Each estimate is a gain measured from the card's own baseline, real and fake dates alike; a constant lead would give zero.
+  The paper now says "gain", and item 2.6 of the paper explains how to read one. (ii) Section 3.3 said the full estimates hold if the
+  cards' earlier growth "would have stopped on its own" (the same slip is in E7's "Why" above). They hold if the cards would have
+  fallen back to their baseline average. A card that stopped growing and held its price would still stand above that average, as
+  section 3.4 already said. (iii) Moved into section 3.3 from committed results: the nine weeks before the launch (+3.7%) and before
+  the later additions (+0.6%), and the count of fake dates at or above the real estimates (10 of 26; 14 of 22). The December 14
+  prediction is restated in the same terms; its content is the same.
