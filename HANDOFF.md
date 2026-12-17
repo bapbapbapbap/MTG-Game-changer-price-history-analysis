@@ -31,6 +31,9 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
 - **Order corrected** (2026-12-17): the real-minus-fake comparison (E4) is post hoc; both numbers were known when it was planned. Tell the
   registered answers first and never present the comparison as part of the plan. A rough "growth stopped" value (+8.6%) has been
   seen and is logged. The December 14 prediction is not registered. DEVIATIONS 2026-12-17.
+- **Repository packaged for readers** (2026-12-17): README after the Social Science Data Editors' template, LICENSE (CC BY 4.0, the author's
+  standing rule), CITATION.cff, requirements.txt. README section 4A was run on a fresh clone. Left for the author: merge, the repository's
+  description on GitHub, a release archived on Zenodo. The numpy version on the laptop is not recorded.
 - **Optional, on the laptop** (the paper discloses the gap and stands without it): finish the truncated Lightning Bolt searches, rerun `e25_reprint.py` (DEVIATIONS 2026-12-15; the
   first result is kept as `_v1`).
 

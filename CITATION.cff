@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the paper. To cite the code, cite this repository."
+title: "Code and estimates for The List Came Second: Card prices before and after Commander's Game Changers list"
+type: software
+authors:
+  - family-names: Hadjiyanis
+    given-names: Jacob
+    orcid: "https://orcid.org/0009-0003-3482-9888"
+license: CC-BY-4.0
+repository-code: "https://github.com/bapbapbapbap/MTG-Game-changer-price-history-analysis"
+identifiers:
+  - type: url
+    value: "https://osf.io/2mucp"
+    description: Preregistration
+preferred-citation:
+  type: unpublished
+  title: "The List Came Second: Card prices before and after Commander's Game Changers list"
+  authors:
+    - family-names: Hadjiyanis
+      given-names: Jacob
+      orcid: "https://orcid.org/0009-0003-3482-9888"
+  year: 2026
+  month: 12
+  url: "https://github.com/bapbapbapbap/MTG-Game-changer-price-history-analysis"
