@@ -525,3 +525,17 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   section 3.4 already said. (iii) Moved into section 3.3 from committed results: the nine weeks before the launch (+3.7%) and before
   the later additions (+0.6%), and the count of fake dates at or above the real estimates (10 of 26; 14 of 22). The December 14
   prediction is restated in the same terms; its content is the same.
+- **Order of work, reporting corrected · 2026-12-17.** The author asked for the order to be checked against the commit history.
+  Nothing was rerun. (i) *The central comparison (E4 part 1).* Item 21 registered the fake dates for the minimum detectable effect
+  only. Their results were committed 2026-12-14 16:02, the confirmatory results 16:23, the E4 plan 16:48. The plan quotes both H6
+  numbers (+0.082 and +0.100), so its answer was one subtraction away when it was written. The paper's section 2.9 listed two analyses
+  whose answer was partly known at planning (E8, E9); E4 belonged there and was missing. (ii) *The introduction* told the
+  comparison as part of the plan, and the rewrite of 2026-12-17 (80d4589) made that worse. The abstract, introduction, sections 2.8, 2.9,
+  3.3 and 4.1 and the conclusion now give the registered answers first and the comparison second, labelled. (iii) *E6, E8 and E9:*
+  each plan was committed before its script, by one to two minutes, in the same working step. The plans did not wait on
+  anyone's review. (iv) *The December 14 prediction* was first written in the paper on 2026-12-15, after the list change was known, and
+  has been reworded since. It is not registered. No price after 2026-12-05 has been used.
+- **Exposure, no analysis · 2026-12-17 · "growth stopped" reading.** In conversation Claude worked out, before any plan, a rough value
+  for the gain the listed cards would show if they had only held what they had gained in the baseline: about +8.6%, from E7's
+  committed mean growth figures, against E7's +12.1% for whole time on the list. It is not in the paper. Any later analysis
+  of this must say that its answer was seen first.

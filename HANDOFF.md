@@ -28,6 +28,9 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
 - **Third pass** (2026-12-17): the argument rewritten. Every estimate is a gain from the card's own baseline, not a "lead" (never use
   "lead" for the result; it is only the nine-week lead window). Section 1 states the necessary and sufficient conditions, section 2.6
   how to read an estimate; section 3.3's "growth would have stopped" reading corrected. No number changed. DEVIATIONS 2026-12-17.
+- **Order corrected** (2026-12-17): the real-minus-fake comparison (E4) is post hoc; both numbers were known when it was planned. Tell the
+  registered answers first and never present the comparison as part of the plan. A rough "growth stopped" value (+8.6%) has been
+  seen and is logged. The December 14 prediction is not registered. DEVIATIONS 2026-12-17.
 - **Optional, on the laptop** (the paper discloses the gap and stands without it): finish the truncated Lightning Bolt searches, rerun `e25_reprint.py` (DEVIATIONS 2026-12-15; the
   first result is kept as `_v1`).
 

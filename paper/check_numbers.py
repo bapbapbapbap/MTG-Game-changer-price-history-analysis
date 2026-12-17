@@ -177,7 +177,7 @@ def prose():
     return [
         ("fake dates at or above, list", f"at {best['h6']} fake dates they gained at least as much"), ("fake dates at or above, additions", f"{best['add']} did at least as well"),
         ("before the launch", f"already stood {pc(ls['lead']['beta'])} above"), ("before later additions", f"stood only {pc(B['lead_add']['beta'])} above"),
-        ("abstract, fake dates", f"at {len(fake['h6'])} dates before the list existed"), ("abstract, fake mean", f"gives an average of {pc(PL['h6']['mean'])}"),
+        ("abstract, fake dates", f"at {len(fake['h6'])} dates before the list existed"), ("abstract, fake mean", f"gained {pc(PL['h6']['mean'])[1:]} on average"),
         ("control, dated reprints", f"gives {pc(E1['split']['post_A']['beta'])}, each"),
         ("control, cheapest", f"cheapest printing gives {pc(E2['cheapest']['cheapest']['post']['beta'])}"),
         ("control, after release", f"{pc(E2['late']['release_windows']['post_after_30']['beta'])} (95% interval {iv(E2['late']['release_windows']['post_after_30']['ci95'])})"),
@@ -233,7 +233,7 @@ def prose():
         ("precon history", ", ".join(("zero", "one", "two")[r["gc_ever"]["events"]] for r in E6["history"][:3]) + " and " + ("zero", "one", "two")[E6["history"][3]["gc_ever"]["events"]]),
         ("goldfish gap", f"{-100 * (math.exp(me['mean_log_pc_minus_gf']) - 1):.1f}% below"), ("slope", f"slope {me['slope']['beta']:.2f}"),
         ("slope 95%", "{:.2f} to {:.2f}".format(*me["slope"]["ci95_cr1"])),
-        ("Δ", f"Δ = {D}"), ("Δ up", pc(D)), ("Δ down", pc(-D)),
+        ("Δ", f"Δ = {D}"), ("abstract, Δ", f"the average rise below {pc(D)[1:]}"), ("Δ up", pc(D)), ("Δ down", pc(-D)),
         ("H3 estimate", pc(B["post_add"]["beta"])), ("H3 90% upper", pc(B["post_add"]["ci90"][1])),
         ("H3 at half Δ", f"p = {CF['model_b']['H3_p_less']['half_delta']:.3f}"),
         ("removal", pc(B["post_rem"]["beta"])),
