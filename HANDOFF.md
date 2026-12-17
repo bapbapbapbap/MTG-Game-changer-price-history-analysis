@@ -2,6 +2,41 @@
 
 Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude.ai project doc is an older snapshot.
 
+## 2026-12-15 (later): the paper, branch `ws/paper`
+- **Paper:** `paper/paper.md` (complete, for the author's signature; PDF beside it). `python paper/check_numbers.py`
+  checks its tables and prose numbers against `results/phase_e/`; `--write` rebuilds the tables. `paper/make_figures.py` draws
+  the figures from committed estimates.
+- **E5** (exploratory; `e5_2026-12-15`): removal, weeks 8–51: −23.1% (p 0.007); from the lead weeks −19.6% (p 0.040). Unusual
+  against random donors (permutation p 0.015 / 0.013), not against the same cards at 2023 fake dates (mean −29.4%; 11 of 13 at
+  or below the real one; 3 of 13 from the lead weeks). Unresolved, 8 cards. The jump 8 → 7 weeks before the October update is
+  Winota alone. H6 is unchanged by the two donors listed on 2026-12-14 (+10.4 to +10.6%).
+- **E6** (exploratory; `e6_2026-12-15`): the precon reprint fall (9 → 2) is within chance (p 0.13; four earlier windows 0, 1, 2, 0).
+  Fake-date additions grow from +3.3% (2023) to +10.2% (2024), so subtracting earlier growth or not sets the sign.
+- **E7** (exploratory; `e7_2026-12-15`): against donors with the same earlier growth, whole time on the list +12.1% → +6.8%
+  (matched +6.7%), additions +6.9% → +4.6% (+1.2%); none of the adjusted estimates differs from zero. The built-in check failed:
+  at fake dates the adjustment barely moves the lead (+9.2% → +8.2%; +6.9% → +6.8%). In the paper, section 3.4.
+- **E8** (exploratory; `e8_2026-12-15`, from committed estimates): real minus fake dates now has an interval: whole time on the list
+  +1.9% (95% −12.1% to +18.2%), additions −1.0% (−17.0% to +18.1%), removals +3.9% (−22.7% to +39.6%). A net gain of Δ is
+  rejected for the first two (p 0.004, 0.007). Treats real and fake estimates as independent; a paired interval would need prices.
+- **Necessary-and-sufficient pass** (2026-12-15): claims cut to what the results support, the December 14 prediction restated as
+  one that can count against the paper but not prove it, every registered line reported (DEVIATIONS).
+- **E9** (exploratory; `e9_2026-12-15`, from committed estimates): first 12 months on the list +9.7% against +8.5% at the 52-week fake
+  windows. An average of monthly estimates, no interval.
+- **Second pass** (2026-12-15): the first one missed registered lines. Added: all H2 estimates (Table A2), H6b's two failures in the
+  text, removals in the abstract and conclusion, E1–E3, Appendix C (dropped cards, missing printings), corrected AI statement.
+  Full list in DEVIATIONS.
+- **Third pass** (2026-12-17): the argument rewritten. Every estimate is a gain from the card's own baseline, not a "lead" (never use
+  "lead" for the result; it is only the nine-week lead window). Section 1 states the necessary and sufficient conditions, section 2.6
+  how to read an estimate; section 3.3's "growth would have stopped" reading corrected. No number changed. DEVIATIONS 2026-12-17.
+- **Order corrected** (2026-12-17): the real-minus-fake comparison (E4) is post hoc; both numbers were known when it was planned. Tell the
+  registered answers first and never present the comparison as part of the plan. A rough "growth stopped" value (+8.6%) has been
+  seen and is logged. The December 14 prediction is not registered. DEVIATIONS 2026-12-17.
+- **Repository packaged for readers** (2026-12-17): README after the Social Science Data Editors' template, LICENSE (CC BY 4.0, the author's
+  standing rule), CITATION.cff, requirements.txt. README section 4A was run on a fresh clone. Left for the author: merge, the repository's
+  description on GitHub, a release archived on Zenodo. The numpy version on the laptop is not recorded.
+- **Optional, on the laptop** (the paper discloses the gap and stands without it): finish the truncated Lightning Bolt searches, rerun `e25_reprint.py` (DEVIATIONS 2026-12-15; the
+  first result is kept as `_v1`).
+
 ## 2026-12-15: phase E complete — every run done, `ws/phase-e` merged to `main`
 Every preregistered analysis (items 19e, 21, H1–H6, 24) and every item 25 exploratory line has a committed result in
 `results/phase_e/`. All carry the 19e flag (positive control failed). Readings and deviations: `prereg/DEVIATIONS.md`
@@ -11,16 +46,20 @@ Every preregistered analysis (items 19e, 21, H1–H6, 24) and every item 25 expl
 - Placebo power (21): MDE/Δ add 0.60, rem 1.52, H6 0.58; H6 placebo mean +0.082 (pre-listing drift).
 - H1 not rejected (p 0.067). H3 supported (post_add +4.9%, 90% upper 0.130 < Δ). H4a not rejected, H4b equivalence at Δ
   (full reversal). H6a +10.6% (p 0.051); H6b supported. H2 0/11.
-- Robustness (24): H3 holds in all 17 variants; H4 near zero (TOST fails only with 6 cards / no next-list cut, −13.5%);
-  H6 rejects in 6 variants (+11–18%), vanishes unweighted (+6.3%) and without the launch cohort (+6.9%). R&R: H3 survives
-  M̄ = 0.5, not M̄ = 1.
+- Robustness (24) (corrected 2026-12-15 against `robustness_2026-12-14.json`): H3 holds in all 15 runs that test it (base
+  included). H4 near zero; TOST at Δ fails in 3 of 11 runs (`every_printing` and `plain_literal`, 6 cards each;
+  `no_next_list_cut`, −12.6%). H6a rejects in 6 variants (+11–18%), vanishes unweighted (+6.3%) and without the launch
+  cohort (+6.9%); H6b fails in `every_printing` (p 0.108) and `plain_literal` (p 0.080). Placebo permutation: H6 p 0.021
+  in each segment (bootstrap p 0.051); additions, removals and H4 not significant. R&R: H3 survives M̄ = 0.5, not M̄ = 1.
 - E4: real − placebo add −1.0%, rem +3.9%, H6 +1.9%; H6 with per-card trends +3.9% (p 0.39).
 
 **Item 25, exploratory** (all descriptive; few clusters where noted):
 - eBay (`e25_volume_2026-12-14`): volume 19d post_add +3.9% (p 0.67); with the all-MTG market control +2.4%; ban
   benchmark post_ban −6.7% vs post_add +3.9% (difference −10.8%, se 19.2%); launch +16.9% (p 0.15).
-- Events (`e25_events_2026-12-14`): launch short window +3.7% (p 0.26); addition path past H flat (−3…0%); removal path
-  without the next-list cut falls to about −20% by week 10 (p < 0.01 from week 8; 8–9 cards); unban-to-list +466%
+- Events (`e25_events_2026-12-14`): launch short window +3.7% (p 0.26); addition path past H flat (−4…0%), but
+  from week 17 it is one card (Farewell); removal path without the next-list cut falls to about −20% by week 10 and
+  −19 to −29% after (8 cards; pointwise p between 0.004 and 0.07, above 0.05 in weeks 23, 25, 29 and 31), while fake removal
+  dates on the same cards average −0.161 (item 21; 2023 dates about −0.25, 2024 dates −0.029, so this doesn't settle it; E5 tests it); unban-to-list +466%
   (p 0.009, 6 cards); Lutri vs Biorhythm one pair, uninformative.
 - Descriptive (`e25_descriptive_2026-12-14`): cheapest printing (c2) listed +17.7% (p 0.018) vs all printings +11.4%;
   Game Changer reprints shifted from Masters (13.7 → 0 per 100 card-years) to Masterpiece / Secret Lair / Eternal after
@@ -38,7 +77,7 @@ Every preregistered analysis (items 19e, 21, H1–H6, 24) and every item 25 expl
 **Data added in phase E** (raw on the laptop, manifests committed): MTGJSON set files (`mtgjson_2026-12-14`), Goldfish
 bucket-mates (`goldfish_reprint_mates_2026-12-14`; loaded via `stacks.Data(extra_tags=("reprint_mates",))`), MTGTop8
 card searches for the mates (same run ids), PriceCharting (`pricecharting_2026-12-14`; never commit its data).
-`docs/source-terms.md` covers every source used.
+`docs/source-terms.md` covers every source used (MTGJSON row added 2026-12-15).
 
 **Next:** the paper. Nothing goes to OSF until it is written (chud, 2026-12-13). Report every exploratory result as
 labelled, with its DEVIATIONS entry.

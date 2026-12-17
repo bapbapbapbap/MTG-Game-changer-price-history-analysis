@@ -1,0 +1,11 @@
+{
+  "rule": "DEVIATIONS E9 2026-12-15 (exploratory)",
+  "run_date": "2026-12-15",
+  "flag_19e": "positive control FAILED validation (19e)",
+  "first_year_weighted": 0.09220035245988617,
+  "first_year_unweighted": 0.0943227092436847,
+  "all_months_weighted": 0.1099286969493177,
+  "months": 22,
+  "fake_mean": 0.08176608026637425,
+  "first_year_minus_fake": 0.010434272193511923
+}

@@ -1,7 +1,7 @@
 """
 eBay Product Research parser. It runs BLIND: no sale count or price is ever printed.
 
-Input: pages chud saves by hand from scrapers/ebay_links.html (Chrome "Webpage, Single File",
+Input: pages the author saves by hand from scrapers/ebay_links.html (Chrome "Webpage, Single File",
 .mhtml), in data/raw/ebay/<run>/. eBay's terms forbid automated access (OPEN-16), so nothing here
 touches the network. File names don't matter: each .mhtml carries its own search URL.
 

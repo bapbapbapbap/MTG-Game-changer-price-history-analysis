@@ -1,0 +1,167 @@
+{
+  "rule": "DEVIATIONS E6 (2026-12-15), exploratory",
+  "run_date": "2026-12-15",
+  "window_days": 663,
+  "history": [
+    {
+      "from": "2016-01-15",
+      "to": "2017-11-07",
+      "gc_ever": {
+        "cards": 43,
+        "events": 0,
+        "cards_with_event": 0,
+        "rate": 0.0
+      },
+      "donor": {
+        "cards": 14714,
+        "events": 804,
+        "cards_with_event": 680,
+        "rate": 3.010246036495547
+      },
+      "ratio": 0.0
+    },
+    {
+      "from": "2017-11-08",
+      "to": "2019-09-01",
+      "gc_ever": {
+        "cards": 45,
+        "events": 1,
+        "cards_with_event": 1,
+        "rate": 1.2242332830568123
+      },
+      "donor": {
+        "cards": 16595,
+        "events": 736,
+        "cards_with_event": 620,
+        "rate": 2.443302581189613
+      },
+      "ratio": 0.5010567632850241
+    },
+    {
+      "from": "2019-09-02",
+      "to": "2021-06-25",
+      "gc_ever": {
+        "cards": 51,
+        "events": 2,
+        "cards_with_event": 2,
+        "rate": 2.16041167598261
+      },
+      "donor": {
+        "cards": 18475,
+        "events": 707,
+        "cards_with_event": 594,
+        "rate": 2.1081992909581864
+      },
+      "ratio": 1.0247663421804365
+    },
+    {
+      "from": "2021-06-26",
+      "to": "2023-04-19",
+      "gc_ever": {
+        "cards": 61,
+        "events": 0,
+        "cards_with_event": 0,
+        "rate": 0.0
+      },
+      "donor": {
+        "cards": 20800,
+        "events": 1651,
+        "cards_with_event": 1100,
+        "rate": 4.372808257918552
+      },
+      "ratio": 0.0
+    },
+    {
+      "from": "2023-04-20",
+      "to": "2025-02-10",
+      "gc_ever": {
+        "cards": 62,
+        "events": 9,
+        "cards_with_event": 6,
+        "rate": 7.99700773609692
+      },
+      "donor": {
+        "cards": 23950,
+        "events": 2487,
+        "cards_with_event": 1523,
+        "rate": 5.7206708924134935
+      },
+      "ratio": 1.3979143157321297
+    },
+    {
+      "from": "2025-02-11",
+      "to": "2026-12-05",
+      "gc_ever": {
+        "cards": 65,
+        "events": 2,
+        "cards_with_event": 2,
+        "rate": 1.6950922380786633
+      },
+      "donor": {
+        "cards": 25560,
+        "events": 1881,
+        "cards_with_event": 1231,
+        "rate": 4.054195079982155
+      },
+      "ratio": 0.41810820758189177
+    }
+  ],
+  "test": {
+    "listed_before": 9,
+    "listed_after": 2,
+    "donor_before": 2487,
+    "donor_after": 1829,
+    "donor_share_after": 0.4237720111214087,
+    "p_binom_low": 0.0903183984927171,
+    "p_binom_two": 0.1324645350454262,
+    "cards_with_event_listed": 6,
+    "cards_with_event_donor": 2152,
+    "p_card_draws": 0.06520652065206521
+  },
+  "after_events": [
+    {
+      "card": "Seedborn Muse",
+      "set": "tdc",
+      "released": "2025-04-11",
+      "last_change_before_release": "not yet listed"
+    },
+    {
+      "card": "Farewell",
+      "set": "fic",
+      "released": "2025-06-13",
+      "last_change_before_release": "not yet listed"
+    }
+  ],
+  "placebo_by_date": {
+    "add": {
+      "slope_per_year": 0.047428816837884184,
+      "first": "2023-01-03",
+      "last": "2024-08-13",
+      "by_year": {
+        "2023": {
+          "n": 13,
+          "mean": 0.032081690111488745
+        },
+        "2024": {
+          "n": 9,
+          "mean": 0.09699145333746088
+        }
+      }
+    },
+    "h6": {
+      "slope_per_year": 0.044366436156844775,
+      "first": "2022-01-04",
+      "last": "2023-12-05",
+      "by_year": {
+        "2022": {
+          "n": 13,
+          "mean": 0.06533965628425117
+        },
+        "2023": {
+          "n": 13,
+          "mean": 0.09819250424849733
+        }
+      }
+    }
+  }
+}

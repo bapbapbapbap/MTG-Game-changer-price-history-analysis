@@ -1,0 +1,4 @@
+# Python 3.13 or later. Everything else is the standard library.
+# The steps in README section 4A were checked with Python 3.13.18 and these two versions.
+numpy==2.5.3
+matplotlib==3.11.2

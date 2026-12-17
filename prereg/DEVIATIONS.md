@@ -391,3 +391,156 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   set's own (jgp #3), so judge gifts with a number never matched — including the design's motivating example
   (`docs/design.md`). Found from product URLs, not prices. *Change:* a judge-gift product whose number matches no
   printing maps to the card's only judge-gift printing; with several, it stays unmatched. v1, v2 and v3 are all reported.
+- **Disclosure, no rule change · 2026-12-15 · two donors joined the list after the data end.** Tainted Pact and Gemstone
+  Caverns, drawn as donors (batch 1) on 2026-12-07, were added to the Game Changers list on 2026-12-14. The frame rule (13e,
+  "never on the list") was applied on the frame date and was met. 13b cuts a donor's window at its own next status change's
+  lead window, so the primary stacks are unaffected. 19c2 (H6) cuts a donor's weeks only at its next supply interval and the
+  data end, so in H6 both donors stay controls through their own lead window (from 2026-10-12; at most the last 8 weeks of
+  data). Run as frozen. Any anticipation in their prices would bias the listed-period estimate toward a smaller effect if
+  they rose. Found on 2026-12-15, after all phase E results had been seen; checked in E5 part 3.
+- **Exploratory addition E5 · 2026-12-15 · removal path and H6 donor checks.** Plan committed before any code for it was
+  written or run. Outcomes seen: every phase E result (19e, E1–E4, 21, H1–H4, H6, 24, 25). Why: (i) the removal path
+  without the next-list cut (item 25) sits at −19 to −29% from week 10, the largest negative number in the study, but
+  fake removal dates on the same cards average −0.161 at the 6-week horizon (item 21), no placebo exists for the long
+  window, and the removal leads fall by 0.172 between weeks −8 and −7, before the announcement; (ii) two donors joined
+  the list on 2026-12-14 (disclosure above). All fits: WLS, effects, weights and CR1 as frozen; no moderators.
+  1. *Leave one removal card out.* (a) Model (b) without moderators on the primary stacks: Post_rem (k < min(6, H_c)) and
+     Lead_rem with all removal cards, then without each in turn. (b) Model (a), same samples: the lead step
+     β(−7) − β(−8). (c) Per removal card, the number of entering printings observed in week −8, in week −7, and in both.
+     Estimates with CR1 se; no tests.
+  2. *Long removal window against placebos.* Late = weeks 8–51. Model: Lead, Early (weeks 0–7), Late, Play60; treated =
+     the October removal cards that enter model (b); donors clean in the stack; post-windows not cut at the next list
+     event (24). Reported: Late and Late − Lead with WCR p and 95% interval.
+     (a) *Fake dates:* the same model and cards at fake dates every 4 weeks from 2023-01-03 to the last date whose 52-week
+     window ends before 2024-12-10 (item 21's rule at this horizon), with item 21's data (MTGTop8 early span). Reported:
+     every estimate, the number of treated cards with a week in the late window, mean, SD, and the share of placebo
+     estimates at or below the real one. The fake windows overlap heavily, so the share is descriptive.
+     (b) *Donor permutation:* each nonRL donor clean in the October stack, with a week in the late window, alone as the
+     treated card (real treated cards removed); each real removal card alone the same way. Statistic: mean of the real
+     cards' single-card estimates; null: 9,999 random same-size donor subsets without replacement; two-sided p = share
+     with |mean| ≥ |real mean|; seed estimate.seed_for("e5_permutation"). Done for Late and for Late − Lead.
+  3. *H6 and the two newly listed donors.* Model (c2) with its moderators, (a) as frozen (must reproduce the confirmatory
+     estimate), (b) Tainted Pact's and Gemstone Caverns' weeks cut at the day before their own lead window (ending
+     2026-10-11), (c) both donors dropped. Treat × Listed with WCR p, 90% interval and p(< Δ).
+  Exploratory; no confirmatory test, verdict or rule changes on its basis, and it is reported whatever it shows.
+- **Note on E5's reproduction check · 2026-12-15.** E5 (run 2026-12-15) prints that its frozen H6 does not reproduce the
+  confirmatory estimate: difference 9.4e-7 log points, same rows (174,180) and clusters (168), against a 1e-8 tolerance.
+  Cause, checked in `data/derived/mtgtop8/` (counts only): the item 25 reprint step added bucket-mates to the MTGTop8 card
+  search on 2026-12-15, after the confirmatory run. Two of their top-8 decks (Cityscape Leveler, Pioneer, 2026-12-05;
+  Lightning Bolt, Pauper, 2026-11-16) are missing from the deck index and so join the Play60 denominator (196,057 decks).
+  The reprint clarification (point 4, 2026-12-14) named this as the one way existing cards' Play60 could change. No
+  confirmatory result is rerun or restated.
+- **Collection fix, no rule change · 2026-12-15 · truncated MTGTop8 searches for Lightning Bolt.** *Outcomes seen:* yes, the
+  reprint result (`e25_reprint_2026-12-15`, now kept as `_v1`). *Found from* the coverage file's mismatch list (counts, not
+  prices): a network error ended the Legacy search after 325 of 5,302 decks and the Pauper search after 13,575 of 15,183.
+  Pages are read newest first, so the missing play is the older part. *Reach:* Lightning Bolt is a reprint bucket-mate and a
+  control candidate for the two November 2025 stacks of item 25's reprint analysis; it is in no other analysis. *Fix:*
+  `python scrapers/mtgtop8.py cards` fetches only the missing pages; `analysis/e25_reprint.py` is then rerun unchanged. Both
+  results are reported. Any new top-8 deck can enter the Play60 denominator as in the note above.
+- **Exploratory addition E6 · 2026-12-15 · precon reprints over time; placebo estimates by date.** Plan committed before any
+  code for it was written or run. Outcomes seen: every result to date, including item 25's reprint counts (ever-listed cards in
+  Commander precons: 9 in the two years before the launch, 2 after; donor frame 2,487 and 1,831) and every fake-date estimate
+  of item 21. Why: (i) the 9 → 2 fall has no test and no history behind it; (ii) the fake-date comparison uses cards that were
+  later listed, so growth that helped get a card listed sits in its placebo estimates. Committed metadata and estimates only;
+  no prices.
+  1. *History.* Item 25's definitions (card × set events, memorabilia excluded, `set_type` = commander), in consecutive windows
+     as long as the post-launch one (663 days), back from the launch while the window starts on or after 2015-01-01. In each
+     window, cards first printed before it starts. Reported: events and rates per 100 card-years for ever-listed cards and for
+     the donor frame, and the ratio of the two rates.
+  2. *Test.* Item 25's two windows. (a) Exact binomial: given the ever-listed cards' 11 events, the chance of 2 or fewer after
+     the launch if each falls after with the donor frame's share (two-sided: sum of outcomes no likelier). (b) The same
+     question by card, because a card can be reprinted more than once: draw as many donor-frame cards with at least one precon
+     event in either window as there are such ever-listed cards, 9,999 times; p = share of draws whose after-share is at or below
+     the real one. Seed estimate.seed_for("e6_precon").
+  3. *What the post-launch events are:* card, set, release date, and whether the card was on the list at release.
+  4. *Fake-date estimates by date* (item 21: additions and H6): mean by calendar year of the fake date, and the OLS slope per
+     year. Description only: the windows overlap, so no test.
+  Exploratory; reported whatever it shows; no verdict changes.
+- **Exploratory addition E7 · 2026-12-15 · listed cards against donors that had been growing as fast.** Plan committed before
+  any code for it was written or run. Outcomes seen: every result to date, E6 included; no price growth of any group of cards
+  before its event has been computed. Why: at fake dates the later-listed cards outgrow donors, and by more in 2024 than in
+  2023 (E6). Subtracting that assumes the growth would have gone on; ignoring it assumes it would have stopped. Donors with the
+  same earlier growth show what such cards do without a listing.
+  1. *Growth G* of a card-stack: the within-printing OLS slope of log weekly price on week over the baseline (weeks before −9),
+     times 52. Card-stacks with fewer than 26 distinct baseline weeks are left out of every E7 fit, treated and donors alike.
+  2. *Samples:* (i) additions, primary stacks, post = k < min(17, H_c), with Lead; (ii) H6 as 19c2. No moderators. Play60,
+     fixed effects, weights, CR1 and bootstrap as frozen.
+  3. *Fits on each sample:* (a) the model as it stands; (b) adding G × Post for treated and donors alike, one coefficient per
+     stack (and G × Lead in sample i), so the listing estimate is the gap to donors with the same G; (c) the model of (a) with
+     donors matched instead: for each treated card-stack, the 5 donors of its stack and segment nearest in G, each donor's
+     weight multiplied by its number of matches divided by 5, unmatched donors left out. Reported: estimate, WCR p, 95% and 90%
+     intervals, p(< Δ) and p(< Δ/2); mean G of treated and donors, by stack; the G coefficients with CR1 se.
+  4. *Check:* (a) and (b) at item 21's fake dates, with its data and windows (sample i: 22 dates; H6: 26). If G does its job,
+     the placebo mean moves toward zero in (b). Reported: means, SDs and means by year; no test.
+  How it will be read, fixed now: (b) and (c) are the listing estimate net of earlier growth. If they stay near (a), the growth
+  of listed cards is not what donors with the same past go on to do. If they fall toward zero, it is. Neither replaces a
+  confirmatory result, and the 19e flag applies. Reported whatever it shows.
+- **Exploratory addition E8 · 2026-12-15 · an interval for real minus fake-date estimates.** Plan committed before any code for
+  it was written or run. Outcomes seen: every result to date, and a rough version of this interval for H6 (about −9% to +14%),
+  worked out in conversation by rule (b) below; that is why (a), the wider rule, is the one reported in the paper's tables. Why:
+  the paper turns on real − mean(fake dates) (E4), which was published as a point estimate with no interval.
+  1. *Inputs:* committed estimates only (`confirmatory_2026-12-14`, `placebo_power_2026-12-14`, `e4_2026-12-14`); no prices.
+     Three windows: additions, removals, H6. d = real − mean of the fake-date estimates, in log points, as in E4.
+  2. *Standard error of d* = sqrt(se_real² + se_mean²), se_real = the CR1 se of the real estimate.
+     (a) *Reported:* se_mean = the mean of the fake dates' own CR1 se, as if all fake dates were one draw of the same cards
+     (perfect correlation). This is the largest se the mean can have given those se's.
+     (b) *Comparison:* se_mean = SD of the fake-date estimates × the exact AR(1) correction (E4) / sqrt(max(n_eff, 1)).
+  3. *Interval:* d ± t × se at 95% and 90%, t with (fewest treated cards at any fake date − 1) degrees of freedom. Also the
+     one-sided p for d < +Δ (additions, H6), from the same t.
+  4. *Limits, stated with it:* real and fake estimates are treated as independent. They share cards: a card whose drift lasts
+     makes the true interval narrower, one whose drift reverses makes it wider. It is not a bootstrap interval.
+  Exploratory; no verdict changes; reported whatever it shows.
+- **Note on E8 · 2026-12-15, after it ran.** The plan calls (a) the wider rule. That holds for additions and H6, not for
+  removals, where the fake dates differ from each other by more than their own se's allow for: (a) −22.7% to +39.6%, (b) −39.9%
+  to +79.5%. The paper's table gives (a) for all three, as planned, and its note gives (b) for removals.
+- **Reporting, no rule change · 2026-12-15 · registered lines missing from the paper draft.** A check of the draft against items
+  19c2, 24 and 25 found committed results it did not report: H4b at Δ/2, H6 by cohort and by month, permutation results other
+  than H6, the Lutri / Biorhythm pair, the addition path past week 17, reprints by product type other than precons, the all-MTG
+  volume control and launch volume. All are now in the paper. Nothing was rerun.
+- **Exploratory addition E9 · 2026-12-15 · the first year on the list against the 52-week fake windows.** Plan committed before
+  any code for it was committed. Outcomes seen: every result to date, and this number itself, worked out in conversation from the
+  committed monthly estimates (+9.7% weighted, +9.9% unweighted). Why: the fake windows of H6 last 52 weeks (item 21), a card's
+  real time on the list up to 95, and the paper named that mismatch without measuring it.
+  1. *Input:* the months-since-listing estimates of `confirmatory_2026-12-14` (19c2; no moderators) and the H6 fake-date mean of
+     `placebo_power_2026-12-14`. No prices.
+  2. *Statistic:* the mean of months 0–11 in log points, each month weighted by its number of listed cards; beside it the
+     unweighted mean, the same weighted mean over all 22 months, and the difference from the fake-date mean.
+  3. *Limits, stated with it:* an average of estimates, not a refit. The covariances between months were not saved, so it has no
+     interval. A refit of 19c2 cut at 52 weeks would need prices.
+  Exploratory; no verdict changes; reported whatever it shows.
+- **Reporting, no rule change · 2026-12-15 · second check of the paper draft against the registration.** The entry above called the
+  draft complete; it was not. Still missing, and now in the paper: the 11 H2 estimates with intervals (item 22), that H2 was an
+  expectation and went unsupported (item 4), H6b failing in `every_printing` and `plain_literal` (item 24; it was only in Table A1),
+  the tests at 2Δ (items 20, 24), the removal bounds after Rambachan and Roth (item 24), E3, the E1 and E2 control follow-ups
+  (including the +64.2% eBay sales response to reprints), PriceCharting v1 and v2, dropped card-stacks by name (13b, 23), and
+  printings without a Goldfish series per card (item 14). Also corrected: the AI statement (E6, E8 and E9 ran in Claude's
+  workspace, not on the author's computer), and the December 14 prediction (eight cards can test it; two of the ten were unbanned).
+  Nothing was rerun. H2 estimates are shown rescaled (per price doubling, per point of 60-card play); p-values are as run.
+- **Wording corrections, no rule change · 2026-12-17 · what the paper's estimates mean.** Outcomes seen: every result to date.
+  Nothing was rerun and no number changed. (i) The draft called the main result a "lead" that was the same before and after the
+  list. Each estimate is a gain measured from the card's own baseline, real and fake dates alike; a constant lead would give zero.
+  The paper now says "gain", and item 2.6 of the paper explains how to read one. (ii) Section 3.3 said the full estimates hold if the
+  cards' earlier growth "would have stopped on its own" (the same slip is in E7's "Why" above). They hold if the cards would have
+  fallen back to their baseline average. A card that stopped growing and held its price would still stand above that average, as
+  section 3.4 already said. (iii) Moved into section 3.3 from committed results: the nine weeks before the launch (+3.7%) and before
+  the later additions (+0.6%), and the count of fake dates at or above the real estimates (10 of 26; 14 of 22). The December 14
+  prediction is restated in the same terms; its content is the same.
+- **Order of work, reporting corrected · 2026-12-17.** The author asked for the order to be checked against the commit history.
+  Nothing was rerun. (i) *The central comparison (E4 part 1).* Item 21 registered the fake dates for the minimum detectable effect
+  only. Their results were committed 2026-12-14 16:02, the confirmatory results 16:23, the E4 plan 16:48. The plan quotes both H6
+  numbers (+0.082 and +0.100), so its answer was one subtraction away when it was written. The paper's section 2.9 listed two analyses
+  whose answer was partly known at planning (E8, E9); E4 belonged there and was missing. (ii) *The introduction* told the
+  comparison as part of the plan, and the rewrite of 2026-12-17 (80d4589) made that worse. The abstract, introduction, sections 2.8, 2.9,
+  3.3 and 4.1 and the conclusion now give the registered answers first and the comparison second, labelled. (iii) *E6, E8 and E9:*
+  each plan was committed before its script, by one to two minutes, in the same working step. The plans did not wait on
+  anyone's review. (iv) *The December 14 prediction* was first written in the paper on 2026-12-15, after the list change was known, and
+  has been reworded since. It is not registered. No price after 2026-12-05 has been used.
+- **Exposure, no analysis · 2026-12-17 · "growth stopped" reading.** In conversation Claude worked out, before any plan, a rough value
+  for the gain the listed cards would show if they had only held what they had gained in the baseline: about +8.6%, from E7's
+  committed mean growth figures, against E7's +12.1% for whole time on the list. It is not in the paper. Any later analysis
+  of this must say that its answer was seen first.
+- **Reporting standard adopted, no rule change · 2026-12-17.** The paper now carries the two tables recommended by Willroth and Atherton
+  (2024, AMPPS): departures from the plan, and steps not in it, each with its timing, what was known, and its meaning for the reader
+  (Appendix D). By the same guidance the filed registration is not edited now that results are known; a test of the December 14
+  prediction would need a registration of its own. Newly stated in the paper: the knowledge-log line (D1), the February window
+  (42 weeks expected, 35 used), the two readings of "plain printings", and the simplified Rambachan and Roth bounds.
