@@ -107,6 +107,8 @@ Two checks were registered in advance.
 
 ### 2.9 Departures from the plan
 
+Appendix D lists every departure from the plan and every step that was not in it, with what was known at the time, in the form recommended by Willroth and Atherton (2024). The main ones are these.
+
 Two rules for dating reprints were corrected before any price had been seen, because some set codes in the source data span several releases and produced reprint periods that ended before they began. An analysis of Commander deck counts, added in an amendment filed after the registration, was not run, because archived coverage of the donors fell short of its own threshold. The matching of PriceCharting products to printings was corrected twice after results had been seen; it affects only the sales comparisons in Appendix B, which gives all three versions.
 
 Two donors, Tainted Pact and Gemstone Caverns, were themselves added to the list on December 14, 2026. Dropping them moves the H6 estimate by less than 0.2 percentage points.
@@ -287,6 +289,7 @@ By the best estimate, listed cards gained about a tenth on the market while they
 - TCGplayer. (2023). *Terms of service*, updated September 27, 2023. https://help.tcgplayer.com/hc/en-us/articles/205004918
 - TCGplayer. (2026). *Getting started with TCGplayer API.* Accessed December 15, 2026. https://docs.tcgplayer.com/docs/getting-started
 - van den Akker, O. R., et al. (2021). Preregistration of secondary data analysis: A template and tutorial. *Meta-Psychology, 5*. https://doi.org/10.15626/MP.2020.2625
+- Willroth, E. C., & Atherton, O. E. (2024). Best laid plans: A guide to reporting preregistration deviations. *Advances in Methods and Practices in Psychological Science, 7*(1). https://doi.org/10.1177/25152459231213802
 - Wing, C., Freedman, S. M., & Hollingsworth, A. (2024). *Stacked difference-in-differences* (NBER Working Paper 32054).
 - Wizards of the Coast. (2025a, February 11). *Introducing Commander Brackets beta.* https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta
 - Wizards of the Coast. (2025b, October 21). *Commander Brackets beta update.* https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025
@@ -376,3 +379,36 @@ None of these tests a registered hypothesis. The paper's argument uses only one,
 
 *Donors (155 printings of 54 cards):* Aminatou, the Fateshifter 2; Animate Dead 9; Approach of the Second Sun 5; Badlands 2; Bayou 2; Boseiju, Who Shelters All 6; Breeding Pool 6; Casal, Lurkwood Pathfinder 2; City of Brass 6; Copy Artifact 2; Damnation 5; Darksteel Monolith 3; Delighted Halfling 2; Elesh Norn, Grand Cenobite 2; Eternity Vessel 3; Gandalf the White 1; Gemstone Caverns 2; God-Eternal Rhonas 1; Greymond, Avacyn's Stalwart 2; Halo Fountain 4; Hermit Druid 2; Hunting Cheetah 2; Juzám Djinn 1; Liliana of the Dark Realms 3; Lotus Petal 10; Lu Bu, Master-at-Arms 2; Overgrown Tomb 5; Plateau 2; Portal to Phyrexia 2; Ragavan, Nimble Pilferer 6; Reki, the History of Kamigawa 1; Sakashima the Impostor 4; Sauron, the Lidless Eye 1; Savannah 2; Scrubland 2; Show and Tell 2; Sigil of Sleep 1; Solitude 4; Strip Mine 8; Sword of Feast and Famine 1; Taiga 2; Tainted Pact 2; Teferi's Puzzle Box 1; Temple of Abandon 1; Terror of the Peaks 5; The Celestial Toymaker 1; The Seedcore 2; Tribute to the World Tree 4; Ulamog, the Infinite Gyre 1; Underground Sea 2; Urborg 1; Vogar, Necropolis Tyrant 2; Wheel of Fortune 2; Wooded Foothills 1.
 <!-- /table -->
+
+## Appendix D. Departures from the plan and steps outside it
+
+After Willroth and Atherton (2024). The repository's log gives the full entry for each row, and its commit history gives the times. The plan was frozen on December 6, 2026. The positive control ran on December 13, and the fake dates and then the registered tests ran on December 14.
+
+| Planned | Done instead | Why | When | What it means for the reader |
+|---|---|---|---|---|
+| Reveal date of a reprint: the earliest preview date in the same set | The earliest among printings with the same set *and* release date | Some set codes span years of releases | December 6, before any price was looked at | Without it, some reprint periods end before they begin |
+| No limit on a late preview date | A preview date after release is set to the release date | 42 printings carry such a date, probably an error | December 6, before any price was looked at | As above |
+| February 2026 window expected to last 42 weeks | 35 weeks | The plan ends each window before the next update, and one came on December 14 | December 14, before the registered tests | A rule applied, not changed. One card is affected |
+| Knowledge log complete at filing | One line of my prior expectations restored | Lost in a file conflict | December 6, after filing | No rule changed |
+| Amendment 1: Commander deck counts | Not run | Archived coverage fell short of the amendment's own threshold | Filed and decided by December 8, before any analysis | No result was dropped, because none existed |
+| Variation with plain printings only | Run as written and again with regular frames kept | As written, it removes every printing of many legendary cards | December 14, after the registered tests | Both are in Table A1. The version as written is the less favorable |
+| Bounds of Rambachan and Roth (2023) | A simpler bound that ignores the error in the largest earlier step | Not their full interval | December 14, after the registered tests | The bounds in Appendix A are approximate, and could be too narrow or too wide |
+| Matching of PriceCharting products to printings | Corrected twice | Apostrophes, missing numbers and judge gifts failed to match | December 15, after its own results | Appendix B gives all three versions |
+
+*Table D1. Departures from the plan.*
+
+| Step not in the plan | Where | When it was planned | What was already known | What it means for the reader |
+|---|---|---|---|---|
+| Follow-ups to the positive control | 3.1 | December 13 | The control had failed. No result for listed cards | They cannot rescue the control |
+| Estimates measured from the nine weeks before | 3.2 | December 13 | The control and its follow-ups. No result for listed cards | Chosen without knowing which way it would move the results |
+| Results set beside the fake dates | 3.3 | December 14 | Both sets of numbers | The answer was in view. This is the paper's central comparison, and it is a hypothesis, not a test |
+| A trend for each card | 3.3 | December 14 | All registered results | Can also absorb part of a gradual effect |
+| Removed cards over 52 weeks, and without each card in turn; results without the two donors listed later | 3.5, 3.2, 2.9 | December 15 | Every result, including the fall itself | Planned because the fall was large |
+| Fake dates by year; history of precon reprints | 3.3, Appendix B | December 15 | The estimate at every fake date, and the fall in reprints | The averages by year were one step from numbers already seen |
+| Comparison with equally fast-growing donors | 3.4 | December 15 | Every result above, but no card's earlier growth | Failed its own check |
+| Intervals for the difference from the fake dates | 3.3, Table 2 | December 15 | A rough version, about −9% to +14% | The wider rule was chosen for the main result |
+| Average over the first year | 3.3 | December 15 | The number itself | Description only |
+| Weeks before the announcements; count of fake dates at or above the results | 3.3 | December 17 | The numbers themselves | Earlier results, moved or counted |
+| Prediction for the cards added on December 14 | 4.1 | December 15 | The list change, and no later price | Not registered. A test of it needs a registration of its own, filed before those prices are examined |
+
+*Table D2. Steps outside the plan. All are exploratory. The exploratory analyses that the plan did name are in Appendix B.*

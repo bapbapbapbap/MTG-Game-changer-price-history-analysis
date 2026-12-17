@@ -539,3 +539,8 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   for the gain the listed cards would show if they had only held what they had gained in the baseline: about +8.6%, from E7's
   committed mean growth figures, against E7's +12.1% for whole time on the list. It is not in the paper. Any later analysis
   of this must say that its answer was seen first.
+- **Reporting standard adopted, no rule change · 2026-12-17.** The paper now carries the two tables recommended by Willroth and Atherton
+  (2024, AMPPS): departures from the plan, and steps not in it, each with its timing, what was known, and its meaning for the reader
+  (Appendix D). By the same guidance the filed registration is not edited now that results are known; a test of the December 14
+  prediction would need a registration of its own. Newly stated in the paper: the knowledge-log line (D1), the February window
+  (42 weeks expected, 35 used), the two readings of "plain printings", and the simplified Rambachan and Roth bounds.
