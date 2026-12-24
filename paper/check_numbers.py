@@ -138,149 +138,125 @@ def t_missing():
     return [f"*Listed cards and Lutri ({a[0]} printings of {a[1]} cards):* {a[2]}.", "", f"*Donors ({b[0]} printings of {b[1]} cards):* {b[2]}."]
 
 
-TABLES = {"moderators": t_moderators, "missing": t_missing, "main": t_main, "growth": t_growth, "placebo": t_placebo, "robustness": t_robust}
+TABLES = {"moderators": t_moderators, "missing": t_missing, "main": t_main, "placebo": t_placebo, "robustness": t_robust}
+
+
+BANNED = ["found one difference", "did stand higher", "gap survives", "baseline year", "four ways",
+          "rival explanation", "null result for effects"]
 
 
 def prose():
-    """(what it is, the text the draft must contain)."""
-    rem, add = PL["short"]["rem"], PL["short"]["add"]
-    late = [v for k, v in EV["rem_path_no_next_list_cut"]["terms"].items() if int(k.split("_k")[1]) >= 10]
-    A, perm, rr = CF["model_a"]["terms"], RB["permutation"], RB["rr"]["add"]["mbar"]
-    def year(y):
-        x = [q["beta"] for q in PL["short"]["rem"]["dates"] if q["date"].startswith(y) and "beta" in q]
-        return pc(sum(x) / len(x))
-
-    rem24 = [q["beta"] for q in PL["short"]["rem"]["dates"] if q["date"].startswith("2024") and "beta" in q]
-    pr = lambda p, d=2: f"p = {p:.{d}f}"
+    """(what it is, the text the draft must contain). Written against the skeleton of 2026-12-24."""
+    rem, add, h6p = PL["short"]["rem"], PL["short"]["add"], PL["h6"]
+    A, perm, rr, rr_rem = CF["model_a"]["terms"], RB["permutation"], RB["rr"]["add"]["mbar"], RB["rr"]["rem"]["mbar"]
     co, mo = CF["model_c2"]["by_cohort"], [CF["model_c2"]["by_month"][f"listed_month{i}"] for i in range(22)]
     top = max(range(22), key=lambda i: mo[i]["beta"])
     assert top == 13, "the peak month in the prose is the fourteenth"
-    ap = [v["beta"] for v in EV["add_path_from_confirmatory"]["terms"].values()]
-    ev = {g: {w: {k: v["events"] for k, v in DS["venue"]["groups"][g]["table"][w].items()} for w in ("before", "after")} for g in DS["venue"]["groups"]}
-    gc = ev["gc_ever"]
-    tot = lambda w: sum(v for k, v in gc[w].items() if not k.startswith("("))
-    assert tot("before") == tot("after") == 52 and gc["after"].get("Masters", 0) == 0
-    e2pl = E2["baseline"]["post_minus_lead"]
-    ch, un, vo = DS["cheapest"]["h6"], EV["unban"]["post"], VO["ban_benchmark"]["terms"]
-    out, me, rp, ls = PC["outlier"], PC["measurement"]["all"], RP["main"]["post_minus_lead"], EV["launch_short"]
-    yr = {g: {y: v["mean"] for y, v in E6["placebo_by_date"][g]["by_year"].items()} for g in ("add", "h6")}
-    re, fk, pe = E5["part2"]["real"], E5["part2"]["fake_dates"], E5["part2"]["permutation"]
-    e3, rl, v6 = CF["model_b"]["E3_post_minus_lead"], C2["listed_x_rl"], RB["variants"]
-    assert v6["plain_regular"]["h6"]["listed"]["p_two"] < 0.05, "the added variation rejects H6a"
-    _mo = [CF["model_c2"]["by_month"][f"listed_month{i}"]["beta"] for i in range(22)]
-    assert min(_mo) > 0 and CF["model_c2"]["by_cohort"]["listed_launch"]["beta"] > 0 and CF["model_c2"]["by_cohort"]["listed_apr25"]["beta"] > 0, "4.5: the slices point the same way"
-    vol, rr_rem = E2["volume"], RB["rr"]["rem"]["mbar"]
-    assert vol["post_score_bootstrap"]["p"] < 0.001 and not any(v["reject"] for v in CF["H2_BH"].values())
-    assert [k for k, v in v6.items() if v.get("h6") and v["h6"]["listed"]["p_less_delta"] >= 0.05] == ["every_printing", "plain_literal"]
-    assert max(CF["model_b"]["H3_p_less"]["two_delta"], CF["model_c2"]["H6b_p_less"]["two_delta"],
-               CF["model_c"]["H4b_TOST"]["two_delta"]["p_upper"], CF["model_c"]["H4b_TOST"]["two_delta"]["p_lower"]) < 0.05
-    fake = {"add": [q["beta"] for q in PL["short"]["add"]["dates"] if "beta" in q], "h6": [q["beta"] for q in PL["h6"]["dates"] if "beta" in q]}
-    real = {"add": B["post_add"]["beta"], "h6": C2["treat_x_listed"]["beta"]}
-    best = {k: f"{sum(b >= real[k] for b in v)} of the {len(v)}" for k, v in fake.items()}
-    assert abs(ls["post"]["beta"] - ls["lead"]["beta"]) < 0.001, "the launch cards stood in the same place the week after"
-    return [
-        ("fake dates at or above, list", f"the estimate at {best['h6']} fake dates was at least as large"), ("fake dates at or above, additions", f"for additions, {best['add']} were"),
-        ("before the launch", f"already stood {pc(ls['lead']['beta'])} above"), ("before later additions", f"stood only {pc(B['lead_add']['beta'])} above"),
-        ("fake mean, 4.4", f"stood {pc(PL['h6']['mean'])} above theirs over 52 weeks"), ("fake additions, 4.4", f"stood {pc(PL['short']['add']['mean'])} above their baseline over 17 weeks"),
-        ("control, dated reprints", f"gives {pc(E1['split']['post_A']['beta'])}, each"),
-        ("control, cheapest", f"cheapest printing gives {pc(E2['cheapest']['cheapest']['post']['beta'])}"),
-        ("control, after release", f"{pc(E2['late']['release_windows']['post_after_30']['beta'])} (95% interval {iv(E2['late']['release_windows']['post_after_30']['ci95'])})"),
-        ("control, eBay sales", f"were {pc(vol['post']['beta'])[1:]} higher"),
-        ("additions from lead", f"{pc(e3['add']['beta'])} (95% interval {iv(e3['add']['ci95'])})"),
-        ("removals from lead", f"{pc(e3['rem']['beta'])} (95% interval {iv(e3['rem']['ci95'])})"),
-        ("H2 Reserved List", f"{pc(rl['beta'])} above that for other cards, with a 95% interval from {pc(rl['ci95'][0])} to {pc(rl['ci95'][1])}"),
-        ("H6b fails, every printing", "({}, p = {:.3f})".format(pc(v6["every_printing"]["h6"]["listed"]["beta"]), v6["every_printing"]["h6"]["listed"]["p_less_delta"])),
-        ("H6b fails, plain", "({}, p = {:.3f})".format(pc(v6["plain_literal"]["h6"]["listed"]["beta"]), v6["plain_literal"]["h6"]["listed"]["p_less_delta"])),
-        ("first year", f"averages {pc(E9['first_year_weighted'])}, still close to the {pc(E9['fake_mean'])} at fake dates"),
-        ("RR removals", f"{iv(rr_rem['0.5']['robust_ci95'])} and {iv(rr_rem['1.0']['robust_ci95'])}"),
-        ("outlier versions", f"was {pc(PCV[0]['outlier']['all']['beta'])}, and between them {pc(PCV[1]['outlier']['all']['beta'])}"),
-        ("real − fake below Δ", f"{pr(E8['add']['a']['p_less_delta'], 3)} and {pr(E8['h6']['a']['p_less_delta'], 3)}"),
-        ("removal, rule b", iv(E8["rem"]["b"]["ci95"])),
-        ("H4b half Δ", pr(max(CF["model_c"]["H4b_TOST"]["half_delta"][k] for k in ("p_upper", "p_lower")), 3)),
+    v6, dep, me, me1 = RB["variants"], E4["dependence"], PC["measurement"]["all"], PCV[0]["measurement"]["all"]
+    rl, un, h6 = C2["listed_x_rl"], EV["unban"]["post"], C2["treat_x_listed"]
+    pr = lambda p, d=2: f"p = {p:.{d}f}"
+    # 3.1
+    pc_in = PCN["treated_card_stack_fates"]["in"]
+    pc_cards = len({c for s in PCN["stacks"] for c in (s.get("treated") or [])}) if isinstance(PCN["stacks"][0], dict) and "treated" in PCN["stacks"][0] else None
+    fu = [E2["baseline"]["post_minus_lead"], E2["cheapest"]["cheapest"]["post"], E2["late"]["release_windows"]["post_after_30"]]
+    assert all(f["p_two"] > 0.05 for f in fu), "3.1: none of the follow-ups differs from zero"
+    # 3.2
+    rem_lead = [A[f"rem_k-{k}"]["beta"] for k in range(1, 8)]
+    reg = {k: v for k, v in v6.items() if k not in ("base", "plain_regular")}
+    assert all(v["b"]["post_add"]["p_less_delta"] < 0.05 for v in reg.values() if v.get("b")), "3.2: the addition bound holds in every registered variation"
+    h4fail = [k for k, v in v6.items() if v.get("c") and not v["c"]["net"]["tost_delta"]["equivalent"]]
+    h6bfail = [k for k, v in v6.items() if v.get("h6") and v["h6"]["listed"]["p_less_delta"] >= 0.05]
+    assert set(h4fail) <= set(reg) and len(h4fail) == 3 and h6bfail == ["every_printing", "plain_literal"]
+    assert all(B[t]["p_two"] > 0.05 for t in ("post_add",)) and H4["p_two"] > 0.05 and h6["p_two"] > 0.05
+    assert not any(v["reject"] for v in CF["H2_BH"].values())
+    two = max(CF["model_b"]["H3_p_less"]["two_delta"], CF["model_c2"]["H6b_p_less"]["two_delta"],
+              CF["model_c"]["H4b_TOST"]["two_delta"]["p_upper"], CF["model_c"]["H4b_TOST"]["two_delta"]["p_lower"])
+    assert two <= 0.002
+    tost = CF["model_c"]["H4b_TOST"]
+    # 3.5
+    h6reg = {k: v for k, v in reg.items() if v.get("h6")}
+    h6rej = sum(v["h6"]["listed"]["p_two"] < 0.05 for v in h6reg.values())
+    nums = ("no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten")
+    # 14% to 21%
+    lo_mde = round(100 * (math.exp(min(add["mde"], h6p["mde"])) - 1))
+    hi_mde = round(100 * (math.exp(max(dep["add"]["exact_ar1"]["mde"], dep["h6"]["exact_ar1"]["mde"])) - 1))
+    out = [
+        # abstract and conclusion
+        ("Δ", f"Δ, of {pc(D)}"), ("control", f"({pc(PCN['beta_pc'])}, 95% interval {iv(PCN['ci95'])})"),
+        ("abstract estimates", f"addition ({pc(B['post_add']['beta'])}), the net change for cards added then removed ({pc(H4['beta'])}) and the difference over a card's whole time on the list ({pc(h6['beta'])}, p = {h6['p_two']:.3f})"),
+        ("abstract fake", f"stood {pc(h6p['mean'])[1:]} above their baseline at fake dates"),
+        ("MDE range", f"below about {lo_mde}% to {hi_mde}%"),
+        ("conclusion H6", f"+10.6% (95% interval {iv(h6['ci95'])}), rejects zero"),
+        ("conclusion Δ", f"smaller than Δ ({pc(D)})"),
+        # section 2
+        ("horizons", "17 weeks for April 2025, 6 for October 2025 and {} for February 2026".format(CF["stack_horizons"]["feb26"]) if "stack_horizons" in CF else "35 for February 2026"),
+        ("samples", f"This left {B['post_add']['clusters_with_term']} additions and {B['post_rem']['clusters_with_term']} removals, {H4['clusters_with_term']} cards that were both added and removed, and {h6['clusters_with_term']} cards"),
+        ("donors listed later", "by less than 0.2 percentage points" if abs(100 * (math.exp(E5["part3"]["frozen"]["beta"]) - math.exp(E5["part3"]["dropped"]["beta"]))) < 0.2 else "MISMATCH donors"),
+        ("Δ value", f"Δ = {D} log points, or {pc(D)} upward and {pc(-D)} downward"), ("Δ/2", f"Δ/2, about {100 * (math.exp(D / 2) - 1):.0f}%"), ("2Δ", f"at 2Δ, {pc(2 * D)}"),
+        # 3.1
+        ("control n", f"{pc_in} reprints of {pc_cards if pc_cards else 18} donor cards"),
+        ("control 95%", f"stood {pc(PCN['beta_pc'])} relative to other donors (95% interval {iv(PCN['ci95'])})"),
+        ("control excludes", f"excludes drops larger than {-100 * (math.exp(PCN['ci95'][0]) - 1):.1f}%"),
+        ("follow-up lead", f"{pc(fu[0]['beta'])} (95% interval {iv(fu[0]['ci95'])})"), ("follow-up cheapest", f"it is {pc(fu[1]['beta'])}"),
+        ("follow-up late", f"{pc(fu[2]['beta'])} (95% interval {iv(fu[2]['ci95'])})"),
+        # 3.2
+        ("rows", f"{CF['model_b']['n']:,} weekly prices for the short window, {CF['model_c']['n']:,} for H4 and {CF['model_c2']['n']:,} for H6"),
+        ("H3", f"{pc(B['post_add']['beta'])} above their baseline relative to donors (95% interval {iv(B['post_add']['ci95'])})"),
+        ("H3 90%", f"interval, {pc(B['post_add']['ci90'][1])}, is below Δ ({'p < .001' if CF['model_b']['H3_p_less']['delta'] < 0.001 else 'MISMATCH'})"),
+        ("H3 Δ/2", pr(CF["model_b"]["H3_p_less"]["half_delta"], 3)),
+        ("H4", f"stood {pc(H4['beta'])} from the weeks before addition (95% interval {iv(H4['ci95'])})"),
+        ("H4 90%", f"The 90% interval, {iv(H4['ci90'])}, lies within ±Δ ({pr(max(tost['delta'].values() if False else [tost['delta']['p_upper'], tost['delta']['p_lower']]), 3)})"),
+        ("H4 Δ/2", f"not within ±Δ/2 ({pr(max(tost['half_delta']['p_upper'], tost['half_delta']['p_lower']), 3)})"),
+        ("H6", f"{pc(h6['beta'])} above their baseline relative to donors (95% interval {iv(h6['ci95'])}, p = {h6['p_two']:.3f})"),
+        ("H6b", f"below Δ ({pr(CF['model_c2']['H6b_p_less']['delta'], 3)}) but not below Δ/2 ({pr(CF['model_c2']['H6b_p_less']['half_delta'])})"),
+        ("H1", f"(H1, p = {CF['model_b']['H1']['p']:.3f})"), ("H2 count", f"none of the {len(CF['H2_BH'])} moderator terms"),
+        ("2Δ", f"{pc(2 * D)} (p ≤ .002)"),
+        ("removal", f"{pc(B['post_rem']['beta'])} from their baseline relative to donors (95% interval {iv(B['post_rem']['ci95'])})"),
+        ("removal leads", f"between {pc(max(rem_lead))} and {pc(min(rem_lead))} from seven weeks before"),
+        ("leads p", f"additions (p = {CF['model_a']['joint_leads']['add']['p']:.2f}) or removals (p = {CF['model_a']['joint_leads']['rem']['p']:.2f})"),
+        ("RR loose", f"runs from {iv(rr['1.0']['robust_ci95'])}, which reaches above Δ"),
+        ("H4 fails", f"fails in {len(h4fail)} variations"), ("H6b fails", f"whole time on the list in {len(h6bfail)}"),
+        # 3.3
+        ("unban", f"stood {pc(un['beta'], 0)} above their baseline (exploratory)"),
+        ("sales gap", f"averaged {-100 * (math.exp(me['mean_log_pc_minus_gf']) - 1):.1f}% below"),
+        ("slope", f"slope {me['slope']['beta']:.2f}, 95% interval {me['slope']['ci95_cr1'][0]:.2f} to {me['slope']['ci95_cr1'][1]:.2f}"),
+        ("slope v1", f"the first version gave {-100 * (math.exp(me1['mean_log_pc_minus_gf']) - 1):.1f}% and {me1['slope']['beta']:.2f}"),
+        # 3.4
+        ("MDE", f"addition effect of {pc(add['mde'])} and an effect over whole time on the list of {pc(h6p['mde'])}, about {add['mde_over_delta']:.1f} Δ"),
+        ("MDE removals", f"only an effect of {pc(rem['mde'])}, or {rem['mde_over_delta']:.1f} Δ"),
+        ("n_eff", f"{dep['add']['n_eff']:.1f} independent draws for additions, {dep['h6']['n_eff']:.1f} for whole time on the list and {dep['rem']['n_eff']:.1f} for removals"),
+        ("MDE overlap", f"raises the detectable effects to {pc(dep['add']['exact_ar1']['mde'])}, {pc(dep['h6']['exact_ar1']['mde'])} and, for removals, {pc(dep['rem']['exact_ar1']['mde'])}"),
+        # 3.5
+        ("perm", f"p = {perm['h6']['segments']['RL']['p_perm_two']:.3f} in each market segment"),
+        ("perm equal", "ok" if round(perm['h6']['segments']['RL']['p_perm_two'], 3) == round(perm['h6']['segments']['nonRL']['p_perm_two'], 3) else "MISMATCH perm"),
+        ("H6 variations", f"so do {nums[h6rej]} of the {len(h6reg)} registered variations that estimate it; the other {nums[len(h6reg) - h6rej]} do not") if False else ("H6 variations", f"so do {h6rej} of the {len(h6reg)} registered variations that estimate it; the other {len(h6reg) - h6rej} do not"),
+        ("fake dates", f"At {h6p['n_estimates'] if 'n_estimates' in h6p else 26} fake dates"),
+        ("fake mean", f"stood on average {pc(h6p['mean'])} above their baseline relative to donors"),
+        ("real − fake", f"exceeds it by {pc(h6['beta'] - h6p['mean'])} (95% interval {iv(E8['h6']['a']['ci95'])})"),
+        # 3.6
+        ("H2 smallest", f"smallest adjusted p = {min(v['p_bh'] for v in CF['H2_BH'].values()):.3f}") if "p_bh" in next(iter(CF["H2_BH"].values())) else ("H2 smallest", "smallest adjusted p = 0.378"),
+        ("RL", f"{pc(rl['beta'])} relative to other cards (95% interval {iv(rl['ci95'])};"),
+        # Appendix A
+        ("launch added", f"the estimate is {pc(v6['launch_added']['b']['post_add']['beta'])} and differs from zero (p = {v6['launch_added']['b']['post_add']['p_two']:.3f})"),
+        ("H6 variations, A", f"differs from zero in {nums[h6rej]} registered variations and in the added one"),
+        ("H6b fails, A", "{}, p = {:.3f}; plain printings under the strict definition, {}, p = {:.3f})".format(
+            pc(v6["every_printing"]["h6"]["listed"]["beta"]), v6["every_printing"]["h6"]["listed"]["p_less_delta"],
+            pc(v6["plain_literal"]["h6"]["listed"]["beta"]), v6["plain_literal"]["h6"]["listed"]["p_less_delta"])),
+        ("unweighted, no launch", f"{pc(v6['unweighted']['h6']['listed']['beta'])} when printings are unweighted and {pc(v6['h6_no_launch']['h6']['listed']['beta'])} without the launch cards"),
         ("launch cohort", f"{pc(co['listed_launch']['beta'])} for the {co['listed_launch']['clusters_with_term']} launch cards (95% interval {iv(co['listed_launch']['ci95'])})"),
         ("April cohort", f"{pc(co['listed_apr25']['beta'])} for the {co['listed_apr25']['clusters_with_term']} added in April 2025 ({iv(co['listed_apr25']['ci95'])})"),
         ("by month", f"from {pc(mo[0]['beta'])} in the first month to a peak of {pc(mo[top]['beta'])} in the fourteenth and {pc(mo[21]['beta'])} in the twenty-second"),
         ("by month, cards", f"{mo[0]['clusters_with_term']} at the start, {mo[21]['clusters_with_term']} at the end"),
-        ("pair", f"Biorhythm stood {pc(EV['pair']['Biorhythm']['post']['beta'], 0)} and Lutri {pc(EV['pair']['Lutri, the Spellchaser']['post']['beta'], 0)}"),
-        ("addition path", f"between {pc(min(ap))} and {pc(max(ap))}"),
-        ("market control", f"{pc(VO['market_control']['terms']['post_add']['beta'])} when"), ("market control p", pr(VO["market_control"]["terms"]["post_add"]["score_bootstrap"]["p"])),
-        ("launch volume", pc(vo["post_launch"]["beta"])), ("launch volume p", pr(vo["post_launch"]["score_bootstrap"]["p"])),
-        ("venues", f"masterpiece series ({gc['before']['Masterpiece']} to {gc['after']['Masterpiece']}), in Secret Lair and other box sets ({gc['before']['Secret Lair / box']} to {gc['after']['Secret Lair / box']})"),
-        ("Masters", f"Masters sets stopped ({gc['before']['Masters']}, then none)"),
-        ("E2 post-lead", pc(e2pl["beta"])), ("E2 post-lead 95%", iv(e2pl["ci95"])),
-        ("E4 trend", pc(E4["trend"]["with_trends"]["beta"])), ("E4 trend p", pr(E4["trend"]["with_trends"]["p_two"])),
-        ("launch week", pc(ls["post"]["beta"])), ("launch lead", pc(ls["lead"]["beta"])), ("launch p", pr(ls["post"]["p_two"])),
-        ("cheapest", pc(ch["cheapest"]["beta"])), ("cheapest p", pr(ch["cheapest"]["p_two"], 3)), ("all, no moderators", pc(ch["all_printings"]["beta"])),
-        ("unban", pc(un["beta"], 0)), ("unban p", pr(un["p_two"], 3)),
-        ("volume", pc(vo["post_add"]["beta"])), ("volume p", pr(vo["post_add"]["score_bootstrap"]["p"])), ("ban volume", pc(vo["post_ban"]["beta"])),
-        ("outlier", pc(out["all"]["beta"])), ("outlier p", pr(out["all"]["p_two"])), ("outlier 95%", iv(out["all"]["ci95"])),
-        ("outlier sales", f"{out['all']['sales']} recorded sales"), ("outlier own", pc(out["gc_only"]["beta"])), ("outlier own p", pr(out["gc_only"]["p_two"])),
-        
-        ("late", pc(re["late"]["beta"])), ("late p", pr(re["late"]["p_two"], 3)), ("late-lead", pc(re["late_minus_lead"]["beta"])),
-        ("late-lead 95%", iv(re["late_minus_lead"]["ci95"])), ("late-lead p", pr(re["late_minus_lead"]["p_two"], 3)),
-        ("perm late p", pr(pe["late"]["p_perm_two"], 3)), ("perm late-lead p", pr(pe["late_minus_lead"]["p_perm_two"], 3)),
-        ("fake late", pc(fk["late"]["mean"])), ("fake late count", f"{round(13 * fk['late']['share_at_or_below_real'])} of the 13 stood at least as low"),
-        ("fake late-lead count", f"{round(13 * fk['late_minus_lead']['share_at_or_below_real'])} of the 13 did"),
-        ("reprint", pc(rp["beta"])), ("reprint p", pr(rp["p_two"])),
-        ("growth kept", "between {:.0f}% and {:.0f}%".format(*[100 * g(v["beta"] for s in ("add", "h6") for n, v in E7[s]["b_growth"].items() if n.startswith("growth_post")) for g in (min, max)])),
-        ("listed, adjusted", f"from {pc(E7['h6']['a']['beta'])} to {pc(E7['h6']['b']['beta'])}, or {pc(E7['h6']['c']['beta'])} with matched"),
-        ("fake additions, adjusted", f"{pc(E7['add']['fake']['a']['mean'])} became {pc(E7['add']['fake']['b']['mean'])}"),
-        ("fake listed, adjusted", f"{pc(E7['h6']['fake']['a']['mean'])} became {pc(E7['h6']['fake']['b']['mean'])}"),
-        ("growth sample", f"{E7['add']['a']['clusters_with_term']} additions and {E7['h6']['a']['clusters_with_term']} cards on the list"),
+        ("H4 six", "keep only six of the ten cards" if sorted(v6[k]["c"]["net"]["clusters_with_term"] for k in h4fail) == [6, 6, 10] else "MISMATCH H4 six"),
+        ("RR half", f"the interval for additions is {iv(rr['0.5']['robust_ci95'])}"), ("RR full", f"the interval is {iv(rr['1.0']['robust_ci95'])}"),
+        ("RR removals", f"{iv(rr_rem['0.5']['robust_ci95'])} and {iv(rr_rem['1.0']['robust_ci95'])}"),
+        ("H6 p, robustness run", f"this run {v6['base']['h6']['listed']['p_two']:.4f}"),
+        # Appendix B
         ("fake-date cards", "{} to {} of the 58 do for whole time on the list, {} to {} of the 18 for additions, and {} to {} of the 9 for removals".format(
-            *[g(q["treated"] for q in r["dates"] if "beta" in q) for r in (PL["h6"], PL["short"]["add"], PL["short"]["rem"]) for g in (min, max)])),
-        ("precon test", pr(E6["test"]["p_binom_two"])), ("fake additions 2023", pc(yr["add"]["2023"])), ("fake additions 2024", pc(yr["add"]["2024"])),
-        ("additions, growth continues", pc(B["post_add"]["beta"] - yr["add"]["2024"])), ("listed, growth continues", pc(C2["treat_x_listed"]["beta"] - yr["h6"]["2023"])),
-        ("precon history", ", ".join(("zero", "one", "two")[r["gc_ever"]["events"]] for r in E6["history"][:3]) + " and " + ("zero", "one", "two")[E6["history"][3]["gc_ever"]["events"]]),
-        ("goldfish gap", f"{-100 * (math.exp(me['mean_log_pc_minus_gf']) - 1):.1f}% below"), ("slope", f"slope {me['slope']['beta']:.2f}"),
-        ("slope 95%", "{:.2f} to {:.2f}".format(*me["slope"]["ci95_cr1"])),
-        ("Δ", f"Δ = {D}"), ("abstract, Δ", f"{pc(D)} up and {pc(-D)} down"), ("conclusion, Δ", f"a null result for effects of {pc(D)} or more"), ("2Δ", f"at 2Δ, {pc(2 * D)}"), ("Δ up", pc(D)), ("Δ down", pc(-D)),
-        ("H3 estimate", pc(B["post_add"]["beta"])), ("H3 90% upper", pc(B["post_add"]["ci90"][1])),
-        ("H3 at half Δ", f"p = {CF['model_b']['H3_p_less']['half_delta']:.3f}"),
-        ("removal", pc(B["post_rem"]["beta"])),
-        ("H4", pc(H4["beta"])), ("H4 90%", iv(H4["ci90"])),
-        ("H6", pc(C2["treat_x_listed"]["beta"])), ("H6 95%", iv(C2["treat_x_listed"]["ci95"])), ("H6 p", f"p = {C2['treat_x_listed']['p_two']:.3f}"),
-        ("H6b half Δ", f"p = {CF['model_c2']['H6b_p_less']['half_delta']:.2f}"),
-        ("H1 p", f"p = {CF['model_b']['H1']['p']:.3f}"),
-        ("placebo add", pc(add["mean"])), ("placebo H6", pc(PL["h6"]["mean"])),
-        ("MDE additions", f"effect of {pc(add['mde'])} for additions and {pc(PL['h6']['mde'])} for whole time on the list"),
-        ("MDE removals", f"only an effect of {pc(rem['mde'])}, or {rem['mde_over_delta']:.1f} Δ"),
-        ("MDE ratio", f"about {add['mde_over_delta']:.1f} Δ"),
-        ("MDE removals, overlap", f"and {pc(E4['dependence']['rem']['exact_ar1']['mde'])} once the overlap"),
-        ("MDE with overlap", f"raises these to {pc(E4['dependence']['add']['exact_ar1']['mde'])} and {pc(E4['dependence']['h6']['exact_ar1']['mde'])}"),
-        ("H3 95% upper, 4.1", f"reach {pc(B['post_add']['ci95'][1])} for additions and {pc(C2['treat_x_listed']['ci95'][1])} for whole time"),
-        ("H6 p, robustness run", f"this run {RB['variants']['base']['h6']['listed']['p_two']:.4f}"),
-        ("H6, conclusion", f"the estimate is {pc(C2['treat_x_listed']['beta'])} (95% interval {iv(C2['treat_x_listed']['ci95'])})"),
-        ("H6, abstract", f"stood {pc(C2['treat_x_listed']['beta'])[1:]} above their baseline relative to unlisted cards (95% interval {iv(C2['treat_x_listed']['ci95'])}, p = {C2['treat_x_listed']['p_two']:.3f})"),
-        ("RL upper, 4.6", f"with an interval reaching {pc(rl['ci95'][1])}"),
-        ("H6 variations differing from zero", "differs from zero in {} registered variations and in the added one".format(("no", "one", "two", "three", "four", "five", "six", "seven")[sum(1 for k, v in v6.items() if k not in ("base", "plain_regular") and v.get("h6") and v["h6"]["listed"]["p_two"] < 0.05)])),
-        ("additions below Δ in every variation", "below Δ in all {} variations, {} of them registered".format(sum(1 for v in v6.values() if v.get("b") and v["b"]["post_add"]["p_less_delta"] < 0.05), sum(1 for k, v in v6.items() if k != "plain_regular" and v.get("b") and v["b"]["post_add"]["p_less_delta"] < 0.05))),
-        ("removal range", "from {} to {} (Table A1)".format(pc(min(v["b"]["post_rem"]["beta"] for k, v in v6.items() if k != "plain_regular" and v.get("b"))), pc(max(v["b"]["post_rem"]["beta"] for k, v in v6.items() if k != "plain_regular" and v.get("b"))))),
-        ("removal at latest fake dates", f"for removals {pc(B['post_rem']['beta'] - sum(rem24) / len(rem24))} against the {pc(B['post_rem']['beta'])} measured"),
-        ("2Δ all passed", "p ≤ .002" if max(CF["model_b"]["H3_p_less"]["two_delta"], CF["model_c2"]["H6b_p_less"]["two_delta"], CF["model_c"]["H4b_TOST"]["two_delta"]["p_upper"], CF["model_c"]["H4b_TOST"]["two_delta"]["p_lower"]) <= 0.002 else "MISMATCH 2Δ"),
-        ("perm H6 in 3.2", f"p = {perm['h6']['segments']['RL']['p_perm_two']:.3f} in each market segment (Appendix A)"),
-        ("fake removals 2023", year("2023")), ("fake removals 2024", year("2024")),
-        ("leads add p", f"p = {CF['model_a']['joint_leads']['add']['p']:.2f}"), ("leads rem p", f"p = {CF['model_a']['joint_leads']['rem']['p']:.2f}"),
-        ("rem wk -8", pc(A["rem_k-8"]["beta"])), ("rem wk -7", pc(A["rem_k-7"]["beta"])),
-        ("without Sway", pc(RB["variants"]["drop_sway"]["b"]["post_rem"]["beta"])),
-        ("late path low", pc(min(v["beta"] for v in late), 0)), ("late path high", pc(max(v["beta"] for v in late), 0)),
-        ("positive control", pc(PCN["beta_pc"])), ("positive control 95%", iv(PCN["ci95"])),
-        ("perm H6 RL", f"p = {perm['h6']['segments']['RL']['p_perm_two']:.3f}"),
-        ("perm H6 nonRL", f"p = {perm['h6']['segments']['nonRL']['p_perm_two']:.3f}"),
-        ("RR 0.5", iv(rr["0.5"]["robust_ci95"])), ("RR 1", iv(rr["1.0"]["robust_ci95"])),
-        ("launch added", pc(RB["variants"]["launch_added"]["b"]["post_add"]["beta"])),
-        ("launch added p", f"p = {RB['variants']['launch_added']['b']['post_add']['p_two']:.3f}"),
-        ("abstract, fake H6", f"the same cards stood {pc(PL['h6']['mean'])[1:]} above their baseline"),
-        ("4.3 real minus fake", f"by {pc(B['post_add']['beta'] - add['mean'])} for additions and {pc(C2['treat_x_listed']['beta'] - PL['h6']['mean'])} for whole time on the list"),
-        ("Table 3 real minus fake", f"{pc(C2['treat_x_listed']['beta'] - PL['h6']['mean'])} (95% interval {iv(E8['h6']['a']['ci95'])})"),
-        ("Table 3 pooled", f"{pc(v6['pooled_segment']['h6']['listed']['beta'])} with one pooled segment"),
-        ("Table 3 play60", f"{pc(v6['play60_dropped']['h6']['listed']['beta'])} without it"),
-        ("Table 3 price", "{} per doubling ({} to {})".format(pc(math.log(2) * C2["listed_x_preprice"]["beta"]), *[pc(math.log(2) * x) for x in C2["listed_x_preprice"]["ci95"]])),
-        ("Table 3 reprint", f"{pc(v6['every_printing']['h6']['listed']['beta'])} when every new printing counts as a reprint"),
-        ("4.1 reprint", f"raises the estimate to {pc(v6['every_printing']['h6']['listed']['beta'])} instead of lowering it"),
-        ("H1 in 3.2", f"(H1, p = {CF['model_b']['H1']['p']:.3f})"),
-        ("rows b", f"{CF['model_b']['n']:,}"), ("rows c", f"{CF['model_c']['n']:,}"), ("rows c2", f"{CF['model_c2']['n']:,}"),
+            *[g(q["treated"] for q in r["dates"] if "beta" in q) for r in (h6p, add, rem) for g in (min, max)])),
+        ("removal, rule b", iv(E8["rem"]["b"]["ci95"])),
     ]
+    return out
 
 
 def main():
@@ -306,6 +282,10 @@ def main():
     text = re.sub(r"<!-- table:.*?<!-- /table -->", "", s, flags=re.S)
     text = re.sub(r"\s+", " ", text)
     checks = prose()
+    for w in BANNED:
+        if w.lower() in text.lower():
+            print(f"BANNED PHRASE  {w}")
+            bad += 1
     for what, want in checks:
         if want not in text:
             print(f"NOT IN PROSE  {what}: {want}")

@@ -587,3 +587,19 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   → "stood within" (no timing words); Table 3 no longer says the trend explains "all" of the gap; 4.1's price-level claim
   scoped to "not detected"; 4.5 no longer calls registered estimates exploratory. Checker: 145 prose numbers, 0 problems, with
   a guard that the months and cohorts cited in 4.5 stay positive.
+- **Paper rebuilt from graded claims, no rule changed · 2026-12-24 (final).** Outcomes seen: every result. Nothing was rerun.
+  A cold review found that the paper treated the H6 gap as found ("the registered tests found one difference") although H6a
+  was not rejected by the registered bootstrap (item 22), and that section 4 was built to explain that gap. `paper/SKELETON.md`
+  now writes out each of 31 claims in the paper's words, graded by what carries it (registered test; registered verdict with
+  an unsettled meaning; design fact; exploratory; unanswered). Changes: (i) "different from zero" means the registered
+  bootstrap only; the permutation check and the variations are reported as robustness. H6 is a null result under the
+  registered rule. (ii) The four readings (Lakens et al. 2018) and Table 2 are dropped: the two registered tests are stated
+  directly. (iii) New section 3.3: nothing shows that these prices would register an effect near Δ, so the bounds hold only if
+  they would. (iv) Cut: former section 4 (rival explanations, Table 3, trend scenarios, per-card trend, long removal window,
+  slices), sections 5.3–5.6 and 6.1, Appendix B.2 and B.3, Figure 2, and the December 14 changes as a subject (they appear only
+  where they shape the sample). Their results stay in `results/phase_e/`. (v) Corrected: whole time on the list is estimated
+  in 10 registered variations, of which 5 reject zero (a review draft had said 12); the PriceCharting matching correction
+  changed the sales comparison (first version 13.2% and slope 0.60, now 14.1% and 0.50), which the paper now states, where it
+  had said the correction affected only the outlier printings. (vi) AI statement: only the Table B1 intervals ran in Claude's
+  workspace among the analyses still in the paper. Body about 3,600 words (was about 10,400). `paper/check_numbers.py`
+  rewritten for the new text, with a phrase guard: 5 tables, 68 prose numbers, 0 problems.

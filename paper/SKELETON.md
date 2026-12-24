@@ -1,21 +1,152 @@
-# Skeleton of the paper (2026-12-24)
+# Skeleton of the paper (rebuilt 2026-12-24)
 
-Each section makes one claim. The claim is listed with the committed result that carries it (all in `results/phase_e/`).
-The paper is written from this outline; `paper/check_numbers.py` ties every number in it to these files.
+Every claim the paper makes is written out below in the words the paper uses, with the grade of what carries it.
+The paper is composed from these sentences; it adds connecting text and nothing that claims more. Numbers tie to
+`results/phase_e/` through `paper/check_numbers.py`.
 
-| Section | Claim | Rests on |
+## Grades
+
+| Grade | Meaning | How it is said |
 |---|---|---|
-| Abstract | A null for effects of Δ or more; one gap that exists and that the cards' own trend can account for; heterogeneity unresolved; the method failed its validation | all below |
-| 1 Question | Does being on the list affect a card's paper price? Reasons exist for either sign | — |
-| 2 What I tested | Registered hypotheses, data, donors, windows, models, Δ, the four readings of an estimate, validation, departures | `PREREG.md`, `DEVIATIONS.md`, `reference_delta_2026-12-13.md` |
-| 3.1 Validation | The positive control failed; every result carries that flag. The method sees changes of several hundred percent, which says nothing about changes near Δ | `positive_control_2026-12-13`, `pc_explore`, `pc_e2`, `e25_events` (unban) |
-| 3.2 Registered tests | Additions and added-then-removed: null results (below Δ, not different from 0). Whole time on the list: a difference smaller than Δ (bootstrap p .051, registered permutation p .021). Removals: inconclusive. H1 and H2 not rejected. All pass at 2Δ | `confirmatory_2026-12-14`, `robustness_2026-12-14` (permutation) |
-| 3.3 H2 | The registered expectation of variation by card was not supported and not ruled out: several intervals are wide | `confirmatory_2026-12-14` (H2_BH, model_c2) |
-| 3.4 How firm | Additions below Δ in all 15 variations (14 registered) but not under the looser trend bound; H6 differs from 0 in 5 registered variations, the added one and the permutation check; H6b fails in 2 | `robustness_2026-12-14` |
-| 4 Is the gap the label? | Six rival explanations. Fixed differences and the market are controlled by design; 60-card play, price level and reprint timing do not explain the gap; the cards' own trend does, by itself | `robustness` (pooled, play60), `confirmatory` (moderators), `e25_reprint` (identical odds), `placebo_power`, `e8` |
-| 4.3 The cards' own trend | At fake dates the same cards stood +8.5% (whole time) and +6.0% (additions) above baseline; real minus fake +1.9%. Scenarios for additions, whole time and removals; the per-card trend (+3.9%) was not checked at fake dates and its relative (B.2) failed that check | `placebo_power`, `e4`, `e6`, `e7`, `e8` |
-| 4.4 Removals | The six-week estimate says little (detectable effect 41% to 76%). Weeks 8–51: −23.1%, unusual against donors, not against the same cards in 2023. The three estimates read together fit a label that holds prices up while listed; not checked at fake dates | `placebo_power`, `e4`, `e5`, `e6` |
-| 4.5 The slices | Cheapest printing, outlier printings, cohorts and months point the same way but share cards and the same unchecked trend; more than twenty exploratory estimates | `e25_descriptive`, `e25_pricecharting`, `confirmatory` (by cohort, by month) |
-| 5 Where the tests could miss | Effects below 14%–21%; listing price vs sales (and the registered joint reading of volume and price); opposing effects and what H4 means; particular cards; the launch; reprint decisions | `placebo_power`, `e4`, `e25_pricecharting`, `e25_volume`, `confirmatory`, `e6`, `e25_descriptive` |
-| 6 What it would take | Sales records, Commander play over time, more list changes, a registered test of the December 14 additions | — |
-| 7 Conclusion | As the abstract, without new claims | — |
+| **R** | A registered test answers it | Stated flatly |
+| **R?** | A registered test gave a verdict whose meaning the study cannot settle | The verdict flatly, then what is unsettled |
+| **D** | A fact of the design or the data | Stated flatly |
+| **X** | Exploratory | Stated as an estimate and labeled exploratory |
+| **U** | No test in the study answers it | Said to be unanswered, and no other claim leans on it |
+
+## Rules
+
+1. "Different from zero" means the registered bootstrap test (PREREG 22). The permutation check and the variations
+   (PREREG 24) are robustness checks.
+2. Judgments against Δ use the registered interval: 90% for H3, H6b and H4b.
+3. An untested estimate is stated as an estimate.
+4. Words about timing match the weekly estimates.
+5. No sentence frames the result as a contribution, a lesson or a payoff.
+
+## Claims
+
+### Abstract (≤ 220 words)
+
+Composed from C1–C17 below, in order: question, method, P1, P2, P3, P4, P5, P6.
+
+### 1 Question
+
+- **C1 (D).** On February 11, 2025, Wizards of the Coast published a list of Game Changers, cards that the lower
+  Commander brackets exclude or limit. No card's text changed.
+- **C2 (D).** The question is whether being on the list changes a card's paper price. An effect could go either way:
+  fewer decks may play a listed card, and its maker has named it among the strongest. Labels have moved prices in
+  this market before (Hughes 2022).
+
+### 2 What I tested
+
+- **C3 (D).** The hypotheses, sample, models and decision rules were registered on December 6, 2026 (OSF, tag
+  `prereg-v1`), before any outcome was analyzed. The first registered test ran on December 13.
+- **C4 (D).** Listed cards were compared with 124 unlisted "donor" cards drawn at random within strata of price and
+  Reserved List status, each card against its own baseline of up to 52 weeks, with week effects estimated from donors.
+- **C5 (D).** Δ, the smallest effect of interest, is half the gap between what stores charge and what they pay,
+  measured on 200 newer printings outside the study: 0.2263 log points, +25.4% up and −20.3% down.
+- **C6 (D).** Two checks were registered: a positive control on reprints of donor cards, which had to show a drop, and
+  fake announcement dates before the list existed, used only to measure the smallest effect the design could detect.
+
+### 3.1 The positive control (P1)
+
+- **C7 (R?).** The positive control failed. Over the six weeks after the reveal of 20 reprints of 18 donor cards, the
+  existing printings stood +3.5% relative to other donors (95% interval −8.6% to +17.4%); the rule required an interval
+  entirely below zero. Every result below comes from a method that failed its registered validation.
+- **C8 (D).** The interval excludes drops larger than 8.6%. An earlier study of reprints, on other data and other
+  windows, reports a drop of about 15% within days of the announcement (Mota 2026).
+- **C9 (X).** Exploratory follow-ups did not settle why: measured from the nine weeks before the reveal −2.3%; on each
+  card's cheapest printing −0.6%; more than 30 days after release −4.0%; none different from zero.
+
+### 3.2 The registered tests (P2)
+
+- **C10 (R).** Additions, weeks 0–16: +4.9% (95% interval −4.5% to +15.7%). The 90% upper limit, +13.9%, is below Δ
+  (p < .001); it is not clearly below Δ/2 (p = 0.094). Not different from zero.
+- **C11 (R).** Cards added and later removed (10): the weeks after removal stood −1.3% from the weeks before addition
+  (95% interval −18.0% to +19.9%). The 90% interval, −14.7% to +14.8%, lies within ±Δ (p = 0.015), not within ±Δ/2
+  (p = 0.117). Not different from zero.
+- **C12 (R).** Whole time on the list (58 cards): +10.6% (95% interval −0.1% to +22.2%, p = 0.051). Below Δ
+  (p = 0.007), not below Δ/2 (p = 0.40). Not different from zero by the registered test.
+- **C13 (R).** The joint test of the short-window effects was not rejected (p = 0.067), and none of the 11 moderator
+  terms was rejected after correction. All three bounds hold at 2Δ (p ≤ .002).
+- **C14 (R?).** Removals, weeks 0–5: −11.5% (95% interval −25.9% to +4.0%). No threshold was registered for removals.
+  The weekly estimates already stood between −7% and −11% from seven weeks before the announcement (Figure 1).
+- **C15 (R).** Variations: the addition bound holds in every registered variation; under the looser registered bound
+  on a departing trend (Rambachan and Roth 2023, approximated), a 95% interval around the change from the week before
+  the announcement reaches +26.6%, above Δ. The bound on cards added and removed fails in 3 variations, and the bound
+  on whole time on the list in 2 (Table A1).
+
+### 3.3 What these prices can register (P3)
+
+- **C16 (U).** Nothing in the study shows that these prices would register an effect of the label near Δ. The one
+  registered check of whether they respond to a known shock, the positive control, found no response.
+- **C17 (X).** They did register the six cards unbanned straight onto the list, which stood +466% above their baseline.
+  That shows a response to a change of several hundred percent, not to one near Δ.
+- **C18 (X).** On regular printings, recorded sales on PriceCharting averaged 14.1% below the MTGGoldfish price in the
+  same week, and within a printing a 10% move in the MTGGoldfish price went with a move of about 5% in sales (slope
+  0.50, 95% interval 0.29 to 0.71). The matching of PriceCharting products to printings was corrected after these
+  results were seen; the first version gave 13.2% and 0.60.
+- **C19.** So the bounds in 3.2 hold only if these prices would register the label better than they registered
+  reprints.
+
+### 3.4 Precision (P4)
+
+- **C20 (R).** From the spread of the estimates at fake dates, the design could reliably detect an addition effect of
+  +14.6% and an effect over whole time on the list of +13.9%, about 0.6 Δ. For removals, +41.1%, or 1.5 Δ.
+- **C21 (X).** The fake dates overlap: their 22 to 26 estimates carry about as much information as 1.3 independent
+  draws for additions, 2.4 for whole time on the list and 0.7 for removals. Allowing for that raises the detectable
+  effects to +20.7%, +16.9% and, for removals, +76.0%.
+- **C22.** Effects below about 14% to 21% could not be told from zero, and the six-week removal estimate says little.
+
+### 3.5 The largest estimate (P5)
+
+- **C23 (R).** Whole time on the list is the least stable result. The registered test does not reject zero
+  (p = 0.051). The registered permutation check, which treats each donor in turn as listed, does (p = 0.021 in each
+  market segment), and so do 5 of the 10 registered variations that estimate it; the other 5 do not (Table A1).
+- **C24 (X).** At 26 fake dates before the list existed, over 52-week windows, the same cards stood on average +8.5%
+  above their baseline relative to donors. That average has no test of its own, and the comparison with the real
+  estimate was chosen after both numbers were known. The real estimate exceeds it by +1.9% (95% interval −12.1% to
+  +18.2%).
+- **C25 (U).** Whether listed cards would have kept their baseline relation to donors without the list is untested.
+  So even if the +10.6% held, the design could not attribute it to the label.
+
+### 3.6 The registered expectations (P6)
+
+- **C26 (R).** I expected the effect to vary with card characteristics. None of the 11 moderator terms differed from
+  zero after correction (smallest adjusted p = 0.378), and several intervals are wide: over whole time on the list,
+  Reserved List cards +31.5% relative to others (95% interval −5.5% to +90.6%). Variation was neither shown nor ruled
+  out.
+- **C27 (R?).** I expected no clear positive effect once the market was controlled for. The addition bound (C10)
+  supports that, under C7 and C16.
+
+### 4 What would answer the question
+
+- **C28 (D).** Sales records by card and week would show whether listed prices follow sales (C16). eBay and TCGplayer
+  do not release them.
+- **C29 (D).** A price measure checked against a known shock near Δ would make a bound below Δ meaningful (C7, C16).
+- **C30 (D).** More list changes would narrow the intervals (C20).
+- **C31 (D).** Cards listed by a rule other than Wizards' choice would separate the label from the cards' own pattern
+  (C25). None exist.
+
+### 5 Conclusion
+
+C7, C10–C13, C16, C20, C23–C25, C26 in a paragraph, with no new claim.
+
+## Appendices
+
+| | Holds | Serves |
+|---|---|---|
+| A | Table A1 (variations), Rambachan–Roth intervals (95%, around the change from week −1), Table A2 (moderators), cohorts | C15, C23, C26 |
+| B | Table B1 (fake dates), its caption, and that the fake dates were registered only for C20 | C21, C24 |
+| C | Dropped cards and missing printings | C4 |
+| D | Departures (D1) and steps outside the plan (D2), updated to what remains in the paper | C3 |
+
+## Cut
+
+The December 14, 2026 list changes as a subject (they fall after the data end; they appear only where they shape the sample). Former §4 (rival explanations, Table 3, trend scenarios, per-card trend, long removal window, slices), §5.3–5.6, §6.1,
+Table 2 and the four readings, Appendix B.2 and B.3, Figure 2. Their results stay in `results/phase_e/`.
+
+## Checker
+
+Number checks follow the new text. A phrase guard fails on "found one difference", "did stand higher", "gap survives",
+"baseline year" and "four ways".

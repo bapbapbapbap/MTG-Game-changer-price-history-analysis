@@ -2,6 +2,14 @@
 
 Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude.ai project doc is an older snapshot.
 
+## 2026-12-24 (final): paper rebuilt from graded claims, branch `ws/paper-v2`
+- `paper/SKELETON.md` holds every claim in the paper's words with its grade. Edit a claim there first, then the text, then
+  `check_numbers.py`. The checker fails on banned phrases ("found one difference", "gap survives", "baseline year", ...).
+- The paper says six things: the positive control failed; the three registered estimates are below Δ and none differs from
+  zero; nothing shows these prices would register an effect near Δ; effects below about 14%–21% are out of reach; the H6
+  estimate is the least stable and could not be attributed to the label; H2 neither shown nor ruled out. DEVIATIONS 2026-12-24 (final).
+- Next, the author's: read it and merge.
+
 ## 2026-12-24: paper rewritten, branch `ws/paper-v2`
 - **New structure, set by the author:** question → what was tested → registered results → where the tests could have missed an
   effect (section 4) → what it would take (section 5). Title: *Commander's Game Changers List and Card Prices: A preregistered test*
