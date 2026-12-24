@@ -572,3 +572,12 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   checked at fake dates; no analysis added) and 4.9 (effects through reprints lie outside every window); (vii) the author's
   registered expectation is restated; (viii) the eBay reprint count is qualified, the Mota comparison completed, "two years"
   corrected to 22 months. `paper/check_numbers.py`: 6 tables, 139 prose numbers, 0 problems.
+- **Paper rebuilt as an argument from a skeleton, no rule changed · 2026-12-24 (latest).** Outcomes seen: every result. Nothing
+  was rerun. `paper/SKELETON.md` gives each section's claim and the committed result behind it; the paper is written from it.
+  New order: validation (3.1, now tying the unban result to it, scoped) → registered tests read against Δ (3.2, Table 2) → H2
+  bounded (3.3) → firmness (3.4) → section 4, rival explanations of the H6 gap (Table 3: fixed differences, market, 60-card
+  play, price level, reprint timing, the cards' own trend), with the real-minus-fake comparison brought in from B.1, the per-card
+  trend marked as not run at fake dates beside B.2's failed check, removals and the three estimates read together (4.4), and the
+  slices read as one non-independent set (4.5) → limits (5), including the registered joint reading of eBay volume and price
+  (5.2) and the registered reading of H4 (5.3) → what it would take (6). Abstract cut to 250 words. Six checker entries added for
+  numbers newly repeated in prose. `paper/check_numbers.py`: 6 tables, 144 prose numbers, 0 problems.
