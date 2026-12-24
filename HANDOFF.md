@@ -2,6 +2,17 @@
 
 Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude.ai project doc is an older snapshot.
 
+## 2026-12-24 (second clarity pass), branch `ws/paper-v2`
+- Table 1 gives each bound at Δ and at Δ/2: all three hold at Δ, none at Δ/2. Former 3.5 folded into 3.2; 2.9 cut to a
+  pointer (two later-listed donors moved to 2.4); section 4 is Table 2 (what would help, what it settles, why it was
+  not available); the conclusion answers the question instead of repeating the abstract. DEVIATIONS 2026-12-24 (second
+  clarity pass). Checker: 62 prose numbers, 0 problems, with an assert that no bound holds at Δ/2.
+- **PDF build** (headless Chrome, reproduces the earlier layout): from `paper/`, `pandoc paper.md -f
+  markdown-yaml_metadata_block-smart-implicit_figures -t html5 -s --columns=100000 --metadata pagetitle="..." --css
+  paper.css --embed-resources -o _b.html`, then `google-chrome --headless --no-pdf-header-footer --print-to-pdf=<pdf>
+  _b.html`. Without `--columns=100000` pandoc fixes narrow column widths on wide tables.
+- Next, the author's: read it and merge.
+
 ## 2026-12-24 (clarity pass): one version, branch `ws/paper-v2`
 - Results now open with whether the prices can show an effect (control, unban, PriceCharting), then the tests. "Register"
   means preregister only, and the checker enforces it. Section 2 gives each design choice's reason. Section 2.7 states that

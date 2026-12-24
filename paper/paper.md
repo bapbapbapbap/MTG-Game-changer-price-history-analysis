@@ -8,7 +8,7 @@ December 2026 · ORCID [0009-0003-3482-9888](https://orcid.org/0009-0003-3482-98
 
 ## Abstract
 
-In February 2025, Wizards of the Coast began naming certain Magic: The Gathering cards Game Changers, a label that the lower Commander brackets exclude or limit. In a study registered before any outcome was analyzed, I asked whether being listed changes a card's paper price. Listed cards were compared with randomly drawn unlisted cards, each against its own baseline, and the results were tested against a smallest effect of interest, Δ, of +25.4%: half the gap between what stores charge and what they pay. The method failed its registered check: reprints of comparison cards did not show the expected drop over six weeks (+3.5%, 95% interval −8.6% to +17.4%), so the study does not establish that these prices would show an effect near Δ. With that caveat, the effect of an addition (+4.9%), the net change for cards added then removed (−1.3%) and the difference over a card's whole time on the list (+10.6%, p = 0.051) were each smaller than Δ, and none differed from zero. Effects below about 14% to 21% could not be told from zero. The largest estimate could not be attributed to the label: the same cards stood 8.5% above their baseline at fake dates before the list existed. Whether the effect varies between kinds of card was neither shown nor ruled out.
+In February 2025, Wizards of the Coast began naming Magic: The Gathering cards Game Changers, a label the lower Commander brackets exclude or limit. In a study registered before any outcome was analyzed, I asked whether being listed changes a card's paper price. Listed cards were compared with randomly drawn unlisted cards, each against its own baseline, and the results were tested against a smallest effect of interest, Δ, of +25.4%: half the gap between what stores charge and what they pay. The method failed its registered check: reprints of comparison cards did not show the expected drop over six weeks (+3.5%, 95% interval −8.6% to +17.4%), so nothing shows that these prices would follow an effect near Δ. With that caveat, the effect of an addition (+4.9%), the net change for cards added then removed (−1.3%) and the difference over a card's whole time on the list (+10.6%, p = 0.051) were each smaller than Δ but not shown to be smaller than Δ/2 (about 12%), and none differed from zero. Effects below about 14% to 21% could not be told from zero. The largest estimate could not be attributed to the label: the same cards stood 8.5% above their baseline at fake dates before the list existed. Variation between kinds of card was neither shown nor ruled out.
 
 ## 1. Question
 
@@ -57,7 +57,7 @@ H5, on sales volume, was made exploratory before the plan was frozen. Before the
 
 Listed cards were compared with "donors," cards that had not been on the list. Drawing them at random, rather than picking look-alike cards, kept my judgement out of the comparison. The pool was every Commander-legal card first printed before February 2024 whose legality had not changed since 2023, excluding extra-turn cards, nonland tutors and mass land denial, which the bracket rules restricted separately on the same days. That left 25,560 cards.
 
-From these, 124 donors were drawn within strata of price and Reserved List status, so that donors came from the same parts of the market as listed cards. Every comparison had at least 39 usable donors in each of two market segments, Reserved List and not. A donor was usable only if its price before the event lay inside the range of the listed cards, $1.23 to $3,162.31. The registered screen meant to do this before the draw had almost no effect, because one implausible Imperial Seal price set its threshold at 99.9%; I ran it as written.
+From these, 124 donors were drawn within strata of price and Reserved List status, so that donors came from the same parts of the market as listed cards. Every comparison had at least 39 usable donors in each of two market segments, Reserved List and not. A donor was usable only if its price before the event lay inside the range of the listed cards, $1.23 to $3,162.31. The registered screen meant to do this before the draw had almost no effect, because one implausible Imperial Seal price set its threshold at 99.9%; I ran it as written. Two donors, Tainted Pact and Gemstone Caverns, were themselves added to the list on December 14, 2026, after the data end; dropping them moves the estimate for whole time on the list by less than 0.2 percentage points.
 
 ### 2.5 Windows
 
@@ -97,9 +97,7 @@ Two checks were registered in advance.
 
 ### 2.9 Departures from the plan
 
-Appendix D lists every departure from the plan and every step that was not in it, with what was known at the time, in the form recommended by Willroth and Atherton (2024). The main ones are these.
-
-Two rules for dating reprints were corrected before any price had been seen, because some set codes span several releases and produced reprint periods that ended before they began. An analysis of Commander deck counts, added in an amendment filed after the registration, was not run, because archived coverage of the donors fell short of its own threshold. The matching of PriceCharting products to printings was corrected after results had been seen; section 3.1 gives both versions. Two donors, Tainted Pact and Gemstone Caverns, were themselves added to the list on December 14, 2026; dropping them moves the estimate for whole time on the list by less than 0.2 percentage points. Analyses added after earlier results were known are labeled exploratory where they appear.
+Appendix D lists every departure from the plan and every step that was not in it, with what was known at the time, in the form recommended by Willroth and Atherton (2024). The one correction made after its own results were seen, to the matching of PriceCharting sales, is given in both versions in section 3.1. Analyses added after earlier results were known are labeled exploratory where they appear.
 
 ## 3. Results
 
@@ -118,23 +116,23 @@ So no check in the study shows that these prices would follow an effect near Δ.
 ### 3.2 The registered tests
 
 <!-- table:main -->
-| Question | Test | Estimate | 95% interval | p | Result |
-|---|---|---|---|---|---|
-| Any effect in the short window? | H1, joint test of 9 terms | | | 0.067 | Not rejected |
-| Does the effect vary by card? | H2, 11 moderator terms | | | 0.378 (smallest adjusted) | None rejected |
-| Addition, weeks 0–16 | H3, below +Δ | +4.9% | −4.5% to +15.7% | <.001 | Below +Δ |
-| Removal, weeks 0–5 | Estimate only | −11.5% | −25.9% to +4.0% | 0.137 | |
-| Added then removed, net | H4a, equals 0 | −1.3% | −18.0% to +19.9% | 0.882 | Not rejected |
-| | H4b, inside ±Δ | | −14.7% to +14.8% (90%) | 0.015 | Within ±Δ |
-| Whole time on the list | H6a, equals 0 | +10.6% | −0.1% to +22.2% | 0.051 | Not rejected |
-| | H6b, below +Δ | | | 0.007 | Below +Δ |
+| Question | Test | Estimate | 95% interval | p | Result | p at Δ/2 | Result at Δ/2 |
+|---|---|---|---|---|---|---|---|
+| Any effect in the short window? | H1, joint test of 9 terms | | | 0.067 | Not rejected | | |
+| Does the effect vary by card? | H2, 11 moderator terms | | | 0.378 (smallest adjusted) | None rejected | | |
+| Addition, weeks 0–16 | H3, below +Δ | +4.9% | −4.5% to +15.7% | <.001 | Holds at +Δ | 0.094 | Not shown at +Δ/2 |
+| Removal, weeks 0–5 | Estimate only | −11.5% | −25.9% to +4.0% | 0.137 | | | |
+| Added then removed, net | H4a, equals 0 | −1.3% | −18.0% to +19.9% | 0.882 | Not rejected | | |
+| | H4b, inside ±Δ | | −14.7% to +14.8% (90%) | 0.015 | Holds at ±Δ | 0.117 | Not shown at ±Δ/2 |
+| Whole time on the list | H6a, equals 0 | +10.6% | −0.1% to +22.2% | 0.051 | Not rejected | | |
+| | H6b, below +Δ | | | 0.007 | Holds at +Δ | 0.402 | Not shown at +Δ/2 |
 <!-- /table -->
 
-*Table 1. Registered tests, all subject to the failed check in section 3.1. Estimates are relative to donors and to each card's own baseline. P-values for "below Δ" are one-sided; for H4b the larger of the two one-sided p-values. The models use 98,922 weekly prices for the short window, 62,544 for H4 and 174,180 for H6.*
+*Table 1. Registered tests. Every result rests on the failed check in section 3.1: a bound that holds at a threshold means the effect is smaller than that threshold only if these prices would show an effect of that size. The bounds at Δ/2 were registered alongside those at Δ (section 2.7). Estimates are relative to donors and to each card's own baseline. P-values for bounds are one-sided; for H4b the larger of the two one-sided p-values. The models use 98,922 weekly prices for the short window, 62,544 for H4 and 174,180 for H6.*
 
-Each of the three bounds held at Δ, and none of the three estimates differed from zero. Neither the joint test of the short-window effects (H1, p = 0.067) nor any of the 11 moderator terms (H2) was rejected.
+Each of the three bounds held at Δ, and none of the three estimates differed from zero. None of the three holds at Δ/2, about 12%, the lower threshold that section 2.7 reports because Δ probably overstates the trading cost of these cards. For additions over weeks 0 to 16, the upper limit of the 90% interval is +13.9%; for the 10 cards added and later removed, the 90% interval runs from −14.7% to +14.8%. All three bounds also hold at 2Δ, +57.2% (p ≤ .002).
 
-The bounds are not tight. For additions over weeks 0 to 16, the upper limit of the 90% interval, +13.9%, is below Δ (p < .001) but not clearly below Δ/2 (p = 0.094). For the 10 cards added and later removed, the 90% interval, −14.7% to +14.8%, lies within ±Δ (p = 0.015) but not within ±Δ/2 (p = 0.117). For the 58 cards over their whole time on the list, the estimate is below Δ (p = 0.007) but not below Δ/2 (p = 0.40). All three also hold at 2Δ, +57.2% (p ≤ .002).
+Neither the joint test of the short-window effects (H1, p = 0.067) nor any of the 11 moderator terms (H2) was rejected, the latter after correction (smallest adjusted p = 0.378). Several moderator intervals are wide: over whole time on the list, the effect for Reserved List cards is +31.5% relative to other cards (95% interval −5.5% to +90.6%; Table A2). Variation between kinds of card was neither shown nor ruled out, although I had expected it before the freeze (section 2.2). My other expectation, no clear positive effect once the rest of the market was controlled for, is consistent with the bound on additions, within the limits of section 3.1.
 
 **Removals.** No threshold was registered for removals. Over weeks 0 to 5, removed cards stood −11.5% from their baseline relative to donors (95% interval −25.9% to +4.0%), but the weekly estimates already stood between −7.3% and −10.8% from seven weeks before the announcement (Figure 1), and section 3.3 shows that the design could detect only a large removal effect.
 
@@ -156,19 +154,23 @@ The estimate for whole time on the list, +10.6%, is the least stable. The regist
 
 At 26 fake dates before the list existed, over 52-week windows, the same cards stood on average +8.5% above their baseline relative to donors (Appendix B; exploratory). That average has no test of its own, and the comparison with the real estimate was chosen after both numbers were known. The real estimate exceeds it by +1.9% (95% interval −12.1% to +18.2%). Whether listed cards would have kept their baseline relation to donors without the list is untested, so even if the +10.6% held, the design could not attribute it to the label.
 
-### 3.5 The registered expectations
-
-I expected the effect to vary with card characteristics. No moderator term differed from zero after correction (smallest adjusted p = 0.378), and several intervals are wide: over whole time on the list, the effect for Reserved List cards is +31.5% relative to other cards (95% interval −5.5% to +90.6%; Table A2). Variation was neither shown nor ruled out.
-
-I also expected no clear positive effect once the rest of the market was controlled for. The bound on additions is consistent with that, within the limits of section 3.1.
-
 ## 4. What would answer the question
 
-Sales records by card and week would show whether listed prices follow sales; section 2.3 explains why they could not be had. A price measure checked against a known shock near Δ would make a bound below Δ meaningful, and spreads measured on the listed cards themselves would set Δ for the cards studied. More list changes would narrow the intervals. Cards listed by a rule other than Wizards' choice would separate the label from the cards' own pattern; none exist.
+Each limit in section 3 names something that would settle it. None was available to this study, for the reasons in the last column.
+
+| What would help | What it would settle | Why it was not used here |
+|---|---|---|
+| Sales records by card and week | Whether listed prices follow sales, and an outcome measured in sales (section 3.1) | eBay forbids automated access without permission and its research tool has no export; TCGplayer forbids scraping and grants no new access to its data interface (section 2.3). PriceCharting records individual sales for only some printings and months, so it served as a check on MTGGoldfish, not as the outcome |
+| A price measure that shows a known shock near Δ | Whether a bound at Δ means anything (section 3.1) | The one registered shock, reprints of donor cards, showed no clear drop in these prices |
+| Spreads measured on the listed cards | Δ for the cards studied (section 2.7) | Δ was set on cards outside the study, so that setting it touched no study prices |
+| More list changes | Narrower intervals (section 3.3) | Four updates fall inside the data. The update of December 14, 2026 came after the data end; its changes could be tested under a plan registered before their later prices are seen |
+| Cards listed by a rule other than Wizards' choice | Whether a difference comes from the label or from the cards' own pattern (section 3.4) | None exist: Wizards chose every listed card |
+
+*Table 2. What would answer the question, and why it was not used here.*
 
 ## 5. Conclusion
 
-The method failed its registered check against reprints, so the study does not establish that these prices would show an effect near Δ. With that caveat, the effect of an addition, the net change for cards added and later removed, and the difference over a card's whole time on the list were each smaller than Δ (+25.4%), and none differed from zero by the registered tests. Effects below about 14% to 21% could not be told from zero. The estimate over whole time on the list, +10.6% (95% interval −0.1% to +22.2%), rejects zero in some registered checks and not in the registered test, and the same cards stood +8.5% above their baseline at fake dates before the list existed. Whether the effect differs between kinds of card was neither shown nor ruled out.
+Does being on the list change a card's paper price? This study does not settle it. The three registered estimates were each smaller than Δ (+25.4%) and none differed from zero, but the method failed its check against reprints, so nothing shows that these prices would follow an effect of that size, and none of the three bounds held at Δ/2. Effects below about 14% to 21% could not be told from zero, and the largest estimate, +10.6%, could not be attributed to the label.
 
 ## Statements
 
@@ -303,7 +305,7 @@ After Willroth and Atherton (2024). The repository's log gives the full entry fo
 | Follow-ups to the positive control | 3.1 | December 13 | The control had failed. No result for listed cards | They cannot rescue the control |
 | Results set beside the fake dates | 3.4, B | December 14 | Both sets of numbers | The answer was in view. Reported as a limit of the registered tests, not as a test |
 | Detectable effects allowing for the overlap of fake dates | 3.3 | December 14 | All registered results | Raises the detectable effects; changes no test |
-| Results without the two donors listed later | 2.9 | December 15 | Every result | Moves the estimate by less than 0.2 points |
+| Results without the two donors listed later | 2.4 | December 15 | Every result | Moves the estimate by less than 0.2 points |
 | Intervals for the difference from the fake dates | Table B1 | December 15 | A rough version, about −9% to +14% | The wider rule was chosen for the main result |
 
 *Table D2. Steps outside the plan. All are exploratory. The exploratory analyses that the plan named (the unbanned cards and the PriceCharting comparison) are in section 3.1.*

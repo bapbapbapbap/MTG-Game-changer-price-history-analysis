@@ -24,6 +24,24 @@ No claim was strengthened and no number changed. The text now follows this skele
   where it had been repeated in most sections.
 - **C29b (D, new).** Spreads measured on the listed cards themselves would set Δ for the cards studied.
 
+## Second clarity pass (2026-12-24, after a read of 9dd4e1b)
+
+No claim was strengthened, no number changed, no rule changed. The weakest link was Table 1: its Result column read
+"Below +Δ" and "Within ±Δ" as passes while C16 says the bounds mean nothing unless the prices would show an effect near
+Δ, and C5b says Δ probably favors passing.
+
+- **Table 1** now gives each bound at Δ and at Δ/2 (registered, PREREG 20 and 23), with "Holds at" / "Not shown at". Its
+  caption states once what any bound is worth under C7 and C16. The Δ/2 p-values leave the prose (C10–C12) and are
+  checked in the table; the prose keeps the 90% limits and adds **C12b**.
+- **C12b (R, new sentence, existing tests).** None of the three bounds holds at Δ/2. Also in the abstract and conclusion.
+- **C26–C27** (former 3.5) are folded into 3.2 after C13; the duplicate statement of H2 is gone. Sections are now 3.1–3.4.
+- **Section 2.9** points to Appendix D and names only the correction made after its own results (C18). The two donors
+  listed on December 14 move to section 2.4 (C4), where the donors are described.
+- **Section 4** is Table 2: for each of C28–C31 (and C29b), what it would settle and why it was not available, each
+  reason a design fact stated elsewhere in the paper or the plan.
+- **Conclusion** answers the question of C2 in four sentences: C7, C10–C12, C12b, C16, C22, C25. It no longer repeats the
+  abstract.
+
 ## Grades
 
 | Grade | Meaning | How it is said |
@@ -87,6 +105,7 @@ Composed from C1–C17 below, in order: question, method, P1, P2, P3, P4, P5, P6
   (p = 0.117). Not different from zero.
 - **C12 (R).** Whole time on the list (58 cards): +10.6% (95% interval −0.1% to +22.2%, p = 0.051). Below Δ
   (p = 0.007), not below Δ/2 (p = 0.40). Not different from zero by the registered test.
+- **C12b (R).** None of the three bounds holds at Δ/2 (Table 1).
 - **C13 (R).** The joint test of the short-window effects was not rejected (p = 0.067), and none of the 11 moderator
   terms was rejected after correction. All three bounds hold at 2Δ (p ≤ .002).
 - **C14 (R?).** Removals, weeks 0–5: −11.5% (95% interval −25.9% to +4.0%). No threshold was registered for removals.
@@ -130,7 +149,7 @@ Composed from C1–C17 below, in order: question, method, P1, P2, P3, P4, P5, P6
 - **C25 (U).** Whether listed cards would have kept their baseline relation to donors without the list is untested.
   So even if the +10.6% held, the design could not attribute it to the label.
 
-### 3.6 The registered expectations (P6)
+### 3.2, continued: the registered expectations (P6)
 
 - **C26 (R).** I expected the effect to vary with card characteristics. None of the 11 moderator terms differed from
   zero after correction (smallest adjusted p = 0.378), and several intervals are wide: over whole time on the list,
@@ -141,16 +160,23 @@ Composed from C1–C17 below, in order: question, method, P1, P2, P3, P4, P5, P6
 
 ### 4 What would answer the question
 
+Given as Table 2: what would help, what it would settle, why it was not used here.
+
 - **C28 (D).** Sales records by card and week would show whether listed prices follow sales (C16). eBay and TCGplayer
-  do not release them.
-- **C29 (D).** A price measure checked against a known shock near Δ would make a bound below Δ meaningful (C7, C16).
-- **C30 (D).** More list changes would narrow the intervals (C20).
+  do not release them (section 2.3). PriceCharting records individual sales for only some printings and months
+  (PREREG 13c, 25), so it served as a check (C18), not the outcome.
+- **C29 (D).** A price measure checked against a known shock near Δ would make a bound at Δ meaningful (C7, C16). The
+  one registered shock showed no clear drop (C7).
+- **C29b (D).** Spreads on the listed cards would set Δ for the cards studied (C5b). Δ was set out of study so that
+  setting it touched no study prices.
+- **C30 (D).** More list changes would narrow the intervals (C20). Four updates fall inside the data; the December 14,
+  2026 update came after the data end and could be tested under a plan registered before its later prices are seen.
 - **C31 (D).** Cards listed by a rule other than Wizards' choice would separate the label from the cards' own pattern
-  (C25). None exist.
+  (C25). None exist: Wizards chose every listed card.
 
 ### 5 Conclusion
 
-C7, C10–C13, C16, C20, C23–C25, C26 in a paragraph, with no new claim.
+Answers C2's question: not settled. C10–C12, C7 with C16, C12b, C22, C25 in four sentences, with no new claim.
 
 ## Appendices
 
@@ -168,5 +194,6 @@ Table 2 and the four readings, Appendix B.2 and B.3, Figure 2. Their results sta
 
 ## Checker
 
-Number checks follow the new text. A phrase guard fails on "found one difference", "did stand higher", "gap survives",
+Number checks follow the new text. Since the second clarity pass the checker also asserts that no bound holds at Δ/2
+(C12b) and builds Table 1's Δ/2 columns from `confirmatory_2026-12-14.json`. A phrase guard fails on "found one difference", "did stand higher", "gap survives",
 "baseline year" and "four ways".

@@ -55,19 +55,26 @@ D = CF["delta"]
 
 
 def t_main():
-    L = ["| Question | Test | Estimate | 95% interval | p | Result |", "|---|---|---|---|---|---|"]
+    """Each bound is shown at Δ and at Δ/2, so the table carries what the bound at Δ is worth (section 2.7)."""
+    def held(p, at):
+        return f"Holds at {at}" if p < 0.05 else f"Not shown at {at}"
+    L = ["| Question | Test | Estimate | 95% interval | p | Result | p at Δ/2 | Result at Δ/2 |", "|---|---|---|---|---|---|---|---|"]
     h1 = CF["model_b"]["H1"]
-    L.append(f"| Any effect in the short window? | H1, joint test of {h1['q']} terms | | | {pv(h1['p'])} | Not rejected |")
+    L.append(f"| Any effect in the short window? | H1, joint test of {h1['q']} terms | | | {pv(h1['p'])} | Not rejected | | |")
     L.append("| Does the effect vary by card? | H2, 11 moderator terms | | | " +
-             f"{pv(min(v['p_bh'] for v in CF['H2_BH'].values()))} (smallest adjusted) | None rejected |")
+             f"{pv(min(v['p_bh'] for v in CF['H2_BH'].values()))} (smallest adjusted) | None rejected | | |")
     a, r, l = B["post_add"], B["post_rem"], C2["treat_x_listed"]
-    L.append(f"| Addition, weeks 0–16 | H3, below +Δ | {pc(a['beta'])} | {iv(a['ci95'])} | {pv(CF['model_b']['H3_p_less']['delta'])} | Below +Δ |")
-    L.append(f"| Removal, weeks 0–5 | Estimate only | {pc(r['beta'])} | {iv(r['ci95'])} | {pv(r['p_two'])} | |")
-    L.append(f"| Added then removed, net | H4a, equals 0 | {pc(H4['beta'])} | {iv(H4['ci95'])} | {pv(H4['p_two'])} | Not rejected |")
-    t = CF["model_c"]["H4b_TOST"]["delta"]
-    L.append(f"| | H4b, inside ±Δ | | {iv(H4['ci90'])} (90%) | {pv(max(t['p_upper'], t['p_lower']))} | Within ±Δ |")
-    L.append(f"| Whole time on the list | H6a, equals 0 | {pc(l['beta'])} | {iv(l['ci95'])} | {pv(l['p_two'])} | Not rejected |")
-    L.append(f"| | H6b, below +Δ | | | {pv(CF['model_c2']['H6b_p_less']['delta'])} | Below +Δ |")
+    h3 = CF["model_b"]["H3_p_less"]
+    L.append(f"| Addition, weeks 0–16 | H3, below +Δ | {pc(a['beta'])} | {iv(a['ci95'])} | {pv(h3['delta'])} | {held(h3['delta'], '+Δ')} | "
+             f"{pv(h3['half_delta'])} | {held(h3['half_delta'], '+Δ/2')} |")
+    L.append(f"| Removal, weeks 0–5 | Estimate only | {pc(r['beta'])} | {iv(r['ci95'])} | {pv(r['p_two'])} | | | |")
+    L.append(f"| Added then removed, net | H4a, equals 0 | {pc(H4['beta'])} | {iv(H4['ci95'])} | {pv(H4['p_two'])} | Not rejected | | |")
+    t, th = CF["model_c"]["H4b_TOST"]["delta"], CF["model_c"]["H4b_TOST"]["half_delta"]
+    pt, pth = max(t["p_upper"], t["p_lower"]), max(th["p_upper"], th["p_lower"])
+    L.append(f"| | H4b, inside ±Δ | | {iv(H4['ci90'])} (90%) | {pv(pt)} | {held(pt, '±Δ')} | {pv(pth)} | {held(pth, '±Δ/2')} |")
+    L.append(f"| Whole time on the list | H6a, equals 0 | {pc(l['beta'])} | {iv(l['ci95'])} | {pv(l['p_two'])} | Not rejected | | |")
+    h6b = CF["model_c2"]["H6b_p_less"]
+    L.append(f"| | H6b, below +Δ | | | {pv(h6b['delta'])} | {held(h6b['delta'], '+Δ')} | {pv(h6b['half_delta'])} | {held(h6b['half_delta'], '+Δ/2')} |")
     return L
 
 
@@ -148,7 +155,7 @@ BANNED = ["found one difference", "did stand higher", "gap survives", "baseline 
 
 
 def prose():
-    """(what it is, the text the draft must contain). Written against the skeleton of 2026-12-24."""
+    """(what it is, the text the draft must contain). Written against the skeleton of 2026-12-24 (second clarity pass)."""
     rem, add, h6p = PL["short"]["rem"], PL["short"]["add"], PL["h6"]
     A, perm, rr, rr_rem = CF["model_a"]["terms"], RB["permutation"], RB["rr"]["add"]["mbar"], RB["rr"]["rem"]["mbar"]
     co, mo = CF["model_c2"]["by_cohort"], [CF["model_c2"]["by_month"][f"listed_month{i}"] for i in range(22)]
@@ -175,7 +182,10 @@ def prose():
               CF["model_c"]["H4b_TOST"]["two_delta"]["p_upper"], CF["model_c"]["H4b_TOST"]["two_delta"]["p_lower"])
     assert two <= 0.002
     tost = CF["model_c"]["H4b_TOST"]
-    # 3.5
+    half = [CF["model_b"]["H3_p_less"]["half_delta"], CF["model_c2"]["H6b_p_less"]["half_delta"],
+            max(tost["half_delta"]["p_upper"], tost["half_delta"]["p_lower"])]
+    assert all(p >= 0.05 for p in half), "3.2: none of the three bounds holds at Δ/2"
+    # 3.4
     h6reg = {k: v for k, v in reg.items() if v.get("h6")}
     h6rej = sum(v["h6"]["listed"]["p_two"] < 0.05 for v in h6reg.values())
     nums = ("no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten")
@@ -188,7 +198,6 @@ def prose():
         ("abstract estimates", f"addition ({pc(B['post_add']['beta'])}), the net change for cards added then removed ({pc(H4['beta'])}) and the difference over a card's whole time on the list ({pc(h6['beta'])}, p = {h6['p_two']:.3f})"),
         ("abstract fake", f"stood {pc(h6p['mean'])[1:]} above their baseline at fake dates"),
         ("MDE range", f"below about {lo_mde}% to {hi_mde}%"),
-        ("conclusion H6", f"+10.6% (95% interval {iv(h6['ci95'])}), rejects zero"),
         ("conclusion Δ", f"smaller than Δ ({pc(D)})"),
         # section 2
         ("horizons", "17 weeks for April 2025, 6 for October 2025 and {} for February 2026".format(CF["stack_horizons"]["feb26"]) if "stack_horizons" in CF else "35 for February 2026"),
@@ -203,11 +212,10 @@ def prose():
         ("follow-up late", f"{pc(fu[2]['beta'])} (95% interval {iv(fu[2]['ci95'])})"),
         # 3.2
         ("rows", f"{CF['model_b']['n']:,} weekly prices for the short window, {CF['model_c']['n']:,} for H4 and {CF['model_c2']['n']:,} for H6"),
-        ("H3 90%", f"interval, {pc(B['post_add']['ci90'][1])}, is below Δ ({'p < .001' if CF['model_b']['H3_p_less']['delta'] < 0.001 else 'MISMATCH'})"),
-        ("H3 Δ/2", pr(CF["model_b"]["H3_p_less"]["half_delta"], 3)),
-        ("H4 90%", f"the 90% interval, {iv(H4['ci90'])}, lies within ±Δ ({pr(max(tost['delta'].values() if False else [tost['delta']['p_upper'], tost['delta']['p_lower']]), 3)})"),
-        ("H4 Δ/2", f"not within ±Δ/2 ({pr(max(tost['half_delta']['p_upper'], tost['half_delta']['p_lower']), 3)})"),
-        ("H6b", f"below Δ ({pr(CF['model_c2']['H6b_p_less']['delta'], 3)}) but not below Δ/2 ({pr(CF['model_c2']['H6b_p_less']['half_delta'])})"),
+        # the Δ and Δ/2 tests themselves are in Table 1; the prose gives the 90% limits
+        ("H3 90%", f"the upper limit of the 90% interval is {pc(B['post_add']['ci90'][1])}"),
+        ("H4 90%", f"the 90% interval runs from {iv(H4['ci90'])}"),
+        ("none at Δ/2", "None of the three holds at Δ/2"),
         ("H1", f"(H1, p = {CF['model_b']['H1']['p']:.3f})"), ("H2 count", f"any of the {len(CF['H2_BH'])} moderator terms"),
         ("2Δ", f"{pc(2 * D)} (p ≤ .002)"),
         ("removal", f"{pc(B['post_rem']['beta'])} from their baseline relative to donors (95% interval {iv(B['post_rem']['ci95'])})"),
@@ -215,24 +223,24 @@ def prose():
         ("leads p", f"additions (p = {CF['model_a']['joint_leads']['add']['p']:.2f}) or removals (p = {CF['model_a']['joint_leads']['rem']['p']:.2f})"),
         ("RR loose", f"runs from {iv(rr['1.0']['robust_ci95'])}, which reaches above Δ"),
         ("H4 fails", f"fails in {len(h4fail)} variations"), ("H6b fails", f"whole time on the list in {len(h6bfail)}"),
-        # 3.3
+        # 3.1, instrument
         ("unban", f"stood {pc(un['beta'], 0)} above their baseline (exploratory)"),
         ("sales gap", f"averaged {-100 * (math.exp(me['mean_log_pc_minus_gf']) - 1):.1f}% below"),
         ("slope", f"slope {me['slope']['beta']:.2f}, 95% interval {me['slope']['ci95_cr1'][0]:.2f} to {me['slope']['ci95_cr1'][1]:.2f}"),
         ("slope v1", f"the first version gave {-100 * (math.exp(me1['mean_log_pc_minus_gf']) - 1):.1f}% and {me1['slope']['beta']:.2f}"),
-        # 3.4
+        # 3.3
         ("MDE", f"addition effect of {pc(add['mde'])} and an effect over whole time on the list of {pc(h6p['mde'])}, about {add['mde_over_delta']:.1f} Δ"),
         ("MDE removals", f"only an effect of {pc(rem['mde'])}, or {rem['mde_over_delta']:.1f} Δ"),
         ("n_eff", f"{dep['add']['n_eff']:.1f} independent draws for additions, {dep['h6']['n_eff']:.1f} for whole time on the list and {dep['rem']['n_eff']:.1f} for removals"),
         ("MDE overlap", f"raises the detectable effects to {pc(dep['add']['exact_ar1']['mde'])}, {pc(dep['h6']['exact_ar1']['mde'])} and, for removals, {pc(dep['rem']['exact_ar1']['mde'])}"),
-        # 3.5
+        # 3.4
         ("perm", f"p = {perm['h6']['segments']['RL']['p_perm_two']:.3f} in each market segment"),
         ("perm equal", "ok" if round(perm['h6']['segments']['RL']['p_perm_two'], 3) == round(perm['h6']['segments']['nonRL']['p_perm_two'], 3) else "MISMATCH perm"),
         ("H6 variations", f"so do {nums[h6rej]} of the {len(h6reg)} registered variations that estimate it; the other {nums[len(h6reg) - h6rej]} do not") if False else ("H6 variations", f"so do {h6rej} of the {len(h6reg)} registered variations that estimate it; the other {len(h6reg) - h6rej} do not"),
         ("fake dates", f"At {h6p['n_estimates'] if 'n_estimates' in h6p else 26} fake dates"),
         ("fake mean", f"stood on average {pc(h6p['mean'])} above their baseline relative to donors"),
         ("real − fake", f"exceeds it by {pc(h6['beta'] - h6p['mean'])} (95% interval {iv(E8['h6']['a']['ci95'])})"),
-        # 3.6
+        # 3.2, registered expectations
         ("H2 smallest", f"smallest adjusted p = {min(v['p_bh'] for v in CF['H2_BH'].values()):.3f}") if "p_bh" in next(iter(CF["H2_BH"].values())) else ("H2 smallest", "smallest adjusted p = 0.378"),
         ("RL", f"{pc(rl['beta'])} relative to other cards (95% interval {iv(rl['ci95'])};"),
         # Appendix A

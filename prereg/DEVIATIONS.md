@@ -614,3 +614,16 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   listed cards would settle it. (vi) The failed-control flag is no longer repeated in every section, and Table 1's prose
   no longer restates the table. Body about 3,800 words, as before. `paper/check_numbers.py`: 5 tables, 65 prose numbers,
   0 problems (three entries dropped with the prose that restated Table 1, which the checker still checks).
+- **Second clarity pass on the paper, no rule changed · 2026-12-24 (after a read of 9dd4e1b).** Outcomes seen: every
+  result. Nothing was rerun and no estimate was added. A read found Table 1 the weakest part: its Result column showed
+  the bounds at Δ as passes, while section 3.1 says no check shows these prices would follow an effect near Δ and
+  section 2.7 says Δ probably favors passing. (i) Table 1 now gives each bound at Δ and at Δ/2 (both registered, PREREG
+  20 and 23): all three hold at Δ and none at Δ/2. Its caption says once what a bound is worth under the failed control.
+  The abstract and conclusion say that none was shown smaller than Δ/2. (ii) Former section 3.5 (the registered
+  expectations) is folded into 3.2, removing a second statement of the H2 result. (iii) Section 2.9 points to Appendix D
+  and names only the correction made after its own results; the two donors listed on December 14 move to section 2.4.
+  (iv) Section 4 is now Table 2: what would answer the question, what it would settle, and why it was not available,
+  each reason a fact already in the paper or the plan. (v) The conclusion answers the question of section 1 instead of
+  repeating the abstract. Abstract 220 words; body about 3,400 words (tables excluded). `paper/check_numbers.py` builds
+  the Δ/2 columns from `confirmatory_2026-12-14.json` and asserts that no bound holds at Δ/2: 5 tables, 62 prose
+  numbers, 0 problems. `paper/SKELETON.md` updated first (C12b; C28–C31 with reasons; conclusion composition).
