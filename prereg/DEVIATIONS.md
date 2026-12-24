@@ -560,3 +560,15 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   the author's statement of 2026-12-24: the study had no funding and no data were bought. (vi) The expectation lines after H2 and H3
   are dropped; the registration states the hypotheses. `paper/check_numbers.py` updated to the new text: 6 tables, 133 prose
   numbers, 0 problems.
+- **Paper claims restated against Δ, no rule changed · 2026-12-24 (later) · after an adversarial review.** Outcomes seen: every
+  result to date. Nothing was rerun. The review found that "None of the registered tests showed that the list moves prices" held
+  only for the registered hypothesis tests in the primary specification: the registered placebo-permutation check (item 24)
+  rejects zero for H6 (p = 0.021 in each segment) and five registered variations do. Changes: (i) results are read in the four
+  ways of Lakens, Scheel & Isager (2018) against the registered Δ; the null claim is now "smaller than Δ", with H6 read as a
+  difference smaller than Δ, not as no difference; (ii) Δ's provenance (76 printings skipped, newer cards, one day) stated, as
+  item 20 required; (iii) 2Δ reported, as items 20 and 24 required; (iv) Table A1 gains the removal estimate; the regular-frames
+  run is no longer called registered; (v) section 4.4 applies the latest-fake-date case to removals (−8.9%, arithmetic on
+  committed estimates) and says its cases are not exhaustive; (vi) new sections 4.8 (the three estimates read together, not
+  checked at fake dates; no analysis added) and 4.9 (effects through reprints lie outside every window); (vii) the author's
+  registered expectation is restated; (viii) the eBay reprint count is qualified, the Mota comparison completed, "two years"
+  corrected to 22 months. `paper/check_numbers.py`: 6 tables, 139 prose numbers, 0 problems.

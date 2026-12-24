@@ -10,6 +10,8 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
   Never describe an estimate with timing words (gained, rose, climbed, came second): each is a window mean minus a baseline-year
   mean, relative to donors.
 - No number or rule changed (DEVIATIONS 2026-12-24). `python paper/check_numbers.py`: 0 problems.
+- **Later the same day, after an adversarial review:** results are read against Δ (Lakens et al. 2018). The null is "smaller than
+  Δ", never "no effect": H6's registered permutation check rejects zero. New sections 4.8 and 4.9. DEVIATIONS 2026-12-24 (later).
 - Next, the author's: read it, merge, then register a test of the December 14 additions before anyone looks at their later prices.
 
 ## 2026-12-15 (later): the paper, branch `ws/paper`

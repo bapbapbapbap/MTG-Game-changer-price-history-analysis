@@ -91,10 +91,10 @@ NAMES = {"base": "As registered", "oct_ref_cut": "October baseline cut to weeks 
 
 
 def t_robust():
-    L = ["| Run | Addition | p(< Δ) | Added then removed | Inside ±Δ | On the list | p(= 0) | p(< Δ) |", "|---|---|---|---|---|---|---|---|"]
+    L = ["| Run | Addition | p(< Δ) | Removal | Added then removed | Inside ±Δ | On the list | p(= 0) | p(< Δ) |", "|---|---|---|---|---|---|---|---|---|"]
     for k, v in RB["variants"].items():
         b, c, h = v.get("b"), v.get("c"), v.get("h6")
-        L.append(f"| {NAMES[k]} | " + (f"{pc(b['post_add']['beta'])} | {pv(b['post_add']['p_less_delta'])} | " if b else "— | — | ") +
+        L.append(f"| {NAMES[k]} | " + (f"{pc(b['post_add']['beta'])} | {pv(b['post_add']['p_less_delta'])} | {pc(b['post_rem']['beta'])} | " if b else "— | — | — | ") +
                  (f"{pc(c['net']['beta'])} | {'yes' if c['net']['tost_delta']['equivalent'] else 'no'} | " if c else "— | — | ") +
                  (f"{pc(h['listed']['beta'])} | {pv(h['listed']['p_two'])} | {pv(h['listed']['p_less_delta'])} |" if h else "— | — | — |"))
     return L
@@ -150,6 +150,7 @@ def prose():
         x = [q["beta"] for q in PL["short"]["rem"]["dates"] if q["date"].startswith(y) and "beta" in q]
         return pc(sum(x) / len(x))
 
+    rem24 = [q["beta"] for q in PL["short"]["rem"]["dates"] if q["date"].startswith("2024") and "beta" in q]
     pr = lambda p, d=2: f"p = {p:.{d}f}"
     co, mo = CF["model_c2"]["by_cohort"], [CF["model_c2"]["by_month"][f"listed_month{i}"] for i in range(22)]
     top = max(range(22), key=lambda i: mo[i]["beta"])
@@ -165,6 +166,7 @@ def prose():
     yr = {g: {y: v["mean"] for y, v in E6["placebo_by_date"][g]["by_year"].items()} for g in ("add", "h6")}
     re, fk, pe = E5["part2"]["real"], E5["part2"]["fake_dates"], E5["part2"]["permutation"]
     e3, rl, v6 = CF["model_b"]["E3_post_minus_lead"], C2["listed_x_rl"], RB["variants"]
+    assert v6["plain_regular"]["h6"]["listed"]["p_two"] < 0.05, "the added variation rejects H6a"
     vol, rr_rem = E2["volume"], RB["rr"]["rem"]["mbar"]
     assert vol["post_score_bootstrap"]["p"] < 0.001 and not any(v["reject"] for v in CF["H2_BH"].values())
     assert [k for k, v in v6.items() if v.get("h6") and v["h6"]["listed"]["p_less_delta"] >= 0.05] == ["every_printing", "plain_literal"]
@@ -231,7 +233,7 @@ def prose():
         ("precon history", ", ".join(("zero", "one", "two")[r["gc_ever"]["events"]] for r in E6["history"][:3]) + " and " + ("zero", "one", "two")[E6["history"][3]["gc_ever"]["events"]]),
         ("goldfish gap", f"{-100 * (math.exp(me['mean_log_pc_minus_gf']) - 1):.1f}% below"), ("slope", f"slope {me['slope']['beta']:.2f}"),
         ("slope 95%", "{:.2f} to {:.2f}".format(*me["slope"]["ci95_cr1"])),
-        ("Δ", f"Δ = {D}"), ("abstract, Δ", f"the average effect of being listed below {pc(D)[1:]}"), ("conclusion, Δ", f"place the average effect below {pc(D)[1:]}"), ("Δ up", pc(D)), ("Δ down", pc(-D)),
+        ("Δ", f"Δ = {D}"), ("abstract, Δ", f"{pc(D)} up and {pc(-D)} down"), ("conclusion, Δ", f"a null result for effects of {pc(D)} or more"), ("2Δ", f"at 2Δ, {pc(2 * D)}"), ("Δ up", pc(D)), ("Δ down", pc(-D)),
         ("H3 estimate", pc(B["post_add"]["beta"])), ("H3 90% upper", pc(B["post_add"]["ci90"][1])),
         ("H3 at half Δ", f"p = {CF['model_b']['H3_p_less']['half_delta']:.3f}"),
         ("removal", pc(B["post_rem"]["beta"])),
@@ -246,13 +248,18 @@ def prose():
         ("MDE removals, overlap", f"and {pc(E4['dependence']['rem']['exact_ar1']['mde'])} once the overlap"),
         ("MDE with overlap", f"raises these to {pc(E4['dependence']['add']['exact_ar1']['mde'])} and {pc(E4['dependence']['h6']['exact_ar1']['mde'])}"),
         ("H3 95% upper, 4.1", f"reach {pc(B['post_add']['ci95'][1])} for additions and {pc(C2['treat_x_listed']['ci95'][1])} for whole time"),
-        ("H6 90%", f"the 90% interval, {iv(C2['treat_x_listed']['ci90'])}, excludes zero"),
         ("H6 p, robustness run", f"this run {RB['variants']['base']['h6']['listed']['p_two']:.4f}"),
         ("H6, conclusion", f"the estimate is {pc(C2['treat_x_listed']['beta'])} (95% interval {iv(C2['treat_x_listed']['ci95'])})"),
         ("H6, abstract", f"stood {pc(C2['treat_x_listed']['beta'])[1:]} above their baseline relative to unlisted cards (95% interval {iv(C2['treat_x_listed']['ci95'])}, p = {C2['treat_x_listed']['p_two']:.3f})"),
         ("RL upper, 4.6", f"with an interval reaching {pc(rl['ci95'][1])}"),
-        ("H6 variations differing from zero", "differs from zero in {} variations".format(("no", "one", "two", "three", "four", "five", "six", "seven")[sum(1 for k, v in v6.items() if k != "base" and v.get("h6") and v["h6"]["listed"]["p_two"] < 0.05)])),
-        ("additions below Δ in every variation", "below Δ in all {} registered variations".format(sum(1 for v in v6.values() if v.get("b") and v["b"]["post_add"]["p_less_delta"] < 0.05))),
+        ("H6 variations differing from zero", "differs from zero in {} registered variations and in the added one".format(("no", "one", "two", "three", "four", "five", "six", "seven")[sum(1 for k, v in v6.items() if k not in ("base", "plain_regular") and v.get("h6") and v["h6"]["listed"]["p_two"] < 0.05)])),
+        ("H6 registered variations rejecting, 3.2", "and {} registered variations also reject zero".format(("no", "one", "two", "three", "four", "five", "six")[sum(1 for k, v in v6.items() if k not in ("base", "plain_regular") and v.get("h6") and v["h6"]["listed"]["p_two"] < 0.05)])),
+        ("additions below Δ in every variation", "below Δ in all {} variations, {} of them registered".format(sum(1 for v in v6.values() if v.get("b") and v["b"]["post_add"]["p_less_delta"] < 0.05), sum(1 for k, v in v6.items() if k != "plain_regular" and v.get("b") and v["b"]["post_add"]["p_less_delta"] < 0.05))),
+        ("removal range", "from {} to {} (Table A1)".format(pc(min(v["b"]["post_rem"]["beta"] for k, v in v6.items() if k != "plain_regular" and v.get("b"))), pc(max(v["b"]["post_rem"]["beta"] for k, v in v6.items() if k != "plain_regular" and v.get("b"))))),
+        ("removal at latest fake dates", f"for removals {pc(B['post_rem']['beta'] - sum(rem24) / len(rem24))} against the {pc(B['post_rem']['beta'])} measured"),
+        ("2Δ all passed", "p ≤ .002" if max(CF["model_b"]["H3_p_less"]["two_delta"], CF["model_c2"]["H6b_p_less"]["two_delta"], CF["model_c"]["H4b_TOST"]["two_delta"]["p_upper"], CF["model_c"]["H4b_TOST"]["two_delta"]["p_lower"]) <= 0.002 else "MISMATCH 2Δ"),
+        ("perm H6 in 3.2", f"p = {perm['h6']['segments']['RL']['p_perm_two']:.3f} in each market segment (Appendix A)"),
+        ("bootstrap H6 in 3.2", f"the bootstrap gives p = {C2['treat_x_listed']['p_two']:.3f}, the registered permutation check p = {perm['h6']['segments']['nonRL']['p_perm_two']:.3f}"),
         ("fake removals 2023", year("2023")), ("fake removals 2024", year("2024")),
         ("leads add p", f"p = {CF['model_a']['joint_leads']['add']['p']:.2f}"), ("leads rem p", f"p = {CF['model_a']['joint_leads']['rem']['p']:.2f}"),
         ("rem wk -8", pc(A["rem_k-8"]["beta"])), ("rem wk -7", pc(A["rem_k-7"]["beta"])),
