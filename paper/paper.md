@@ -8,7 +8,7 @@ December 2026 · ORCID [0009-0003-3482-9888](https://orcid.org/0009-0003-3482-98
 
 ## Abstract
 
-In February 2025, Wizards of the Coast began naming Magic: The Gathering cards Game Changers, a label the lower Commander brackets exclude or limit. In a study registered before any outcome was analyzed, I asked whether being listed changes a card's paper price. Listed cards were compared with randomly drawn unlisted cards, each against its own baseline, and the results were tested against a smallest effect of interest, Δ, of +25.4%: half the gap between what stores charge and what they pay. The method failed its registered check: reprints of comparison cards did not show the expected drop over six weeks (+3.5%, 95% interval −8.6% to +17.4%), so nothing shows that these prices would follow an effect near Δ. With that caveat, the effect of an addition (+4.9%), the net change for cards added then removed (−1.3%) and the difference over a card's whole time on the list (+10.6%, p = 0.051) were each smaller than Δ but not shown to be smaller than Δ/2 (about 12%), and none differed from zero. Effects below about 14% to 21% could not be told from zero. The largest estimate could not be attributed to the label: the same cards stood 8.5% above their baseline at fake dates before the list existed. Variation between kinds of card was neither shown nor ruled out.
+In February 2025, Wizards of the Coast began naming Magic: The Gathering cards Game Changers, a label the lower Commander brackets exclude or limit. In a study registered before any outcome was analyzed, I asked whether being listed changes a card's paper price. Listed cards were compared with randomly drawn unlisted cards, each against its own baseline, and the results were tested against a smallest effect of interest, Δ, of +25.4%: half the gap between what stores charge and what they pay. The method failed its registered check: reprints of comparison cards did not show the expected drop over six weeks (+3.5%, 95% interval −8.6% to +17.4%), so nothing shows that these prices would follow an effect near Δ. With that caveat, the effect of an addition (+4.9%), the net change for cards added then removed (−1.3%) and the difference over a card's whole time on the list (+10.6%, p = 0.051) were each smaller than Δ but not shown to be smaller than Δ/2 (about 12%), and none differed from zero. Effects below about 14% to 21%, or 41% for removals, could not be told from zero. The largest estimate could not be attributed to the label: the same cards stood 8.5% above their baseline at fake dates before the list existed. Variation between kinds of card was neither shown nor ruled out.
 
 ## 1. Question
 
@@ -51,7 +51,7 @@ H5, on sales volume, was made exploratory before the plan was frozen. Before the
 
 **Play outside Commander.** Some listed cards are also played in 60-card formats, where the list has no force, and demand from those formats could move their prices on its own. I measured it as the share of top-8 decks on MTGTop8 containing the card over the trailing four weeks, summed over six formats ("60-card play").
 
-**Other sources.** Scryfall supplied legality, Reserved List status, and reveal and release dates. PriceCharting supplied individual recorded sales.
+**Other sources.** Scryfall supplied legality, Reserved List status, and reveal and release dates. PriceCharting supplied individual recorded sales. eBay's research tool, saved by hand one page per card, supplied weekly counts of sales with all of a card's printings counted together; they enter only exploratory analyses.
 
 ### 2.4 Comparison cards
 
@@ -97,7 +97,7 @@ Two checks were registered in advance.
 
 ### 2.9 Departures from the plan
 
-Appendix D lists every departure from the plan and every step that was not in it, with what was known at the time, in the form recommended by Willroth and Atherton (2024). The one correction made after its own results were seen, to the matching of PriceCharting sales, is given in both versions in section 3.1. Analyses added after earlier results were known are labeled exploratory where they appear.
+Appendix D lists every departure from the plan and every step that was not in it, with what was known at the time, in the form recommended by Willroth and Atherton (2024). The one correction made after its own results were seen, to the matching of PriceCharting sales, is given in both versions in section 3.1. Analyses added after earlier results were known are labeled exploratory where they appear. The exploratory analyses that the plan named are in Appendix E, or in the section where they bear on a result.
 
 ## 3. Results
 
@@ -105,15 +105,21 @@ Appendix D lists every departure from the plan and every step that was not in it
 
 The positive control failed. Over the six weeks after the reveal of 20 reprints of 18 donor cards, the existing printings stood +3.5% relative to other donors (95% interval −8.6% to +17.4%), and the rule required an interval entirely below zero. As registered, every result below carries that flag.
 
-The interval excludes drops larger than 8.6%. An earlier study of reprints, on other data and over other windows, reports a drop of about 15% within days of the announcement (Mota 2026). Exploratory follow-ups did not settle why. Measured from the nine weeks before the reveal, the estimate is −2.3% (95% interval −6.2% to +1.7%); on each card's cheapest printing it is −0.6%; over the weeks more than 30 days after release it is −4.0% (95% interval −16.0% to +7.8%). None differs from zero.
+The interval excludes drops larger than 8.6%. An earlier study of reprints, on other data and over other windows, reports a drop of about 15% within days of the announcement (Mota 2026). Exploratory follow-ups did not settle why. Measured from the nine weeks before the reveal, the estimate is −2.3% (95% interval −6.2% to +1.7%); on each card's cheapest printing it is −0.6%; over the weeks more than 30 days after release it is −4.0% (95% interval −16.0% to +7.8%). None differs from zero. Sales did respond: eBay sales of the same cards stood +64.2% above their baseline in the six weeks after the reveal, relative to other donors (p < .001; exploratory). The reprints changed something in this market that the listed prices did not clearly show.
 
-The prices did follow a much larger change: the six cards unbanned straight onto the list stood +466% above their baseline (exploratory). Legality and the label arrived together, so this says nothing about the label.
+The prices did follow a much larger change: the six cards unbanned straight onto the list stood +466% above their baseline (exploratory). Legality and the label arrived together, so this says nothing about the label. On one day in February 2026, Biorhythm was unbanned onto the list and Lutri was unbanned without being listed; Biorhythm stood +163% above its baseline and Lutri +552%, one pair with no usable interval.
 
 MTGGoldfish prices are listed prices, not sales. On regular printings of listed cards, recorded sales on PriceCharting averaged 14.1% below the MTGGoldfish price in the same week, and within a printing a 10% move in the MTGGoldfish price went with a move of about 5% in sales (slope 0.50, 95% interval 0.29 to 0.71; exploratory). The matching of PriceCharting products to printings was corrected after these results were seen; the first version gave 13.2% and 0.60.
 
-So no check in the study shows that these prices would follow an effect near Δ. The bounds in section 3.2 mean what they say only if they would.
+So no check in the study shows that these prices would follow an effect near Δ. The bounds in section 3.3 mean what they say only if they would.
 
-### 3.2 The registered tests
+### 3.2 How precise the estimates are
+
+From the spread of the estimates at fake dates, the design could reliably detect an addition effect of +14.6% and an effect over whole time on the list of +13.9%, about 0.6 Δ. For removals it could detect only an effect of +41.1%, or 1.5 Δ.
+
+The fake dates overlap: their 22 to 26 estimates carry about as much information as 1.3 independent draws for additions, 2.4 for whole time on the list and 0.7 for removals (exploratory). Allowing for that raises the detectable effects to +20.7%, +16.9% and, for removals, +76.0%. For additions and whole time on the list, effects below about 14% to 21% could not be told from zero, and the six-week removal estimate in section 3.3 says little.
+
+### 3.3 The registered tests
 
 <!-- table:main -->
 | Question | Test | Estimate | 95% interval | p | Result | p at Δ/2 | Result at Δ/2 |
@@ -130,23 +136,17 @@ So no check in the study shows that these prices would follow an effect near Δ.
 
 *Table 1. Registered tests. Every result rests on the failed check in section 3.1: a bound that holds at a threshold means the effect is smaller than that threshold only if these prices would show an effect of that size. The bounds at Δ/2 were registered alongside those at Δ (section 2.7). Estimates are relative to donors and to each card's own baseline. P-values for bounds are one-sided; for H4b the larger of the two one-sided p-values. The models use 98,922 weekly prices for the short window, 62,544 for H4 and 174,180 for H6.*
 
-Each of the three bounds held at Δ, and none of the three estimates differed from zero. None of the three holds at Δ/2, about 12%, the lower threshold that section 2.7 reports because Δ probably overstates the trading cost of these cards. For additions over weeks 0 to 16, the upper limit of the 90% interval is +13.9%; for the 10 cards added and later removed, the 90% interval runs from −14.7% to +14.8%. All three bounds also hold at 2Δ, +57.2% (p ≤ .002).
+Each of the three bounds held at Δ, and none of the three estimates differed from zero. None of the three holds at Δ/2, about 12%, the lower threshold that section 2.7 reports because Δ probably overstates the trading cost of these cards. For additions over weeks 0 to 16, the upper limit of the 90% interval is +13.9%; for the 10 cards added and later removed, the 90% interval runs from −14.7% to +14.8%. By the registered reading, a net change within ±Δ supports a full reversal, which a restriction account predicts, over a lasting residue, which a signal of strength predicts; a reversal within ±Δ/2 was not shown. All three bounds also hold at 2Δ, +57.2% (p ≤ .002).
 
-Neither the joint test of the short-window effects (H1, p = 0.067) nor any of the 11 moderator terms (H2) was rejected, the latter after correction (smallest adjusted p = 0.378). Several moderator intervals are wide: over whole time on the list, the effect for Reserved List cards is +31.5% relative to other cards (95% interval −5.5% to +90.6%; Table A2). Variation between kinds of card was neither shown nor ruled out, although I had expected it before the freeze (section 2.2). My other expectation, no clear positive effect once the rest of the market was controlled for, is consistent with the bound on additions, within the limits of section 3.1.
+Neither the joint test of the short-window effects (H1, p = 0.067) nor any of the 11 moderator terms (H2) was rejected, the latter after correction (smallest adjusted p = 0.378). Several moderator intervals are wide: over whole time on the list, the effect for Reserved List cards is +31.5% relative to other cards (95% interval −5.5% to +90.6%; Table A2). Variation between kinds of card was neither shown nor ruled out, although I had expected it before the freeze (section 2.2). My other expectation, no clear positive effect once the rest of the market was controlled for, is consistent with the bound on additions, within the limits of section 3.1. The plan also read sales beside prices, since both rising together would point to a shift in demand: eBay sales of added cards stood +3.9% relative to donors (p = 0.67; exploratory), or +2.4% with sales of all Magic cards as the control (p = 0.78), so neither moved clearly.
 
-**Removals.** No threshold was registered for removals. Over weeks 0 to 5, removed cards stood −11.5% from their baseline relative to donors (95% interval −25.9% to +4.0%), but the weekly estimates already stood between −7.3% and −10.8% from seven weeks before the announcement (Figure 1), and section 3.3 shows that the design could detect only a large removal effect.
+**Removals.** No threshold was registered for removals. Over weeks 0 to 5, removed cards stood −11.5% from their baseline relative to donors (95% interval −25.9% to +4.0%), but the weekly estimates already stood between −7.3% and −10.8% from seven weeks before the announcement (Figure 1), and section 3.2 shows that the design could detect only a large removal effect. Followed past the next update (an exploratory path the plan named), the eight removed cards with later prices stood between −17.4% and −29.3% from their baseline relative to donors in each week from 8 to 51. Two checks planned after that path was seen (exploratory) leave it unexplained. It is unusual against randomly drawn donors (permutation p = 0.015). At 13 fake dates in 2023, six or seven of the same cards stood −29.4% on average over the same weeks, against −23.1% for the real removals; measured instead from the nine weeks before each date, the real decline, −19.6%, is reached at 3 of the 13. Neither check is a test of the label.
 
 ![Weekly price of added and removed cards relative to donors](figures/fig1_event_paths.png)
 
 *Figure 1. Weekly effects around announcements, with 95% intervals. The nine weeks before are not jointly different from zero for additions (p = 0.11) or removals (p = 0.33). Source: MTGGoldfish; author's estimates.*
 
 **Variations.** The bound on additions holds in every registered variation (Table A1). Under the looser of the two registered bounds on a departing trend, approximated after Rambachan and Roth (2023), a 95% interval around the change from the week before the announcement runs from −17.5% to +26.6%, which reaches above Δ. The bound on cards added and then removed fails in 3 variations, and the bound on whole time on the list in 2.
-
-### 3.3 How precise the estimates are
-
-From the spread of the estimates at fake dates, the design could reliably detect an addition effect of +14.6% and an effect over whole time on the list of +13.9%, about 0.6 Δ. For removals it could detect only an effect of +41.1%, or 1.5 Δ.
-
-The fake dates overlap: their 22 to 26 estimates carry about as much information as 1.3 independent draws for additions, 2.4 for whole time on the list and 0.7 for removals (exploratory). Allowing for that raises the detectable effects to +20.7%, +16.9% and, for removals, +76.0%. Effects below about 14% to 21% could not be told from zero, and the six-week removal estimate says little.
 
 ### 3.4 The least stable result
 
@@ -163,14 +163,14 @@ Each limit in section 3 names something that would settle it. None was available
 | Sales records by card and week | Whether listed prices follow sales, and an outcome measured in sales (section 3.1) | eBay forbids automated access without permission and its research tool has no export; TCGplayer forbids scraping and grants no new access to its data interface (section 2.3). PriceCharting records individual sales for only some printings and months, so it served as a check on MTGGoldfish, not as the outcome |
 | A price measure that shows a known shock near Δ | Whether a bound at Δ means anything (section 3.1) | The one registered shock, reprints of donor cards, showed no clear drop in these prices |
 | Spreads measured on the listed cards | Δ for the cards studied (section 2.7) | Δ was set on cards outside the study, so that setting it touched no study prices |
-| More list changes | Narrower intervals (section 3.3) | Four updates fall inside the data. The update of December 14, 2026 came after the data end; its changes could be tested under a plan registered before their later prices are seen |
+| More list changes | Narrower intervals (section 3.2) | Four updates fall inside the data. The update of December 14, 2026 came after the data end; its changes could be tested under a plan registered before their later prices are seen |
 | Cards listed by a rule other than Wizards' choice | Whether a difference comes from the label or from the cards' own pattern (section 3.4) | None exist: Wizards chose every listed card |
 
 *Table 2. What would answer the question, and why it was not used here.*
 
 ## 5. Conclusion
 
-Does being on the list change a card's paper price? This study does not settle it. The three registered estimates were each smaller than Δ (+25.4%) and none differed from zero, but the method failed its check against reprints, so nothing shows that these prices would follow an effect of that size, and none of the three bounds held at Δ/2. Effects below about 14% to 21% could not be told from zero, and the largest estimate, +10.6%, could not be attributed to the label.
+Does being on the list change a card's paper price? This study does not settle it. The three registered estimates were each smaller than Δ (+25.4%) and none differed from zero, but the method failed its check against reprints, so nothing shows that these prices would follow an effect of that size, and none of the three bounds held at Δ/2. For additions and whole time on the list, effects below about 14% to 21% could not be told from zero, and the largest estimate, +10.6%, could not be attributed to the label.
 
 ## Statements
 
@@ -305,7 +305,29 @@ After Willroth and Atherton (2024). The repository's log gives the full entry fo
 | Follow-ups to the positive control | 3.1 | December 13 | The control had failed. No result for listed cards | They cannot rescue the control |
 | Results set beside the fake dates | 3.4, B | December 14 | Both sets of numbers | The answer was in view. Reported as a limit of the registered tests, not as a test |
 | Detectable effects allowing for the overlap of fake dates | 3.3 | December 14 | All registered results | Raises the detectable effects; changes no test |
+| Removed cards weeks 8 to 51, against donors and at fake dates | 3.3 | December 15 | Every result, and the weekly path | Neither check is a test of the label |
 | Results without the two donors listed later | 2.4 | December 15 | Every result | Moves the estimate by less than 0.2 points |
 | Intervals for the difference from the fake dates | Table B1 | December 15 | A rough version, about −9% to +14% | The wider rule was chosen for the main result |
 
-*Table D2. Steps outside the plan. All are exploratory. The exploratory analyses that the plan named (the unbanned cards and the PriceCharting comparison) are in section 3.1.*
+*Table D2. Steps outside the plan. All are exploratory. The exploratory analyses that the plan named are in Appendix E.*
+
+## Appendix E. Exploratory analyses named in the plan
+
+The plan listed these analyses in advance as exploratory (item 25 and the former H5). None tests a hypothesis, and every one carries the flag of section 3.1. Each is reported here once; where one bears on a result, the section named gives it in context.
+
+<!-- table:register -->
+| Analysis named in the plan | Result | In the text |
+|---|---|---|
+| The launch, one-week window | +3.7% (p = 0.26); the nine weeks before also stood +3.7% | — |
+| Weekly paths past the registered windows | Additions: one card is left after week 16, between −4.2% and +0.3%. Removals: section 3.3 | 3.3 |
+| Cards unbanned onto the list; Lutri and Biorhythm | +466% (p = 0.009); Biorhythm +163%, Lutri +552% | 3.1 |
+| eBay sales at additions (formerly H5), and with sales of all Magic cards as the control | +3.9% (p = 0.67); +2.4% (p = 0.78). No card had approximate counts, so the planned check without them changes nothing | 3.3 |
+| eBay sales of the four cards banned in September 2024, as a benchmark | −6.7% (p = 0.72), too imprecise to compare with additions | — |
+| Serialized, judge-gift and masterpiece printings, from PriceCharting sales | Listing +21.7% (95% interval −5.3% to +79.1%, p = 0.15; 372 sales); with only listed cards, +4.5% (p = 0.68) | — |
+| Each card's cheapest tournament-legal printing | Whole time on the list +17.7% (95% interval +2.9% to +34.6%, p = 0.018), against +11.4% for all printings in the same model without moderators; additions +4.4%; removals −26.5% (p = 0.10) | — |
+| Listed cards reprinted where unlisted cards had the same pack odds | 4 listed cards; after the reveal relative to the nine weeks before, −1.0% (p = 0.83) | — |
+| Reprints by product type, two years before the launch and the 22 months after | Listed cards 41.9 reprints per 100 card-years before, 46.2 after (donor pool 17.7, 9.2). Commander decks 7.3 to 1.8; Masters sets 13.7 to 0.0 (donor pool 7.2 to 1.3) | — |
+| MTGGoldfish prices against PriceCharting sales | Section 3.1 | 3.1 |
+<!-- /table -->
+
+*Table E1. Exploratory analyses named in the plan. Percentages are relative to donors and to each card's own baseline; eBay counts are of all a card's printings together. p-values come from the same bootstrap as the registered tests, or for eBay counts from a wild score bootstrap.*

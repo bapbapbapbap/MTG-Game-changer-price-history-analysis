@@ -2,6 +2,14 @@
 
 Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude.ai project doc is an older snapshot.
 
+## 2026-12-24 (prereg conformance pass), branch `ws/paper-v2`
+- Checked against PREREG.md: the graded rebuild had dropped the exploratory analyses the plan says the paper reports (former
+  H5, item 25). They are back, legibly: in place where they bear on a claim (eBay sales after donor reprints and Lutri/Biorhythm
+  in 3.1; sales beside prices and the removal path past week 5 in 3.3), and once each in Appendix E (Table E1, built by the
+  checker). H4b's registered reading stated; 14%–21% scoped (removals about 41%); precision now 3.2, before the tests (PREREG 21).
+  DEVIATIONS 2026-12-24 (prereg conformance pass). Checker: 6 tables, 71 prose numbers, 0 problems. PDF rebuilt.
+- Next, the author's: read it and merge.
+
 ## 2026-12-24 (second clarity pass), branch `ws/paper-v2`
 - Table 1 gives each bound at Δ and at Δ/2: all three hold at Δ, none at Δ/2. Former 3.5 folded into 3.2; 2.9 cut to a
   pointer (two later-listed donors moved to 2.4); section 4 is Table 2 (what would help, what it settles, why it was

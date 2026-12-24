@@ -627,3 +627,18 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   repeating the abstract. Abstract 220 words; body about 3,400 words (tables excluded). `paper/check_numbers.py` builds
   the Δ/2 columns from `confirmatory_2026-12-14.json` and asserts that no bound holds at Δ/2: 5 tables, 62 prose
   numbers, 0 problems. `paper/SKELETON.md` updated first (C12b; C28–C31 with reasons; conclusion composition).
+- **Prereg conformance pass on the paper, no rule changed · 2026-12-24 (after a check of b9d462a against PREREG.md).**
+  Outcomes seen: every result. Nothing was rerun and no estimate was added; every new number is read from a committed
+  file in `results/phase_e/`. The check found that the graded rebuild (2026-12-24, final) had cut analyses the plan says
+  the paper reports: the volume model, "reported as exploratory" (PREREG 4, former H5), and the item 25 analyses,
+  "labelled as such in the paper" (PREREG 25); Table D2's caption said the plan named only two. Changes: (i) new Appendix
+  E, Table E1, built by `check_numbers.py`, gives every plan-named exploratory analysis once, with the section where it
+  bears on a result. (ii) In place where they bear on a claim: eBay sales after donor reprints, +64.2% (pc_e2, section
+  3.1); the Lutri/Biorhythm pair (PREREG 11, 3.1); sales read beside prices for additions, as PREREG 25 says (3.3); the
+  removal path past the next update (PREREG 25), with E5's two post hoc checks given both ways (3.3; Table D2 gains a
+  row). (iii) H4b's registered reading (PREREG 4) stated, with the Δ/2 result. (iv) The 14%–21% range scoped to additions
+  and whole time on the list, with removals at about 41%, in the abstract, 3.2 and the conclusion. (v) Precision moves
+  before the registered tests (3.2), as PREREG 21 says. (vi) Section 2.3 names eBay's research tool as the source of the
+  exploratory sales counts. Abstract 224 words; body about 3,400 words (tables excluded). `paper/check_numbers.py`: 6
+  tables, 71 prose numbers, 0 problems, with asserts on the removal path's card count and the fake-date mean.
+  `paper/SKELETON.md` updated first.

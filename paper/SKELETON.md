@@ -42,6 +42,32 @@ No claim was strengthened, no number changed, no rule changed. The weakest link 
 - **Conclusion** answers the question of C2 in four sentences: C7, C10–C12, C12b, C16, C22, C25. It no longer repeats the
   abstract.
 
+## Prereg conformance pass (2026-12-24, after a check of b9d462a against PREREG.md)
+
+No registered number or rule changed. The check found that the graded rebuild had cut what the plan says the paper
+reports: the former H5 volume model ("reported as exploratory", PREREG 4) and the item 25 analyses ("labelled as such in
+the paper"), with Table D2's caption saying the plan named only two. It also found the MDE range stated without its scope,
+H4's registered reading missing, and precision given after the tests although PREREG 21 says before. Each item now goes
+where it bears on a claim, and the rest once, in Appendix E.
+
+- **Order.** Precision (C20–C22) is now 3.2, before the registered tests (now 3.3), as PREREG 21 says.
+- **C9b (X, new).** eBay sales of the reprinted donor cards stood +64.2% after the reveal (p < .001), so the reprints
+  changed something the listed prices did not clearly show. Serves C16.
+- **C17b (X, new).** Biorhythm (unbanned onto the list) +163%, Lutri (unbanned, not listed) +552%, one pair, no usable
+  interval (PREREG 11, 25).
+- **C11b (R?, new).** The registered reading of H4b (PREREG 4): within ±Δ supports a full reversal (restriction) over a
+  lasting residue (signal of strength); a reversal within ±Δ/2 was not shown.
+- **C27b (X, new).** Sales read beside prices, as PREREG 25 says: eBay sales of added cards +3.9% (p = 0.67), +2.4% with
+  the all-Magic control (p = 0.78); neither moved clearly.
+- **C14b (X, new).** Removal path past the next update (PREREG 25, paths beyond H_dir): weeks 8–51 between −17.4% and
+  −29.3%. E5's two post hoc checks are given beside it, both ways: unusual against donors (permutation p = 0.015); the
+  same cards at 2023 fake dates −29.4% against −23.1% real, and from the lead weeks the real −19.6% is reached at 3 of 13.
+  Neither is a test of the label.
+- **C22 (scoped).** 14%–21% is for additions and whole time on the list; removals about 41% (abstract and conclusion).
+- **Appendix E (new).** Table E1, built by the checker: every plan-named exploratory analysis once, with the section where
+  it bears on a claim. Table D2's caption points to it; D2 gains the E5 removal checks.
+- **Section 2.3.** eBay's research tool named as the source of the exploratory sales counts.
+
 ## Grades
 
 | Grade | Meaning | How it is said |
@@ -186,10 +212,11 @@ Answers C2's question: not settled. C10–C12, C7 with C16, C12b, C22, C25 in fo
 | B | Table B1 (fake dates), its caption, and that the fake dates were registered only for C20 | C21, C24 |
 | C | Dropped cards and missing printings | C4 |
 | D | Departures (D1) and steps outside the plan (D2), updated to what remains in the paper | C3 |
+| E | Table E1: every exploratory analysis the plan named, once, with the section where it bears on a claim | PREREG 4 (H5), 25 |
 
 ## Cut
 
-The December 14, 2026 list changes as a subject (they fall after the data end; they appear only where they shape the sample). Former §4 (rival explanations, Table 3, trend scenarios, per-card trend, long removal window, slices), §5.3–5.6, §6.1,
+The December 14, 2026 list changes as a subject (they fall after the data end; they appear only where they shape the sample). Former §4 (rival explanations, Table 3, trend scenarios, per-card trend, slices; the long removal window returns only as C14b), §5.3–5.6, §6.1,
 Table 2 and the four readings, Appendix B.2 and B.3, Figure 2. Their results stay in `results/phase_e/`.
 
 ## Checker

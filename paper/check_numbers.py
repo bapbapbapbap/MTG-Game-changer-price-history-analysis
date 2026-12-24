@@ -145,7 +145,39 @@ def t_missing():
     return [f"*Listed cards and Lutri ({a[0]} printings of {a[1]} cards):* {a[2]}.", "", f"*Donors ({b[0]} printings of {b[1]} cards):* {b[2]}."]
 
 
-TABLES = {"moderators": t_moderators, "missing": t_missing, "main": t_main, "placebo": t_placebo, "robustness": t_robust}
+def t_register():
+    """Appendix E: every exploratory analysis the plan named (PREREG 19d, 25), once, with where it bears on a result."""
+    L = ["| Analysis named in the plan | Result | In the text |", "|---|---|---|"]
+    ls = EV["launch_short"]
+    L.append(f"| The launch, one-week window | {pc(ls['post']['beta'])} (p = {ls['post']['p_two']:.2f}); the nine weeks before also stood {pc(ls['lead']['beta'])} | — |")
+    ap = [v["beta"] for v in EV["add_path_from_confirmatory"]["terms"].values()]
+    assert all(v["clusters_with_term"] == 1 for v in EV["add_path_from_confirmatory"]["terms"].values())
+    L.append(f"| Weekly paths past the registered windows | Additions: one card is left after week 16, between {pc(min(ap))} and {pc(max(ap))}. Removals: section 3.3 | 3.3 |")
+    un, pr_ = EV["unban"]["post"], EV["pair"]
+    L.append(f"| Cards unbanned onto the list; Lutri and Biorhythm | {pc(un['beta'], 0)} (p = {un['p_two']:.3f}); Biorhythm {pc(pr_['Biorhythm']['post']['beta'], 0)}, Lutri {pc(pr_['Lutri, the Spellchaser']['post']['beta'], 0)} | 3.1 |")
+    v, mk, ex = VO["volume"]["terms"]["post_add"], VO["market_control"]["terms"]["post_add"], VO["volume_exact_only"]
+    assert ex["approx_cards_dropped"] == []
+    L.append(f"| eBay sales at additions (formerly H5), and with sales of all Magic cards as the control | {pc(v['beta'])} (p = {v['score_bootstrap']['p']:.2f}); {pc(mk['beta'])} (p = {mk['score_bootstrap']['p']:.2f}). No card had approximate counts, so the planned check without them changes nothing | 3.3 |")
+    bn = VO["ban_benchmark"]["terms"]["post_ban"]
+    L.append(f"| eBay sales of the four cards banned in September 2024, as a benchmark | {pc(bn['beta'])} (p = {bn['score_bootstrap']['p']:.2f}), too imprecise to compare with additions | — |")
+    o, og = PC["outlier"]["all"], PC["outlier"]["gc_only"]
+    L.append(f"| Serialized, judge-gift and masterpiece printings, from PriceCharting sales | Listing {pc(o['beta'])} (95% interval {iv(o['ci95'])}, p = {o['p_two']:.2f}; {o['sales']} sales); with only listed cards, {pc(og['beta'])} (p = {og['p_two']:.2f}) | — |")
+    ch = DS["cheapest"]
+    ca, cr, ch6, al6 = ch["short_window"]["cheapest"]["post_add"], ch["short_window"]["cheapest"]["post_rem"], ch["h6"]["cheapest"], ch["h6"]["all_printings"]
+    L.append(f"| Each card's cheapest tournament-legal printing | Whole time on the list {pc(ch6['beta'])} (95% interval {iv(ch6['ci95'])}, p = {ch6['p_two']:.3f}), against {pc(al6['beta'])} for all printings in the same model without moderators; additions {pc(ca['beta'])}; removals {pc(cr['beta'])} (p = {cr['p_two']:.2f}) | — |")
+    pm = RP["main"]
+    L.append(f"| Listed cards reprinted where unlisted cards had the same pack odds | {len(pm['treated_cards'])} listed cards; after the reveal relative to the nine weeks before, {pc(pm['post_minus_lead']['beta'])} (p = {pm['post_minus_lead']['p_two']:.2f}) | — |")
+    g, dn = DS["venue"]["groups"]["gc_ever"]["table"], DS["venue"]["groups"]["donor"]["table"]
+    r = lambda t, per, k: f"{t[per].get(k, {}).get('per_100_card_years', 0):.1f}"
+    L.append("| Reprints by product type, two years before the launch and the 22 months after | Listed cards " +
+             f"{r(g, 'before', '(all)')} reprints per 100 card-years before, {r(g, 'after', '(all)')} after (donor pool {r(dn, 'before', '(all)')}, {r(dn, 'after', '(all)')}). "
+             f"Commander decks {r(g, 'before', 'Commander precon')} to {r(g, 'after', 'Commander precon')}; Masters sets {r(g, 'before', 'Masters')} to {r(g, 'after', 'Masters')} "
+             f"(donor pool {r(dn, 'before', 'Masters')} to {r(dn, 'after', 'Masters')}) | — |")
+    L.append("| MTGGoldfish prices against PriceCharting sales | Section 3.1 | 3.1 |")
+    return L
+
+
+TABLES = {"moderators": t_moderators, "missing": t_missing, "main": t_main, "placebo": t_placebo, "robustness": t_robust, "register": t_register}
 
 
 BANNED = ["found one difference", "did stand higher", "gap survives", "baseline year", "four ways",
@@ -192,6 +224,13 @@ def prose():
     # 14% to 21%
     lo_mde = round(100 * (math.exp(min(add["mde"], h6p["mde"])) - 1))
     hi_mde = round(100 * (math.exp(max(dep["add"]["exact_ar1"]["mde"], dep["h6"]["exact_ar1"]["mde"])) - 1))
+    assert E2["volume"]["post_score_bootstrap"]["p"] < 0.001
+    rp = EV["rem_path_no_next_list_cut"]["terms"]
+    late_path = [rp[f"rem_k+{k}"]["beta"] for k in range(8, 52)]
+    late_cards = E5["part2"]["real"]["treated_late"]
+    assert all(rp[f"rem_k+{k}"]["clusters_with_term"] == len(late_cards) for k in range(8, 52))
+    fk = E5["part2"]["fake_dates"]["dates"]
+    assert sum(q["late"] for q in fk) / len(fk) < E5["part2"]["real"]["late"]["beta"], "fake-date mean lies below the real path"
     out = [
         # abstract and conclusion
         ("Δ", f"Δ, of {pc(D)}"), ("control", f"({pc(PCN['beta_pc'])}, 95% interval {iv(PCN['ci95'])})"),
@@ -262,6 +301,16 @@ def prose():
         ("fake-date cards", "{} to {} of the 58 do for whole time on the list, {} to {} of the 18 for additions, and {} to {} of the 9 for removals".format(
             *[g(q["treated"] for q in r["dates"] if "beta" in q) for r in (h6p, add, rem) for g in (min, max)])),
         ("removal, rule b", iv(E8["rem"]["b"]["ci95"])),
+        # prereg conformance pass (2026-12-24): plan-named exploratory analyses placed where they bear on a result
+        ("removal MDE, abstract", f"or {round(100 * (math.exp(rem['mde']) - 1))}% for removals, could not be told from zero"),
+        ("removal late, real", f"against {pc(E5['part2']['real']['late']['beta'])} for the real removals"),
+        ("reprint sales", f"stood {pc(E2['volume']['post']['beta'])} above their baseline in the six weeks after the reveal, relative to other donors (p < .001; exploratory)"),
+        ("pair", f"Biorhythm stood {pc(EV['pair']['Biorhythm']['post']['beta'], 0)} above its baseline and Lutri {pc(EV['pair']['Lutri, the Spellchaser']['post']['beta'], 0)}"),
+        ("volume with price", f"stood {pc(VO['volume']['terms']['post_add']['beta'])} relative to donors (p = {VO['volume']['terms']['post_add']['score_bootstrap']['p']:.2f}; exploratory), or {pc(VO['market_control']['terms']['post_add']['beta'])} with sales of all Magic cards as the control (p = {VO['market_control']['terms']['post_add']['score_bootstrap']['p']:.2f})"),
+        ("removal path", f"the {nums[len(late_cards)]} removed cards with later prices stood between {pc(max(late_path))} and {pc(min(late_path))} from their baseline relative to donors in each week from 8 to 51"),
+        ("removal perm", f"(permutation p = {E5['part2']['permutation']['late']['p_perm_two']:.3f})"),
+        ("removal fake", f"At {len(fk)} fake dates in 2023, {nums[min(q['treated_late'] for q in fk)]} or {nums[max(q['treated_late'] for q in fk)]} of the same cards stood {pc(sum(q['late'] for q in fk) / len(fk))} on average"),
+        ("removal from lead", f"the real decline, {pc(E5['part2']['real']['late_minus_lead']['beta'])}, is reached at {sum(q['late_minus_lead'] <= E5['part2']['real']['late_minus_lead']['beta'] for q in fk)} of the {len(fk)}"),
     ]
     return out
 
