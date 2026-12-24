@@ -544,3 +544,19 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   (Appendix D). By the same guidance the filed registration is not edited now that results are known; a test of the December 14
   prediction would need a registration of its own. Newly stated in the paper: the knowledge-log line (D1), the February window
   (42 weeks expected, 35 used), the two readings of "plain printings", and the simplified Rambachan and Roth bounds.
+- **Paper rewritten, no rule or number changed · 2026-12-24 · structure and claims.** Outcomes seen: every result to date. Nothing
+  was rerun. The author found the previous draft's argument incoherent, and a review agreed: it described estimates (window mean minus
+  baseline-year mean, relative to donors) with words that claim timing ("gained while listed", "came second"), it gave three
+  incompatible causal accounts (selection on strength, selection on price history, the list as "a reading of the market"), and its
+  title and discussion rested on the post hoc fake-date comparison (E4). New structure, set by the author: the question (does being on
+  the list affect a card's price), what was tested, the registered results, where these tests could have missed an effect, and what it
+  would take to find out. Changes: (i) title now "Commander's Game Changers List and Card Prices: A preregistered test"; the PDF is
+  renamed to match. (ii) The fake-date comparison moves to Appendix B.1 and is used only in section 4.4, as a limit of the registered
+  tests; E7 moves to Appendix B.2. (iii) The coincidence argument, "a reading of the market", the closing challenge and the
+  December 14 prediction are cut; section 5 names a registered test of the December 14 additions as the next step. (iv) Newly
+  stated from committed results: the H6 90% interval (+1.7% to +20.3%), the robustness run's H6 p (0.0504), the minimum detectable
+  effects with the fake dates' overlap allowed for (E4: +20.7% additions, +16.9% whole time on the list, +76.0% removals), the
+  looser Rambachan-Roth bound beside "all 15 variations", and the count of H6 variations that differ from zero. (v) New sentence,
+  the author's statement of 2026-12-24: the study had no funding and no data were bought. (vi) The expectation lines after H2 and H3
+  are dropped; the registration states the hypotheses. `paper/check_numbers.py` updated to the new text: 6 tables, 133 prose
+  numbers, 0 problems.

@@ -1,16 +1,18 @@
-# The List Came Second
+# Commander's Game Changers List and Card Prices
 
-**Card prices before and after Commander's Game Changers list**
+**A preregistered test**
 
-Jacob Hadjiyanis, December 2026 · [Read the paper (PDF)](paper/The-List-Came-Second-Hadjiyanis-2026.pdf) · [Preregistration](https://osf.io/2mucp)
+Jacob Hadjiyanis, December 2026 · [Read the paper (PDF)](paper/Game-Changers-and-Card-Prices-Hadjiyanis-2026.pdf) · [Preregistration](https://osf.io/2mucp)
 
-This repository holds the plan, code and estimates behind the paper. The paper asks what being put on, or taken off, the
-Commander *Game Changers* list does to the paper price of a Magic: The Gathering card.
+This repository holds the plan, code and estimates behind the paper. The paper asks whether being on the Commander
+*Game Changers* list affects the paper price of a Magic: The Gathering card.
 
-- **Registered tests.** They did not show that the list moved prices, and they put the average rise below about 25%. The registered
+- **Registered tests.** None showed that the list moves prices, and they placed the average effect below about 25%. The registered
   positive control failed, so every result comes from a method that did not pass its own validation.
-- **Exploratory comparison, made after those results.** The listed cards had gained about as much on unlisted cards before the list
-  existed as they did while they were on it.
+- **Where they could have missed an effect.** Effects smaller than about 14% to 21%, effects on what cards actually sell for,
+  effects of removal, opposing effects that cancel, and a pattern the listed cards already showed before the list existed, which
+  the design cannot separate from the label.
+- **What it would take.** Complete sales records, Commander play over time, and more changes to the list.
 
 ## 1. Where things are
 
@@ -85,12 +87,12 @@ python analysis/tests/test_estimate.py # the estimator against a brute-force ver
 | Section 2.7, Δ | `scrapers/reference_sample.py` |
 | Section 3.1 | `positive_control.py`, `pc_explore.py`, `pc_e2.py` |
 | Table 1, Figure 1, Table A2 | `confirm.py` |
-| Table 2, Figure 2 | `placebo_power.py`, `confirm.py`, `e4.py`, `e8.py` |
-| Section 3.3, by year and first year | `e6.py`, `e9.py` |
-| Table 3 | `e7.py` |
-| Section 3.5 | `e5.py`, `e25_events.py` |
+| Sections 4.1 and 4.4, Table B1, Figure 2 | `placebo_power.py`, `confirm.py`, `e4.py`, `e8.py` |
+| Appendix B.1, by year and first year | `e6.py`, `e9.py` |
+| Table B2 | `e7.py` |
+| Section 4.2 | `e5.py`, `e25_events.py` |
 | Table A1 and the bounds in Appendix A | `robustness.py` |
-| Appendix B | `e25_*.py`, `e6.py` |
+| Appendix B.3 | `e25_*.py`, `e6.py` |
 | Appendix C | `confirm.py`, `prereg/coverage/` |
 | Appendix D | `prereg/DEVIATIONS.md` |
 

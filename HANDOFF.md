@@ -2,6 +2,16 @@
 
 Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude.ai project doc is an older snapshot.
 
+## 2026-12-24: paper rewritten, branch `ws/paper-v2`
+- **New structure, set by the author:** question → what was tested → registered results → where the tests could have missed an
+  effect (section 4) → what it would take (section 5). Title: *Commander's Game Changers List and Card Prices: A preregistered test*
+  (PDF `paper/Game-Changers-and-Card-Prices-Hadjiyanis-2026.pdf`, built with headless Chrome from `paper.md` + `paper.css`).
+- The fake-date comparison (E4, E8, E9) and E7 are in Appendix B and serve only section 4.4, as a limit. No thesis rests on them.
+  Never describe an estimate with timing words (gained, rose, climbed, came second): each is a window mean minus a baseline-year
+  mean, relative to donors.
+- No number or rule changed (DEVIATIONS 2026-12-24). `python paper/check_numbers.py`: 0 problems.
+- Next, the author's: read it, merge, then register a test of the December 14 additions before anyone looks at their later prices.
+
 ## 2026-12-15 (later): the paper, branch `ws/paper`
 - **Paper:** `paper/paper.md` (complete, for the author's signature; PDF beside it). `python paper/check_numbers.py`
   checks its tables and prose numbers against `results/phase_e/`; `--write` rebuilds the tables. `paper/make_figures.py` draws

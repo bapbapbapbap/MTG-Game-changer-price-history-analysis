@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite the paper. To cite the code, cite this repository."
-title: "Code and estimates for The List Came Second: Card prices before and after Commander's Game Changers list"
+title: "Code and estimates for Commander's Game Changers List and Card Prices: A preregistered test"
 type: software
 authors:
   - family-names: Hadjiyanis
@@ -14,7 +14,7 @@ identifiers:
     description: Preregistration
 preferred-citation:
   type: unpublished
-  title: "The List Came Second: Card prices before and after Commander's Game Changers list"
+  title: "Commander's Game Changers List and Card Prices: A preregistered test"
   authors:
     - family-names: Hadjiyanis
       given-names: Jacob
