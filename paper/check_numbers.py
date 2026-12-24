@@ -167,6 +167,8 @@ def prose():
     re, fk, pe = E5["part2"]["real"], E5["part2"]["fake_dates"], E5["part2"]["permutation"]
     e3, rl, v6 = CF["model_b"]["E3_post_minus_lead"], C2["listed_x_rl"], RB["variants"]
     assert v6["plain_regular"]["h6"]["listed"]["p_two"] < 0.05, "the added variation rejects H6a"
+    _mo = [CF["model_c2"]["by_month"][f"listed_month{i}"]["beta"] for i in range(22)]
+    assert min(_mo) > 0 and CF["model_c2"]["by_cohort"]["listed_launch"]["beta"] > 0 and CF["model_c2"]["by_cohort"]["listed_apr25"]["beta"] > 0, "4.5: the slices point the same way"
     vol, rr_rem = E2["volume"], RB["rr"]["rem"]["mbar"]
     assert vol["post_score_bootstrap"]["p"] < 0.001 and not any(v["reject"] for v in CF["H2_BH"].values())
     assert [k for k, v in v6.items() if v.get("h6") and v["h6"]["listed"]["p_less_delta"] >= 0.05] == ["every_printing", "plain_literal"]
@@ -274,7 +276,8 @@ def prose():
         ("Table 3 pooled", f"{pc(v6['pooled_segment']['h6']['listed']['beta'])} with one pooled segment"),
         ("Table 3 play60", f"{pc(v6['play60_dropped']['h6']['listed']['beta'])} without it"),
         ("Table 3 price", "{} per doubling ({} to {})".format(pc(math.log(2) * C2["listed_x_preprice"]["beta"]), *[pc(math.log(2) * x) for x in C2["listed_x_preprice"]["ci95"]])),
-        ("Table 3 reprint", f"{pc(rp['beta'])} (p = {rp['p_two']:.2f})"),
+        ("Table 3 reprint", f"{pc(v6['every_printing']['h6']['listed']['beta'])} when every new printing counts as a reprint"),
+        ("4.1 reprint", f"raises the estimate to {pc(v6['every_printing']['h6']['listed']['beta'])} instead of lowering it"),
         ("H1 in 3.2", f"(H1, p = {CF['model_b']['H1']['p']:.3f})"),
         ("rows b", f"{CF['model_b']['n']:,}"), ("rows c", f"{CF['model_c']['n']:,}"), ("rows c2", f"{CF['model_c2']['n']:,}"),
     ]

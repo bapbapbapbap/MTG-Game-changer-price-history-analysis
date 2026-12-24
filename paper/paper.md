@@ -181,14 +181,14 @@ The registered tests found one difference: over their whole time on the list, li
 | Movement of the whole market | Week effects estimated from donors in the same segment; one pooled segment instead | +13.9% with one pooled segment | Set aside |
 | Demand from 60-card formats | The 60-card play control; the model without it | +9.8% without it | Does not explain the gap |
 | Price level | Donors drawn within price strata; a moderator for the price before | −3.0% per doubling (−9.5% to +3.0%) | Does not explain the gap at the sizes the design can see |
-| The timing of reprints | Reprint weeks removed for every card; reprints in which listed and unlisted cards had identical odds | −1.0% (p = 0.83) | Does not explain the gap |
-| The cards' own trend before the list | The same cards at fake dates before the list existed | +8.5% at fake dates; the real estimate minus that mean, +1.9% (95% interval −12.1% to +18.2%) | Not set aside, and large enough to explain all of it |
+| The timing of reprints | Reprint weeks removed for every card; every new printing treated as a reprint instead | +17.9% when every new printing counts as a reprint | Does not explain the gap |
+| The cards' own trend before the list | The same cards at fake dates before the list existed | +8.5% at fake dates; the real estimate minus that mean, +1.9% (95% interval −12.1% to +18.2%) | Not set aside; close to the whole gap, and the difference cannot be told from zero |
 
 *Table 3. Rival explanations of the gap over whole time on the list. The first two rows are the design itself; the others draw on registered variations, registered moderators and exploratory checks.*
 
 ### 4.1 What the design and the controls set aside
 
-Lasting differences between cards drop out because each printing is compared only with itself (section 2.6), and the week effects remove whatever donors in the same segment did that week. Pooling the segments moves the estimate to +13.9%, not toward zero. Dropping the 60-card play control leaves +9.8%, so demand from other formats does not carry the gap. The price before the event does not change the effect (Table A2). Reprint weeks are removed for listed cards and donors alike, and the four listed cards reprinted with the same odds as unlisted cards moved no differently after the reveal (Appendix B.3).
+Lasting differences between cards drop out because each printing is compared only with itself (section 2.6), and the week effects remove whatever donors in the same segment did that week. Pooling the segments moves the estimate to +13.9%, not toward zero. Dropping the 60-card play control leaves +9.8%, so demand from other formats does not carry the gap. No change in the effect with the price before the event was detected (Table A2). Reprint weeks are removed for listed cards and donors alike, and counting every new printing as a reprint raises the estimate to +17.9% instead of lowering it (Table A1).
 
 ### 4.2 Reprint decisions are not set aside
 
@@ -202,7 +202,7 @@ So the estimates contain the label together with whatever part of that pattern w
 
 Two attempts to adjust for the trend do not settle it. Giving each card its own earlier trend puts whole time on the list at +3.9% (p = 0.39), but that adjustment was not run at fake dates. A related adjustment for each card's earlier growth was, and it failed: at fake dates, where there was no list, it removed almost none of the gap (Appendix B.2).
 
-The trend does not threaten the null result. Set against the fake-date means, the real estimates are still smaller than Δ (p = 0.007 for additions and p = 0.004 for whole time on the list; Appendix B.1). That comparison was planned with both sets of numbers in view, so it supports the registered result and does not replace it.
+The trend does not overturn the null result. Set against the fake-date means, the real estimates are still smaller than Δ (p = 0.007 for additions and p = 0.004 for whole time on the list; Appendix B.1). That comparison was planned with both sets of numbers in view, so it supports the registered result and does not replace it.
 
 ### 4.4 Removals
 
@@ -217,7 +217,7 @@ Read together with the gap over whole time on the list and with H4, this fits a 
 
 ### 4.5 What the slices add
 
-Several exploratory cuts of the data point the same way as the gap: each card's cheapest printing, at +17.7% (p = 0.018); serialized, judge-gift and masterpiece printings, at +21.7% (p = 0.15); the launch and April cohorts; and the estimates by month since listing (Appendix A, B.3). They are not independent evidence. They share cards with the main estimate, and none was run at fake dates, so each carries the trend in section 4.3. Among the more than twenty exploratory estimates in this paper, one or two with p below .05 is what chance alone would give.
+Several cuts of the data, some reported under the registration and some exploratory, point the same way as the gap: each card's cheapest printing, at +17.7% (p = 0.018); serialized, judge-gift and masterpiece printings, at +21.7% (p = 0.15); the launch and April cohorts; and the estimates by month since listing (Appendix A, B.3). They are not independent evidence. They share cards with the main estimate, and none was run at fake dates, so each carries the trend in section 4.3. That they agree in sign is what one shared trend would also produce.
 
 ## 5. Where the tests could have missed an effect
 
@@ -237,7 +237,7 @@ The registration named one check on this: whether eBay sales moved with price, s
 
 The label could lower demand among players in the lower brackets and raise it among players who take it as a mark of strength. A price records only the sum, and a sum near zero cannot be told apart from no change at all.
 
-The registration used H4 to tell these apart: a label that only restricts play predicts that a card's price returns to where it was once the card leaves the list, and a label read as a mark of strength predicts that part of the change stays. Prices after removal came back to within ±Δ of where they were before addition, so no lasting change as large as Δ appeared. A restriction that lowered demand would have lowered prices while cards were listed; the gap in section 4 goes the other way, though it cannot be credited to the label.
+The registration used H4 to tell these apart: a label that only restricts play predicts that a card's price returns to where it was once the card leaves the list, and a label read as a mark of strength predicts that part of the change stays. After removal, prices stood within ±Δ of the weeks before addition, so no lasting change as large as Δ appeared. A restriction that lowered demand would have lowered prices while cards were listed; the gap in section 4 goes the other way, though it cannot be credited to the label.
 
 ### 5.4 Particular cards
 

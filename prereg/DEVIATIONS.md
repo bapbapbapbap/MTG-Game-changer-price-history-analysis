@@ -581,3 +581,9 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   slices read as one non-independent set (4.5) → limits (5), including the registered joint reading of eBay volume and price
   (5.2) and the registered reading of H4 (5.3) → what it would take (6). Abstract cut to 250 words. Six checker entries added for
   numbers newly repeated in prose. `paper/check_numbers.py`: 6 tables, 144 prose numbers, 0 problems.
+- **Sanity-check fixes to the rebuilt paper · 2026-12-24.** Wording only; no number changed. Table 3's reprint row now cites the
+  every-printing variation (+17.9%), not the identical-odds result, which concerns a different question; 4.5's chance sentence
+  removed (the paper has more p < .05 results than chance would give); "does not threaten" → "does not overturn"; "came back"
+  → "stood within" (no timing words); Table 3 no longer says the trend explains "all" of the gap; 4.1's price-level claim
+  scoped to "not detected"; 4.5 no longer calls registered estimates exploratory. Checker: 145 prose numbers, 0 problems, with
+  a guard that the months and cohorts cited in 4.5 stay positive.
