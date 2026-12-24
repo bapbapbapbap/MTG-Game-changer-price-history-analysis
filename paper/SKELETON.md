@@ -4,6 +4,26 @@ Every claim the paper makes is written out below in the words the paper uses, wi
 The paper is composed from these sentences; it adds connecting text and nothing that claims more. Numbers tie to
 `results/phase_e/` through `paper/check_numbers.py`.
 
+## Clarity pass (2026-12-24, after the graded rebuild)
+
+No claim was strengthened and no number changed. The text now follows this skeleton with these changes:
+
+- **Order.** Former 3.3 (what these prices can register, C16–C19) is merged into 3.1 after C7–C9, so the paper settles
+  whether the prices can show an effect before giving the tests. Former 3.4–3.6 are now 3.3–3.5.
+- **Wording.** "Register" means preregister only. For prices the text says show or follow (C16, C17, C19). The checker
+  bans the old phrasings. Table 1's "Supported" is now "Below +Δ" or "Within ±Δ", which says what held.
+- **C5b (D, new).** The Δ sample was out of study so that setting the threshold touched no study prices. These newer
+  printings are probably cheaper on the whole than the listed cards, and percentage spreads are usually wider on cheaper
+  cards. If both hold, Δ overstates the trading cost of the cards studied, so the Δ/2 tests are reported beside it.
+  Stated as a likely direction, not measured.
+- **Reasons in section 2.** Each design choice carries its reason in one clause: preregistration (prices were public and
+  partly seen), MTGGoldfish (sales are not released; moved here from C28), the weekly median, random donors, strata,
+  the lead window, stacking, card weights, the bootstrap, the out-of-study Δ sample, the positive control.
+- **C10–C12** are given by Table 1. The prose gives only what the table does not show: the 90% limits and the Δ/2 tests.
+- **The failed-control flag** is stated once in 3.1, in the caption of Table 1, in the abstract and in the conclusion,
+  where it had been repeated in most sections.
+- **C29b (D, new).** Spreads measured on the listed cards themselves would set Δ for the cards studied.
+
 ## Grades
 
 | Grade | Meaning | How it is said |

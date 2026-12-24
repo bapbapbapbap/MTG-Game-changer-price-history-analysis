@@ -2,6 +2,14 @@
 
 Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude.ai project doc is an older snapshot.
 
+## 2026-12-24 (clarity pass): one version, branch `ws/paper-v2`
+- Results now open with whether the prices can show an effect (control, unban, PriceCharting), then the tests. "Register"
+  means preregister only, and the checker enforces it. Section 2 gives each design choice's reason. Section 2.7 states that
+  Δ, from cheaper out-of-study cards, probably overstates the listed cards' trading cost. Table 1 says "Below +Δ" and
+  "Within ±Δ". DEVIATIONS 2026-12-24 (clarity pass). PDF rebuilt. Checker: 0 problems.
+- Next, the author's: read it and merge. Optional, on the laptop: read MTGGoldfish spreads for the listed cards on one day
+  (exploratory) to measure the Δ direction instead of stating it.
+
 ## 2026-12-24 (final): paper rebuilt from graded claims, branch `ws/paper-v2`
 - `paper/SKELETON.md` holds every claim in the paper's words with its grade. Edit a claim there first, then the text, then
   `check_numbers.py`. The checker fails on banned phrases ("found one difference", "gap survives", "baseline year", ...).

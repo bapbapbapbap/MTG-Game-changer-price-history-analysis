@@ -61,13 +61,13 @@ def t_main():
     L.append("| Does the effect vary by card? | H2, 11 moderator terms | | | " +
              f"{pv(min(v['p_bh'] for v in CF['H2_BH'].values()))} (smallest adjusted) | None rejected |")
     a, r, l = B["post_add"], B["post_rem"], C2["treat_x_listed"]
-    L.append(f"| Addition, weeks 0–16 | H3, below +Δ | {pc(a['beta'])} | {iv(a['ci95'])} | {pv(CF['model_b']['H3_p_less']['delta'])} | Supported |")
+    L.append(f"| Addition, weeks 0–16 | H3, below +Δ | {pc(a['beta'])} | {iv(a['ci95'])} | {pv(CF['model_b']['H3_p_less']['delta'])} | Below +Δ |")
     L.append(f"| Removal, weeks 0–5 | Estimate only | {pc(r['beta'])} | {iv(r['ci95'])} | {pv(r['p_two'])} | |")
     L.append(f"| Added then removed, net | H4a, equals 0 | {pc(H4['beta'])} | {iv(H4['ci95'])} | {pv(H4['p_two'])} | Not rejected |")
     t = CF["model_c"]["H4b_TOST"]["delta"]
-    L.append(f"| | H4b, inside ±Δ | | {iv(H4['ci90'])} (90%) | {pv(max(t['p_upper'], t['p_lower']))} | Supported |")
+    L.append(f"| | H4b, inside ±Δ | | {iv(H4['ci90'])} (90%) | {pv(max(t['p_upper'], t['p_lower']))} | Within ±Δ |")
     L.append(f"| Whole time on the list | H6a, equals 0 | {pc(l['beta'])} | {iv(l['ci95'])} | {pv(l['p_two'])} | Not rejected |")
-    L.append(f"| | H6b, below +Δ | | | {pv(CF['model_c2']['H6b_p_less']['delta'])} | Supported |")
+    L.append(f"| | H6b, below +Δ | | | {pv(CF['model_c2']['H6b_p_less']['delta'])} | Below +Δ |")
     return L
 
 
@@ -142,7 +142,9 @@ TABLES = {"moderators": t_moderators, "missing": t_missing, "main": t_main, "pla
 
 
 BANNED = ["found one difference", "did stand higher", "gap survives", "baseline year", "four ways",
-          "rival explanation", "null result for effects"]
+          "rival explanation", "null result for effects",
+          # "register" means preregister only; for prices say show, follow or detect
+          "would register", "can register", "did register", "registered reprints", "register an effect", "register the label"]
 
 
 def prose():
@@ -201,15 +203,12 @@ def prose():
         ("follow-up late", f"{pc(fu[2]['beta'])} (95% interval {iv(fu[2]['ci95'])})"),
         # 3.2
         ("rows", f"{CF['model_b']['n']:,} weekly prices for the short window, {CF['model_c']['n']:,} for H4 and {CF['model_c2']['n']:,} for H6"),
-        ("H3", f"{pc(B['post_add']['beta'])} above their baseline relative to donors (95% interval {iv(B['post_add']['ci95'])})"),
         ("H3 90%", f"interval, {pc(B['post_add']['ci90'][1])}, is below Δ ({'p < .001' if CF['model_b']['H3_p_less']['delta'] < 0.001 else 'MISMATCH'})"),
         ("H3 Δ/2", pr(CF["model_b"]["H3_p_less"]["half_delta"], 3)),
-        ("H4", f"stood {pc(H4['beta'])} from the weeks before addition (95% interval {iv(H4['ci95'])})"),
-        ("H4 90%", f"The 90% interval, {iv(H4['ci90'])}, lies within ±Δ ({pr(max(tost['delta'].values() if False else [tost['delta']['p_upper'], tost['delta']['p_lower']]), 3)})"),
+        ("H4 90%", f"the 90% interval, {iv(H4['ci90'])}, lies within ±Δ ({pr(max(tost['delta'].values() if False else [tost['delta']['p_upper'], tost['delta']['p_lower']]), 3)})"),
         ("H4 Δ/2", f"not within ±Δ/2 ({pr(max(tost['half_delta']['p_upper'], tost['half_delta']['p_lower']), 3)})"),
-        ("H6", f"{pc(h6['beta'])} above their baseline relative to donors (95% interval {iv(h6['ci95'])}, p = {h6['p_two']:.3f})"),
         ("H6b", f"below Δ ({pr(CF['model_c2']['H6b_p_less']['delta'], 3)}) but not below Δ/2 ({pr(CF['model_c2']['H6b_p_less']['half_delta'])})"),
-        ("H1", f"(H1, p = {CF['model_b']['H1']['p']:.3f})"), ("H2 count", f"none of the {len(CF['H2_BH'])} moderator terms"),
+        ("H1", f"(H1, p = {CF['model_b']['H1']['p']:.3f})"), ("H2 count", f"any of the {len(CF['H2_BH'])} moderator terms"),
         ("2Δ", f"{pc(2 * D)} (p ≤ .002)"),
         ("removal", f"{pc(B['post_rem']['beta'])} from their baseline relative to donors (95% interval {iv(B['post_rem']['ci95'])})"),
         ("removal leads", f"between {pc(max(rem_lead))} and {pc(min(rem_lead))} from seven weeks before"),

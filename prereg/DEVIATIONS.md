@@ -603,3 +603,14 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   had said the correction affected only the outlier printings. (vi) AI statement: only the Table B1 intervals ran in Claude's
   workspace among the analyses still in the paper. Body about 3,600 words (was about 10,400). `paper/check_numbers.py`
   rewritten for the new text, with a phrase guard: 5 tables, 68 prose numbers, 0 problems.
+- **Clarity pass on the paper, no rule changed · 2026-12-24 (after the graded rebuild).** Outcomes seen: every result.
+  Nothing was rerun and no estimate was added. (i) "Register" kept for preregistration only; for prices the text says
+  show or follow, and `check_numbers.py` bans the old phrasings. (ii) The section on what these prices can show is merged
+  into 3.1, so the paper settles the instrument before the tests (3.3–3.6 become 3.3–3.5). (iii) Table 1's "Supported" →
+  "Below +Δ" / "Within ±Δ". (iv) Section 2 gives the reason for each design choice; the reason sales records were not
+  used moves from section 4 into 2.3. (v) Section 2.7 states the likely direction of the bias in Δ: the out-of-study
+  sample is probably cheaper than the listed cards and percentage spreads are usually wider on cheaper cards, so Δ may
+  overstate their trading cost. Not measured; the Δ/2 tests were already reported. Section 4 adds that spreads on the
+  listed cards would settle it. (vi) The failed-control flag is no longer repeated in every section, and Table 1's prose
+  no longer restates the table. Body about 3,800 words, as before. `paper/check_numbers.py`: 5 tables, 65 prose numbers,
+  0 problems (three entries dropped with the prose that restated Table 1, which the checker still checks).
