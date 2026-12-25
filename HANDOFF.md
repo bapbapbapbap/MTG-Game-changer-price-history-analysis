@@ -2,6 +2,14 @@
 
 Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude.ai project doc is an older snapshot.
 
+
+## 2026-12-24 (unreported steps restored), branch `ws/paper-v2`
+- Table D3 (checker-built) reports E3, E4 part 3, E6, E7 and E9, which their DEVIATIONS entries promised to report and the
+  graded rebuild had dropped; one paragraph says why they are not discussed. Abstract: removals 41% to 76%. AI statement
+  names E6 and E9. DEVIATIONS 2026-12-24 (unreported exploratory steps). Checker: 7 tables, 71 prose numbers, 0 problems.
+  PDF rebuilt.
+- Next, the author's: merge.
+
 ## 2026-12-24 (prereg conformance pass), branch `ws/paper-v2`
 - Checked against PREREG.md: the graded rebuild had dropped the exploratory analyses the plan says the paper reports (former
   H5, item 25). They are back, legibly: in place where they bear on a claim (eBay sales after donor reprints and Lutri/Biorhythm

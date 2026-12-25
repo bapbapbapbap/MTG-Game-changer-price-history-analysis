@@ -644,3 +644,13 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   `paper/SKELETON.md` updated first.
   Follow-up the same evening: Table E1's reprint row restores the disclosure that the run is `_v1`, with Lightning Bolt's
   MTGTop8 searches truncated (DEVIATIONS 2026-12-15); the abstract labels the fake-date comparison exploratory.
+- **Paper: unreported exploratory steps restored to Appendix D, no rule changed · 2026-12-24 (after the conformance pass).**
+  Outcomes seen: every result. Nothing was rerun. A cold sanity check of 4938de6 found five exploratory analyses whose
+  entries above promise "reported whatever it shows" in neither the text nor Table D2, although section 2.9 says Appendix D
+  lists every step outside the plan: E3, E4 part 3, E6, E7 and E9. They were cut with former section 4 in the graded rebuild
+  (above), and D2 was then trimmed to what remained in the text. (i) New Table D3, built by `check_numbers.py` from the
+  committed results, gives each step's result, with one paragraph saying why they are not discussed; E7's row states that
+  its own fake-date check failed (the growth term moved the H6 placebo mean only from +9.2% to +8.2%). (ii) The abstract's
+  removal detection range is now 41% to 76%, matching section 3.2. (iii) AI statement: E6 and E9, now reported, ran in
+  Claude's workspace (DEVIATIONS 2026-12-15 correction), beside the Table B1 intervals. `paper/SKELETON.md` updated first.
+  Checker: 7 tables, 71 prose numbers, 0 problems.

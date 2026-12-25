@@ -8,7 +8,7 @@ December 2026 · ORCID [0009-0003-3482-9888](https://orcid.org/0009-0003-3482-98
 
 ## Abstract
 
-In February 2025, Wizards of the Coast began naming Magic: The Gathering cards Game Changers, a label the lower Commander brackets exclude or limit. In a study registered before any outcome was analyzed, I asked whether being listed changes a card's paper price. Listed cards were compared with randomly drawn unlisted cards, each against its own baseline, and the results were tested against a smallest effect of interest, Δ, of +25.4%: half the gap between what stores charge and what they pay. The method failed its registered check: reprints of comparison cards did not show the expected drop over six weeks (+3.5%, 95% interval −8.6% to +17.4%), so nothing shows that these prices would follow an effect near Δ. With that caveat, the effect of an addition (+4.9%), the net change for cards added then removed (−1.3%) and the difference over a card's whole time on the list (+10.6%, p = 0.051) were each smaller than Δ but not shown to be smaller than Δ/2 (about 12%), and none differed from zero. Effects below about 14% to 21%, or 41% for removals, could not be told from zero. The largest estimate could not be attributed to the label: the same cards stood 8.5% above their baseline at fake dates before the list existed (exploratory). Variation between kinds of card was neither shown nor ruled out.
+In February 2025, Wizards of the Coast began naming Magic: The Gathering cards Game Changers, a label the lower Commander brackets exclude or limit. In a study registered before any outcome was analyzed, I asked whether being listed changes a card's paper price. Listed cards were compared with randomly drawn unlisted cards, each against its own baseline, and the results were tested against a smallest effect of interest, Δ, of +25.4%: half the gap between what stores charge and what they pay. The method failed its registered check: reprints of comparison cards did not show the expected drop over six weeks (+3.5%, 95% interval −8.6% to +17.4%), so nothing shows that these prices would follow an effect near Δ. With that caveat, the effect of an addition (+4.9%), the net change for cards added then removed (−1.3%) and the difference over a card's whole time on the list (+10.6%, p = 0.051) were each smaller than Δ but not shown to be smaller than Δ/2 (about 12%), and none differed from zero. Effects below about 14% to 21%, or 41% to 76% for removals, could not be told from zero. The largest estimate could not be attributed to the label: the same cards stood 8.5% above their baseline at fake dates before the list existed (exploratory). Variation between kinds of card was neither shown nor ruled out.
 
 ## 1. Question
 
@@ -176,7 +176,7 @@ Does being on the list change a card's paper price? This study does not settle i
 
 **Data and code.** The registration, code, file hashes, coverage tables and all estimates are at https://github.com/bapbapbapbap/MTG-Game-changer-price-history-analysis. The price data belong to their sources and are not redistributed.
 
-**AI assistance.** Claude (Anthropic) helped design the study, wrote the code and drafted the text under my direction. I collected the data, ran every analysis of price and sales data on my own computer, and am responsible for the content. One later exploratory calculation uses only the committed estimates, and Claude ran it in its own workspace: the intervals in Table B1.
+**AI assistance.** Claude (Anthropic) helped design the study, wrote the code and drafted the text under my direction. I collected the data, ran every analysis of price and sales data on my own computer, and am responsible for the content. Three later exploratory calculations use only committed estimates or card metadata, and Claude ran them in its own workspace: the intervals in Table B1, and the reprint counts, fake-date estimates by year and first-year comparison in Table D3.
 
 **Funding.** The study had no funding, and no data were bought.
 
@@ -310,6 +310,20 @@ After Willroth and Atherton (2024). The repository's log gives the full entry fo
 | Intervals for the difference from the fake dates | Table B1 | December 15 | A rough version, about −9% to +14% | The wider rule was chosen for the main result |
 
 *Table D2. Steps outside the plan. All are exploratory. The exploratory analyses that the plan named are in Appendix E.*
+
+Five more steps outside the plan were run and are not discussed in the text (Table D3). Most were run to explain the estimate for whole time on the list while an earlier draft treated it as a difference the registered tests had found. The registered test does not reject zero (section 3.4), so when the text was rebuilt on December 24 the discussion they served was cut. None changes a result.
+
+<!-- table:cut -->
+| Step not in the plan | Planned | Result |
+|---|---|---|
+| Estimates measured from the nine weeks before each update | December 13 | Additions +4.3% (95% interval −2.4% to +11.3%), removals −6.7% (−17.0% to +4.3%) |
+| Whole time on the list with a linear price trend for each listed card | December 14 | +3.9% (95% interval −4.7% to +13.1%), against +10.6% without the trends |
+| Reprints in Commander decks over time, and fake-date estimates by year | December 15 | Listed cards: 9 such reprints in the 22 months before the launch, 2 in the 22 after (p = 0.13). Fake-date estimates were higher in the later year: additions +3.3% in 2023, +10.2% in 2024; whole time on the list +6.8% in 2022, +10.3% in 2023 |
+| Donors whose prices had been growing as fast before the event | December 15 | Additions +4.6% adjusted for earlier growth and +1.2% matched on it, against +6.9% without; whole time on the list +6.8% and +6.7%, against +12.1% for the same 51 cards. At fake dates the adjustment moved the average only from +9.2% to +8.2%, so it did not remove what it was meant to |
+| First year on the list against the fake dates | December 15 | +9.7%, against +8.5% at the fake dates; no interval |
+<!-- /table -->
+
+*Table D3. Steps outside the plan not discussed in the text. All are exploratory, each was planned in the repository before its code ran, and all carry the flag of section 3.1. Percentages are relative to donors and to each card's own baseline.*
 
 ## Appendix E. Exploratory analyses named in the plan
 

@@ -211,7 +211,7 @@ Answers C2's question: not settled. C10–C12, C7 with C16, C12b, C22, C25 in fo
 | A | Table A1 (variations), Rambachan–Roth intervals (95%, around the change from week −1), Table A2 (moderators), cohorts | C15, C23, C26 |
 | B | Table B1 (fake dates), its caption, and that the fake dates were registered only for C20 | C21, C24 |
 | C | Dropped cards and missing printings | C4 |
-| D | Departures (D1) and steps outside the plan (D2), updated to what remains in the paper | C3 |
+| D | Departures (D1), steps outside the plan used in the text (D2), and steps outside the plan run but not discussed (D3, results only, with why they were cut) | C3 |
 | E | Table E1: every exploratory analysis the plan named, once, with the section where it bears on a claim | PREREG 4 (H5), 25 |
 
 ## Cut

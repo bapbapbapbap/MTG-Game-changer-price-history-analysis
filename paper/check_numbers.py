@@ -145,6 +145,37 @@ def t_missing():
     return [f"*Listed cards and Lutri ({a[0]} printings of {a[1]} cards):* {a[2]}.", "", f"*Donors ({b[0]} printings of {b[1]} cards):* {b[2]}."]
 
 
+def t_cut():
+    """Appendix D, Table D3: steps outside the plan that were run but are not discussed in the text (DEVIATIONS E3, E4 part 3, E6, E7, E9)."""
+    e3, tr = CF["model_b"]["E3_post_minus_lead"], E4["trend"]
+    t6, f6 = E6["test"], E6["placebo_by_date"]
+    fa, fh = f6["add"]["by_year"], f6["h6"]["by_year"]
+    ya, yh = sorted(fa), sorted(fh)
+    assert len(ya) == len(yh) == 2 and fa[ya[1]]["mean"] > fa[ya[0]]["mean"] and fh[yh[1]]["mean"] > fh[yh[0]]["mean"], "D3: fake-date estimates higher in the later year"
+    a7, h7 = E7["add"], E7["h6"]
+    fk = {s: [q for q in E7[s]["fake"]["dates"] if q.get("a") is not None] for s in ("add", "h6")}
+    mean = lambda s, k: sum(q[k] for q in fk[s]) / len(fk[s])
+    assert abs(mean("add", "b")) > 0.5 * abs(mean("add", "a")) and abs(mean("h6", "b")) > 0.5 * abs(mean("h6", "a")), "D3: growth term left the fake-date means mostly in place"
+    assert h7["a"]["clusters_with_term"] == h7["b"]["clusters_with_term"] == h7["c"]["clusters_with_term"]
+    rows = [
+        ("Estimates measured from the nine weeks before each update", "December 13",
+         f"Additions {pc(e3['add']['beta'])} (95% interval {iv(e3['add']['ci95'])}), removals {pc(e3['rem']['beta'])} ({iv(e3['rem']['ci95'])})"),
+        ("Whole time on the list with a linear price trend for each listed card", "December 14",
+         f"{pc(tr['with_trends']['beta'])} (95% interval {iv(tr['with_trends']['ci95'])}), against {pc(tr['without_trends_beta'])} without the trends"),
+        ("Reprints in Commander decks over time, and fake-date estimates by year", "December 15",
+         f"Listed cards: {t6['listed_before']} such reprints in the 22 months before the launch, {t6['listed_after']} in the 22 after (p = {t6['p_binom_two']:.2f}). "
+         f"Fake-date estimates were higher in the later year: additions {pc(fa[ya[0]]['mean'])} in {ya[0]}, {pc(fa[ya[1]]['mean'])} in {ya[1]}; "
+         f"whole time on the list {pc(fh[yh[0]]['mean'])} in {yh[0]}, {pc(fh[yh[1]]['mean'])} in {yh[1]}"),
+        ("Donors whose prices had been growing as fast before the event", "December 15",
+         f"Additions {pc(a7['b']['beta'])} adjusted for earlier growth and {pc(a7['c']['beta'])} matched on it, against {pc(a7['a']['beta'])} without; "
+         f"whole time on the list {pc(h7['b']['beta'])} and {pc(h7['c']['beta'])}, against {pc(h7['a']['beta'])} for the same {h7['a']['clusters_with_term']} cards. "
+         f"At fake dates the adjustment moved the average only from {pc(mean('h6', 'a'))} to {pc(mean('h6', 'b'))}, so it did not remove what it was meant to"),
+        ("First year on the list against the fake dates", "December 15",
+         f"{pc(E9['first_year_weighted'])}, against {pc(E9['fake_mean'])} at the fake dates; no interval"),
+    ]
+    return ["| Step not in the plan | Planned | Result |", "|---|---|---|"] + [f"| {a} | {b} | {c} |" for a, b, c in rows]
+
+
 def t_register():
     """Appendix E: every exploratory analysis the plan named (PREREG 19d, 25), once, with where it bears on a result."""
     L = ["| Analysis named in the plan | Result | In the text |", "|---|---|---|"]
@@ -177,7 +208,7 @@ def t_register():
     return L
 
 
-TABLES = {"moderators": t_moderators, "missing": t_missing, "main": t_main, "placebo": t_placebo, "robustness": t_robust, "register": t_register}
+TABLES = {"moderators": t_moderators, "missing": t_missing, "main": t_main, "placebo": t_placebo, "robustness": t_robust, "register": t_register, "cut": t_cut}
 
 
 BANNED = ["found one difference", "did stand higher", "gap survives", "baseline year", "four ways",
@@ -302,7 +333,7 @@ def prose():
             *[g(q["treated"] for q in r["dates"] if "beta" in q) for r in (h6p, add, rem) for g in (min, max)])),
         ("removal, rule b", iv(E8["rem"]["b"]["ci95"])),
         # prereg conformance pass (2026-12-24): plan-named exploratory analyses placed where they bear on a result
-        ("removal MDE, abstract", f"or {round(100 * (math.exp(rem['mde']) - 1))}% for removals, could not be told from zero"),
+        ("removal MDE, abstract", f"or {round(100 * (math.exp(rem['mde']) - 1))}% to {round(100 * (math.exp(dep['rem']['exact_ar1']['mde']) - 1))}% for removals, could not be told from zero"),
         ("removal late, real", f"against {pc(E5['part2']['real']['late']['beta'])} for the real removals"),
         ("reprint sales", f"stood {pc(E2['volume']['post']['beta'])} above their baseline in the six weeks after the reveal, relative to other donors (p < .001; exploratory)"),
         ("pair", f"Biorhythm stood {pc(EV['pair']['Biorhythm']['post']['beta'], 0)} above its baseline and Lutri {pc(EV['pair']['Lutri, the Spellchaser']['post']['beta'], 0)}"),
