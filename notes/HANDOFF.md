@@ -9,7 +9,7 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
 - Cleanup (`ws/cleanup`): working notes moved to `notes/`; README opens with the answer and links; `llms.txt` added (gist with
   every registered number, for language models); README and `CITATION.cff` point to the preprint; `CLAUDE.md` stays at the top
   because PREREG.md cites it; merged branches
-  `ws/paper`, `ws/paper-v2`, `ws/phase-e` deleted (every commit is in `main`). `paper/` untouched, so the PDF still matches the
+  `ws/paper`, `ws/paper-v2`, `ws/phase-e` can be deleted in the browser (every commit is in `main`; the cloud proxy refused). `paper/` untouched, so the PDF still matches the
   submission. README section 4A rerun on a fresh copy: checker 0 problems, tests pass, figures byte-identical.
 - Still to do, the author's: once moderation accepts, add the preprint DOI to https://osf.io/2mucp (Resources, Papers) and to
   README and `CITATION.cff`. Optional: tag a release and archive it on Zenodo.
