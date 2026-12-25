@@ -2,6 +2,65 @@
 
 Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude.ai project doc is an older snapshot.
 
+
+## 2026-12-24 (unreported steps restored), branch `ws/paper-v2`
+- Table D3 (checker-built) reports E3, E4 part 3, E6, E7 and E9, which their DEVIATIONS entries promised to report and the
+  graded rebuild had dropped; one paragraph says why they are not discussed. Abstract: removals 41% to 76%. AI statement
+  names E6 and E9. DEVIATIONS 2026-12-24 (unreported exploratory steps). Checker: 7 tables, 71 prose numbers, 0 problems.
+  PDF rebuilt.
+- Second sweep, same evening: Table D3 now eight rows (E1 split, reprint weekly path, E5 leave-one-out added);
+  new Table A3, every monthly H6 estimate with its interval (PREREG 19c2, 22). Checker: 8 tables, 0 problems. PDF rebuilt.
+- Next, the author's: merge.
+
+## 2026-12-24 (prereg conformance pass), branch `ws/paper-v2`
+- Checked against PREREG.md: the graded rebuild had dropped the exploratory analyses the plan says the paper reports (former
+  H5, item 25). They are back, legibly: in place where they bear on a claim (eBay sales after donor reprints and Lutri/Biorhythm
+  in 3.1; sales beside prices and the removal path past week 5 in 3.3), and once each in Appendix E (Table E1, built by the
+  checker). H4b's registered reading stated; 14%–21% scoped (removals about 41%); precision now 3.2, before the tests (PREREG 21).
+  DEVIATIONS 2026-12-24 (prereg conformance pass). Checker: 6 tables, 71 prose numbers, 0 problems. PDF rebuilt.
+- Next, the author's: read it and merge.
+
+## 2026-12-24 (second clarity pass), branch `ws/paper-v2`
+- Table 1 gives each bound at Δ and at Δ/2: all three hold at Δ, none at Δ/2. Former 3.5 folded into 3.2; 2.9 cut to a
+  pointer (two later-listed donors moved to 2.4); section 4 is Table 2 (what would help, what it settles, why it was
+  not available); the conclusion answers the question instead of repeating the abstract. DEVIATIONS 2026-12-24 (second
+  clarity pass). Checker: 62 prose numbers, 0 problems, with an assert that no bound holds at Δ/2.
+- **PDF build** (headless Chrome, reproduces the earlier layout): from `paper/`, `pandoc paper.md -f
+  markdown-yaml_metadata_block-smart-implicit_figures -t html5 -s --columns=100000 --metadata pagetitle="..." --css
+  paper.css --embed-resources -o _b.html`, then `google-chrome --headless --no-pdf-header-footer --print-to-pdf=<pdf>
+  _b.html`. Without `--columns=100000` pandoc fixes narrow column widths on wide tables.
+- Next, the author's: read it and merge.
+
+## 2026-12-24 (clarity pass): one version, branch `ws/paper-v2`
+- Results now open with whether the prices can show an effect (control, unban, PriceCharting), then the tests. "Register"
+  means preregister only, and the checker enforces it. Section 2 gives each design choice's reason. Section 2.7 states that
+  Δ, from cheaper out-of-study cards, probably overstates the listed cards' trading cost. Table 1 says "Below +Δ" and
+  "Within ±Δ". DEVIATIONS 2026-12-24 (clarity pass). PDF rebuilt. Checker: 0 problems.
+- Next, the author's: read it and merge. Optional, on the laptop: read MTGGoldfish spreads for the listed cards on one day
+  (exploratory) to measure the Δ direction instead of stating it.
+
+## 2026-12-24 (final): paper rebuilt from graded claims, branch `ws/paper-v2`
+- `paper/SKELETON.md` holds every claim in the paper's words with its grade. Edit a claim there first, then the text, then
+  `check_numbers.py`. The checker fails on banned phrases ("found one difference", "gap survives", "baseline year", ...).
+- The paper says six things: the positive control failed; the three registered estimates are below Δ and none differs from
+  zero; nothing shows these prices would register an effect near Δ; effects below about 14%–21% are out of reach; the H6
+  estimate is the least stable and could not be attributed to the label; H2 neither shown nor ruled out. DEVIATIONS 2026-12-24 (final).
+- Next, the author's: read it and merge.
+
+## 2026-12-24: paper rewritten, branch `ws/paper-v2`
+- **New structure, set by the author:** question → what was tested → registered results → where the tests could have missed an
+  effect (section 4) → what it would take (section 5). Title: *Commander's Game Changers List and Card Prices: A preregistered test*
+  (PDF `paper/Game-Changers-and-Card-Prices-Hadjiyanis-2026.pdf`, built with headless Chrome from `paper.md` + `paper.css`).
+- The fake-date comparison (E4, E8, E9) and E7 are in Appendix B and serve only section 4.4, as a limit. No thesis rests on them.
+  Never describe an estimate with timing words (gained, rose, climbed, came second): each is a window mean minus a baseline-year
+  mean, relative to donors.
+- No number or rule changed (DEVIATIONS 2026-12-24). `python paper/check_numbers.py`: 0 problems.
+- **Later the same day, after an adversarial review:** results are read against Δ (Lakens et al. 2018). The null is "smaller than
+  Δ", never "no effect": H6's registered permutation check rejects zero. New sections 4.8 and 4.9. DEVIATIONS 2026-12-24 (later).
+- **Rebuilt from `paper/SKELETON.md`:** section 4 is now the rival explanations of the H6 gap (Table 3); only the cards' own
+  trend is left standing. Edit the skeleton first if a claim changes, then the text, then `check_numbers.py`.
+- Next, the author's: read it, merge, then register a test of the December 14 additions before anyone looks at their later prices.
+
 ## 2026-12-15 (later): the paper, branch `ws/paper`
 - **Paper:** `paper/paper.md` (complete, for the author's signature; PDF beside it). `python paper/check_numbers.py`
   checks its tables and prose numbers against `results/phase_e/`; `--write` rebuilds the tables. `paper/make_figures.py` draws

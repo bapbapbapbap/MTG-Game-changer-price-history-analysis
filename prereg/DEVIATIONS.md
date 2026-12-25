@@ -544,3 +544,120 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   (Appendix D). By the same guidance the filed registration is not edited now that results are known; a test of the December 14
   prediction would need a registration of its own. Newly stated in the paper: the knowledge-log line (D1), the February window
   (42 weeks expected, 35 used), the two readings of "plain printings", and the simplified Rambachan and Roth bounds.
+- **Paper rewritten, no rule or number changed · 2026-12-24 · structure and claims.** Outcomes seen: every result to date. Nothing
+  was rerun. The author found the previous draft's argument incoherent, and a review agreed: it described estimates (window mean minus
+  baseline-year mean, relative to donors) with words that claim timing ("gained while listed", "came second"), it gave three
+  incompatible causal accounts (selection on strength, selection on price history, the list as "a reading of the market"), and its
+  title and discussion rested on the post hoc fake-date comparison (E4). New structure, set by the author: the question (does being on
+  the list affect a card's price), what was tested, the registered results, where these tests could have missed an effect, and what it
+  would take to find out. Changes: (i) title now "Commander's Game Changers List and Card Prices: A preregistered test"; the PDF is
+  renamed to match. (ii) The fake-date comparison moves to Appendix B.1 and is used only in section 4.4, as a limit of the registered
+  tests; E7 moves to Appendix B.2. (iii) The coincidence argument, "a reading of the market", the closing challenge and the
+  December 14 prediction are cut; section 5 names a registered test of the December 14 additions as the next step. (iv) Newly
+  stated from committed results: the H6 90% interval (+1.7% to +20.3%), the robustness run's H6 p (0.0504), the minimum detectable
+  effects with the fake dates' overlap allowed for (E4: +20.7% additions, +16.9% whole time on the list, +76.0% removals), the
+  looser Rambachan-Roth bound beside "all 15 variations", and the count of H6 variations that differ from zero. (v) New sentence,
+  the author's statement of 2026-12-24: the study had no funding and no data were bought. (vi) The expectation lines after H2 and H3
+  are dropped; the registration states the hypotheses. `paper/check_numbers.py` updated to the new text: 6 tables, 133 prose
+  numbers, 0 problems.
+- **Paper claims restated against Δ, no rule changed · 2026-12-24 (later) · after an adversarial review.** Outcomes seen: every
+  result to date. Nothing was rerun. The review found that "None of the registered tests showed that the list moves prices" held
+  only for the registered hypothesis tests in the primary specification: the registered placebo-permutation check (item 24)
+  rejects zero for H6 (p = 0.021 in each segment) and five registered variations do. Changes: (i) results are read in the four
+  ways of Lakens, Scheel & Isager (2018) against the registered Δ; the null claim is now "smaller than Δ", with H6 read as a
+  difference smaller than Δ, not as no difference; (ii) Δ's provenance (76 printings skipped, newer cards, one day) stated, as
+  item 20 required; (iii) 2Δ reported, as items 20 and 24 required; (iv) Table A1 gains the removal estimate; the regular-frames
+  run is no longer called registered; (v) section 4.4 applies the latest-fake-date case to removals (−8.9%, arithmetic on
+  committed estimates) and says its cases are not exhaustive; (vi) new sections 4.8 (the three estimates read together, not
+  checked at fake dates; no analysis added) and 4.9 (effects through reprints lie outside every window); (vii) the author's
+  registered expectation is restated; (viii) the eBay reprint count is qualified, the Mota comparison completed, "two years"
+  corrected to 22 months. `paper/check_numbers.py`: 6 tables, 139 prose numbers, 0 problems.
+- **Paper rebuilt as an argument from a skeleton, no rule changed · 2026-12-24 (latest).** Outcomes seen: every result. Nothing
+  was rerun. `paper/SKELETON.md` gives each section's claim and the committed result behind it; the paper is written from it.
+  New order: validation (3.1, now tying the unban result to it, scoped) → registered tests read against Δ (3.2, Table 2) → H2
+  bounded (3.3) → firmness (3.4) → section 4, rival explanations of the H6 gap (Table 3: fixed differences, market, 60-card
+  play, price level, reprint timing, the cards' own trend), with the real-minus-fake comparison brought in from B.1, the per-card
+  trend marked as not run at fake dates beside B.2's failed check, removals and the three estimates read together (4.4), and the
+  slices read as one non-independent set (4.5) → limits (5), including the registered joint reading of eBay volume and price
+  (5.2) and the registered reading of H4 (5.3) → what it would take (6). Abstract cut to 250 words. Six checker entries added for
+  numbers newly repeated in prose. `paper/check_numbers.py`: 6 tables, 144 prose numbers, 0 problems.
+- **Sanity-check fixes to the rebuilt paper · 2026-12-24.** Wording only; no number changed. Table 3's reprint row now cites the
+  every-printing variation (+17.9%), not the identical-odds result, which concerns a different question; 4.5's chance sentence
+  removed (the paper has more p < .05 results than chance would give); "does not threaten" → "does not overturn"; "came back"
+  → "stood within" (no timing words); Table 3 no longer says the trend explains "all" of the gap; 4.1's price-level claim
+  scoped to "not detected"; 4.5 no longer calls registered estimates exploratory. Checker: 145 prose numbers, 0 problems, with
+  a guard that the months and cohorts cited in 4.5 stay positive.
+- **Paper rebuilt from graded claims, no rule changed · 2026-12-24 (final).** Outcomes seen: every result. Nothing was rerun.
+  A cold review found that the paper treated the H6 gap as found ("the registered tests found one difference") although H6a
+  was not rejected by the registered bootstrap (item 22), and that section 4 was built to explain that gap. `paper/SKELETON.md`
+  now writes out each of 31 claims in the paper's words, graded by what carries it (registered test; registered verdict with
+  an unsettled meaning; design fact; exploratory; unanswered). Changes: (i) "different from zero" means the registered
+  bootstrap only; the permutation check and the variations are reported as robustness. H6 is a null result under the
+  registered rule. (ii) The four readings (Lakens et al. 2018) and Table 2 are dropped: the two registered tests are stated
+  directly. (iii) New section 3.3: nothing shows that these prices would register an effect near Δ, so the bounds hold only if
+  they would. (iv) Cut: former section 4 (rival explanations, Table 3, trend scenarios, per-card trend, long removal window,
+  slices), sections 5.3–5.6 and 6.1, Appendix B.2 and B.3, Figure 2, and the December 14 changes as a subject (they appear only
+  where they shape the sample). Their results stay in `results/phase_e/`. (v) Corrected: whole time on the list is estimated
+  in 10 registered variations, of which 5 reject zero (a review draft had said 12); the PriceCharting matching correction
+  changed the sales comparison (first version 13.2% and slope 0.60, now 14.1% and 0.50), which the paper now states, where it
+  had said the correction affected only the outlier printings. (vi) AI statement: only the Table B1 intervals ran in Claude's
+  workspace among the analyses still in the paper. Body about 3,600 words (was about 10,400). `paper/check_numbers.py`
+  rewritten for the new text, with a phrase guard: 5 tables, 68 prose numbers, 0 problems.
+- **Clarity pass on the paper, no rule changed · 2026-12-24 (after the graded rebuild).** Outcomes seen: every result.
+  Nothing was rerun and no estimate was added. (i) "Register" kept for preregistration only; for prices the text says
+  show or follow, and `check_numbers.py` bans the old phrasings. (ii) The section on what these prices can show is merged
+  into 3.1, so the paper settles the instrument before the tests (3.3–3.6 become 3.3–3.5). (iii) Table 1's "Supported" →
+  "Below +Δ" / "Within ±Δ". (iv) Section 2 gives the reason for each design choice; the reason sales records were not
+  used moves from section 4 into 2.3. (v) Section 2.7 states the likely direction of the bias in Δ: the out-of-study
+  sample is probably cheaper than the listed cards and percentage spreads are usually wider on cheaper cards, so Δ may
+  overstate their trading cost. Not measured; the Δ/2 tests were already reported. Section 4 adds that spreads on the
+  listed cards would settle it. (vi) The failed-control flag is no longer repeated in every section, and Table 1's prose
+  no longer restates the table. Body about 3,800 words, as before. `paper/check_numbers.py`: 5 tables, 65 prose numbers,
+  0 problems (three entries dropped with the prose that restated Table 1, which the checker still checks).
+- **Second clarity pass on the paper, no rule changed · 2026-12-24 (after a read of 9dd4e1b).** Outcomes seen: every
+  result. Nothing was rerun and no estimate was added. A read found Table 1 the weakest part: its Result column showed
+  the bounds at Δ as passes, while section 3.1 says no check shows these prices would follow an effect near Δ and
+  section 2.7 says Δ probably favors passing. (i) Table 1 now gives each bound at Δ and at Δ/2 (both registered, PREREG
+  20 and 23): all three hold at Δ and none at Δ/2. Its caption says once what a bound is worth under the failed control.
+  The abstract and conclusion say that none was shown smaller than Δ/2. (ii) Former section 3.5 (the registered
+  expectations) is folded into 3.2, removing a second statement of the H2 result. (iii) Section 2.9 points to Appendix D
+  and names only the correction made after its own results; the two donors listed on December 14 move to section 2.4.
+  (iv) Section 4 is now Table 2: what would answer the question, what it would settle, and why it was not available,
+  each reason a fact already in the paper or the plan. (v) The conclusion answers the question of section 1 instead of
+  repeating the abstract. Abstract 220 words; body about 3,400 words (tables excluded). `paper/check_numbers.py` builds
+  the Δ/2 columns from `confirmatory_2026-12-14.json` and asserts that no bound holds at Δ/2: 5 tables, 62 prose
+  numbers, 0 problems. `paper/SKELETON.md` updated first (C12b; C28–C31 with reasons; conclusion composition).
+- **Prereg conformance pass on the paper, no rule changed · 2026-12-24 (after a check of b9d462a against PREREG.md).**
+  Outcomes seen: every result. Nothing was rerun and no estimate was added; every new number is read from a committed
+  file in `results/phase_e/`. The check found that the graded rebuild (2026-12-24, final) had cut analyses the plan says
+  the paper reports: the volume model, "reported as exploratory" (PREREG 4, former H5), and the item 25 analyses,
+  "labelled as such in the paper" (PREREG 25); Table D2's caption said the plan named only two. Changes: (i) new Appendix
+  E, Table E1, built by `check_numbers.py`, gives every plan-named exploratory analysis once, with the section where it
+  bears on a result. (ii) In place where they bear on a claim: eBay sales after donor reprints, +64.2% (pc_e2, section
+  3.1); the Lutri/Biorhythm pair (PREREG 11, 3.1); sales read beside prices for additions, as PREREG 25 says (3.3); the
+  removal path past the next update (PREREG 25), with E5's two post hoc checks given both ways (3.3; Table D2 gains a
+  row). (iii) H4b's registered reading (PREREG 4) stated, with the Δ/2 result. (iv) The 14%–21% range scoped to additions
+  and whole time on the list, with removals at about 41%, in the abstract, 3.2 and the conclusion. (v) Precision moves
+  before the registered tests (3.2), as PREREG 21 says. (vi) Section 2.3 names eBay's research tool as the source of the
+  exploratory sales counts. Abstract 224 words; body about 3,400 words (tables excluded). `paper/check_numbers.py`: 6
+  tables, 71 prose numbers, 0 problems, with asserts on the removal path's card count and the fake-date mean.
+  `paper/SKELETON.md` updated first.
+  Follow-up the same evening: Table E1's reprint row restores the disclosure that the run is `_v1`, with Lightning Bolt's
+  MTGTop8 searches truncated (DEVIATIONS 2026-12-15); the abstract labels the fake-date comparison exploratory.
+- **Paper: unreported exploratory steps restored to Appendix D, no rule changed · 2026-12-24 (after the conformance pass).**
+  Outcomes seen: every result. Nothing was rerun. A cold sanity check of 4938de6 found five exploratory analyses whose
+  entries above promise "reported whatever it shows" in neither the text nor Table D2, although section 2.9 says Appendix D
+  lists every step outside the plan: E3, E4 part 3, E6, E7 and E9. They were cut with former section 4 in the graded rebuild
+  (above), and D2 was then trimmed to what remained in the text. (i) New Table D3, built by `check_numbers.py` from the
+  committed results, gives each step's result, with one paragraph saying why they are not discussed; E7's row states that
+  its own fake-date check failed (the growth term moved the H6 placebo mean only from +9.2% to +8.2%). (ii) The abstract's
+  removal detection range is now 41% to 76%, matching section 3.2. (iii) AI statement: E6 and E9, now reported, ran in
+  Claude's workspace (DEVIATIONS 2026-12-15 correction), beside the Table B1 intervals. `paper/SKELETON.md` updated first.
+  Checker: 7 tables, 71 prose numbers, 0 problems.
+  Follow-up the same evening, after a second sanity check that swept every exploratory entry: three more promised results
+  were missing and are added to Table D3 (now eight rows): E1's split of the positive control by dating (fallback-dated
+  and The List / MB2 printings against the rest; difference p = 0.59), the reprint control's weekly path (E1 part 2 and
+  E2 part 1a; no week differs from zero), and E5 part 1 (removals leaving out one card at a time, −7.3% to −15.7%). The
+  paragraph before the table now says some served the H6 discussion and the others add detail to checks the text reports
+  more briefly. New Table A3 gives every month-since-listing estimate for H6 with its interval, as PREREG 19c2 and 22 require
+  (the text had given three months without intervals). Checker: 8 tables, 71 prose numbers, 0 problems.
