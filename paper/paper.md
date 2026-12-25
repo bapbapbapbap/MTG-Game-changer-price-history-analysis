@@ -209,7 +209,7 @@ The bound on additions holds in every variation of the model that tests it (Tabl
 
 The estimate for whole time on the list differs from zero in five registered variations and in the added one, is not shown to be below Δ in two (every new printing treated as a reprint, +17.9%, p = 0.108; plain printings under the strict definition, +15.9%, p = 0.080), and is +6.3% when printings are unweighted and +6.9% without the launch cards. The registered permutation check gives p = 0.021 in each market segment for this estimate, and finds nothing unusual for additions, removals, or cards added and then removed.
 
-By date of listing, the estimate is +13.6% for the 40 launch cards (95% interval +1.1% to +27.3%) and +7.7% for the 17 added in April 2025 (−8.3% to +26.9%). The one card added in February 2026 allows no usable interval. The launch figure includes whatever the bracket system did. By month since listing, the estimate goes from +5.5% in the first month to a peak of +20.4% in the fourteenth and +7.1% in the twenty-second. Fewer cards are left in the later months (58 at the start, 26 at the end), so part of that path may be a change in which cards are counted.
+By date of listing, the estimate is +13.6% for the 40 launch cards (95% interval +1.1% to +27.3%) and +7.7% for the 17 added in April 2025 (−8.3% to +26.9%). The one card added in February 2026 allows no usable interval. The launch figure includes whatever the bracket system did. By month since listing, the estimate goes from +5.5% in the first month to a peak of +20.4% in the fourteenth and +7.1% in the twenty-second. Fewer cards are left in the later months (58 at the start, 26 at the end), so part of that path may be a change in which cards are counted. Table A3 gives every month.
 
 The bound on cards added and then removed fails in three variations: two that keep only six of the ten cards, and one that follows removed cards for longer.
 
@@ -256,6 +256,24 @@ The registered bounds on a departing trend (Rambachan and Roth 2023) are approxi
 <!-- /table -->
 
 *Table A2. How the effect varies by card (H2). Each estimate is the difference in the effect for a doubling of the price before the event, for foil printings over others, for Reserved List cards over others, or for one more percentage point of 60-card play, summed over formats. The adjusted p-values correct for all 11 tests. No Reserved List card was removed, so removals have no such term. The removed cards were hardly played in 60-card formats, which is why that term is so imprecise.*
+
+<!-- table:months -->
+| Month | Estimate | 95% interval | Cards | Month | Estimate | 95% interval | Cards |
+|---|---|---|---|---|---|---|---|
+| 1 | +5.5% | −0.9% to +12.4% | 58 | 12 | +13.9% | −1.2% to +31.5% | 39 |
+| 2 | +10.0% | +2.3% to +18.2% | 56 | 13 | +16.7% | +1.0% to +35.2% | 39 |
+| 3 | +10.0% | +1.7% to +19.1% | 54 | 14 | +20.4% | +3.8% to +39.8% | 38 |
+| 4 | +8.9% | −0.2% to +19.0% | 54 | 15 | +18.0% | +1.7% to +36.9% | 38 |
+| 5 | +7.1% | −3.0% to +18.4% | 48 | 16 | +18.4% | +2.3% to +37.2% | 37 |
+| 6 | +8.9% | −2.8% to +21.7% | 48 | 17 | +16.5% | +0.7% to +34.9% | 37 |
+| 7 | +10.0% | −1.8% to +23.4% | 41 | 18 | +14.1% | −1.5% to +32.1% | 37 |
+| 8 | +10.3% | −1.6% to +23.6% | 40 | 19 | +13.2% | −2.6% to +31.8% | 36 |
+| 9 | +9.6% | −2.6% to +23.5% | 40 | 20 | +11.8% | −4.3% to +30.7% | 36 |
+| 10 | +11.1% | −1.1% to +25.0% | 40 | 21 | +7.6% | −9.6% to +27.8% | 26 |
+| 11 | +13.7% | −0.5% to +30.2% | 39 | 22 | +7.1% | −9.2% to +26.4% | 26 |
+<!-- /table -->
+
+*Table A3. Whole time on the list, by month since listing, relative to donors and to each card's own baseline. Intervals come from the same bootstrap as Table 1 and are not corrected across the 22 months. Cards are those with prices in that month.*
 
 ## Appendix B. The same cards at fake dates (exploratory)
 
@@ -311,15 +329,18 @@ After Willroth and Atherton (2024). The repository's log gives the full entry fo
 
 *Table D2. Steps outside the plan. All are exploratory. The exploratory analyses that the plan named are in Appendix E.*
 
-Five more steps outside the plan were run and are not discussed in the text (Table D3). Most were run to explain the estimate for whole time on the list while an earlier draft treated it as a difference the registered tests had found. The registered test does not reject zero (section 3.4), so when the text was rebuilt on December 24 the discussion they served was cut. None changes a result.
+Eight more steps outside the plan were run and are not discussed in the text (Table D3). They were cut when the text was rebuilt on December 24 around what the registered tests carry. Some served a discussion of the estimate for whole time on the list, written while an earlier draft treated it as a difference the registered tests had found; the registered test does not reject zero (section 3.4). The others add detail to checks the text reports more briefly. None changes a result.
 
 <!-- table:cut -->
 | Step not in the plan | Planned | Result |
 |---|---|---|
+| Reprint control split: reprints dated by a fallback rule or printed in The List or Mystery Booster 2, against the rest | December 13 | The rest +0.6% (95% interval −11.1% to +15.7%), those +7.2% (−15.9% to +35.3%); difference p = 0.59 |
+| Weekly path of the reprint control | December 13 | +5.8% at week −9, −5.9% at week +11; no week from −9 to +12 differs from zero, and later weeks hold fewer cards |
 | Estimates measured from the nine weeks before each update | December 13 | Additions +4.3% (95% interval −2.4% to +11.3%), removals −6.7% (−17.0% to +4.3%) |
 | Whole time on the list with a linear price trend for each listed card | December 14 | +3.9% (95% interval −4.7% to +13.1%), against +10.6% without the trends |
 | Reprints in Commander decks over time, and fake-date estimates by year | December 15 | Listed cards: 9 such reprints in the 22 months before the launch, 2 in the 22 after (p = 0.13). Fake-date estimates were higher in the later year: additions +3.3% in 2023, +10.2% in 2024; whole time on the list +6.8% in 2022, +10.3% in 2023 |
 | Donors whose prices had been growing as fast before the event | December 15 | Additions +4.6% adjusted for earlier growth and +1.2% matched on it, against +6.9% without; whole time on the list +6.8% and +6.7%, against +12.1% for the same 51 cards. At fake dates the adjustment moved the average only from +9.2% to +8.2%, so it did not remove what it was meant to |
+| Removal estimate leaving out one card at a time | December 15 | From −7.3% (without Sway of the Stars) to −15.7% (without Food Chain), against −11.6% with all nine in the same model |
 | First year on the list against the fake dates | December 15 | +9.7%, against +8.5% at the fake dates; no interval |
 <!-- /table -->
 

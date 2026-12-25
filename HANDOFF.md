@@ -8,6 +8,8 @@ Read this first, then `CLAUDE.md` (the rules). The repo is canonical; the claude
   graded rebuild had dropped; one paragraph says why they are not discussed. Abstract: removals 41% to 76%. AI statement
   names E6 and E9. DEVIATIONS 2026-12-24 (unreported exploratory steps). Checker: 7 tables, 71 prose numbers, 0 problems.
   PDF rebuilt.
+- Second sweep, same evening: Table D3 now eight rows (E1 split, reprint weekly path, E5 leave-one-out added);
+  new Table A3, every monthly H6 estimate with its interval (PREREG 19c2, 22). Checker: 8 tables, 0 problems. PDF rebuilt.
 - Next, the author's: merge.
 
 ## 2026-12-24 (prereg conformance pass), branch `ws/paper-v2`

@@ -654,3 +654,10 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   removal detection range is now 41% to 76%, matching section 3.2. (iii) AI statement: E6 and E9, now reported, ran in
   Claude's workspace (DEVIATIONS 2026-12-15 correction), beside the Table B1 intervals. `paper/SKELETON.md` updated first.
   Checker: 7 tables, 71 prose numbers, 0 problems.
+  Follow-up the same evening, after a second sanity check that swept every exploratory entry: three more promised results
+  were missing and are added to Table D3 (now eight rows): E1's split of the positive control by dating (fallback-dated
+  and The List / MB2 printings against the rest; difference p = 0.59), the reprint control's weekly path (E1 part 2 and
+  E2 part 1a; no week differs from zero), and E5 part 1 (removals leaving out one card at a time, −7.3% to −15.7%). The
+  paragraph before the table now says some served the H6 discussion and the others add detail to checks the text reports
+  more briefly. New Table A3 gives every month-since-listing estimate for H6 with its interval, as PREREG 19c2 and 22 require
+  (the text had given three months without intervals). Checker: 8 tables, 71 prose numbers, 0 problems.

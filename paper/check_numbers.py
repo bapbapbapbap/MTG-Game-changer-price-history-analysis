@@ -145,6 +145,17 @@ def t_missing():
     return [f"*Listed cards and Lutri ({a[0]} printings of {a[1]} cards):* {a[2]}.", "", f"*Donors ({b[0]} printings of {b[1]} cards):* {b[2]}."]
 
 
+def t_months():
+    """Appendix A, Table A3: the effect by months since listing (PREREG 19c2 and 22: reported as estimates, each with its interval)."""
+    mo = [CF["model_c2"]["by_month"][f"listed_month{i}"] for i in range(22)]
+    half = 11
+    L = ["| Month | Estimate | 95% interval | Cards | Month | Estimate | 95% interval | Cards |", "|---|---|---|---|---|---|---|---|"]
+    for i in range(half):
+        a, b = mo[i], mo[i + half]
+        L.append(f"| {i + 1} | {pc(a['beta'])} | {iv(a['ci95'])} | {a['clusters_with_term']} | {i + half + 1} | {pc(b['beta'])} | {iv(b['ci95'])} | {b['clusters_with_term']} |")
+    return L
+
+
 def t_cut():
     """Appendix D, Table D3: steps outside the plan that were run but are not discussed in the text (DEVIATIONS E3, E4 part 3, E6, E7, E9)."""
     e3, tr = CF["model_b"]["E3_post_minus_lead"], E4["trend"]
@@ -157,7 +168,18 @@ def t_cut():
     mean = lambda s, k: sum(q[k] for q in fk[s]) / len(fk[s])
     assert abs(mean("add", "b")) > 0.5 * abs(mean("add", "a")) and abs(mean("h6", "b")) > 0.5 * abs(mean("h6", "a")), "D3: growth term left the fake-date means mostly in place"
     assert h7["a"]["clusters_with_term"] == h7["b"]["clusters_with_term"] == h7["c"]["clusters_with_term"]
+    sp, path = E1["split"], E2["late"]["path"]
+    ks = [int(q["term"][1:]) for q in path]
+    assert all(q["p_two"] > 0.05 for q in path), "D3: no week of the reprint path differs from zero"
+    lo_k = min(path, key=lambda q: q["beta"])
+    l1 = E5["part1"]
+    wo = {c: v["post_rem"][0] for c, v in l1["without"].items()}
+    cmin, cmax = min(wo, key=wo.get), max(wo, key=wo.get)
     rows = [
+        ("Reprint control split: reprints dated by a fallback rule or printed in The List or Mystery Booster 2, against the rest", "December 13",
+         f"The rest {pc(sp['post_A']['beta'])} (95% interval {iv(sp['post_A']['ci95'])}), those {pc(sp['post_B']['beta'])} ({iv(sp['post_B']['ci95'])}); difference p = {sp["post_A_minus_post_B"]["p_two"]:.2f}"),
+        ("Weekly path of the reprint control", "December 13",
+         f"{pc(path[0]['beta'])} at week {m(str(ks[0]))}, {pc(lo_k['beta'])} at week +{int(lo_k['term'][1:])}; no week from {m(str(ks[0]))} to +{ks[-1]} differs from zero, and later weeks hold fewer cards"),
         ("Estimates measured from the nine weeks before each update", "December 13",
          f"Additions {pc(e3['add']['beta'])} (95% interval {iv(e3['add']['ci95'])}), removals {pc(e3['rem']['beta'])} ({iv(e3['rem']['ci95'])})"),
         ("Whole time on the list with a linear price trend for each listed card", "December 14",
@@ -170,6 +192,8 @@ def t_cut():
          f"Additions {pc(a7['b']['beta'])} adjusted for earlier growth and {pc(a7['c']['beta'])} matched on it, against {pc(a7['a']['beta'])} without; "
          f"whole time on the list {pc(h7['b']['beta'])} and {pc(h7['c']['beta'])}, against {pc(h7['a']['beta'])} for the same {h7['a']['clusters_with_term']} cards. "
          f"At fake dates the adjustment moved the average only from {pc(mean('h6', 'a'))} to {pc(mean('h6', 'b'))}, so it did not remove what it was meant to"),
+        ("Removal estimate leaving out one card at a time", "December 15",
+         f"From {pc(wo[cmax])} (without {cmax}) to {pc(wo[cmin])} (without {cmin}), against {pc(l1['all']['post_rem'][0])} with all nine in the same model"),
         ("First year on the list against the fake dates", "December 15",
          f"{pc(E9['first_year_weighted'])}, against {pc(E9['fake_mean'])} at the fake dates; no interval"),
     ]
@@ -208,7 +232,7 @@ def t_register():
     return L
 
 
-TABLES = {"moderators": t_moderators, "missing": t_missing, "main": t_main, "placebo": t_placebo, "robustness": t_robust, "register": t_register, "cut": t_cut}
+TABLES = {"moderators": t_moderators, "missing": t_missing, "main": t_main, "placebo": t_placebo, "robustness": t_robust, "register": t_register, "cut": t_cut, "months": t_months}
 
 
 BANNED = ["found one difference", "did stand higher", "gap survives", "baseline year", "four ways",
