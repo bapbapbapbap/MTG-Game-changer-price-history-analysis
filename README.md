@@ -1,5 +1,11 @@
 # The List Came Second
 
+## Citation
+
+Hadjiyanis, J. (2026). Commander's Game Changers List and Card Prices: A Preregistered Test. SocArXiv. https://doi.org/10.31235/osf.io/th5jr_v1
+
+Preregistration: https://osf.io/2mucp
+
 **Card prices before and after Commander's Game Changers list**
 
 Jacob Hadjiyanis, December 2026 · [Read the paper (PDF)](paper/The-List-Came-Second-Hadjiyanis-2026.pdf) · [Preregistration](https://osf.io/2mucp)
