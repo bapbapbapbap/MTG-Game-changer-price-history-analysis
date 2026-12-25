@@ -1,24 +1,30 @@
 # Commander's Game Changers List and Card Prices
 
-**A preregistered test**
+**A preregistered test** · Jacob Hadjiyanis · December 2026
 
-Jacob Hadjiyanis, December 2026 · [Read the paper (PDF)](paper/Game-Changers-and-Card-Prices-Hadjiyanis-2026.pdf) · [Preregistration](https://osf.io/2mucp)
+[**Paper (PDF)**](paper/Game-Changers-and-Card-Prices-Hadjiyanis-2026.pdf) ·
+[Preprint on SocArXiv](https://osf.io/preprints/socarxiv/th5jr_v1) (in moderation) ·
+[Preregistration on OSF](https://osf.io/2mucp) · [Summary for language models](llms.txt) · License [CC BY 4.0](LICENSE)
 
-This repository holds the plan, code and estimates behind the paper. The paper asks whether being on the Commander
-*Game Changers* list affects the paper price of a Magic: The Gathering card.
+**Does being on the Commander *Game Changers* list change a Magic: The Gathering card's paper price?** This study does not
+settle it. Listed cards were compared with 124 randomly drawn unlisted cards, under a plan frozen before any outcome was analyzed.
 
-- **Registered tests.** None showed that the list moves prices, and they placed the average effect below about 25%. The registered
-  positive control failed, so every result comes from a method that did not pass its own validation.
-- **Where they could have missed an effect.** Effects smaller than about 14% to 21%, effects on what cards actually sell for,
-  effects of removal, opposing effects that cancel, and a pattern the listed cards already showed before the list existed, which
-  the design cannot separate from the label.
-- **What it would take.** Complete sales records, Commander play over time, and more changes to the list.
+- **No effect detected.** The effect of an addition (+4.9%), the net change for cards added then removed (−1.3%) and the difference
+  over a card's whole time on the list (+10.6%, p = 0.051) were each smaller than the smallest effect of interest (+25.4%), and
+  none differed from zero.
+- **The method failed its own check.** Reprints of comparison cards did not show the expected price drop, so nothing shows these
+  prices would register an effect of that size. Every result carries that caveat.
+- **Where an effect could hide.** Effects below about 14% to 21% (41% to 76% for removals), effects on what cards actually sell
+  for, and a pattern the listed cards already showed before the list existed (+8.5% at fake dates), which the design cannot
+  separate from the label.
+- **What it would take.** Sales records by card and week, which eBay and TCGplayer do not release; more changes to the list; and
+  cards listed by some rule other than Wizards' choice.
 
 ## 1. Where things are
 
 | Path | What |
 |---|---|
-| `paper/` | The paper (`paper.md`, PDF), its figures, and the script that checks its numbers against the results |
+| `paper/` | The paper (`paper.md`; the PDF is the version submitted to SocArXiv), its figures, and the script that checks its numbers against the results |
 | `prereg/PREREG.md` | The plan, frozen December 6, 2026 (tag `prereg-v1`) and unchanged since |
 | `prereg/DEVIATIONS.md` | Every departure, clarification and added analysis, dated, with what had been seen |
 | `prereg/codebook.md` | Variable definitions |
@@ -29,7 +35,8 @@ This repository holds the plan, code and estimates behind the paper. The paper a
 | `data/membership/`, `data/supply/` | The list's history and reprint dates, with sources |
 | `data/manifests/` | SHA-256 hashes of every raw file |
 
-`CLAUDE.md`, `HANDOFF.md`, `STATUS.md` and `prereg/OPEN.md` are working notes, kept as a record. The paper is the place for results.
+`notes/` (handoff log and workstreams), `CLAUDE.md` (the AI assistant's working rules, cited by the plan) and `prereg/OPEN.md` are
+working notes, kept as a record. The paper is the place for results.
 
 ## 2. Data availability
 
@@ -64,7 +71,7 @@ Run everything from the top folder.
 ```
 python paper/check_numbers.py          # tables and listed numbers in the paper against results/phase_e/
 python paper/make_figures.py           # Figures 1 and 2
-python analysis/e6.py                  # reprint history; fake dates by year
+python analysis/e6.py                  # reprint history; fake dates by year (writes a copy dated today; only the date differs)
 python analysis/e8.py                  # intervals in Table 2
 python analysis/e9.py                  # average over the first year
 python analysis/tests/test_estimate.py # the estimator against a brute-force version
@@ -108,4 +115,4 @@ statement.
 
 © 2026 Jacob Hadjiyanis. Licensed under [CC BY 4.0](LICENSE). The license covers this repository's own text, code and estimates. It does
 not cover data or names that belong to others. Magic: The Gathering is a trademark of Wizards of the Coast, which had no part in this
-study. To cite this work, see [`CITATION.cff`](CITATION.cff).
+study. To cite this work, cite the paper; [`CITATION.cff`](CITATION.cff) has the details, and GitHub's "Cite this repository" button reads it.

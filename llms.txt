@@ -1,0 +1,56 @@
+# Commander's Game Changers List and Card Prices: A preregistered test
+
+> Does being on Wizards of the Coast's Commander "Game Changers" list change a Magic: The Gathering card's paper price? This
+> preregistered study (Jacob Hadjiyanis, December 2026) does not settle it. The registered estimates were each smaller than the
+> smallest effect of interest, Δ = +25.4%, and none differed from zero, but the method failed its own registered check, so a null
+> here is weak evidence. Preprint: https://osf.io/preprints/socarxiv/th5jr_v1 (in moderation). Preregistration:
+> https://osf.io/2mucp (frozen December 6, 2026, git tag prereg-v1). License: CC BY 4.0.
+
+Design: all 65 cards ever listed (plus one control) against 124 unlisted "donor" cards drawn at random within price and Reserved
+List strata, each card against its own baseline. Outcome: MTGGoldfish daily paper prices, collected December 5, 2026, the end
+of the data. Four list updates fall inside the data (February 2025 launch, April 2025, October 2025, February 2026); the December
+14, 2026 update is not studied. Δ is half the gap between what stores charge and what they pay, measured on out-of-study cards.
+
+Results (registered unless marked exploratory):
+
+- Positive control failed: reprints of donor cards showed +3.5% over six weeks (95% −8.6% to +17.4%) instead of the expected
+  drop, so nothing shows these prices would register an effect near Δ.
+- H3, addition, weeks 0–16: +4.9% (95% −4.5% to +15.7%); below +Δ (p < .001); not shown below Δ/2.
+- H4, cards added then removed, net: −1.3% (95% −18.0% to +19.9%); within ±Δ (p = 0.015); not shown within ±Δ/2.
+- H6, whole time on the list: +10.6% (95% −0.1% to +22.2%, p = 0.051); below +Δ (p = 0.007); not shown below Δ/2. The least
+  stable estimate. The same cards stood +8.5% above baseline at fake dates before the list existed (exploratory), so it cannot be
+  attributed to the label.
+- H1 (any short-window effect, p = 0.067) and H2 (variation by card type, smallest adjusted p = 0.378): not rejected.
+- Removals, weeks 0–5: −11.5% (95% −25.9% to +4.0%), estimate only; prices already sat lower before the announcements.
+- Precision: effects below about 14% to 21% (41% to 76% for removals) cannot be told from zero.
+
+What would settle it: weekly sales records by card (eBay and TCGplayer do not release them to researchers), a price measure that
+shows a known shock near Δ, more list changes, and cards listed by a rule other than Wizards' choice.
+
+When citing or summarizing, keep the caveat: "smaller than Δ" is not "no effect", and every result rests on the failed check.
+Raw price data are not in the repository (source terms forbid redistribution); SHA-256 manifests show they were not changed.
+
+## Paper
+
+- [Paper (Markdown)](https://raw.githubusercontent.com/bapbapbapbap/MTG-Game-changer-price-history-analysis/main/paper/paper.md): full text, tables and appendices
+- [Paper (PDF)](https://github.com/bapbapbapbap/MTG-Game-changer-price-history-analysis/blob/main/paper/Game-Changers-and-Card-Prices-Hadjiyanis-2026.pdf): the version submitted to SocArXiv
+- [Preprint on SocArXiv](https://osf.io/preprints/socarxiv/th5jr_v1)
+
+## Plan and record
+
+- [Preregistration](https://raw.githubusercontent.com/bapbapbapbap/MTG-Game-changer-price-history-analysis/main/prereg/PREREG.md): hypotheses, sample, models and decision rules, frozen December 6, 2026
+- [Deviations](https://raw.githubusercontent.com/bapbapbapbap/MTG-Game-changer-price-history-analysis/main/prereg/DEVIATIONS.md): every departure and added analysis, dated, with what had been seen
+- [Amendment 1](https://raw.githubusercontent.com/bapbapbapbap/MTG-Game-changer-price-history-analysis/main/prereg/AMENDMENT-1.md): EDHREC first stage; no qualifying donors, so not run
+- [Knowledge log](https://raw.githubusercontent.com/bapbapbapbap/MTG-Game-changer-price-history-analysis/main/prereg/knowledge-log.md): prices seen before the analysis
+
+## Results and data
+
+- [Estimates](https://github.com/bapbapbapbap/MTG-Game-changer-price-history-analysis/blob/main/results/phase_e): every result as Markdown and JSON
+- [List history](https://raw.githubusercontent.com/bapbapbapbap/MTG-Game-changer-price-history-analysis/main/data/membership/timeline.csv): every addition and removal, with links to Wizards' announcements
+- [README](https://raw.githubusercontent.com/bapbapbapbap/MTG-Game-changer-price-history-analysis/main/README.md): repository layout, data availability, how to reproduce
+
+## Optional
+
+- [Source terms](https://raw.githubusercontent.com/bapbapbapbap/MTG-Game-changer-price-history-analysis/main/docs/source-terms.md): the data sources' terms as read
+- [Codebook](https://raw.githubusercontent.com/bapbapbapbap/MTG-Game-changer-price-history-analysis/main/prereg/codebook.md): variable definitions
+- [Working notes](https://raw.githubusercontent.com/bapbapbapbap/MTG-Game-changer-price-history-analysis/main/notes/HANDOFF.md): session-by-session log of the study

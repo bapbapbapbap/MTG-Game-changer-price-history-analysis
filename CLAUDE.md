@@ -1,5 +1,8 @@
 # Rules for every Claude instance working in this repo
 
+> For readers: these are the working rules the AI assistant followed during the study. The preregistration cites this file
+> (blinding rules, §1), so it stays here under its original name. Results are in the paper, not here.
+
 Several Claude sessions work on this study in parallel with chud, the owner. These rules keep the
 study defensible. If a task seems to need breaking one, stop and ask chud.
 
@@ -57,7 +60,9 @@ in advance with a declared sensitivity analysis.
   after interruption.
 
 ## 6. Coordination
+- Study state: `notes/HANDOFF.md` (top entry). The paper is submitted (SocArXiv th5jr_v1); `paper/` at 3c41ab9 is the
+  submitted version, so change it only for a revision, on a branch.
 - `main` holds the design, the prereg, the manifests, and merged work. Do each workstream on a
   `ws/<name>` branch and merge it by PR.
-- Before you start, claim your workstream in `STATUS.md`. Update it when you stop.
+- Before you start, claim your workstream in `notes/STATUS.md`. Update it when you stop.
 - `docs/design.md` is canonical. The claude.ai project doc is an older snapshot.
