@@ -166,7 +166,7 @@ def t_register():
     ca, cr, ch6, al6 = ch["short_window"]["cheapest"]["post_add"], ch["short_window"]["cheapest"]["post_rem"], ch["h6"]["cheapest"], ch["h6"]["all_printings"]
     L.append(f"| Each card's cheapest tournament-legal printing | Whole time on the list {pc(ch6['beta'])} (95% interval {iv(ch6['ci95'])}, p = {ch6['p_two']:.3f}), against {pc(al6['beta'])} for all printings in the same model without moderators; additions {pc(ca['beta'])}; removals {pc(cr['beta'])} (p = {cr['p_two']:.2f}) | — |")
     pm = RP["main"]
-    L.append(f"| Listed cards reprinted where unlisted cards had the same pack odds | {len(pm['treated_cards'])} listed cards; after the reveal relative to the nine weeks before, {pc(pm['post_minus_lead']['beta'])} (p = {pm['post_minus_lead']['p_two']:.2f}) | — |")
+    L.append(f"| Listed cards reprinted where unlisted cards had the same pack odds | {len(pm['treated_cards'])} listed cards; after the reveal relative to the nine weeks before, {pc(pm['post_minus_lead']['beta'])} (p = {pm['post_minus_lead']['p_two']:.2f}). The 60-card play data for one possible comparison card, Lightning Bolt, is incomplete, and the rerun that would fill it has not been done | — |")
     g, dn = DS["venue"]["groups"]["gc_ever"]["table"], DS["venue"]["groups"]["donor"]["table"]
     r = lambda t, per, k: f"{t[per].get(k, {}).get('per_100_card_years', 0):.1f}"
     L.append("| Reprints by product type, two years before the launch and the 22 months after | Listed cards " +

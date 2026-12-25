@@ -642,3 +642,5 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   exploratory sales counts. Abstract 224 words; body about 3,400 words (tables excluded). `paper/check_numbers.py`: 6
   tables, 71 prose numbers, 0 problems, with asserts on the removal path's card count and the fake-date mean.
   `paper/SKELETON.md` updated first.
+  Follow-up the same evening: Table E1's reprint row restores the disclosure that the run is `_v1`, with Lightning Bolt's
+  MTGTop8 searches truncated (DEVIATIONS 2026-12-15); the abstract labels the fake-date comparison exploratory.
