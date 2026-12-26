@@ -61,3 +61,4 @@ Path of the Pyromancer,b908fad9-25a6-441b-bba8-0d7fc12ee2dc,conditional,cards di
 Dragonrage,fb16c4b0-9ac4-4664-9b57-97bfc22e5de9,conditional,attacking creatures,legal,False,False,True,
 Mana Drain,74d3277a-38e5-4732-afed-084a56148f20,conditional,a spell to counter; mana arrives next main phase (author's call: fast mana),legal,True,False,False,
 Mana Sculpt,35e2f82e-7ca3-4a92-9134-b7999eef5337,conditional,a spell to counter and a Wizard (any deck running it meets this); mana arrives next main phase (author's call: fast mana),legal,False,False,True,
+Irencrag Feat,2d550e17-7340-4b11-8b25-1d4f1a58f82f,unconditional,ritual (+3; then only one more spell this turn),legal,False,False,True,

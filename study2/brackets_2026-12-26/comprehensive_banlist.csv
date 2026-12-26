@@ -1,6 +1,6 @@
 card,oracle_id,lists,B1,B2,B3,B4,B5,in_listed_combo_pairs
 Acid Rain,6ae3c3a2-bd17-4fea-ae27-9d2d1eaf8cc0,mass_land_denial,banned,banned,banned,banned,legal,0
-Ad Nauseam,981b0e21-e5e6-4a1e-bfde-679d56623f7f,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,11
+Ad Nauseam,981b0e21-e5e6-4a1e-bfde-679d56623f7f,game_changer:Combo Pieces,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,11
 Adriana's Valor,512a9ab9-ddd4-4872-b4f4-dee56f9f5575,banlist,banned,banned,banned,banned,banned,0
 Advantageous Proclamation,86373537-7424-416a-8d89-cc38f6538458,banlist,banned,banned,banned,banned,banned,0
 Ajani Vengeant,f953afdf-96f7-4851-994c-1617e8f5e5c9,mass_land_denial,banned,banned,banned,banned,legal,0
@@ -8,104 +8,120 @@ Alchemist's Gambit,271d8db6-8606-46d7-9812-75aa22fcfd8e,extra_turn,cap:1_extra_t
 Alrund's Epiphany,bc842838-1993-4480-b8fe-f9d9f2dee7a4,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,1
 Amulet of Quoz,a06f8476-0a23-413a-bc28-8dc2427fdc2a,banlist,banned,banned,banned,banned,banned,0
 Ancestral Recall,550c74d4-1fcb-406a-b02a-639a760a4380,banlist,banned,banned,banned,banned,banned,0
-Ancient Tomb,23467047-6dba-4498-b783-1ebc4f74b8c2,game_changer_PFM,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,0
+Ancient Tomb,23467047-6dba-4498-b783-1ebc4f74b8c2,game_changer:Permanent Fast Mana;fast_mana,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,0
 Apocalypse,82c8f5dd-563d-4fd0-bd43-7ee2001d3777,mass_land_denial,banned,banned,banned,banned,legal,1
 Armageddon,c9ed8b01-959a-47d6-891e-0abbdccf6e4f,mass_land_denial,banned,banned,banned,banned,legal,0
 Assemble the Rank and Vile,8c912b1f-4584-4945-9931-f6850e5ebfa4,banlist,banned,banned,banned,banned,banned,0
-Aura Shards,8d03d050-391c-4311-8c42-4ee632d40fdc,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Aura Shards,8d03d050-391c-4311-8c42-4ee632d40fdc,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Avalanche,a349e526-882c-454f-ba79-ad17340f8153,mass_land_denial,banned,banned,banned,banned,legal,0
 Back to Basics,05c2dec2-d2f7-4036-b91f-4fccba10a8bb,mass_land_denial,banned,banned,banned,banned,legal,0
 Backup Plan,6f14f61f-e533-4541-b861-4dbaf0d88833,banlist,banned,banned,banned,banned,banned,0
 Balance,17fa98cd-ed8f-483f-9525-7e989a82ebb2,banlist,banned,banned,banned,banned,banned,0
 Balancing Act,4c68282b-776f-463a-9652-f611538c53ee,mass_land_denial,banned,banned,banned,banned,legal,2
+Battle Hymn,4b977117-741c-4157-8fcf-719e475a8a4c,fast_mana_conditional,legal,legal,legal,legal,legal,1
 Beacon of Tomorrows,85909caa-d2ad-4487-b9b7-6ac60a14b833,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,8
 Bearer of the Heavens,54e86bc8-ff48-49be-902c-4923d59901a7,mass_land_denial,banned,banned,banned,banned,legal,2
 Bend or Break,4362efe4-339d-40e1-bd72-3cc9e41bf93f,mass_land_denial,banned,banned,banned,banned,legal,0
-Black Lotus,5089ec1a-f881-4d55-af14-5d996171203b,banlist,banned,banned,banned,banned,banned,0
+Black Lotus,5089ec1a-f881-4d55-af14-5d996171203b,banlist;fast_mana,banned,banned,banned,banned,banned,0
 Blood Moon,94fac5fe-97d5-4c12-a80c-8efff9d853ae,mass_land_denial,banned,banned,banned,banned,legal,0
 Boil,3a51485b-31b2-4fa5-824a-a919f9d28ca8,mass_land_denial,banned,banned,banned,banned,legal,0
 Boiling Seas,7421b711-81a4-4042-b024-f55bf9ff203f,mass_land_denial,banned,banned,banned,banned,legal,0
-Bolas's Citadel,2bd111bb-ce02-414c-b5b7-e0e037d8d96b,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Bolas's Citadel,2bd111bb-ce02-414c-b5b7-e0e037d8d96b,game_changer:Resource Advantage,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Boom // Bust,514fdac0-95f4-4034-b891-283fe0fb6da6,mass_land_denial,banned,banned,banned,banned,legal,0
 Brago's Favor,395b312b-8fe6-4c28-b91d-620b5fcb9e6d,banlist,banned,banned,banned,banned,banned,0
-"Braids, Cabal Minion",d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+"Braids, Cabal Minion",d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Break the Ice,22ec98d2-0ac5-48a2-b48b-c6a98f35ecf0,mass_land_denial,banned,banned,banned,banned,legal,0
+Brightstone Ritual,08e90e85-4103-4acb-a8a7-e1329b460aa7,fast_mana_conditional,legal,legal,legal,legal,legal,1
 Bronze Tablet,a1ab033f-9605-4ca2-a98b-c0b2e1599609,banlist,banned,banned,banned,banned,banned,0
 Burning Sands,262dd956-d90d-4782-91b6-6d183ec08b6c,mass_land_denial,banned,banned,banned,banned,legal,0
 Burning of Xinye,3a3cec13-4766-40d2-88e0-41bcdd5249e9,mass_land_denial,banned,banned,banned,banned,legal,0
+Cabal Coffers,7358e164-5704-4e78-9b21-6a9bf2a968ce,fast_mana_conditional,legal,legal,legal,legal,legal,0
+Cabal Ritual,5b5bf1fa-6502-4790-b66b-f0f8504ebc7c,fast_mana,legal,legal,legal,legal,legal,0
 Capture of Jingzhou,89aa65d9-2502-40b0-90b6-b25a8e9f6155,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,8
 Cataclysm,b0479ca4-e925-4aa7-a4fa-f7e01f899ac5,mass_land_denial,banned,banned,banned,banned,legal,0
 Catastrophe,ed68160e-5e3d-44f2-ac7a-3749fda10119,mass_land_denial,banned,banned,banned,banned,legal,0
 Chance for Glory,324af60d-142b-4b6c-afe9-6aa36267d5ee,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,0
 Channel,d1b815d1-2848-40d4-a555-66822d1becbc,banlist,banned,banned,banned,banned,banned,0
+Channel the Suns,d1b1be96-b2aa-4386-97d2-eb0a8cc47210,fast_mana,legal,legal,legal,legal,legal,1
 Chaos Moon,728e2960-1d85-4b3f-8b5b-915f9b9ffd2f,mass_land_denial,banned,banned,banned,banned,legal,0
 Chaos Orb,edb455f4-8dc9-4b7c-b25c-cb51b7dfbb41,banlist,banned,banned,banned,banned,banned,0
 Choke,057fa60b-10b0-4612-be0d-157076c82241,mass_land_denial,banned,banned,banned,banned,legal,2
-Chrome Mox,ec3d4466-547c-4e02-b1b5-a156ec4637e9,game_changer_PFM,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,0
+Chrome Mox,ec3d4466-547c-4e02-b1b5-a156ec4637e9,game_changer:Permanent Fast Mana;fast_mana,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,0
+City of Traitors,f161111d-9747-47b3-bb10-3c8bded32e21,fast_mana,legal,legal,legal,legal,legal,0
 Cleanse,a610c77c-fe31-4465-a1c1-392db4ce4ed1,banlist,banned,banned,banned,banned,banned,0
 Cleansing,46b83657-1699-4162-a4bb-b792da396fe6,mass_land_denial,banned,banned,banned,banned,legal,0
 Contamination,4013b4c2-c9ed-4d14-90f0-97214ec1fded,mass_land_denial,banned,banned,banned,banned,legal,0
 Contract from Below,9e0ed4b0-28b5-44be-ab83-f1e8eb07138d,banlist,banned,banned,banned,banned,banned,0
 Conversion,a24e05fb-dffb-4400-b4ca-22fdde45e7a7,mass_land_denial,banned,banned,banned,banned,legal,0
-Crop Rotation,28b46183-c62f-47b1-9fee-3ba148202cab,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Crop Rotation,28b46183-c62f-47b1-9fee-3ba148202cab,game_changer:Tutors,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Crusade,4692740f-be90-459f-8d90-c4ae71771595,banlist,banned,banned,banned,banned,banned,0
+Crystal Vein,616d6013-24f4-4999-9bf3-5b0764e52fa6,fast_mana,legal,legal,legal,legal,legal,0
+Culling Ritual,15e5136e-ed15-49a8-b027-e09436673fb4,fast_mana_conditional,legal,legal,legal,legal,legal,0
+Culling the Weak,6385fd0d-256d-4400-9319-afa8170024db,fast_mana,legal,legal,legal,legal,legal,0
 Curse of Marit Lage,6fde4790-4186-4786-aa1a-b6a53bfadc1c,mass_land_denial,banned,banned,banned,banned,legal,2
 Curse of the Cabal,cafede0d-aa14-4266-b619-321ac756262d,mass_land_denial,banned,banned,banned,banned,legal,0
-Cyclonic Rift,d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Cyclonic Rift,d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Dark Ritual,53f7c868-b03e-4fc2-8dcf-a75bbfa3272b,fast_mana,legal,legal,legal,legal,legal,0
 Darkpact,74f10b9a-a286-49b2-bfa1-a427ff041bd4,banlist,banned,banned,banned,banned,banned,0
 Death Cloud,680f5eca-b98e-4f73-a852-ab629d94297e,mass_land_denial,banned,banned,banned,banned,legal,0
 Decree of Annihilation,6679b462-3c90-418c-8727-acd1a61d988b,mass_land_denial,banned,banned,banned,banned,legal,1
 Demonic Attorney,65a9f643-063f-406a-8d5a-5ebbe0f04c3d,banlist,banned,banned,banned,banned,banned,0
-Demonic Consultation,9a1412db-45ad-46ea-8f12-a85d203113d8,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,6
-Demonic Tutor,82004860-e589-4e38-8d61-8c0210e4ea39,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,1
+Demonic Consultation,9a1412db-45ad-46ea-8f12-a85d203113d8,game_changer:Tutors,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,6
+Demonic Tutor,82004860-e589-4e38-8d61-8c0210e4ea39,game_changer:Tutors,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,1
 Desolation,a80c3af8-470e-4e95-9579-cfdf18fbdbfa,mass_land_denial,banned,banned,banned,banned,legal,0
 Desolation Angel,87f82107-eaba-484a-800d-e61a0cc5e1f2,mass_land_denial,banned,banned,banned,banned,legal,0
+Desperate Ritual,3620ab8f-b693-4225-bb96-5ca3cb3fa465,fast_mana,legal,legal,legal,legal,legal,0
 Destructive Flow,f7544a96-46b3-4cdc-8b14-c7b6daecdabd,mass_land_denial,banned,banned,banned,banned,legal,0
 Destructive Force,b0967525-554b-41eb-b639-75fe36e0fe57,mass_land_denial,banned,banned,banned,banned,legal,0
 Devastating Dreams,18994c4c-9b5d-4b58-a5c3-646fbc92f9c7,mass_land_denial,banned,banned,banned,banned,legal,0
 Devastation,052838cb-dcf0-46f5-82b1-c3ed863b42b7,mass_land_denial,banned,banned,banned,banned,legal,0
 Dimensional Breach,70d4f764-fca1-477a-9b0f-bbfcc1f7dfb1,mass_land_denial,banned,banned,banned,banned,legal,0
-Displacer Kitten,09ef446c-a13d-49d9-a94c-cd5f5a2d440b,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,4
+Displacer Kitten,09ef446c-a13d-49d9-a94c-cd5f5a2d440b,game_changer:Combo Pieces,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,4
 Dockside Extortionist,697bcfe1-ecbf-42a1-bfc7-0766d48ca56b,banlist,banned,banned,banned,banned,banned,0
 Double Stroke,e25ab152-e166-44df-8f92-668bab0e9619,banlist,banned,banned,banned,banned,banned,0
 Dovin Baan,5b33bfbf-e4e1-43de-9c96-ccdc2916510a,mass_land_denial,banned,banned,banned,banned,legal,0
-Drannith Magistrate,aadd10d0-6dd0-4bdc-8d93-ff08e29a5863,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,7
+Dragonrage,fb16c4b0-9ac4-4664-9b57-97bfc22e5de9,fast_mana_conditional,legal,legal,legal,legal,legal,0
+Drannith Magistrate,aadd10d0-6dd0-4bdc-8d93-ff08e29a5863,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,7
 Drought,ecba74bd-850e-4cbe-9b1c-b0d4d6f27d1c,mass_land_denial,banned,banned,banned,banned,legal,0
 Earthlink,c6e4a5c6-3c9b-49d5-8288-1be46be657dc,mass_land_denial,banned,banned,banned,banned,legal,0
 Echoing Boon,22e89c6d-2304-4def-8a74-e53a6271e9b9,banlist,banned,banned,banned,banned,banned,0
+Eldrazi Temple,7fab8d65-af51-47d3-8f10-2676bf6e8ba3,fast_mana_conditional,legal,legal,legal,legal,legal,0
+Elvish Spirit Guide,6b0e23cf-7d68-4329-86db-7adc26abd86b,fast_mana,legal,legal,legal,legal,legal,0
 Emissary's Ploy,88e936c3-cab9-430f-baa1-930ff557cbf6,banlist,banned,banned,banned,banned,banned,0
 "Emrakul, the Aeons Torn",900ca697-ad38-4b2b-bc74-2ff7eb6ea951,banlist,banned,banned,banned,banned,banned,0
-Enlightened Tutor,c5229c17-b7be-4b05-b683-f2277edc4849,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
-Entomb,299fc083-0834-4064-8344-f895aff68867,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Energy Tap,106ae855-574b-411d-8689-cbb9eeb4f602,fast_mana_conditional,legal,legal,legal,legal,legal,0
+Enlightened Tutor,c5229c17-b7be-4b05-b683-f2277edc4849,game_changer:Tutors,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Entomb,299fc083-0834-4064-8344-f895aff68867,game_changer:Tutors,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Epicenter,264cb7f6-6d36-4e58-87f4-83ccaa998a32,mass_land_denial,banned,banned,banned,banned,legal,0
 Equipoise,aab905ef-b945-4523-b26f-fb5e6932bb56,mass_land_denial,banned,banned,banned,banned,legal,0
 "Erayo, Soratami Ascendant // Erayo's Essence",d83bb32d-f409-421a-9d93-bd7ea3240b47,banlist,banned,banned,banned,banned,banned,0
 Expropriate,a69265b2-0e37-4d86-866e-e4a923233b4d,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,1
 Fall of the Thran,341803d9-fd29-4721-81bf-ae9b7f1c01d2,mass_land_denial,banned,banned,banned,banned,legal,0
 Falling Star,f5ca7b13-8003-4361-b827-7095c89f2750,banlist,banned,banned,banned,banned,banned,0
-Farewell,4eb813fd-2d5a-4b02-8193-662681ef4e7d,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Farewell,4eb813fd-2d5a-4b02-8193-662681ef4e7d,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Fastbond,e27193b7-1a47-4555-865d-b1fd4c6d597f,banlist,banned,banned,banned,banned,banned,0
-Field of the Dead,aa959340-c869-4caa-92c7-572bd8d23eef,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
-Fierce Guardianship,d09c9cba-fdd2-479b-ad5d-d05181c3e3f9,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Field of the Dead,aa959340-c869-4caa-92c7-572bd8d23eef,game_changer:Resource Advantage,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Fierce Guardianship,d09c9cba-fdd2-479b-ad5d-d05181c3e3f9,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Final Fortune,8d0adc5c-3fdd-4e22-b783-5651f8e57b65,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,0
 Flash,3e057471-e415-4105-9064-8236a0a5047d,banlist,banned,banned,banned,banned,banned,0
 Flashfires,c281f436-8c77-48f7-b31c-d40cd7f9ed6a,mass_land_denial,banned,banned,banned,banned,legal,0
-Force of Will,956381ba-6d37-4a8a-846c-bad79222dbee,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Force of Will,956381ba-6d37-4a8a-846c-bad79222dbee,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Freyalise's Radiance,d7f28d00-2ec3-4d4e-b3a6-89d33c66da28,mass_land_denial,banned,banned,banned,banned,legal,0
-Gaea's Cradle,7c427c3d-ecd8-45ef-bebd-8f10f4a311db,game_changer_PFM,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,2
-Gamble,a54f0869-94c8-42af-9080-166efb9486a4,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
-Gemstone Caverns,c0adbddc-b070-4c5f-afe0-0474c72a9251,game_changer_PFM,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,0
+Gaea's Cradle,7c427c3d-ecd8-45ef-bebd-8f10f4a311db,game_changer:Permanent Fast Mana;fast_mana_conditional,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,2
+Gamble,a54f0869-94c8-42af-9080-166efb9486a4,game_changer:Tutors,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Gemstone Caverns,c0adbddc-b070-4c5f-afe0-0474c72a9251,game_changer:Permanent Fast Mana;fast_mana_conditional,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,0
+Geosurge,6ec2794f-db1a-4448-a75e-ed7aff565378,fast_mana,legal,legal,legal,legal,legal,0
 "Gideon, Champion of Justice",5843bf12-27db-4e7d-81ee-98874bea72c7,mass_land_denial,banned,banned,banned,banned,legal,0
-Gifts Ungiven,58aec411-167d-4709-8560-793eaaed62c5,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Gifts Ungiven,58aec411-167d-4709-8560-793eaaed62c5,game_changer:Tutors,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Gilt-Leaf Archdruid,0bd5cce9-364f-4d0d-85cb-1a0e09b4f015,mass_land_denial,banned,banned,banned,banned,legal,0
-Glacial Chasm,73e7a2ad-d11c-4867-b97d-f971809da778,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,3
+Glacial Chasm,73e7a2ad-d11c-4867-b97d-f971809da778,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,3
 Glaciers,a4a9c2bb-e6d0-4665-8b2f-e90c78784303,mass_land_denial,banned,banned,banned,banned,legal,0
 Global Ruin,4a7b89b2-5fe9-4d39-9d42-3ca78bcf6d40,mass_land_denial,banned,banned,banned,banned,legal,0
 "Golos, Tireless Pilgrim",efe9c3e0-7315-408e-9903-9d25a681039b,banlist,banned,banned,banned,banned,banned,0
 Gonti's Aether Heart,69428825-3c40-486d-b051-14e97a598ce6,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,1
-Grand Arbiter Augustin IV,1f8d4d5f-e82f-45f3-823e-1bb6b536eb18,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
-Grim Monolith,229d6627-1292-4ae1-8849-b0f956fa6540,game_changer_PFM,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,6
-Griselbrand,f759d112-76db-4091-a22b-b9f19ab6fa5f,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,7
+Grand Arbiter Augustin IV,1f8d4d5f-e82f-45f3-823e-1bb6b536eb18,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Grim Monolith,229d6627-1292-4ae1-8849-b0f956fa6540,game_changer:Permanent Fast Mana;fast_mana,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,6
+Griselbrand,f759d112-76db-4091-a22b-b9f19ab6fa5f,game_changer:Resource Advantage,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,7
 "H.M.S. Bounty, Unlikely Timeship",eaa47a9b-79ad-4f42-a98b-dcf76138207c,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,0
 Hall of Gemstone,3da9fecc-064a-44e6-b88e-4b10194e367e,mass_land_denial,banned,banned,banned,banned,legal,0
 Harbinger of the Seas,84910453-e5dc-4bff-8554-86a5f4ab2746,mass_land_denial,banned,banned,banned,banned,legal,2
@@ -113,29 +129,34 @@ Hired Heist,b0d84455-dc35-45d3-901e-8d28363142f4,banlist,banned,banned,banned,ba
 "Hokori, Dust Drinker",d2aaf485-8c74-4a27-b80b-f600c20d8b9c,mass_land_denial,banned,banned,banned,banned,legal,0
 Hold the Perimeter,20f7f33d-0c49-49f7-80fa-aed86e33a528,banlist,banned,banned,banned,banned,banned,0
 Hullbreacher,2f533667-e29b-4bec-897a-e7a9eee08314,banlist,banned,banned,banned,banned,banned,0
-Humility,ed7bdb3e-5c51-4547-9266-76a791e0b2b0,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,1
+Humility,ed7bdb3e-5c51-4547-9266-76a791e0b2b0,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,1
 Hymn of the Wilds,dfa62414-48c6-4e5c-8609-1ce507b41505,banlist,banned,banned,banned,banned,banned,0
 Ichormoon Gauntlet,9fc7aba7-eda2-4134-9c10-31ee35201b72,extra_turn_repeatable,banned,banned,banned,legal,legal,1
 Illusionary Terrain,17ae63fa-fd63-45e6-81c1-bf30851bf77c,mass_land_denial,banned,banned,banned,banned,legal,0
 Immediate Action,5a9c1c2d-d4d7-4df3-a853-f1b81c67b3e3,banlist,banned,banned,banned,banned,banned,0
 Impending Disaster,cf0799f3-ef64-4fcc-924a-5265e52c9727,mass_land_denial,banned,banned,banned,banned,legal,0
-Imperial Seal,16cd0b90-f70c-4efa-b252-8de8784ef9a3,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Imperial Seal,16cd0b90-f70c-4efa-b252-8de8784ef9a3,game_changer:Tutors,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Imprison,632de66b-2314-4299-847c-16a84bf9121f,banlist,banned,banned,banned,banned,banned,0
 Incendiary Dissent,70caaa64-9623-4d05-9843-18460fea963b,banlist,banned,banned,banned,banned,banned,0
 Infernal Darkness,dd821fca-79a0-48a9-b1cf-5a496bc04f65,mass_land_denial,banned,banned,banned,banned,legal,0
-Intuition,3c9faba7-f2d3-4978-be94-020dc8003dc0,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Infernal Plunge,0b67dff0-5bb7-44fe-a72b-d3b1a6c0ee72,fast_mana,legal,legal,legal,legal,legal,0
+Inner Fire,27348fe5-21d4-40f7-9feb-bba2c2321008,fast_mana_conditional,legal,legal,legal,legal,legal,0
+Intuition,3c9faba7-f2d3-4978-be94-020dc8003dc0,game_changer:Tutors,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Invoke Prejudice,854ad486-0c59-4c57-9a76-ab1dff0ff37c,banlist,banned,banned,banned,banned,banned,0
 "Iona, Shield of Emeria",5e816472-561d-43d1-ad28-80a829e2a91a,banlist,banned,banned,banned,banned,banned,0
+Irencrag Feat,2d550e17-7340-4b11-8b25-1d4f1a58f82f,fast_mana,legal,legal,legal,legal,legal,0
 Iterative Analysis,79172853-240c-4924-8b20-edf469946df4,banlist,banned,banned,banned,banned,banned,0
-Jeska's Will,0fd114c4-092b-4e28-b0dc-ef529f3bc73e,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,2
+Jeska's Will,0fd114c4-092b-4e28-b0dc-ef529f3bc73e,game_changer:Resource Advantage;fast_mana_conditional,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,2
 Jeweled Bird,89f5b21c-18da-4071-bc42-9cdc433734bf,banlist,banned,banned,banned,banned,banned,0
-Jeweled Lotus,23216e59-f147-4bb7-a698-12777c2f8584,banlist,banned,banned,banned,banned,banned,0
+Jeweled Lotus,23216e59-f147-4bb7-a698-12777c2f8584,banlist;fast_mana,banned,banned,banned,banned,banned,0
 Jihad,b18b9869-8490-4875-a5bb-484c3299f2c5,banlist,banned,banned,banned,banned,banned,0
 Jokulhaups,7bdfe368-353c-4f8d-851f-05b7ea9f905d,mass_land_denial,banned,banned,banned,banned,legal,0
 Kang the Conqueror,da6e24a4-8adc-41a1-b5eb-3e31dc1250c9,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,0
 Karakas,59119143-c0fa-49dd-adf0-e2fd3029c48b,banlist,banned,banned,banned,banned,banned,0
 Karn's Temporal Sundering,5afbd367-19c7-418f-994d-a7958fb1c4ae,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,1
 Keldon Firebombers,d5e02fa5-827e-414b-acb5-932de4bb3ee3,mass_land_denial,banned,banned,banned,banned,legal,0
+Konstrari Charm,40961b23-b153-434a-aeb9-b9c2ff613dcb,fast_mana,legal,legal,legal,legal,legal,0
+Lake of the Dead,bdf476e5-1d57-4b17-b45b-d52fd75aadeb,fast_mana,legal,legal,legal,legal,legal,0
 Land Equilibrium,a3711453-b17d-4b1c-b726-9b41f36d07ab,mass_land_denial,banned,banned,banned,banned,legal,0
 Last Chance,360039a5-1cbd-4ee3-8f94-21b5348e106a,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,0
 "Leovold, Emissary of Trest",d5d91377-fd66-4dbe-a092-07f2ea379ca7,banlist,banned,banned,banned,banned,banned,0
@@ -144,50 +165,59 @@ Lighthouse Chronologist,b19ff0dd-2041-461f-aa62-6dc273e4bbe5,extra_turn_repeatab
 Liliana of the Veil,0ba134d8-ee7d-48ec-8dc6-57942b8e9261,mass_land_denial,banned,banned,banned,banned,legal,0
 "Liliana, Dreadhorde General",5e958212-6a5b-4288-8d31-f1572619d7dc,mass_land_denial,banned,banned,banned,banned,legal,0
 Limited Resources,5b287dcc-f853-4df1-8ddf-5b8b2adc2873,banlist,banned,banned,banned,banned,banned,0
-Lion's Eye Diamond,ee6099b0-fb1f-42f1-b862-7708c6e36d05,game_changer_PFM,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,1
+Lion's Eye Diamond,ee6099b0-fb1f-42f1-b862-7708c6e36d05,game_changer:Permanent Fast Mana;fast_mana,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,1
 Lost Isle Calling,0efbf29c-09a0-4472-83ad-8d692c0232a5,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,0
+Lotus Petal,32e5339e-9e4f-46f8-b305-f9d6d3ba8bb5,fast_mana,legal,legal,legal,legal,legal,0
 Magistrate's Scepter,487485a6-cf79-48c0-bea9-0ec6b3ee253c,extra_turn_repeatable,banned,banned,banned,legal,legal,8
 "Magosi, the Waterveil",4bdffa67-e6b3-4588-b76e-c11db6f043ca,extra_turn_repeatable,banned,banned,banned,legal,legal,1
 Magus of the Balance,ed450f48-e69d-48d7-82cc-79cf89b2a1fb,mass_land_denial,banned,banned,banned,banned,legal,0
 Magus of the Moon,6800d01c-345d-4932-a2a4-8df0fb1902f2,mass_land_denial,banned,banned,banned,banned,legal,0
 Mana Breach,221d0305-94db-4791-9dc7-89ee96c7fcd6,mass_land_denial,banned,banned,banned,banned,legal,0
-Mana Crypt,2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a,banlist,banned,banned,banned,banned,banned,0
-Mana Drain,74d3277a-38e5-4732-afed-084a56148f20,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
-Mana Vault,736892cb-a34b-4bb9-b56c-e26e3db207a2,game_changer_PFM,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,1
+Mana Crypt,2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a,banlist;fast_mana,banned,banned,banned,banned,banned,0
+Mana Drain,74d3277a-38e5-4732-afed-084a56148f20,game_changer:Resource Advantage;fast_mana_conditional,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Mana Geyser,a8dba58b-2956-492e-ae30-49db2ae68e53,fast_mana_conditional,legal,legal,legal,legal,legal,2
+Mana Sculpt,35e2f82e-7ca3-4a92-9134-b7999eef5337,fast_mana_conditional,legal,legal,legal,legal,legal,0
+Mana Vault,736892cb-a34b-4bb9-b56c-e26e3db207a2,game_changer:Permanent Fast Mana;fast_mana,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,1
 Mana Vortex,98b88734-09e2-4209-a787-9b5b345391f9,mass_land_denial,banned,banned,banned,banned,legal,0
+Mana Web,82909ff4-f6f7-44f1-bbd0-6e54afa5ee6d,mass_land_denial,banned,banned,banned,banned,legal,0
 Medomai the Ageless,b6b91ea7-a22c-4835-8c62-3360b0fd3a8b,extra_turn_repeatable,banned,banned,banned,legal,legal,6
-Mishra's Workshop,ba284fe6-bb29-455c-8321-9714a0cdc05e,game_changer_PFM,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,0
+Mishra's Workshop,ba284fe6-bb29-455c-8321-9714a0cdc05e,game_changer:Permanent Fast Mana;fast_mana,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,0
 Mist of Stagnation,e78673c4-a969-443f-b1a4-0eb37b8111af,mass_land_denial,banned,banned,banned,banned,legal,0
-Mox Amber,7a43bd27-fdd8-41f0-9bc4-92568f3408f1,game_changer_PFM,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,2
-Mox Diamond,f3c5978a-70fa-431f-933b-b954bd0db0ea,game_changer_PFM,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,0
-Mox Emerald,376ee366-e082-402f-b4db-6592fcfcacd2,banlist,banned,banned,banned,banned,banned,0
-Mox Jet,0677f49e-f8bf-4349-af52-2ccde9287c2e,banlist,banned,banned,banned,banned,banned,0
-Mox Opal,de2440de-e948-4811-903c-0bbe376ff64d,game_changer_PFM,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,1
-Mox Pearl,824597b8-c89a-47ec-8526-7efc6e24ef0e,banlist,banned,banned,banned,banned,banned,0
-Mox Ruby,ed85fa82-e4fa-434b-92a8-36b6075708d1,banlist,banned,banned,banned,banned,banned,0
-Mox Sapphire,d5ed1233-df87-4b90-8918-13922ec95249,banlist,banned,banned,banned,banned,banned,0
+Mox Amber,7a43bd27-fdd8-41f0-9bc4-92568f3408f1,game_changer:Permanent Fast Mana;fast_mana_conditional,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,2
+Mox Diamond,f3c5978a-70fa-431f-933b-b954bd0db0ea,game_changer:Permanent Fast Mana;fast_mana,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,0
+Mox Emerald,376ee366-e082-402f-b4db-6592fcfcacd2,banlist;fast_mana,banned,banned,banned,banned,banned,0
+Mox Jasper,d5fca77c-377f-41b4-a9e9-e91a89d351cc,fast_mana_conditional,legal,legal,legal,legal,legal,0
+Mox Jet,0677f49e-f8bf-4349-af52-2ccde9287c2e,banlist;fast_mana,banned,banned,banned,banned,banned,0
+Mox Opal,de2440de-e948-4811-903c-0bbe376ff64d,game_changer:Permanent Fast Mana;fast_mana_conditional,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,1
+Mox Pearl,824597b8-c89a-47ec-8526-7efc6e24ef0e,banlist;fast_mana,banned,banned,banned,banned,banned,0
+Mox Ruby,ed85fa82-e4fa-434b-92a8-36b6075708d1,banlist;fast_mana,banned,banned,banned,banned,banned,0
+Mox Sapphire,d5ed1233-df87-4b90-8918-13922ec95249,banlist;fast_mana,banned,banned,banned,banned,banned,0
 Mu Yanling,34e1477a-c0fb-4364-bb93-04a85c0c2517,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,0
+Muraganda Raceway,b5fa5651-d714-44d6-867b-be0e3224b7ed,fast_mana_conditional,legal,legal,legal,legal,legal,0
 Muzzio's Preparations,0e505699-8388-4862-93e0-059cef91cdd4,banlist,banned,banned,banned,banned,banned,0
 Myojin of Infinite Rage,aba1d01e-c340-47a3-8432-9d8c4a5cdfe0,mass_land_denial,banned,banned,banned,banned,legal,0
-Mystical Tutor,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,1
+Mystical Tutor,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,game_changer:Tutors,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,1
 "Nadu, Winged Wisdom",0ff11a61-6fe3-4c70-aba8-417023a5e54e,banlist,banned,banned,banned,banned,banned,0
 Naked Singularity,fb5ec55d-4a35-432a-be6e-c295f1b2e603,mass_land_denial,banned,banned,banned,banned,legal,0
-"Narset, Parter of Veils",ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,1
-Natural Order,8c1fe337-375a-4add-93b6-0ac39ed72b4f,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+"Narset, Parter of Veils",ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,1
+Natural Order,8c1fe337-375a-4add-93b6-0ac39ed72b4f,game_changer:Tutors,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Natural Unity,3deb19f6-c1a3-4bca-a6ae-df5d0b42a66e,banlist,banned,banned,banned,banned,banned,0
 Nature's Wrath,5a647f28-6e26-4262-8593-d582e0a691f7,mass_land_denial,banned,banned,banned,banned,legal,0
-Necropotence,94a844d2-0574-45a7-b347-e0e329767c42,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,5
+Necropotence,94a844d2-0574-45a7-b347-e0e329767c42,game_changer:Resource Advantage,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,5
 Nexus of Fate,6c1d22d4-f28e-4041-a9b6-1575e8929b61,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,12
 "Nicol Bolas, Planeswalker",05e9b55e-6329-48ec-b7d7-24c6b9692244,mass_land_denial,banned,banned,banned,banned,legal,0
-Notion Thief,f8dab16e-1d50-443e-9431-8b6f1cf61c9c,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,2
+Notion Thief,f8dab16e-1d50-443e-9431-8b6f1cf61c9c,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,2
 Notorious Throng,b1461f2a-2f12-49ae-8821-d934dddcb567,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,2
 Obliterate,47496941-8007-45a0-a981-76c683cbddc1,mass_land_denial,banned,banned,banned,banned,legal,2
 Omen of Fire,5935e9b3-b9b9-413c-ba17-103f5792131a,mass_land_denial,banned,banned,banned,banned,legal,0
-Opposition Agent,1f438b8f-fe23-4f3b-ab2e-f6c33676c462,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,2
-Orcish Bowmasters,ea5103f5-27e0-4eb1-902c-7f34652d6bf3,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,3
+Opposition,bf0b252d-1295-44e4-bac3-113b5732a2a9,mass_land_denial,banned,banned,banned,banned,legal,0
+Opposition Agent,1f438b8f-fe23-4f3b-ab2e-f6c33676c462,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,2
+Orcish Bowmasters,ea5103f5-27e0-4eb1-902c-7f34652d6bf3,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,3
 Overburden,8104e454-77f5-4d38-894e-41ed0d74c17c,mass_land_denial,banned,banned,banned,banned,legal,0
 Paradox Engine,d38937a6-ab1c-4de8-a278-d81a6ce0d921,banlist,banned,banned,banned,banned,banned,0
 Part the Waterveil,54dd35ee-6f89-460d-9370-72bc3fa6840a,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,2
+Path of the Pyromancer,b908fad9-25a6-441b-bba8-0d7fc12ee2dc,fast_mana_conditional,legal,legal,legal,legal,legal,1
+Phyrexian Tower,1861e642-21d5-4232-89f3-b5557f2946c1,fast_mana_conditional,legal,legal,legal,legal,legal,0
 Plea for Power,8b886623-5c96-48dd-a3d2-fd5865c58ff5,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,0
 Power Play,15710c57-369a-442b-b7ea-175f3d9d164d,banlist,banned,banned,banned,banned,banned,0
 Pox,539d7c1a-b5e9-4204-9109-ddb2e8dec168,mass_land_denial,banned,banned,banned,banned,legal,0
@@ -196,6 +226,7 @@ Pradesh Gypsies,37c49483-bef6-47c6-9354-ead8560d48da,banlist,banned,banned,banne
 Price of Glory,35064a72-c052-496f-8f1a-6dbc5e617d3f,mass_land_denial,banned,banned,banned,banned,legal,0
 Primeval Titan,ae83ef2c-960f-4c5b-97cc-52465c687c18,banlist,banned,banned,banned,banned,banned,0
 Prophet of Kruphix,372351fd-58f7-4cb8-8644-5fbc94ccb145,banlist,banned,banned,banned,banned,banned,0
+Pyretic Ritual,86ef6474-613f-41fb-931c-d4279b03ed99,fast_mana,legal,legal,legal,legal,legal,0
 Quicksilver Fountain,0e7cf14a-6149-4ba9-b3f5-c5faf9f772bc,mass_land_denial,banned,banned,banned,banned,legal,0
 Raiding Party,1d9b8859-14e3-4bbe-ad92-916b25a37b31,mass_land_denial,banned,banned,banned,banned,legal,0
 Rakdos the Defiler,789bf406-38f0-4888-b2ff-c4a95ac79283,mass_land_denial,banned,banned,banned,banned,legal,0
@@ -209,26 +240,36 @@ Rebirth,d17576b2-4a47-4848-8908-3152c8b4afe2,banlist,banned,banned,banned,banned
 Recurring Nightmare,a6708b11-1bcd-4208-a967-fe91f2e3313c,banlist,banned,banned,banned,banned,banned,0
 Regenerations Restored,a1e691f3-a3e9-4cfa-a761-d7e020364dfa,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,0
 Restore Balance,ca79d130-6387-47b0-bde8-f45dd93f9221,mass_land_denial,banned,banned,banned,banned,legal,0
-Rhystic Study,53236dd7-845a-444c-96d5-f41ed7325d8f,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Rhystic Study,53236dd7-845a-444c-96d5-f41ed7325d8f,game_changer:Resource Advantage,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Rise of the Eldrazi,982f70af-077f-40df-b2fe-7c80ebcc7712,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,1
 Rising Waters,d4cbf380-1a05-48ea-9187-de931b00866d,mass_land_denial,banned,banned,banned,banned,legal,0
+Rite of Flame,8a2e53f9-8100-488f-8504-b59e9bd1cc29,fast_mana,legal,legal,legal,legal,legal,0
 Ritual of Subdual,e0587218-206e-41ed-af3c-f06b7a668e90,mass_land_denial,banned,banned,banned,banned,legal,0
 "Rofellos, Llanowar Emissary",3015882b-4897-4d2c-8e33-6731c85a0d03,banlist,banned,banned,banned,banned,banned,0
+Rousing Refrain,515c522f-51d5-4f6d-b9b1-ea3c7f6a378e,fast_mana_conditional,legal,legal,legal,legal,legal,3
 Ruination,59dbc873-72d9-4e7b-9442-2c7b8e8523e1,mass_land_denial,banned,banned,banned,banned,legal,0
 Rumbling Crescendo,2e7e19c2-5399-433d-9653-d956f11838f5,mass_land_denial,banned,banned,banned,banned,legal,0
+Sacrifice,068b3692-411b-44d4-a7e9-005262760cfc,fast_mana_conditional,legal,legal,legal,legal,legal,0
 Sage of Hours,bdbf70da-af38-4827-9b8b-39f553ebd34a,extra_turn_repeatable,banned,banned,banned,legal,legal,13
 Savor the Moment,d5b9b75d-4bf0-4328-9bb3-7b260a0c46af,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,0
+Scorched Ruins,6ee68855-c8c5-422b-88da-163c09a96416,fast_mana,legal,legal,legal,legal,legal,0
 Search the City,fe1b0b19-0994-4bc7-ab6c-d1419d274f40,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,0
 Second Chance,aa19bbf0-7de3-4ec3-a98b-2ac7533c6b0b,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,17
 Secret Summoning,1342ee23-c3a0-4578-833a-e30a9fc9141c,banlist,banned,banned,banned,banned,banned,0
 Secrets of Paradise,f309fe9f-0732-4b81-a342-a394225cbbb1,banlist,banned,banned,banned,banned,banned,0
-Seedborn Muse,463865bc-087e-477b-9e86-84e77f1ad931,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Seedborn Muse,463865bc-087e-477b-9e86-84e77f1ad931,game_changer:Resource Advantage,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Seedtime,3ba50802-57d0-450e-9e2f-a46a09d2f6bb,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,0
+Seething Song,64bf8929-f5f2-4d50-8667-13b1d007bcfc,fast_mana,legal,legal,legal,legal,legal,0
 Sentinel Dispatch,7df49476-7b6c-4b5d-bede-463a7d2e0a58,banlist,banned,banned,banned,banned,banned,0
-Serra's Sanctum,34187c71-6033-4058-aadc-2bc266f762be,game_changer_PFM,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,1
+Serra's Sanctum,34187c71-6033-4058-aadc-2bc266f762be,game_changer:Permanent Fast Mana;fast_mana_conditional,banned,banned,banned,cap:6_game_changers_max3_PFM,legal,1
 Shahrazad,fc04f621-338b-4d4c-bf57-5e5a00d990f0,banlist,banned,banned,banned,banned,banned,0
 Shivan Harvest,27c3d7cd-f92e-4203-9fb5-f6b4776f6ffd,mass_land_denial,banned,banned,banned,banned,legal,0
-Smothering Tithe,153376c9-dffd-458c-8ce3-a4c8269bc4e9,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,1
+Shrine of the Forsaken Gods,8ea46945-d5ab-4209-b473-4769e7b8b962,fast_mana_conditional,legal,legal,legal,legal,legal,0
+Simian Spirit Guide,44e0ffa3-8915-4c1f-8f1a-4aeea1365f07,fast_mana,legal,legal,legal,legal,legal,0
+Smokestack,fda61506-ed79-47fd-badd-639185297913,mass_land_denial,banned,banned,banned,banned,legal,0
+Smothering Tithe,153376c9-dffd-458c-8ce3-a4c8269bc4e9,game_changer:Resource Advantage,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,1
+Sol Ring,6ad8011d-3471-4369-9d68-b264cc027487,fast_mana,legal,legal,legal,legal,legal,1
+Songs of the Damned,39419d29-47e7-4d71-953b-96a2e14ae964,fast_mana_conditional,legal,legal,legal,legal,legal,0
 Soulscour,d7644325-8a0f-4f40-bab6-518df7ac1d14,mass_land_denial,banned,banned,banned,banned,legal,0
 Sovereign's Realm,c100a597-8186-4b07-b34a-e1eca2146838,banlist,banned,banned,banned,banned,banned,0
 Stasis,a8cf1379-0195-4e11-b994-481ef1284245,mass_land_denial,banned,banned,banned,banned,legal,11
@@ -241,26 +282,28 @@ Storm Cauldron,5a51b168-02d1-4eb4-8ccc-614ab6f6cffa,mass_land_denial,banned,bann
 Summoner's Bond,07b6326a-b73d-422b-bcb5-c508aa3fc558,banlist,banned,banned,banned,banned,banned,0
 Sunder,fddc93a2-912e-402a-9d0e-34f778e659ea,mass_land_denial,banned,banned,banned,banned,legal,0
 Sundering Titan,d17d071d-dbee-4d65-8435-137f35cd89ca,banlist,banned,banned,banned,banned,banned,0
-Survival of the Fittest,119d719d-e965-45b4-9bc9-ac03211b10c2,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Survival of the Fittest,119d719d-e965-45b4-9bc9-ac03211b10c2,game_changer:Tutors,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Sway of the Stars,c4fccdd5-5b51-46b9-9937-9167c108743d,mass_land_denial,banned,banned,banned,banned,legal,4
-Sylvan Primordial,52b88034-bf0f-4d29-b776-40ce421f1107,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Sylvan Primordial,52b88034-bf0f-4d29-b776-40ce421f1107,game_changer:Resource Advantage,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Tainted Aether,a61ceda1-5993-479e-945f-15753eeb7049,mass_land_denial,banned,banned,banned,banned,legal,0
-Tainted Pact,1a85ba2b-ae10-4917-954a-7709b75a9740,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,4
+Tainted Pact,1a85ba2b-ae10-4917-954a-7709b75a9740,game_changer:Tutors,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,4
+Tangle Wire,c4ea0931-43e0-4214-9e0b-213eee3a7e69,mass_land_denial,banned,banned,banned,banned,legal,0
 Tectonic Break,4a3c6d0e-6d77-4434-95f4-737879de026f,mass_land_denial,banned,banned,banned,banned,legal,0
-Teferi's Protection,0d4ecdb1-ec90-497f-a7a4-1c68092b8757,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,7
+Teferi's Protection,0d4ecdb1-ec90-497f-a7a4-1c68092b8757,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,7
 "Teferi, Master of Time",e802fb53-7cf5-46bc-8a0b-f99cf5c20f74,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,1
 "Teferi, Timebender",761bb894-d3f9-4248-af76-1559c502e342,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,0
 Tempest Efreet,272016e1-df1e-4376-9851-af8b1ecba2f4,banlist,banned,banned,banned,banned,banned,0
+Temple of the False God,cfdd5dc6-593e-495a-8cfe-3a56b3c4c7df,fast_mana_conditional,legal,legal,legal,legal,legal,0
 Temporal Distortion,b0a16783-31c2-4b2a-835d-774dc385f99a,mass_land_denial,banned,banned,banned,banned,legal,0
 Temporal Extortion,13da5255-2fc5-43a4-a44c-13a5d9ff77c3,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,0
 Temporal Manipulation,6b6ac99a-7548-4cad-9fe5-ea611618ab9e,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,8
 Temporal Mastery,5c58b8e6-c572-461e-893e-a8c05f20ba17,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,1
 Temporal Trespass,c216b924-88ac-4853-9e95-0c345c09eeb6,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,1
-"Tergrid, God of Fright // Tergrid's Lantern",8485cfaa-1dbf-432b-b5d0-92a6aa6a329b,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
-Thassa's Oracle,1de1b591-a73f-4974-b507-8c63e07a0868,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,14
+"Tergrid, God of Fright // Tergrid's Lantern",8485cfaa-1dbf-432b-b5d0-92a6aa6a329b,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Thassa's Oracle,1de1b591-a73f-4974-b507-8c63e07a0868,game_changer:Combo Pieces,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,14
 The Legend of Kuruk // Avatar Kuruk,201b8936-18f4-4881-a1d4-c308cf3832bf,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,2
-The One Ring,3aa83ed2-f48b-4ce6-a614-2c54ddf50538,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,20
-The Tabernacle at Pendrell Vale,69b409b3-fa16-4c79-8b46-215a7036ed46,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+The One Ring,3aa83ed2-f48b-4ce6-a614-2c54ddf50538,game_changer:Resource Advantage,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,20
+The Tabernacle at Pendrell Vale,69b409b3-fa16-4c79-8b46-215a7036ed46,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Thieves' Auction,230ee0b4-eb75-457f-b171-72d585cfb5aa,mass_land_denial,banned,banned,banned,banned,legal,0
 Thoughts of Ruin,bb9e1d12-ebcc-4a8a-baef-9f69638a51cd,mass_land_denial,banned,banned,banned,banned,legal,0
 Time Sieve,3da5977a-36d4-4f32-ab9b-8b93809d818d,extra_turn_repeatable,banned,banned,banned,legal,legal,21
@@ -271,19 +314,21 @@ Time Warp,dbd6a94b-62ff-4a10-9d52-bdd90b26e425,extra_turn,cap:1_extra_turn_card,
 Timesifter,99f8805f-6618-4838-a4e7-a3660e3b087f,extra_turn_repeatable,banned,banned,banned,legal,legal,0
 Timestream Navigator,d0896996-ee31-402e-b642-4e7cca4929fe,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,23
 Timmerian Fiends,2d2fab27-8793-4212-a512-c4f0c8c55eeb,banlist,banned,banned,banned,banned,banned,0
+Tinder Wall,dd2f698c-b3b4-4dc8-9950-9be03ca7dc9e,fast_mana,legal,legal,legal,legal,legal,0
 Tinker,254878f0-be90-4653-a395-0c41258fceaf,banlist,banned,banned,banned,banned,banned,0
-Tolarian Academy,dba4fd31-8931-42dd-bd86-45479c2abf74,banlist,banned,banned,banned,banned,banned,0
+Tolarian Academy,dba4fd31-8931-42dd-bd86-45479c2abf74,banlist;fast_mana_conditional,banned,banned,banned,banned,banned,0
 Trade Secrets,50885640-cdf1-4c62-b3bc-f37db6ab38b5,banlist,banned,banned,banned,banned,banned,0
 Tsabo's Web,96a4e515-2b4e-4c2d-aa1a-963597484723,mass_land_denial,banned,banned,banned,banned,legal,0
 Tsunami,ef2b1565-7b02-4cab-9031-beb1701ee929,mass_land_denial,banned,banned,banned,banned,legal,0
 Twice Upon a Time // Unlikely Meeting,04dc2e9c-312c-4af8-950c-6a7ed859c9be,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,1
 Ugin's Nexus,fe2afa18-54d0-4595-af27-256398793a42,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,2
 "Ultimecia, Time Sorceress // Ultimecia, Omnipotent",70773879-b773-4e81-99ca-8f4bba478962,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,0
-Underworld Breach,27e0948b-9916-473b-8d8c-a51bdfbc7457,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,1
+Underworld Breach,27e0948b-9916-473b-8d8c-a51bdfbc7457,game_changer:Combo Pieces,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,1
 Unexpected Potential,1acbbf61-edf7-4f67-968b-6832c2dd54d1,banlist,banned,banned,banned,banned,banned,0
 Upheaval,7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e,banlist,banned,banned,banned,banned,banned,0
-Vampiric Tutor,ededbdae-d9dc-4206-9335-d7158f2d7700,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,1
+Vampiric Tutor,ededbdae-d9dc-4206-9335-d7158f2d7700,game_changer:Tutors,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,1
 Volcanic Awakening,2145329d-49df-4f4a-b7d7-3cc2f64639d3,mass_land_denial,banned,banned,banned,banned,legal,0
+"Vorinclex, Voice of Hunger",dbf0ad03-ab31-49d2-89b1-05b45948a61f,mass_land_denial,banned,banned,banned,banned,legal,0
 Wake of Destruction,562f7f99-ee67-4a14-b5e2-1a4ae710726d,mass_land_denial,banned,banned,banned,banned,legal,0
 Walk the Aeons,0ec36301-6282-49d4-85ea-6a46708e2f60,extra_turn_repeatable,banned,banned,banned,legal,legal,8
 Wanderwine Prophets,9ab36915-b600-4970-961a-403f5da0dba1,extra_turn_repeatable,banned,banned,banned,legal,legal,7
@@ -295,7 +340,7 @@ Winter Moon,b922f057-1c91-43eb-b74a-8a933b1be2d2,mass_land_denial,banned,banned,
 Winter Orb,1dcbd583-3388-4b34-a7cd-131648aa6abd,mass_land_denial,banned,banned,banned,banned,legal,0
 Worldfire,ae0b8c13-0a71-4a60-bf9f-6e2da9503e9c,mass_land_denial,banned,banned,banned,banned,legal,8
 Worldknit,652f6d90-b158-4f9b-a15e-3e677905331d,banlist,banned,banned,banned,banned,banned,0
-Worldly Tutor,e8863518-0bfa-49c3-8c6e-6c9116a81051,game_changer,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
+Worldly Tutor,e8863518-0bfa-49c3-8c6e-6c9116a81051,game_changer:Tutors,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,0
 Worldpurge,285ecbd5-ff7c-4919-ab0b-7fc05e5a0a0a,mass_land_denial,banned,banned,banned,banned,legal,0
 Worldslayer,31be715f-9ad3-435c-9e52-e108fe96b969,mass_land_denial,banned,banned,banned,banned,legal,2
 Wormfang Manta,17abf8c6-70b6-4877-a0f2-a87b22fb2828,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,0

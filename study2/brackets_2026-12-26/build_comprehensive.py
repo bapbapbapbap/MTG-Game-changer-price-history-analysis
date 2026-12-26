@@ -2,7 +2,7 @@
 December 14, 2026 rules (Wizards of the Coast, Commander Brackets Beta Update).
 
 Inputs (this folder): commander_banned.csv, game_changers.csv, mass_land_denial.csv,
-extra_turns.csv, edhrec_early_combos.csv.
+extra_turns.csv, fast_mana.csv, edhrec_early_combos.csv (or spellbook_two_card_pairs.csv).
 Outputs (this folder): comprehensive_banlist.csv (one row per card), combo_pairs_banned_B1_B3.csv
 (pairs banned together), comprehensive_counts.csv (counts per bracket).
 
@@ -29,6 +29,11 @@ Reading rules (each is one line of the December 14 text, turned into a card rule
                     infinite-only and infinite-or-win counts are reported beside it. A pair is
                     "new" in a bracket when neither card is already banned there by another rule.
                     If spellbook_two_card_pairs.csv is absent, EDHREC's top 100 stand in.
+  Fast mana         No bracket rule names fast mana outside the 12 Permanent Fast Mana Game Changers,
+                    so fast_mana.csv changes no status. Each card is tagged fast_mana or
+                    fast_mana_conditional, and a card on no other list is listed as legal in every
+                    bracket: the official reading allows it in Bracket 1.
+Game Changer tags carry Wizards' category (December 14, 2026), e.g. game_changer:Tutors.
 """
 import pandas as pd
 
@@ -36,6 +41,7 @@ ban = pd.read_csv("commander_banned.csv")
 gc = pd.read_csv("game_changers.csv")
 mld = pd.read_csv("mass_land_denial.csv")
 et = pd.read_csv("extra_turns.csv")
+fm = pd.read_csv("fast_mana.csv")
 combos = pd.read_csv("edhrec_early_combos.csv")
 
 rows = {}
@@ -57,7 +63,7 @@ for r in ban.itertuples():
 for r in gc.itertuples():
     x = row(r.card, r.oracle_id)
     pfm = str(r.permanent_fast_mana) == "True"
-    x["lists"].append("game_changer_PFM" if pfm else "game_changer")
+    x["lists"].append(f"game_changer:{r.wotc_category}")
     x["B1"].append("banned"); x["B2"].append("banned")
     x["B3"].append("banned" if pfm else "cap:3_game_changers")
     x["B4"].append("cap:6_game_changers_max3_PFM" if pfm else "cap:6_game_changers")
@@ -75,6 +81,10 @@ for r in et[(et.commander == "legal") & (et.who_gets_turn.isin(GIVES_CONTROLLER)
     x["lists"].append("extra_turn_repeatable" if repeats else "extra_turn")
     for b in "B1 B2 B3".split():
         x[b].append("banned" if repeats else "cap:1_extra_turn_card")
+
+for r in fm.itertuples():
+    x = row(r.card, r.oracle_id)
+    x["lists"].append("fast_mana" if r.tier == "unconditional" else "fast_mana_conditional")
 
 import os
 combo_cards = {}
@@ -129,11 +139,17 @@ for b in "B1 B2 B3 B4 B5".split():
 cnt = pd.DataFrame(counts)
 cnt.to_csv("comprehensive_counts.csv", index=False)
 
-print(f"wrote comprehensive_banlist.csv: {len(df)} cards with a restriction in at least one bracket")
+restricted = (df[["B1", "B2", "B3", "B4", "B5"]] != "legal").any(axis=1)
+print(f"wrote comprehensive_banlist.csv: {len(df)} cards; {int(restricted.sum())} restricted in at least one bracket, "
+      f"{int((~restricted).sum())} listed as fast mana and legal everywhere")
 print(f"wrote combo_pairs_banned_B1_B3.csv: {len(pairs)} distinct pairs ({pairs.source.iloc[0]})")
 pc = set(pairs.card_a) | set(pairs.card_b)
 print(f"distinct cards in a banned pair: {len(pc)}; of those, on no other list: {len(pc - set(df['card']))}")
 print("wrote comprehensive_counts.csv:")
 print(cnt.to_string(index=False))
+FM = df["lists"].str.contains("fast_mana")
+only = FM & (df.B1 == "legal")
+print(f"fast mana: {int(FM.sum())} cards tagged; legal in Bracket 1: {int(only.sum())} "
+      f"({int((only & ~df.lists.str.contains('fast_mana_conditional')).sum())} with no setup)")
 print("\nlists per card:")
 print(df["lists"].str.split(";").explode().value_counts().to_string())
