@@ -661,3 +661,37 @@ One entry per deviation: date · what changed · why · whether any outcome had 
   paragraph before the table now says some served the H6 discussion and the others add detail to checks the text reports
   more briefly. New Table A3 gives every month-since-listing estimate for H6 with its interval, as PREREG 19c2 and 22 require
   (the text had given three months without intervals). Checker: 8 tables, 71 prose numbers, 0 problems.
+- **Exploratory addition E10 · 2026-12-26 · the pipeline run on the September 2024 Commander bans.** Plan committed before any
+  code for it was committed and before any price of the four cards was collected. Outcomes seen: every result to date, including
+  the failed positive control (19e). The direction of the ban's effect is public knowledge: the author and Claude both know these
+  prices fell after the ban. That is the reason for using it. A check on the pipeline needs an event whose effect is not in doubt,
+  and 19e's premise (that a reprint lowers the price of existing printings within six weeks) was never shown. The question E10
+  answers is whether the pipeline registers a large demand shock that everyone saw, not what the ban did. Why now: the author
+  asked after publication whether the study failed because of its design. A failed 19e cannot tell a blind instrument from a bad
+  control; E10 can.
+  1. *Event:* Commander Rules Committee announcement of 2024-09-23 (effective the same day), banning Mana Crypt, Jeweled Lotus,
+     Dockside Extortionist and Nadu, Winged Wisdom. r = 2024-09-23. Source: Wizards of the Coast's reproduction of the
+     announcement, magic.wizards.com/en/news/announcements/commander-banned-and-restricted-announcement-september-23-2024.
+  2. *Data:* Goldfish series of the four cards, collected with the existing scraper (`scrapers/goldfish.py --cards
+     prereg/coverage/ban_benchmark_2026-12-26.txt --tag ban_benchmark`), mapped with `scrapers/map_scryfall.py --tag
+     ban_benchmark` and the saved Scryfall bulk; their supply events from `scrapers/reveal_dates.py` on the same bulk with a
+     four-card frame (`prereg/coverage/ban_benchmark_frame_2026-12-26.csv`), outputs tagged `ban_benchmark_2026-12-26` (the
+     bulk's SHA-256 is checked against `data/manifests/scryfall_2026-12-06.sha256` by hand, so the script runs with
+     `--skip-hash`); Play60 from the MTGTop8 card search with the four names appended (`study_cards` reads
+     `ban_benchmark_*.txt`; `cards` and `decks` rerun on the same run ids, saved pages reused). Donors as in 19e. No Game
+     Changer price is read.
+  3. *Sample and model:* 19e exactly, with the four banned cards as the treated cards of one stack at r and no supply exemption
+     (a ban is not a supply event). Windows of 13b (lead −9…−1, pre-window up to 52 weeks cut to the Play60 span, post 0…5),
+     post-window cut at the day before the next list event's lead window. Treated card-stacks pass 13b and 13f as 19e's did;
+     controls are the drawn donors clean in that stack. Model (b) without moderators, b_ban on Post × Treat, Lead diagnostic,
+     Play60; CR1 by card, WCR bootstrap (Webb, 9,999), test-inversion 95% interval (seed label `e10_bans`).
+  4. *Rule, fixed now, as 19e's:* the pipeline registers the ban if the upper 95% bound of b_ban is below 0.
+  5. *Sensitivities, fixed now:* (i) every post week available to the cut instead of six; (ii) leaving out each entering
+     treated card in turn; (iii) if 13b drops a treated card for a supply event, the same model with that card kept and its
+     supply intervals exempted as in 19e, labelled as such. Cards dropped and why are reported.
+  6. *Reading, fixed now:* if the rule passes, the pipeline can register a demand shock of the ban's size, and 19e's failure
+     belongs to the reprint control or to what reprints do, not to the pipeline; this does not show it registers effects near Δ,
+     and E10 is the only check on that point, so its size is reported against Δ and against the registered bounds. If it fails,
+     the pipeline does not register an effect everyone saw, and the registered results say nothing about whether the list moved
+     prices. Either way the 19e verdict and the flag on every registered result stand; E10 replaces nothing.
+  Exploratory, post hoc; reported whatever it shows.

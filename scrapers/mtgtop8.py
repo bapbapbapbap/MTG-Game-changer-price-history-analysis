@@ -151,6 +151,9 @@ def study_cards():
     # item 25 bucket-mates (exploratory GC x reprint model); appended last, so earlier cards keep their order
     for f in sorted((REPO / "prereg/coverage").glob("reprint_mates_*.txt")):
         names += [l.strip() for l in f.read_text(encoding="utf-8").splitlines() if l.strip()]
+    # E10 ban benchmark (exploratory): the four cards banned in Commander on 2024-09-23; appended last
+    for f in sorted((REPO / "prereg/coverage").glob("ban_benchmark_*.txt")):
+        names += [l.strip() for l in f.read_text(encoding="utf-8").splitlines() if l.strip()]
     return list(dict.fromkeys(names))
 
 
