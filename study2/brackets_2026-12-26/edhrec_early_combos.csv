@@ -1,0 +1,101 @@
+cards,n_names,prereqs,identity,results,bracket_ok,bracket_flag,edhrec_path
+Sanguine Bond + Exquisite Blood,2,1,Mono-Black,Infinite lifegain triggers; Infinite lifeloss,45,123,/combos/mono-black/690-3966
+Thassa's Oracle + Demonic Consultation,2,0,Dimir,Exile your library; Win the game,45,123,/combos/dimir/742-1295
+Thassa's Oracle + Tainted Pact,2,1,Dimir,Win the game,45,123,/combos/dimir/1295-3093
+"Vito, Thorn of the Dusk Rose + Exquisite Blood",2,1,Mono-Black,Infinite lifegain triggers; Infinite lifeloss,45,123,/combos/mono-black/314-3966
+Isochron Scepter + Dramatic Reversal,2,1,Mono-Blue,Infinite magecraft triggers; Infinite mana nonland permanents you control can produce,45,123,/combos/mono-blue/4821-5261
+"Vito, Thorn of the Dusk Rose + Bloodthirsty Conqueror",2,1,Mono-Black,Infinite lifegain triggers; Infinite lifeloss,45,123,/combos/mono-black/314-6191
+Phyrexian Altar + Gravecrawler,2,1,Mono-Black,Infinite death triggers; Infinite creature ETB,45,123,/combos/mono-black/2577-4050
+Sanguine Bond + Bloodthirsty Conqueror,2,1,Mono-Black,Infinite lifegain triggers; Infinite lifeloss,45,123,/combos/mono-black/690-6191
+Enduring Tenacity + Exquisite Blood,2,1,Mono-Black,Infinite lifegain triggers; Infinite lifeloss,45,123,/combos/mono-black/3966-5755
+Twinflame + Dualcaster Mage,2,1,Mono-Red,Infinite creature LTB; Infinite creature ETB,45,123,/combos/mono-red/147-1235
+"Niv-Mizzet, Parun + Curiosity",2,1,Izzet,Infinite draw triggers; Infinite card draw,45,123,/combos/izzet/1089-2353
+Forsaken Monument + Basalt Monolith,2,0,Colorless,Infinite colorless mana,45,123,/combos/colorless/4131-4547
+Enduring Tenacity + Bloodthirsty Conqueror,2,1,Mono-Black,Infinite lifegain triggers; Infinite lifeloss,45,123,/combos/mono-black/5755-6191
+Mindcrank + Bloodchief Ascension,2,1,Mono-Black,Infinite mill; Significant lifegain,45,123,/combos/mono-black/936-1290
+"Pitiless Plunderer + Chatterfang, Squirrel General",2,1,Golgari,Infinite artifact ETB; Infinite artifact LTB,45,123,/combos/golgari/3000-4871
+Marauding Blight-Priest + Exquisite Blood,2,1,Mono-Black,Infinite lifegain triggers; Infinite lifeloss,45,123,/combos/mono-black/110-3966
+Nuka-Cola Vending Machine + Peregrin Took,2,1,Mono-Green,Infinite card draw; Infinite draw triggers,45,123,/combos/mono-green/1575-4321
+Exquisite Blood + Aetherflux Reservoir,2,1,Mono-Black,Infinite damage; Infinite lifegain triggers,45,123,/combos/mono-black/3966-4740
+Dakmor Salvage + The Gitrog Monster,2,1,Golgari,Infinite self-mill; Significant self-discard triggers,45,123,/combos/golgari/250-779
+Maddening Cacophony + Bruvac the Grandiloquent,2,0,Mono-Blue,Infinite mill,45,123,/combos/mono-blue/95-5080
+Basalt Monolith + Rings of Brighthearth,2,0,Colorless,Infinite colorless mana,45,123,/combos/colorless/4131-4235
+"Walking Ballista + Heliod, Sun-Crowned",2,1,Mono-White,Infinite damage; Infinite lifegain,45,123,/combos/mono-white/1274-3693
+Marauding Blight-Priest + Bloodthirsty Conqueror,2,1,Mono-Black,Infinite lifegain triggers; Infinite lifeloss,45,123,/combos/mono-black/110-6191
+Molten Duplication + Dualcaster Mage,2,1,Mono-Red,Infinite creature LTB; Infinite creature ETB,45,123,/combos/mono-red/147-5487
+Aggravated Assault + The Reaver Cleaver,2,1,Mono-Red,Infinite artifact ETB; Infinite artifact LTB,45,123,/combos/mono-red/3750-5039
+Deadeye Navigator + Peregrine Drake,2,1,Mono-Blue,Infinite blinking; Infinite creature ETB,45,123,/combos/mono-blue/1409-3821
+Peer into the Abyss + Orcish Bowmasters,2,1,Mono-Black,Infinite +1/+1 counters on a creature; Significant card draw for target opponent,45,123,/combos/mono-black/1561-3862
+"Basalt Monolith + Kinnan, Bonder Prodigy",2,0,Simic,Infinite colorless mana,45,123,/combos/simic/129-4131
+Repercussion + Blasphemous Act,2,0,Mono-Red,Significant damage to all players,45,123,/combos/mono-red/2484-4083
+Bloodthirsty Conqueror + Aetherflux Reservoir,2,1,Mono-Black,Infinite damage; Infinite lifegain triggers,45,123,/combos/mono-black/4740-6191
+Aggravated Assault + Sword of Feast and Famine,2,1,Mono-Red,Infinite combat phases,45,123,/combos/mono-red/900-3750
+Nest of Scarabs + Blowfly Infestation,2,1,Mono-Black,Infinite death triggers; Infinite creature ETB,45,123,/combos/mono-black/2760-4994
+"Squee, the Immortal + Food Chain",2,0,Gruul,Infinite colored mana that can only be spent to cast creature spells; Infinite creature ETB,45,123,/combos/gruul/3519-3705
+"Hapatra, Vizier of Poisons + Blowfly Infestation",2,1,Golgari,Infinite death triggers; Infinite creature ETB,45,123,/combos/golgari/2228-4994
+"Niv-Mizzet, Parun + Tandem Lookout",2,1,Izzet,Infinite card draw; Infinite draw triggers,45,123,/combos/izzet/406-2353
+Experimental Confectioner + Peregrin Took,2,1,Golgari,Infinite card draw; Infinite draw triggers,45,123,/combos/golgari/2590-4321
+"Staff of Domination + Marwyn, the Nurturer",2,1,Mono-Green,Tap all creatures opponents control; Infinite card draw,45,123,/combos/mono-green/2436-2645
+Saw in Half + Dualcaster Mage,2,1,Rakdos,Infinite creature tokens; Infinite creature ETB,45,123,/combos/rakdos/147-500
+Ivy Lane Denizen + Scurry Oak,2,0,Mono-Green,Infinite +1/+1 counters on a creature; Infinite creature tokens,45,123,/combos/mono-green/2850-4186
+Staff of Domination + Circle of Dreams Druid,2,2,Mono-Green,Tap all creatures opponents control; Infinite card draw,45,123,/combos/mono-green/1526-2645
+Electroduplicate + Dualcaster Mage,2,1,Mono-Red,Infinite creature LTB; Infinite creature ETB,45,123,/combos/mono-red/147-6106
+"Quirion Ranger + Ashaya, Soul of the Wild",2,1,Mono-Green,Infinite creature ETB; Infinite landfall triggers,45,123,/combos/mono-green/539-2900
+Starscape Cleric + Exquisite Blood,2,1,Mono-Black,Infinite lifegain triggers; Infinite lifeloss,45,123,/combos/mono-black/3966-5867
+"Zealous Conscripts + Kiki-Jiki, Mirror Breaker",2,0,Mono-Red,Infinite creature tokens with haste; Infinite death triggers,45,123,/combos/mono-red/618-1537
+Heat Shimmer + Dualcaster Mage,2,1,Mono-Red,Infinite creature LTB; Infinite creature ETB,45,123,/combos/mono-red/147-2959
+Forensic Gadgeteer + Basalt Monolith,2,0,Mono-Blue,Infinite colorless mana,45,123,/combos/mono-blue/4131-5390
+Helm of the Host + Combat Celebrant,2,1,Mono-Red,Infinite combat phases; Infinite creature ETB,45,123,/combos/mono-red/1692-2105
+Traumatize + Bruvac the Grandiloquent,2,0,Mono-Blue,Infinite mill for target opponent; Significant self-mill,45,123,/combos/mono-blue/95-781
+Icetill Explorer + Glacial Chasm,2,1,Mono-Green,Prevent all damage that would be dealt to you; Lock,45,123,/combos/mono-green/3946-6850
+"Niv-Mizzet, the Firemind + Curiosity",2,1,Izzet,Infinite card draw; Infinite draw triggers,45,123,/combos/izzet/1089-4971
+"Helm of the Host + Godo, Bandit Warlord",2,1,Mono-Red,Infinite combat phases; Infinite death triggers,45,123,/combos/mono-red/1692-4251
+Freed from the Real + Bloom Tender,2,1,Simic,Infinite non-blue mana of colors among permanents you control; Infinite mana of colors among permanents you control,45,123,/combos/simic/4222-5168
+"Staff of Domination + Selvala, Heart of the Wilds",2,2,Mono-Green,Tap all creatures opponents control; Infinite card draw,45,123,/combos/mono-green/527-2645
+Master of Cruelties + Kaalia of the Vast,2,1,Mardu,Target opponent loses the game,45,123,/combos/mardu/29-137
+The Necrobloom + The Gitrog Monster,2,1,Abzan,Infinite self-mill; Significant self-discard triggers,45,123,/combos/abzan/250-5671
+Basking Broodscale + Rosie Cotton of South Lane,2,0,Selesnya,Infinite colorless mana; Infinite creature tokens,45,123,/combos/selesnya/2433-5641
+"Aggravated Assault + Neheb, the Eternal",2,1,Mono-Red,Infinite combat phases; Infinite red mana,45,123,/combos/mono-red/3750-4945
+Starscape Cleric + Bloodthirsty Conqueror,2,1,Mono-Black,Infinite lifegain triggers; Infinite lifeloss,45,123,/combos/mono-black/5867-6191
+"Mycosynth Lattice + Karn, the Great Creator",2,0,Colorless,Activated abilities of permanents your opponents control can't be activated; Activated abilities can't be activated,45,123,/combos/colorless/3263-5089
+Priest of Titania + Umbral Mantle,2,3,Mono-Green,Infinite green mana; Infinitely large creature until end of turn,45,123,/combos/mono-green/1376-2816
+Chain of Smog + Professor Onyx,2,0,Mono-Black,Infinite lifegain; Infinite lifegain triggers,45,123,/combos/mono-black/326-613
+"Glint-Horn Buccaneer + Malcolm, Keen-Eyed Navigator",2,1,Izzet,Significant damage; Significant self-discard triggers,45,123,/combos/izzet/4508-4869
+"Blasphemous Act + Toralf, God of Fury",2,0,Mono-Red,Significant damage,45,123,/combos/mono-red/1775-2484
+Vandalblast + Mycosynth Lattice,2,0,Mono-Red,Destroy all permanents opponents control; Mass Land Denial,45,123,/combos/mono-red/2552-3263
+Flourishing Defenses + High Perfect Morcant,2,1,Golgari,Significant creature ETB; Significant creature tokens,45,123,/combos/golgari/1084-7151
+Witherbloom Apprentice + Chain of Smog,2,0,Golgari,Infinite lifegain; Infinite lifegain triggers,45,123,/combos/golgari/326-2522
+"Heartless Hidetsugu + Solphim, Mayhem Dominus",2,1,Mono-Red,Each opponent with an even life total loses the game; Significant damage to all players,45,123,/combos/mono-red/3011-4847
+Cut Your Losses + Bruvac the Grandiloquent,2,1,Mono-Blue,Infinite mill for up to two target players; Significant self-mill,45,123,/combos/mono-blue/95-1861
+Mindcrank + Duskmantle Guildmage,2,1,Dimir,Each opponent loses the game; Infinite mill,45,123,/combos/dimir/936-5069
+Secret Arcade // Dusty Parlor + Ondu Spiritdancer,2,1,Mono-White,Infinite creature ETB; Infinite creature tokens,45,123,/combos/mono-white/3729-6023
+Elvish Archdruid + Umbral Mantle,2,3,Mono-Green,Infinite green mana; Infinitely large creature until end of turn,45,123,/combos/mono-green/2816-3151
+"Marwyn, the Nurturer + Umbral Mantle",2,2,Mono-Green,Infinite green mana; Infinitely large creature until end of turn,45,123,/combos/mono-green/2436-2816
+Aggravated Assault + Savage Ventmaw,2,1,Gruul,Infinite combat damage; Infinite combat phases,45,123,/combos/gruul/62-3750
+Eternal Scourge + Food Chain,2,0,Mono-Green,Infinite colored mana that can only be spent to cast creature spells; Infinite creature ETB,45,123,/combos/mono-green/1806-3519
+Scurry Oak + Rosie Cotton of South Lane,2,0,Selesnya,Infinite creature tokens; Infinite creature ETB,45,123,/combos/selesnya/2433-4186
+Swift Reconfiguration + Devoted Druid,2,1,Selesnya,Infinite green mana,45,123,/combos/selesnya/3807-4762
+"Kiki-Jiki, Mirror Breaker + Combat Celebrant",2,0,Mono-Red,Infinite combat phases; Infinite creature tokens with haste,45,123,/combos/mono-red/618-2105
+"Aggravated Assault + Selvala, Heart of the Wilds",2,1,Gruul,Infinite colored mana; Infinite combat phases,45,123,/combos/gruul/527-3750
+Devoted Druid + Hazel's Brewmaster,2,1,Golgari,Infinite green mana,45,123,/combos/golgari/4762-5856
+Cut Your Losses + Fraying Sanity,2,2,Mono-Blue,Significant mill for target opponent; Infinite self-mill,45,123,/combos/mono-blue/464-1861
+Peer into the Abyss + Razorkin Needlehead,2,0,Rakdos,Significant damage to one opponent; Significant draw triggers for target opponent,45,123,/combos/rakdos/1561-5919
+Quicksilver Elemental + Vivi Ornitier,2,0,Izzet,Infinite red mana; Infinite blue mana,45,123,/combos/izzet/1369-6586
+Ghostly Flicker + Dualcaster Mage,2,1,Izzet,Infinite artifact ETB; Infinite artifact LTB,45,123,/combos/izzet/147-1987
+"With Great Power . . . + Anti-Venom, Horrifying Healer",2,0,Mono-White,Prevent all damage that would be dealt to you; Lock,45,123,/combos/mono-white/6843-6899
+Sanguine Bond + Beacon of Immortality,2,1,Orzhov,Target opponent loses the game,45,123,/combos/orzhov/690-4996
+Singularity Rupture + Bruvac the Grandiloquent,2,1,Dimir,Infinite mill; Significant self-mill,45,123,/combos/dimir/95-6746
+"Animate Dead + Abdel Adrian, Gorion's Ward",2,0,Orzhov,Infinite blinking; Infinite creature tokens,45,123,/combos/orzhov/372-4812
+Abundance + Cultivator Colossus,2,1,Mono-Green,Arrange your library in any order; Put all lands from your hand and library onto the battlefield,45,123,/combos/mono-green/1525-3819
+"Blood Tribute + Vito, Thorn of the Dusk Rose",2,0,Mono-Black,Target opponent loses the game; Infinite lifeloss for target opponent,45,123,/combos/mono-black/314-4141
+Curiosity + Glint-Horn Buccaneer,2,1,Izzet,Infinite draw triggers; Infinite rummaging,45,123,/combos/izzet/1089-4869
+"The Stasis Coffin + Toph, the First Metalbender",2,0,Naya,Prevent all damage that would be dealt to you; You have protection from everything during your opponents' turns,45,123,/combos/naya/4155-6871
+"Boromir, Warden of the Tower + Ratadrabik of Urborg",2,0,Orzhov,Infinite death triggers; Infinite creature ETB,45,123,/combos/orzhov/2523-3213
+Basilisk Collar + Goblin Sharpshooter,2,1,Mono-Red,Lock; Destroy all creatures opponents control,45,123,/combos/mono-red/1228-3500
+"Selvala, Heart of the Wilds + Umbral Mantle",2,2,Mono-Green,Infinite colored mana; Infinitely large creature until end of turn,45,123,/combos/mono-green/527-2816
+"Lightning Runner + Satya, Aetherflux Genius",2,1,Jeskai,Infinite creature LTB; Infinite creature ETB,45,123,/combos/jeskai/4918-5658
+Animate Dead + Worldgorger Dragon,2,0,Rakdos,Infinite death triggers; Infinite blinking of permanents,45,123,/combos/rakdos/4812-4846
+"Helm of the Host + Kiki-Jiki, Mirror Breaker",2,1,Mono-Red,Infinite death triggers; Infinite creature ETB,45,123,/combos/mono-red/618-1692
+Pemmin's Aura + Bloom Tender,2,1,Simic,Infinite non-blue mana of colors among permanents you control; Infinite mana of colors among permanents you control,45,123,/combos/simic/3525-5168
+Nyxbloom Ancient + Basalt Monolith,2,0,Mono-Green,Infinite colorless mana,45,123,/combos/mono-green/3430-4131
+"Time Sieve + Tivit, Seller of Secrets",2,1,Esper,Significant turns; Lock,45,123,/combos/esper/1558-1977

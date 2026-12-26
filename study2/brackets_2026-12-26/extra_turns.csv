@@ -1,0 +1,62 @@
+card,oracle_id,commander,game_changer,source,who_gets_turn,after_use,repeat,loop_route,conditions,in_scryfall_tag,mana_value
+Alchemist's Gambit,271d8db6-8606-46d7-9812-75aa22fcfd8e,legal,False,spell,self,graveyard,once,graveyard (recursion can loop it),lose_game unless cleaved,otag:extra-turn,3.0
+Alrund's Epiphany,bc842838-1993-4480-b8fe-f9d9f2dee7a4,legal,False,spell,self,exiles_self,once,exiles itself,,otag:extra-turn,7.0
+Beacon of Tomorrows,85909caa-d2ad-4487-b9b7-6ac60a14b833,legal,False,spell,any_player,shuffles_self,once,shuffles into library,,otag:extra-turn,8.0
+Capture of Jingzhou,89aa65d9-2502-40b0-90b6-b25a8e9f6155,legal,False,spell,self,graveyard,once,graveyard (recursion can loop it),,otag:extra-turn,5.0
+Chance for Glory,324af60d-142b-4b6c-afe9-6aa36267d5ee,legal,False,spell,self,graveyard,once,graveyard (recursion can loop it),lose_game,otag:extra-turn,3.0
+"Emrakul, the Aeons Torn",900ca697-ad38-4b2b-bc74-2ff7eb6ea951,banned,False,cast_trigger,self,n/a,once,,banned,otag:extra-turn,15.0
+"Emrakul, the Promised End",4e7a8817-1a66-45c3-ade9-eac79b40b89f,legal,False,cast_trigger,opponent,n/a,once,,gives opponent an extra turn,otag:extra-turn,13.0
+Eon Frolicker,c0a18a53-d520-4795-9b3b-0f93bcf35848,legal,False,etb_trigger,opponent,n/a,once,,gives opponent an extra turn,otag:extra-turn,4.0
+Expropriate,a69265b2-0e37-4d86-866e-e4a923233b4d,legal,False,spell,self,exiles_self,once,exiles itself,vote,otag:extra-turn,9.0
+Final Fortune,8d0adc5c-3fdd-4e22-b783-5651f8e57b65,legal,False,spell,self,graveyard,once,graveyard (recursion can loop it),lose_game,otag:extra-turn,2.0
+Gerrard's Hourglass Pendant,01591d42-4ef8-471d-beda-d31186bba6a6,legal,False,stops_extra_turns,none,n/a,n/a,,prevents extra turns,otag:extra-turn,1.0
+Gonti's Aether Heart,69428825-3c40-486d-b051-14e97a598ce6,legal,False,activated,self,leaves (exiles self),once,exiles itself,energy,otag:extra-turn,6.0
+"H.M.S. Bounty, Unlikely Timeship",eaa47a9b-79ad-4f42-a98b-dcf76138207c,legal,False,triggered,self,stays,once per game,,needs a Whale,otag:extra-turn,5.0
+Ichormoon Gauntlet,9fc7aba7-eda2-4134-9c10-31ee35201b72,legal,False,granted_loyalty,self,stays,repeatable,repeatable on the battlefield,planeswalker -12,otag:extra-turn,3.0
+Kang the Conqueror,da6e24a4-8adc-41a1-b5eb-3e31dc1250c9,legal,False,activated,self,stays,once (power-up),,,otag:extra-turn,4.0
+Karn's Temporal Sundering,5afbd367-19c7-418f-994d-a7958fb1c4ae,legal,False,spell,any_player,exiles_self,once,exiles itself,legendary sorcery,otag:extra-turn,6.0
+Last Chance,360039a5-1cbd-4ee3-8f94-21b5348e106a,legal,False,spell,self,graveyard,once,graveyard (recursion can loop it),lose_game,otag:extra-turn,2.0
+Lighthouse Chronologist,b19ff0dd-2041-461f-aa62-6dc273e4bbe5,legal,False,triggered,self,stays,repeatable,repeatable on the battlefield,level 7+,otag:extra-turn,2.0
+Lost Isle Calling,0efbf29c-09a0-4472-83ad-8d692c0232a5,legal,False,activated,self,leaves (exiles self),once,exiles itself,7+ verse counters,otag:extra-turn,2.0
+Magistrate's Scepter,487485a6-cf79-48c0-bea9-0ec6b3ee253c,legal,False,activated,self,stays,repeatable,repeatable on the battlefield,charge counters,otag:extra-turn,3.0
+"Magosi, the Waterveil",4bdffa67-e6b3-4588-b76e-c11db6f043ca,legal,False,activated,self,returns_to_hand,repeatable,returns to hand,skip a turn first,otag:extra-turn,0.0
+Medomai the Ageless,b6b91ea7-a22c-4835-8c62-3360b0fd3a8b,legal,False,triggered,self,stays,repeatable,repeatable on the battlefield,combat damage; not during extra turns,otag:extra-turn,6.0
+Mu Yanling,34e1477a-c0fb-4364-bb93-04a85c0c2517,legal,False,loyalty,self,stays,once,,-10,otag:extra-turn,6.0
+Nexus of Fate,6c1d22d4-f28e-4041-a9b6-1575e8929b61,legal,False,spell,self,shuffles_self,once,shuffles into library,,otag:extra-turn,7.0
+Notorious Throng,b1461f2a-2f12-49ae-8821-d934dddcb567,legal,False,spell,self,graveyard,once,graveyard (recursion can loop it),prowl only,otag:extra-turn,4.0
+Part the Waterveil,54dd35ee-6f89-460d-9370-72bc3fa6840a,legal,False,spell,self,exiles_self,once,exiles itself,,otag:extra-turn,6.0
+Perch Protection,295fe873-ecb5-4d5e-a73c-3af6c478afc5,legal,False,spell,opponent,graveyard,once,graveyard (recursion can loop it),gift: opponent's extra turn,otag:extra-turn,6.0
+Phone a Friend,0fb9ea76-9065-4870-9256-d9fdb88fac85,not_legal,False,spell,n/a,n/a,n/a,,not tournament legal,otag:extra-turn,5.0
+Plea for Power,8b886623-5c96-48dd-a3d2-fd5865c58ff5,legal,False,spell,self,graveyard,once,graveyard (recursion can loop it),vote,otag:extra-turn,4.0
+Ral Zarek,75ed6946-e7b1-4bf8-a05c-62a2ba5a6c79,legal,False,loyalty,self,stays,once,,"-7, coin flips",otag:extra-turn,4.0
+Regenerations Restored,a1e691f3-a3e9-4cfa-a761-d7e020364dfa,legal,False,triggered,self,leaves (exiles self),once,exiles itself,vanishing 12,otag:extra-turn,2.0
+Rise of the Eldrazi,982f70af-077f-40df-b2fe-7c80ebcc7712,legal,False,spell,self,exiles_self,once,exiles itself,,otag:extra-turn,12.0
+Sage of Hours,bdbf70da-af38-4827-9b8b-39f553ebd34a,legal,False,activated,self,stays,repeatable,repeatable on the battlefield,+1/+1 counters,otag:extra-turn,2.0
+Savor the Moment,d5b9b75d-4bf0-4328-9bb3-7b260a0c46af,legal,False,spell,self,graveyard,once,graveyard (recursion can loop it),skip untap,otag:extra-turn,3.0
+Search the City,fe1b0b19-0994-4bc7-ab6c-d1419d274f40,legal,False,triggered,self,leaves (sacrificed),once,,,otag:extra-turn,5.0
+Second Chance,aa19bbf0-7de3-4ec3-a98b-2ac7533c6b0b,legal,False,triggered,self,leaves (sacrificed),once,,5 or less life,otag:extra-turn,3.0
+Seedtime,3ba50802-57d0-450e-9e2f-a46a09d2f6bb,legal,False,spell,self,graveyard,once,graveyard (recursion can loop it),opponent cast blue,otag:extra-turn,2.0
+Stitch in Time,59b2a90e-542f-4fb0-b290-ac79dc2892a4,legal,False,spell,self,graveyard,once,graveyard (recursion can loop it),coin flip,otag:extra-turn,3.0
+Stranglehold,b66c6e3a-daed-43a3-95d6-4f9d6223bbf1,legal,False,stops_extra_turns,none,n/a,n/a,,prevents opponents' extra turns,otag:extra-turn,4.0
+"Teferi, Master of Time",e802fb53-7cf5-46bc-8a0b-f99cf5c20f74,legal,False,loyalty,self,stays,once,,"-10, two turns",otag:extra-turn,4.0
+"Teferi, Timebender",761bb894-d3f9-4248-af76-1559c502e342,legal,False,loyalty,self,stays,once,,-9,otag:extra-turn,6.0
+Temporal Extortion,13da5255-2fc5-43a4-a44c-13a5d9ff77c3,legal,False,spell,self,graveyard,once,graveyard (recursion can loop it),counterable by paying half life,otag:extra-turn,4.0
+Temporal Manipulation,6b6ac99a-7548-4cad-9fe5-ea611618ab9e,legal,False,spell,self,graveyard,once,graveyard (recursion can loop it),,otag:extra-turn,5.0
+Temporal Mastery,5c58b8e6-c572-461e-893e-a8c05f20ba17,legal,False,spell,self,exiles_self,once,exiles itself,,otag:extra-turn,7.0
+Temporal Trespass,c216b924-88ac-4853-9e95-0c345c09eeb6,legal,False,spell,self,exiles_self,once,exiles itself,,otag:extra-turn,11.0
+The Legend of Kuruk // Avatar Kuruk,201b8936-18f4-4881-a1d4-c308cf3832bf,legal,False,activated,self,stays,once (exhaust),,waterbend 20,otag:extra-turn,4.0
+Time Sieve,3da5977a-36d4-4f32-ab9b-8b93809d818d,legal,False,activated,self,stays,repeatable,repeatable on the battlefield,sacrifice five artifacts,otag:extra-turn,2.0
+Time Stretch,72e56963-a9dd-44dc-a4d3-992b4d89dd28,legal,False,spell,any_player,graveyard,once,graveyard (recursion can loop it),two turns,otag:extra-turn,10.0
+Time Vault,99d4d99d-cf56-45aa-aa39-a250695612f2,banned,False,activated,self,stays,repeatable,repeatable on the battlefield,banned,otag:extra-turn,2.0
+Time Walk,d0209d3f-3f7e-4fd5-bce5-10bce6f29c86,banned,False,spell,self,graveyard,once,graveyard (recursion can loop it),banned,otag:extra-turn,2.0
+Time Warp,dbd6a94b-62ff-4a10-9d52-bdd90b26e425,legal,False,spell,any_player,graveyard,once,graveyard (recursion can loop it),,otag:extra-turn,5.0
+Timesifter,99f8805f-6618-4838-a4e7-a3660e3b087f,legal,False,triggered,random_player,stays,repeatable,repeatable on the battlefield,symmetric,otag:extra-turn,5.0
+Timestream Navigator,d0896996-ee31-402e-b642-4e7cca4929fe,legal,False,activated,self,leaves (bottom of library),once,,city's blessing,otag:extra-turn,2.0
+Trouble in Pairs,f349f58b-8cc8-45e4-9565-2b46fdf976c9,legal,False,stops_extra_turns,none,n/a,n/a,,prevents opponents' extra turns,otag:extra-turn,4.0
+Twice Upon a Time // Unlikely Meeting,04dc2e9c-312c-4af8-950c-6a7ed859c9be,legal,False,spell,self,exiles_self,once,exiles itself,two Doctors,otag:extra-turn,6.0
+Ugin's Nexus,fe2afa18-54d0-4595-af27-256398793a42,legal,False,leaves_trigger,self,leaves (exiles self),once,exiles itself,also prevents extra turns,otag:extra-turn,5.0
+"Ultimecia, Time Sorceress // Ultimecia, Omnipotent",70773879-b773-4e81-99ca-8f4bba478962,legal,False,transform_trigger,self,stays,once,,,otag:extra-turn,5.0
+Walk the Aeons,0ec36301-6282-49d4-85ea-6a46708e2f60,legal,False,spell,any_player,returns_to_hand,repeatable,returns to hand,buyback: sacrifice three Islands,otag:extra-turn,6.0
+Wanderwine Prophets,9ab36915-b600-4970-961a-403f5da0dba1,legal,False,triggered,self,stays,repeatable,repeatable on the battlefield,sacrifice a Merfolk,otag:extra-turn,6.0
+Warrior's Oath,574044cf-2e2f-4b5c-b4d1-cf05ba814ab2,legal,False,spell,self,graveyard,once,graveyard (recursion can loop it),lose_game,otag:extra-turn,2.0
+Wormfang Manta,17abf8c6-70b6-4877-a0f2-a87b22fb2828,legal,False,leaves_trigger,self,n/a,once,,skip a turn first,otag:extra-turn,7.0
