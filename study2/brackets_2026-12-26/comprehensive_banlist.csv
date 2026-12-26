@@ -19,7 +19,7 @@ Backup Plan,6f14f61f-e533-4541-b861-4dbaf0d88833,banlist,banned,banned,banned,ba
 Balance,17fa98cd-ed8f-483f-9525-7e989a82ebb2,banlist,banned,banned,banned,banned,banned,0
 Balancing Act,4c68282b-776f-463a-9652-f611538c53ee,mass_land_denial,banned,banned,banned,banned,legal,2
 Battle Hymn,4b977117-741c-4157-8fcf-719e475a8a4c,fast_mana_conditional,legal,legal,legal,legal,legal,1
-Beacon of Tomorrows,85909caa-d2ad-4487-b9b7-6ac60a14b833,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,8
+Beacon of Tomorrows,85909caa-d2ad-4487-b9b7-6ac60a14b833,extra_turn_repeatable,banned,banned,banned,legal,legal,8
 Bearer of the Heavens,54e86bc8-ff48-49be-902c-4923d59901a7,mass_land_denial,banned,banned,banned,banned,legal,2
 Bend or Break,4362efe4-339d-40e1-bd72-3cc9e41bf93f,mass_land_denial,banned,banned,banned,banned,legal,0
 Black Lotus,5089ec1a-f881-4d55-af14-5d996171203b,banlist;fast_mana,banned,banned,banned,banned,banned,0
@@ -204,7 +204,7 @@ Natural Order,8c1fe337-375a-4add-93b6-0ac39ed72b4f,game_changer:Tutors,banned,ba
 Natural Unity,3deb19f6-c1a3-4bca-a6ae-df5d0b42a66e,banlist,banned,banned,banned,banned,banned,0
 Nature's Wrath,5a647f28-6e26-4262-8593-d582e0a691f7,mass_land_denial,banned,banned,banned,banned,legal,0
 Necropotence,94a844d2-0574-45a7-b347-e0e329767c42,game_changer:Resource Advantage,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,5
-Nexus of Fate,6c1d22d4-f28e-4041-a9b6-1575e8929b61,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,12
+Nexus of Fate,6c1d22d4-f28e-4041-a9b6-1575e8929b61,extra_turn_repeatable,banned,banned,banned,legal,legal,12
 "Nicol Bolas, Planeswalker",05e9b55e-6329-48ec-b7d7-24c6b9692244,mass_land_denial,banned,banned,banned,banned,legal,0
 Notion Thief,f8dab16e-1d50-443e-9431-8b6f1cf61c9c,game_changer:Disruption,banned,banned,cap:3_game_changers,cap:6_game_changers,legal,2
 Notorious Throng,b1461f2a-2f12-49ae-8821-d934dddcb567,extra_turn,cap:1_extra_turn_card,cap:1_extra_turn_card,cap:1_extra_turn_card,legal,legal,2

@@ -20,8 +20,12 @@ Reading rules (each is one line of the December 14 text, turned into a card rule
                     otag:mass-land-denial stands in.
   Extra turns       B1-B3 rule: "no intent to take more than one extra turn"; Wizards' heuristic
                     is more than one extra-turn card. So a card that can give its controller an
-                    extra turn is cap 1 in B1-B3, and a card that repeats on its own (one card,
-                    many turns) is banned there. Cards that only give opponents turns, or only
+                    extra turn is cap 1 in B1-B3 (two cards, even self-exiling ones, could both be
+                    cast in one game), and a card that can give more than one turn in a game by
+                    itself is banned there: it repeats from the battlefield, returns to hand, or
+                    shuffles itself back into the library (Nexus of Fate, Beacon of Tomorrows).
+                    Cards that go to the graveyard need a second card to come back; those loops
+                    are two-card combos, covered by the pair list. Cards that only give opponents turns, or only
                     stop extra turns, are not counted. B4-B5 legal.
   Two-card combos   B1-B3 banned as pairs. The December 14 text says "no two-card combos" with no
                     definition and no "infinite" qualifier, so the main count is every
@@ -77,7 +81,7 @@ for r in mld[mld.commander == "legal"].itertuples():
 GIVES_CONTROLLER = {"self", "any_player", "random_player"}
 for r in et[(et.commander == "legal") & (et.who_gets_turn.isin(GIVES_CONTROLLER))].itertuples():
     x = row(r.card, r.oracle_id)
-    repeats = str(r.repeat) == "repeatable"
+    repeats = str(r.repeat) == "repeatable" or r.after_use == "shuffles_self"
     x["lists"].append("extra_turn_repeatable" if repeats else "extra_turn")
     for b in "B1 B2 B3".split():
         x[b].append("banned" if repeats else "cap:1_extra_turn_card")

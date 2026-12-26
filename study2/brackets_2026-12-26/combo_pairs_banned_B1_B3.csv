@@ -411,8 +411,8 @@ Archfiend of Despair,Virtus the Veiled,Near-infinite lifeloss for target opponen
 Archfiend of the Dross,Exchange of Words,Target opponent loses the game at the beginning of their next upkeep,False,False,1165-3080,Commander Spellbook bulk 2026-12-26,True,True
 Archipelagore,"Kiki-Jiki, Mirror Breaker",Infinite creature ETB; Infinite creature LTB; Infinite death triggers; Infinite creature sacrifice triggers; Infinite tapped creature tokens,True,False,618-4759,Commander Spellbook bulk 2026-12-26,True,True
 Archivist,Mind Over Matter,Infinite self-discard triggers; Infinite draw triggers; Infinite looting,True,False,473-4067,Commander Spellbook bulk 2026-12-26,True,True
-Archmage Ascension,Beacon of Tomorrows,Infinite turns; Lock,True,False,2133-3258,Commander Spellbook bulk 2026-12-26,True,True
-Archmage Ascension,Nexus of Fate,Infinite turns; Lock,True,False,1367-2133,Commander Spellbook bulk 2026-12-26,True,True
+Archmage Ascension,Beacon of Tomorrows,Infinite turns; Lock,True,False,2133-3258,Commander Spellbook bulk 2026-12-26,False,False
+Archmage Ascension,Nexus of Fate,Infinite turns; Lock,True,False,1367-2133,Commander Spellbook bulk 2026-12-26,False,False
 Archmage Emeritus,Chain of Acid,Infinite card draw; Infinite draw triggers; Near-infinite magecraft triggers,True,False,610-3718,Commander Spellbook bulk 2026-12-26,True,True
 Archmage Emeritus,Chain of Smog,Infinite draw triggers; Infinite self-discard triggers; Near-infinite magecraft triggers,True,False,326-610,Commander Spellbook bulk 2026-12-26,True,True
 Archmage Emeritus,Fury Storm,Infinite card draw; Near-infinite magecraft triggers,True,False,610-2655,Commander Spellbook bulk 2026-12-26,True,True
@@ -664,13 +664,13 @@ Beacon of Immortality,Tainted Remedy,Target opponent loses the game,False,False,
 Beacon of Immortality,The Archimandrite,Target opponent loses the game,False,False,3307-4996,Commander Spellbook bulk 2026-12-26,True,True
 Beacon of Immortality,"Vito, Thorn of the Dusk Rose",Near-infinite lifegain; Near-infinite lifeloss for target opponent,False,False,314-4996,Commander Spellbook bulk 2026-12-26,True,True
 Beacon of Immortality,Vizkopa Guildmage,Near-infinite lifeloss,False,False,92-4996,Commander Spellbook bulk 2026-12-26,True,True
-Beacon of Tomorrows,Hermit Druid,Infinite self-mill; Infinite turns; Skip your draw steps; Lock,True,False,3258-4400,Commander Spellbook bulk 2026-12-26,True,True
-Beacon of Tomorrows,Leveler,Exile your library; Infinite turns; Skip your draw steps; Lock,True,False,1068-3258,Commander Spellbook bulk 2026-12-26,True,True
-Beacon of Tomorrows,Panoptic Mirror,Infinite turns; Lock,True,False,2468-3258,Commander Spellbook bulk 2026-12-26,True,True
-Beacon of Tomorrows,Phyrexian Devourer,Exile your library; Infinite turns; Skip your draw steps; Lock,True,False,3258-4899,Commander Spellbook bulk 2026-12-26,True,True
-Beacon of Tomorrows,Planar Portal,Infinite turns; Lock,True,False,120-3258,Commander Spellbook bulk 2026-12-26,True,True
-Beacon of Tomorrows,Proteus Staff,Infinite turns; Lock,True,False,3258-3288,Commander Spellbook bulk 2026-12-26,True,True
-Beacon of Tomorrows,"Varragoth, Bloodsky Sire",Infinite turns; Skip your draw steps; Lock,True,False,379-3258,Commander Spellbook bulk 2026-12-26,True,True
+Beacon of Tomorrows,Hermit Druid,Infinite self-mill; Infinite turns; Skip your draw steps; Lock,True,False,3258-4400,Commander Spellbook bulk 2026-12-26,False,False
+Beacon of Tomorrows,Leveler,Exile your library; Infinite turns; Skip your draw steps; Lock,True,False,1068-3258,Commander Spellbook bulk 2026-12-26,False,False
+Beacon of Tomorrows,Panoptic Mirror,Infinite turns; Lock,True,False,2468-3258,Commander Spellbook bulk 2026-12-26,False,False
+Beacon of Tomorrows,Phyrexian Devourer,Exile your library; Infinite turns; Skip your draw steps; Lock,True,False,3258-4899,Commander Spellbook bulk 2026-12-26,False,False
+Beacon of Tomorrows,Planar Portal,Infinite turns; Lock,True,False,120-3258,Commander Spellbook bulk 2026-12-26,False,False
+Beacon of Tomorrows,Proteus Staff,Infinite turns; Lock,True,False,3258-3288,Commander Spellbook bulk 2026-12-26,False,False
+Beacon of Tomorrows,"Varragoth, Bloodsky Sire",Infinite turns; Skip your draw steps; Lock,True,False,379-3258,Commander Spellbook bulk 2026-12-26,False,False
 Bear Umbra,Hellkite Charger,Infinite combat phases,True,False,3398-4228,Commander Spellbook bulk 2026-12-26,True,True
 Bear Umbra,"Najeela, the Blade-Blossom",Infinite creature tokens with haste; Infinite combat phases; Infinite creature ETB; Infinite lifegain; Infinite lifegain triggers,True,False,2011-4228,Commander Spellbook bulk 2026-12-26,True,True
 Bearer of the Heavens,Gift of Immortality,Destroy all permanents each turn; Lock; Mass Land Denial,False,False,3055-3118,Commander Spellbook bulk 2026-12-26,False,False
@@ -1637,7 +1637,7 @@ Dissection Tools,One with the Kami,Infinite creature ETB; Infinite creature sacr
 Divining Witch,"Fblthp, Impossibly Lost",Exile your library; Win the game,False,True,4267-8266,Commander Spellbook bulk 2026-12-26,True,True
 Divining Witch,"Jace, Wielder of Mysteries",Exile your library; Win the game,False,True,3096-4267,Commander Spellbook bulk 2026-12-26,True,True
 Divining Witch,Laboratory Maniac,Exile your library; Win the game,False,True,2836-4267,Commander Spellbook bulk 2026-12-26,True,True
-Divining Witch,Nexus of Fate,Infinite turns; Lock,True,False,1367-4267,Commander Spellbook bulk 2026-12-26,True,True
+Divining Witch,Nexus of Fate,Infinite turns; Lock,True,False,1367-4267,Commander Spellbook bulk 2026-12-26,False,False
 Divining Witch,Thassa's Oracle,Win the game; Exile your library,False,True,1295-4267,Commander Spellbook bulk 2026-12-26,False,True
 Dizzying Gaze,Smaug the Impenetrable,Infinite artifact ETB; Infinite artifact LTB; Infinite artifact sacrifice triggers,True,False,7839-8041,Commander Spellbook bulk 2026-12-26,True,True
 "Doc Samson, Super Psychiatrist",Freed from the Real,Infinite colored mana,True,False,4222-7704,Commander Spellbook bulk 2026-12-26,True,True
@@ -1871,7 +1871,7 @@ Elite Arcanist,Energy Arc,Infinite storm count; Infinite untap of creatures you 
 Elite Arcanist,Flying Crane Technique,Infinite storm count; Infinite untap of creatures you control; Infinite mana creatures you control can produce; Infinite magecraft triggers,True,False,2825-5888,Commander Spellbook bulk 2026-12-26,True,True
 Elite Arcanist,Great Train Heist,Infinite storm count; Infinite combat phases; Infinite untap of creatures you control; Infinite mana creatures you control can produce; Infinite magecraft triggers; Infinitely powerful creatures you control until end of turn,True,False,2825-5889,Commander Spellbook bulk 2026-12-26,True,True
 Elite Arcanist,Join Shields,Infinite storm count; Infinite untap of creatures you control; Infinite mana creatures you control can produce; Infinite magecraft triggers,True,False,2825-5891,Commander Spellbook bulk 2026-12-26,True,True
-Elite Arcanist,Nexus of Fate,Infinite turns; Lock,True,False,1367-2825,Commander Spellbook bulk 2026-12-26,True,True
+Elite Arcanist,Nexus of Fate,Infinite turns; Lock,True,False,1367-2825,Commander Spellbook bulk 2026-12-26,False,False
 Elite Arcanist,Rally of Wings,Infinite storm count; Infinite untap of creatures you control; Infinite mana creatures you control can produce; Infinite magecraft triggers; Infinite power and toughness for certain creatures until end of turn,True,False,2825-5107,Commander Spellbook bulk 2026-12-26,True,True
 Elite Arcanist,Ready // Willing,Infinite storm count; Infinite untap of creatures you control; Infinite mana creatures you control can produce; Infinite magecraft triggers,True,False,2825-5894,Commander Spellbook bulk 2026-12-26,True,True
 Elite Arcanist,Roar of the Kha,Infinite storm count; Infinite untap of creatures you control; Infinite mana creatures you control can produce; Infinite magecraft triggers,True,False,822-2825,Commander Spellbook bulk 2026-12-26,True,True
@@ -2563,7 +2563,7 @@ Hermetic Study,Lurking Roper,Infinite damage; Infinite lifegain; Infinite lifega
 Hermetic Study,Tephraderm,Draw the game,False,False,4410-6500,Commander Spellbook bulk 2026-12-26,True,True
 Hermit Druid,"Jace, Wielder of Mysteries",Win the game,False,True,3096-4400,Commander Spellbook bulk 2026-12-26,True,True
 Hermit Druid,Laboratory Maniac,Win the game,False,True,2836-4400,Commander Spellbook bulk 2026-12-26,True,True
-Hermit Druid,Nexus of Fate,Infinite self-mill; Infinite turns; Skip your draw steps; Lock,True,False,1367-4400,Commander Spellbook bulk 2026-12-26,True,True
+Hermit Druid,Nexus of Fate,Infinite self-mill; Infinite turns; Skip your draw steps; Lock,True,False,1367-4400,Commander Spellbook bulk 2026-12-26,False,False
 Hermit Druid,Thassa's Oracle,Win the game,False,True,1295-4400,Commander Spellbook bulk 2026-12-26,False,True
 Heroic Feast,Shalai and Hallar,Infinite +1/+1 counters on creatures you control; Infinite damage; Infinite lifegain; Infinite lifegain triggers,True,False,4490-7743,Commander Spellbook bulk 2026-12-26,True,True
 Heroic Feast,Spike Feeder,Infinite lifegain; Infinite lifegain triggers,True,False,2290-7743,Commander Spellbook bulk 2026-12-26,True,True
@@ -2983,7 +2983,7 @@ Leonin Relic-Warder,"Ygra, Eater of All",Infinite creature ETB; Infinite creatur
 Lethal Vapors,Phyrexian Revoker,Destroy all creatures that enter the battlefield; Lock,False,False,2580-3777,Commander Spellbook bulk 2026-12-26,True,True
 Lethal Vapors,Pithing Needle,Destroy all creatures that enter the battlefield; Lock,False,False,492-2580,Commander Spellbook bulk 2026-12-26,True,True
 Lethal Vapors,Sorcerous Spyglass,Destroy all creatures that enter the battlefield; Lock,False,False,1919-2580,Commander Spellbook bulk 2026-12-26,True,True
-Leveler,Nexus of Fate,Exile your library; Infinite turns; Skip your draw steps; Lock,True,False,1068-1367,Commander Spellbook bulk 2026-12-26,True,True
+Leveler,Nexus of Fate,Exile your library; Infinite turns; Skip your draw steps; Lock,True,False,1068-1367,Commander Spellbook bulk 2026-12-26,False,False
 Leveler,Thassa's Oracle,Exile your library; Win the game,False,True,1068-1295,Commander Spellbook bulk 2026-12-26,False,True
 Leveler,Timestream Navigator,Infinite turns; Lock,True,False,1061-1068,Commander Spellbook bulk 2026-12-26,True,True
 Ley Weaver,Maze of Ith,Infinite mana lands you control can produce; Infinite untap of lands you control,True,False,1348-1606,Commander Spellbook bulk 2026-12-26,True,True
@@ -3427,13 +3427,13 @@ Nested Ghoul,Pandemonium,Infinite creature tokens; Infinite creature ETB,True,Fa
 Nested Ghoul,Terror of the Peaks,Infinite creature tokens; Infinite creature ETB,True,False,1110-1344,Commander Spellbook bulk 2026-12-26,True,True
 Nested Ghoul,Warstorm Surge,Infinite creature tokens; Infinite creature ETB,True,False,1344-2773,Commander Spellbook bulk 2026-12-26,True,True
 "Nevinyrral, Urborg Tyrant",Phyrexian Altar,Infinite colored mana; Infinite death triggers; Infinite creature ETB; Infinite creature LTB; Infinite creature sacrifice triggers; Infinite tapped creature tokens,True,False,2782-4050,Commander Spellbook bulk 2026-12-26,True,True
-Nexus of Fate,Panoptic Mirror,Infinite turns; Lock,True,False,1367-2468,Commander Spellbook bulk 2026-12-26,True,True
-Nexus of Fate,Phyrexian Devourer,Exile your library; Infinite turns; Skip your draw steps; Lock,True,False,1367-4899,Commander Spellbook bulk 2026-12-26,True,True
-Nexus of Fate,Planar Portal,Infinite turns; Lock,True,False,120-1367,Commander Spellbook bulk 2026-12-26,True,True
-Nexus of Fate,Proteus Staff,Infinite turns; Lock,True,False,1367-3288,Commander Spellbook bulk 2026-12-26,True,True
-Nexus of Fate,Spellbinder,Infinite turns; Lock,True,False,1328-1367,Commander Spellbook bulk 2026-12-26,True,True
-Nexus of Fate,Thought Lash,Exile your library; Infinite turns; Lock,True,False,1367-2853,Commander Spellbook bulk 2026-12-26,True,True
-Nexus of Fate,"Varragoth, Bloodsky Sire",Infinite turns; Skip your draw steps; Lock,True,False,379-1367,Commander Spellbook bulk 2026-12-26,True,True
+Nexus of Fate,Panoptic Mirror,Infinite turns; Lock,True,False,1367-2468,Commander Spellbook bulk 2026-12-26,False,False
+Nexus of Fate,Phyrexian Devourer,Exile your library; Infinite turns; Skip your draw steps; Lock,True,False,1367-4899,Commander Spellbook bulk 2026-12-26,False,False
+Nexus of Fate,Planar Portal,Infinite turns; Lock,True,False,120-1367,Commander Spellbook bulk 2026-12-26,False,False
+Nexus of Fate,Proteus Staff,Infinite turns; Lock,True,False,1367-3288,Commander Spellbook bulk 2026-12-26,False,False
+Nexus of Fate,Spellbinder,Infinite turns; Lock,True,False,1328-1367,Commander Spellbook bulk 2026-12-26,False,False
+Nexus of Fate,Thought Lash,Exile your library; Infinite turns; Lock,True,False,1367-2853,Commander Spellbook bulk 2026-12-26,False,False
+Nexus of Fate,"Varragoth, Bloodsky Sire",Infinite turns; Skip your draw steps; Lock,True,False,379-1367,Commander Spellbook bulk 2026-12-26,False,False
 Nine Lives,Solemnity,Prevent all damage that would be dealt to you; Lock,False,False,389-4053,Commander Spellbook bulk 2026-12-26,True,True
 "Nissa, Who Shakes the World",Springheart Nantuko,Infinite creature ETB; Infinite creature tokens; Infinite landfall triggers; Infinite tapped Forest tokens,True,False,4178-5702,Commander Spellbook bulk 2026-12-26,True,True
 "Niv-Mizzet, Ghost Counsel","Queza, Augur of Agonies",Infinite card draw; Infinite draw triggers; Near-infinite lifegain triggers; Near-infinite lifeloss,True,False,1786-8192,Commander Spellbook bulk 2026-12-26,True,True
