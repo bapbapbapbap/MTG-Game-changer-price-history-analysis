@@ -23,8 +23,12 @@ Reading rules (each is one line of the December 14 text, turned into a card rule
                     extra turn is cap 1 in B1-B3, and a card that repeats on its own (one card,
                     many turns) is banned there. Cards that only give opponents turns, or only
                     stop extra turns, are not counted. B4-B5 legal.
-  Two-card combos   B1-B3 banned as pairs. Only EDHREC's top 100 early-game pairs are in hand;
-                    the full Commander Spellbook list is still missing.
+  Two-card combos   B1-B3 banned as pairs. The December 14 text says "no two-card combos" with no
+                    definition and no "infinite" qualifier, so the main count is every
+                    Commander-legal two-card combo in Commander Spellbook (spellbook_pairs.py);
+                    infinite-only and infinite-or-win counts are reported beside it. A pair is
+                    "new" in a bracket when neither card is already banned there by another rule.
+                    If spellbook_two_card_pairs.csv is absent, EDHREC's top 100 stand in.
 """
 import pandas as pd
 
@@ -72,14 +76,24 @@ for r in et[(et.commander == "legal") & (et.who_gets_turn.isin(GIVES_CONTROLLER)
     for b in "B1 B2 B3".split():
         x[b].append("banned" if repeats else "cap:1_extra_turn_card")
 
+import os
 combo_cards = {}
-pairs = []
-for r in combos.itertuples():
-    a, b = [s.strip() for s in r.cards.split(" + ")]
-    pairs.append(dict(card_a=a, card_b=b, results=r.results, source="EDHREC early-game 2-card combos (top 100)"))
-    for c in (a, b):
-        combo_cards.setdefault(c, 0)
-        combo_cards[c] += 1
+if os.path.exists("spellbook_two_card_pairs.csv"):
+    sp = pd.read_csv("spellbook_two_card_pairs.csv")
+    g = sp.groupby(["card_a", "card_b"]).agg(
+        results=("results", lambda x: " | ".join(sorted(set(x)))),
+        infinite=("infinite", "max"), wins=("wins", "max"),
+        spellbook_ids=("spellbook_id", lambda x: ";".join(map(str, x)))).reset_index()
+    g["source"] = "Commander Spellbook bulk 2026-12-26"
+    pairs_df = g
+else:
+    pairs_df = pd.DataFrame([dict(card_a=a.strip(), card_b=b.strip(), results=r.results,
+                                  infinite=None, wins=None, source="EDHREC top 100")
+                             for r in combos.itertuples() for a, b in [r.cards.split(" + ")]])
+for r in pairs_df.itertuples():
+    for c in (r.card_a, r.card_b):
+        combo_cards[c] = combo_cards.get(c, 0) + 1
+pairs = pairs_df
 
 
 def resolve(cells):
@@ -97,7 +111,10 @@ for card, x in rows.items():
                     in_listed_combo_pairs=combo_cards.get(card, 0)))
 df = pd.DataFrame(out).sort_values("card")
 df.to_csv("comprehensive_banlist.csv", index=False)
-pd.DataFrame(pairs).to_csv("combo_pairs_banned_B1_B3.csv", index=False)
+banned_in = {b: set(df.loc[df[b] == "banned", "card"]) for b in "B1 B2 B3 B4 B5".split()}
+for b in ("B1", "B3"):
+    pairs[f"new_in_{b}"] = ~(pairs.card_a.isin(banned_in[b]) | pairs.card_b.isin(banned_in[b]))
+pairs.to_csv("combo_pairs_banned_B1_B3.csv", index=False)
 
 counts = []
 for b in "B1 B2 B3 B4 B5".split():
@@ -105,12 +122,17 @@ for b in "B1 B2 B3 B4 B5".split():
     counts.append(dict(bracket=b,
                        cards_banned=int((s == "banned").sum()),
                        cards_capped=int(s.str.startswith("cap").sum()),
-                       pairs_banned=len(pairs) if b in ("B1", "B2", "B3") else 0))
+                       pairs_banned=len(pairs) if b in ("B1", "B2", "B3") else 0,
+                       pairs_banned_new=int(pairs[f"new_in_{'B3' if b == 'B3' else 'B1'}"].sum()) if b in ("B1", "B2", "B3") else 0,
+                       pairs_infinite=int(pairs.infinite.fillna(False).astype(bool).sum()) if b in ("B1", "B2", "B3") else 0,
+                       pairs_infinite_or_win=int((pairs.infinite.fillna(False).astype(bool) | pairs.wins.fillna(False).astype(bool)).sum()) if b in ("B1", "B2", "B3") else 0))
 cnt = pd.DataFrame(counts)
 cnt.to_csv("comprehensive_counts.csv", index=False)
 
 print(f"wrote comprehensive_banlist.csv: {len(df)} cards with a restriction in at least one bracket")
-print(f"wrote combo_pairs_banned_B1_B3.csv: {len(pairs)} pairs (partial: EDHREC top 100 only)")
+print(f"wrote combo_pairs_banned_B1_B3.csv: {len(pairs)} distinct pairs ({pairs.source.iloc[0]})")
+pc = set(pairs.card_a) | set(pairs.card_b)
+print(f"distinct cards in a banned pair: {len(pc)}; of those, on no other list: {len(pc - set(df['card']))}")
 print("wrote comprehensive_counts.csv:")
 print(cnt.to_string(index=False))
 print("\nlists per card:")
