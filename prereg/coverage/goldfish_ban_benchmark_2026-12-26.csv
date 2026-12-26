@@ -1,0 +1,49 @@
+card,printing_url,uuid,label,n_days,first,last,status
+Mana Crypt,/price/double-masters/270/mana-crypt,019ce2ef-9c17-7540-b822-cb5a8b461525,Mana Crypt [2XM],2366,2020-05-22,2026-12-26,ok
+Mana Crypt,/price/double-masters/270/mana-crypt-foil,019ce2ef-9f82-71e8-9927-b303e8ab0f32,Mana Crypt [2XM] (F),2366,2020-05-22,2026-12-26,ok
+Mana Crypt,/price/double-masters/361/mana-crypt-borderless,019ce2ef-9c17-7a38-b320-719f01e1998b,Mana Crypt &lt;borderless&gt; [2XM],2366,2020-05-22,2026-12-26,ok
+Mana Crypt,/price/double-masters/361/mana-crypt-borderless-foil,019ce2ef-a2ae-73ec-9f95-cd1950b44475,Mana Crypt &lt;borderless&gt; [2XM] (F),2356,2020-06-02,2026-12-26,ok
+Mana Crypt,/price/eternal-masters/225/mana-crypt,019ce2ef-73ae-7712-bb2a-0f7d5e826518,Mana Crypt [EMA],3805,2016-05-24,2026-12-26,ok
+Mana Crypt,/price/eternal-masters/225/mana-crypt-foil,019ce2ef-748d-7c75-b515-1c6ce0ea9525,Mana Crypt [EMA] (F),3805,2016-05-24,2026-12-26,ok
+Mana Crypt,/price/kaladesh-inventions/16/mana-crypt,019ce2ef-7a06-7166-8895-599e68e2feba,Mana Crypt [MS2],451,2016-10-11,2018-01-09,ok
+Mana Crypt,/price/kaladesh-inventions/16/mana-crypt-foil,019ce2ef-785e-7ddc-9189-8bc683ff549f,Mana Crypt [MS2] (F),3677,2016-09-12,2026-12-26,ok
+Mana Crypt,/price/magic-online-promo/82840/mana-crypt,019ce2ef-d163-7556-98e4-6875eb1e4b57,Mana Crypt &lt;415923&gt; [PRM],0,,,empty
+Mana Crypt,/price/masters-edition-ii/214/mana-crypt,019ce2ef-2483-7e38-8b1f-fb56bafc3260,,0,,,other_card
+Mana Crypt,/price/masters-edition-ii/214/mana-crypt-foil,019ce2ef-6399-74a4-af36-f2f808e4a7bb,Mana Crypt [ME2] (F),0,,,empty
+Mana Crypt,/price/mystery-booster/1603/mana-crypt,019ce2ef-993f-7c17-a199-0d2373ac7284,Mana Crypt [MB1],2405,2020-03-14,2026-12-26,ok
+Mana Crypt,/price/special-guests/17/mana-crypt-lci%20special%20guest,019ce2ef-f178-7dde-94b1-b477d1ba1381,Mana Crypt &lt;LCI Special Guest&gt; [SPG],1088,2023-12-20,2026-12-26,ok
+Mana Crypt,/price/special-guests/17/mana-crypt-lci%20special%20guest-foil,019ce2ef-f664-7e00-b30c-eaef27685812,Mana Crypt &lt;LCI Special Guest&gt; [SPG] (F),1088,2023-12-20,2026-12-26,ok
+Mana Crypt,/price/special-guests/17/mana-crypt-lci%20special%20guest-neon%20ink%20blue-foil,019ce2ef-fb53-73ac-b933-378655d31382,Mana Crypt &lt;LCI Special Guest - neon ink blue&gt; [SPG] (F),1088,2023-12-20,2026-12-26,ok
+Mana Crypt,/price/special-guests/17/mana-crypt-lci%20special%20guest-neon%20ink%20green-foil,019ce2ef-fb53-763f-9d76-db8ae504378c,Mana Crypt &lt;LCI Special Guest - neon ink green&gt; [SPG] (F),1084,2023-12-20,2026-12-26,ok
+Mana Crypt,/price/special-guests/17/mana-crypt-lci%20special%20guest-neon%20ink%20multicolor-foil,019ce2ef-fb53-7469-8cc6-16bdf8728e55,Mana Crypt &lt;LCI Special Guest - neon ink multicolor&gt; [SPG] (F),498,2023-12-20,2026-05-29,ok
+Mana Crypt,/price/special-guests/17/mana-crypt-lci%20special%20guest-neon%20ink%20pink-foil,019ce2ef-fb53-7f10-beea-bde409584f03,Mana Crypt &lt;LCI Special Guest - neon ink pink&gt; [SPG] (F),1083,2023-12-20,2026-12-26,ok
+Mana Crypt,/price/special-guests/17/mana-crypt-lci%20special%20guest-neon%20ink%20red-foil,019ce2ef-fb53-77ff-b8ed-e0a46bfd327f,Mana Crypt &lt;LCI Special Guest - neon ink red&gt; [SPG] (F),1039,2023-12-20,2026-12-26,ok
+Mana Crypt,/price/special-guests/17/mana-crypt-lci%20special%20guest-neon%20ink%20yellow-foil,019ce2ef-fb53-74c6-a8c0-da1bc84f41de,Mana Crypt &lt;LCI Special Guest - neon ink yellow&gt; [SPG] (F),1088,2023-12-20,2026-12-26,ok
+Mana Crypt,/price/the-list/225/mana-crypt,019ce2ef-fe2f-722f-a023-cd5415165d4a,Mana Crypt [PLIST],0,,,empty
+Jeweled Lotus,/price/commander-legends/319/jeweled-lotus,019ce2ef-a2ae-7a50-b11d-3a2d985b6f83,Jeweled Lotus [CMR],2200,2020-10-29,2026-12-26,ok
+Jeweled Lotus,/price/commander-legends/319/jeweled-lotus-foil,019ce2ef-a3e5-7a4e-9a6f-f400a0635abd,Jeweled Lotus [CMR] (F),2211,2020-10-30,2026-12-26,ok
+Jeweled Lotus,/price/commander-legends/695/jeweled-lotus-extended,019ce2ef-a509-7781-a51b-7ceb1d5c7b30,Jeweled Lotus &lt;extended&gt; [CMR],2211,2020-10-30,2026-12-26,ok
+Jeweled Lotus,/price/commander-legends/695/jeweled-lotus-extended-foil,019ce2ef-a50a-7674-b783-f7712e098967,Jeweled Lotus &lt;extended&gt; [CMR] (F),2211,2020-10-30,2026-12-26,ok
+Jeweled Lotus,/price/commander-masters/1066/jeweled-lotus-borderless%20profile-textured%20foil,019ce2f0-2455-70d9-99c5-72abe404f9af,Jeweled Lotus &lt;borderless profile - textured foil&gt; [CMM] (F),1235,2023-07-26,2026-12-26,ok
+Jeweled Lotus,/price/commander-masters/396/jeweled-lotus,019ce2ef-e2c6-7497-91c4-e39c012c95bb,Jeweled Lotus [CMM],1291,2023-05-13,2026-12-26,ok
+Jeweled Lotus,/price/commander-masters/396/jeweled-lotus-foil,019ce2ef-ecd9-7794-8d8e-8bcf584252a4,Jeweled Lotus [CMM] (F),1235,2023-07-26,2026-12-26,ok
+Jeweled Lotus,/price/commander-masters/611/jeweled-lotus-foil%20etched,019ce2f0-2454-7a0a-bcef-f586e67e9e26,Jeweled Lotus &lt;foil etched&gt; [CMM] (F),531,2025-07-03,2026-12-26,ok
+Jeweled Lotus,/price/commander-masters/702/jeweled-lotus-borderless%20frame%20break,019ce2ef-e2c6-73b4-8f45-38086a372df8,Jeweled Lotus &lt;borderless frame break&gt; [CMM],1235,2023-07-26,2026-12-26,ok
+Jeweled Lotus,/price/commander-masters/702/jeweled-lotus-borderless%20frame%20break-foil,019ce2f0-2455-7ddc-937f-32bf940427b1,Jeweled Lotus &lt;borderless frame break&gt; [CMM] (F),1235,2023-07-26,2026-12-26,ok
+Jeweled Lotus,/price/magic-online-promo/86042/jeweled-lotus,019ce2ef-a443-7fb9-a6cb-1c256ce158ad,Jeweled Lotus &lt;418094&gt; [PRM],0,,,empty
+Dockside Extortionist,/price/avatar-the-last-airbender-eternal/28/dockside-extortionist-borderless-full-art,019ce2f0-29f7-735f-b75b-71417a00f6b1,Dockside Extortionist &lt;borderless&gt; [TLE],404,2025-11-08,2026-12-26,ok
+Dockside Extortionist,/price/avatar-the-last-airbender-eternal/28/dockside-extortionist-borderless-full-art-foil,019ce2f0-2b34-7f9c-a601-af5c4ada8e01,Dockside Extortionist &lt;borderless&gt; [TLE] (F),404,2025-11-08,2026-12-26,ok
+Dockside Extortionist,/price/commander-2019/24/dockside-extortionist,019ce2ef-9406-7d1e-ac55-915f26e7a23b,Dockside Extortionist [C19],2649,2019-08-06,2026-12-26,ok
+Dockside Extortionist,/price/double-masters-2022/107/dockside-extortionist,019ce2ef-c939-754e-95b1-89f88fc2ac4b,Dockside Extortionist [2X2],1625,2022-06-16,2026-12-26,ok
+Dockside Extortionist,/price/double-masters-2022/107/dockside-extortionist-foil,019ce2ef-caec-781b-88ec-d55940b37217,Dockside Extortionist [2X2] (F),1611,2022-06-29,2026-12-26,ok
+Dockside Extortionist,/price/double-masters-2022/360/dockside-extortionist-borderless,019ce2ef-c939-7315-816e-f72dc2b5ca94,Dockside Extortionist &lt;borderless&gt; [2X2],1625,2022-06-16,2026-12-26,ok
+Dockside Extortionist,/price/double-masters-2022/360/dockside-extortionist-borderless-foil,019ce2ef-caec-7d13-9328-ee7cec5b0b1f,Dockside Extortionist &lt;borderless&gt; [2X2] (F),1612,2022-06-29,2026-12-26,ok
+Dockside Extortionist,/price/double-masters-2022/452/dockside-extortionist-foil-etched,019ce2ef-caec-7756-a7f6-7ac007380061,Dockside Extortionist [2X2] (FE),1625,2022-06-16,2026-12-26,ok
+Dockside Extortionist,/price/magic-online-promo/27/dockside-extortionist,019ce2ef-d234-7487-8d03-c25d63cb3706,Dockside Extortionist &lt;27&gt; [PRM],0,,,empty
+Dockside Extortionist,/price/magic-online-promo/27/dockside-extortionist-foil,019ce2ef-d235-7afa-b1a3-91ee86004a52,Dockside Extortionist &lt;27&gt; [PRM] (F),0,,,empty
+Dockside Extortionist,/price/the-list/22107/dockside-extortionist,019ce2ef-f815-7f97-a473-5737605f42a6,Dockside Extortionist [PLIST],1124,2023-11-14,2026-12-26,ok
+"Nadu, Winged Wisdom",/price/modern-horizons-3/193/nadu-winged-wisdom,019ce2f0-08c7-77d6-be26-93e66e3681df,"Nadu, Winged Wisdom [MH3]",933,2024-05-24,2026-12-26,ok
+"Nadu, Winged Wisdom",/price/modern-horizons-3/193/nadu-winged-wisdom-foil,019ce2f0-0936-75c3-b627-efbb96889598,"Nadu, Winged Wisdom [MH3] (F)",929,2024-05-28,2026-12-26,ok
+"Nadu, Winged Wisdom",/price/modern-horizons-3/377/nadu-winged-wisdom-borderless,019ce2f0-0935-70ca-9b6c-76947e4653fd,"Nadu, Winged Wisdom &lt;borderless&gt; [MH3]",933,2024-05-24,2026-12-26,ok
+"Nadu, Winged Wisdom",/price/modern-horizons-3/377/nadu-winged-wisdom-borderless-foil,019ce2f0-0936-70b7-9452-6c3859ee1d57,"Nadu, Winged Wisdom &lt;borderless&gt; [MH3] (F)",929,2024-05-28,2026-12-26,ok
+"Nadu, Winged Wisdom",/price/modern-horizons-3/491/nadu-winged-wisdom-foil%20etched,019ce2f0-0936-7821-8131-16e6f504e71c,"Nadu, Winged Wisdom &lt;foil etched&gt; [MH3] (F)",0,,,empty

@@ -1,0 +1,641 @@
+definition,group,oracle_id,card,released_at,sets,n_printings,reveal_date,reveal_tier,supply_start,supply_end
+primary,gc_ever,981b0e21-e5e6-4a1e-bfde-679d56623f7f,Ad Nauseam,2008-10-03,ala,1,2008-08-22,4,2008-06-20,2008-11-02
+primary,gc_ever,981b0e21-e5e6-4a1e-bfde-679d56623f7f,Ad Nauseam,2020-08-07,2xm,1,2020-07-28,1,2020-05-26,2020-09-06
+primary,gc_ever,23467047-6dba-4498-b783-1ebc4f74b8c2,Ancient Tomb,1997-10-14,tmp,1,1997-09-02,4,1997-07-01,1997-11-13
+primary,gc_ever,23467047-6dba-4498-b783-1ebc4f74b8c2,Ancient Tomb,2018-12-07,uma,1,2018-10-26,4,2018-08-24,2019-01-06
+primary,gc_ever,23467047-6dba-4498-b783-1ebc4f74b8c2,Ancient Tomb,2021-09-25,plst,1,2021-08-14,4,2021-06-12,2021-10-25
+primary,gc_ever,23467047-6dba-4498-b783-1ebc4f74b8c2,Ancient Tomb,2023-06-23,ltc,3,2023-03-14,2,2023-01-10,2023-07-23
+primary,gc_ever,8d03d050-391c-4311-8c42-4ee632d40fdc,Aura Shards,2000-10-02,inv,1,2000-08-21,4,2000-06-19,2000-11-01
+primary,gc_ever,8d03d050-391c-4311-8c42-4ee632d40fdc,Aura Shards,2011-06-17,cmd,1,2011-05-06,4,2011-03-04,2011-07-17
+primary,gc_ever,8d03d050-391c-4311-8c42-4ee632d40fdc,Aura Shards,2019-11-07,plst,1,2019-09-26,4,2019-07-25,2019-12-07
+primary,gc_ever,8d03d050-391c-4311-8c42-4ee632d40fdc,Aura Shards,2021-06-19,plst,1,2021-05-08,4,2021-03-06,2021-07-19
+primary,gc_ever,447de961-106c-4189-83ce-ca63d487e1cd,Biorhythm,2002-10-07,ons,1,2002-08-26,4,2002-06-24,2002-11-06
+primary,gc_ever,447de961-106c-4189-83ce-ca63d487e1cd,Biorhythm,2005-07-29,9ed,2,2005-06-17,4,2005-04-15,2005-08-28
+primary,gc_ever,2bd111bb-ce02-414c-b5b7-e0e037d8d96b,Bolas's Citadel,2019-05-03,war,1,2019-03-31,1,2019-01-27,2019-06-02
+primary,gc_ever,2bd111bb-ce02-414c-b5b7-e0e037d8d96b,Bolas's Citadel,2024-08-02,mb2,1,2024-06-21,4,2024-04-19,2024-09-01
+primary,gc_ever,d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9,"Braids, Cabal Minion",2001-10-01,ody,1,2001-08-20,4,2001-06-18,2001-10-31
+primary,gc_ever,d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9,"Braids, Cabal Minion",2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+primary,gc_ever,d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9,"Braids, Cabal Minion",2021-06-18,mh2,1,2021-05-28,1,2021-03-26,2021-07-18
+primary,gc_ever,ec3d4466-547c-4e02-b1b5-a156ec4637e9,Chrome Mox,2003-10-02,mrd,1,2003-08-21,4,2003-06-19,2003-11-01
+primary,gc_ever,ec3d4466-547c-4e02-b1b5-a156ec4637e9,Chrome Mox,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+primary,gc_ever,ec3d4466-547c-4e02-b1b5-a156ec4637e9,Chrome Mox,2020-08-07,2xm,2,2020-07-24,1,2020-05-22,2020-09-06
+primary,gc_ever,e9e25800-9ee7-40c9-b22d-611c7281c125,Coalition Victory,2000-10-02,inv,1,2000-08-21,4,2000-06-19,2000-11-01
+primary,gc_ever,e9e25800-9ee7-40c9-b22d-611c7281c125,Coalition Victory,2006-10-06,tsb,1,2006-08-25,4,2006-06-23,2006-11-05
+primary,gc_ever,e9e25800-9ee7-40c9-b22d-611c7281c125,Coalition Victory,2022-09-09,plst,1,2022-07-29,4,2022-05-27,2022-10-09
+primary,gc_ever,311a449d-dc74-46e6-9a47-6a597931f736,Consecrated Sphinx,2011-02-04,mbs,1,2010-12-24,4,2010-10-22,2011-03-06
+primary,gc_ever,311a449d-dc74-46e6-9a47-6a597931f736,Consecrated Sphinx,2017-11-17,ima,1,2017-10-06,4,2017-08-04,2017-12-17
+primary,gc_ever,311a449d-dc74-46e6-9a47-6a597931f736,Consecrated Sphinx,2022-07-08,2x2,3,2022-06-17,1,2022-04-15,2022-08-07
+primary,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,1999-02-15,ulg,1,1999-01-04,4,1998-11-02,1999-03-17
+primary,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,2016-09-02,ddr,1,2016-07-22,4,2016-05-20,2016-10-02
+primary,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,2019-11-07,plst,1,2019-09-26,4,2019-07-25,2019-12-07
+primary,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,2020-04-17,c20,1,2020-04-03,1,2020-01-31,2020-05-17
+primary,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,2020-08-07,2xm,2,2020-07-22,1,2020-05-20,2020-09-06
+primary,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,2023-01-13,dmr,1,2022-12-02,4,2022-09-30,2023-02-12
+primary,gc_ever,d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,Cyclonic Rift,2012-10-05,rtr,1,2012-08-24,4,2012-06-22,2012-11-04
+primary,gc_ever,d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,Cyclonic Rift,2014-11-07,c14,1,2014-09-26,4,2014-07-25,2014-12-07
+primary,gc_ever,d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,Cyclonic Rift,2017-03-17,mm3,1,2017-02-03,4,2016-12-02,2017-04-16
+primary,gc_ever,d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,Cyclonic Rift,2020-08-07,2xm,2,2020-07-21,1,2020-05-19,2020-09-06
+primary,gc_ever,d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,Cyclonic Rift,2023-08-04,cmm,2,2023-07-12,1,2023-05-10,2023-09-03
+primary,gc_ever,d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,Cyclonic Rift,2024-01-12,rvr,4,2023-09-22,2,2023-07-21,2024-02-11
+primary,gc_ever,ae120613-97d6-4393-b39d-c3e6c076f5d6,Deflecting Swat,2020-04-17,c20,1,2020-04-05,1,2020-02-02,2020-05-17
+primary,gc_ever,ae120613-97d6-4393-b39d-c3e6c076f5d6,Deflecting Swat,2023-08-04,cmm,3,2023-07-14,1,2023-05-12,2023-09-03
+primary,gc_ever,ae120613-97d6-4393-b39d-c3e6c076f5d6,Deflecting Swat,2025-11-21,tle,1,2025-11-05,1,2025-09-03,2025-12-21
+primary,gc_ever,9a1412db-45ad-46ea-8f12-a85d203113d8,Demonic Consultation,1995-06-03,ice,1,1995-04-22,4,1995-02-18,1995-07-03
+primary,gc_ever,9a1412db-45ad-46ea-8f12-a85d203113d8,Demonic Consultation,2024-08-02,mb2,1,2024-06-21,4,2024-04-19,2024-09-01
+primary,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,1993-08-05,lea,1,1993-06-24,4,1993-04-22,1993-09-04
+primary,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,1993-10-04,leb,1,1993-08-23,4,1993-06-21,1993-11-03
+primary,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,1993-12-01,2ed,1,1993-10-20,4,1993-08-18,1993-12-31
+primary,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,1994-04-11,3ed|fbb,2,1994-02-28,4,1993-12-27,1994-05-11
+primary,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,1994-06-21,sum,1,1994-05-10,4,1994-03-08,1994-07-21
+primary,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,2009-04-10,ddc,1,2009-02-27,4,2008-12-26,2009-05-10
+primary,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,2014-12-05,dvd,1,2014-10-24,4,2014-08-22,2015-01-04
+primary,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,2018-12-07,uma,1,2018-10-26,4,2018-08-24,2019-01-06
+primary,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,2019-11-07,plst,1,2019-09-26,4,2019-07-25,2019-12-07
+primary,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,2021-07-23,plst,1,2021-06-11,4,2021-04-09,2021-08-22
+primary,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,2023-08-04,cmm,3,2023-07-14,1,2023-05-12,2023-09-03
+primary,gc_ever,09ef446c-a13d-49d9-a94c-cd5f5a2d440b,Displacer Kitten,2022-06-10,clb,2,2022-05-23,1,2022-03-21,2022-07-10
+primary,gc_ever,09ef446c-a13d-49d9-a94c-cd5f5a2d440b,Displacer Kitten,2024-08-02,mb2,1,2024-06-21,4,2024-04-19,2024-09-01
+primary,gc_ever,aadd10d0-6dd0-4bdc-8d93-ff08e29a5863,Drannith Magistrate,2020-04-24,iko,2,2020-04-02,2,2020-01-30,2020-05-24
+primary,gc_ever,aadd10d0-6dd0-4bdc-8d93-ff08e29a5863,Drannith Magistrate,2025-11-21,tle,1,2025-11-05,1,2025-09-03,2025-12-21
+primary,gc_ever,c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,1996-10-08,mir,1,1996-08-27,4,1996-06-25,1996-11-07
+primary,gc_ever,c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,1999-04-21,6ed,1,1999-03-10,4,1999-01-06,1999-05-21
+primary,gc_ever,c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+primary,gc_ever,c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,2020-09-01,plst,1,2020-07-21,4,2020-05-19,2020-10-01
+primary,gc_ever,c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,2023-01-13,dmr,3,2022-12-02,4,2022-09-30,2023-02-12
+primary,gc_ever,c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,2025-11-21,tle,1,2025-08-14,2,2025-06-12,2025-12-21
+primary,gc_ever,299fc083-0834-4064-8344-f895aff68867,Entomb,2001-10-01,ody,1,2001-08-20,4,2001-06-18,2001-10-31
+primary,gc_ever,299fc083-0834-4064-8344-f895aff68867,Entomb,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+primary,gc_ever,299fc083-0834-4064-8344-f895aff68867,Entomb,2018-12-07,uma,1,2018-10-26,4,2018-08-24,2019-01-06
+primary,gc_ever,299fc083-0834-4064-8344-f895aff68867,Entomb,2023-01-13,dmr,3,2022-12-02,4,2022-09-30,2023-02-12
+primary,gc_ever,299fc083-0834-4064-8344-f895aff68867,Entomb,2025-11-21,tle,1,2025-08-14,2,2025-06-12,2025-12-21
+primary,gc_ever,a69265b2-0e37-4d86-866e-e4a923233b4d,Expropriate,2016-08-26,cn2,1,2016-07-15,4,2016-05-13,2016-09-25
+primary,gc_ever,a69265b2-0e37-4d86-866e-e4a923233b4d,Expropriate,2019-11-07,plst,1,2019-09-26,4,2019-07-25,2019-12-07
+primary,gc_ever,4eb813fd-2d5a-4b02-8193-662681ef4e7d,Farewell,2022-02-18,neo,4,2021-12-17,2,2021-10-15,2022-03-20
+primary,gc_ever,4eb813fd-2d5a-4b02-8193-662681ef4e7d,Farewell,2023-10-13,who,4,2023-08-29,2,2023-06-27,2023-11-12
+primary,gc_ever,4eb813fd-2d5a-4b02-8193-662681ef4e7d,Farewell,2024-02-09,mkc,1,2024-01-24,2,2023-11-22,2024-03-10
+primary,gc_ever,4eb813fd-2d5a-4b02-8193-662681ef4e7d,Farewell,2024-03-08,pip,2,2024-02-16,2,2023-12-15,2024-04-07
+primary,gc_ever,4eb813fd-2d5a-4b02-8193-662681ef4e7d,Farewell,2024-06-14,m3c,1,2024-04-30,2,2024-02-27,2024-07-14
+primary,gc_ever,4eb813fd-2d5a-4b02-8193-662681ef4e7d,Farewell,2025-06-13,fic,1,2025-02-17,2,2024-12-16,2025-07-13
+primary,gc_ever,aa959340-c869-4caa-92c7-572bd8d23eef,Field of the Dead,2019-07-12,m20,1,2019-06-18,1,2019-04-16,2019-08-11
+primary,gc_ever,d09c9cba-fdd2-479b-ad5d-d05181c3e3f9,Fierce Guardianship,2020-04-17,c20,1,2020-04-06,1,2020-02-03,2020-05-17
+primary,gc_ever,d09c9cba-fdd2-479b-ad5d-d05181c3e3f9,Fierce Guardianship,2023-08-04,cmm,3,2023-02-21,2,2022-12-20,2023-09-03
+primary,gc_ever,d09c9cba-fdd2-479b-ad5d-d05181c3e3f9,Fierce Guardianship,2025-11-21,tle,1,2025-08-14,2,2025-06-12,2025-12-21
+primary,gc_ever,5c8e5092-962e-49ef-ab82-8434e475e4e7,Food Chain,1999-10-04,mmq,1,1999-08-23,4,1999-06-21,1999-11-03
+primary,gc_ever,5c8e5092-962e-49ef-ab82-8434e475e4e7,Food Chain,2020-09-01,plst,1,2020-07-21,4,2020-05-19,2020-10-01
+primary,gc_ever,5c8e5092-962e-49ef-ab82-8434e475e4e7,Food Chain,2022-07-08,2x2,2,2022-06-22,1,2022-04-20,2022-08-07
+primary,gc_ever,5c8e5092-962e-49ef-ab82-8434e475e4e7,Food Chain,2026-03-06,tmc,1,2026-02-17,3,2025-12-16,2026-04-05
+primary,gc_ever,956381ba-6d37-4a8a-846c-bad79222dbee,Force of Will,1996-06-10,all,1,1996-04-29,4,1996-02-26,1996-07-10
+primary,gc_ever,956381ba-6d37-4a8a-846c-bad79222dbee,Force of Will,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+primary,gc_ever,956381ba-6d37-4a8a-846c-bad79222dbee,Force of Will,2020-08-07,2xm,2,2020-07-23,1,2020-05-21,2020-09-06
+primary,gc_ever,956381ba-6d37-4a8a-846c-bad79222dbee,Force of Will,2023-01-13,dmr,3,2022-12-02,4,2022-09-30,2023-02-12
+primary,gc_ever,7c427c3d-ecd8-45ef-bebd-8f10f4a311db,Gaea's Cradle,1998-10-12,usg,1,1998-08-31,4,1998-06-29,1998-11-11
+primary,gc_ever,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,1998-10-12,usg,1,1998-08-31,4,1998-06-29,1998-11-11
+primary,gc_ever,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+primary,gc_ever,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,2018-12-07,uma,1,2018-10-26,4,2018-08-24,2019-01-06
+primary,gc_ever,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,2021-11-29,plst,1,2021-10-18,4,2021-08-16,2021-12-29
+primary,gc_ever,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,2023-01-13,dmr,3,2022-12-02,4,2022-09-30,2023-02-12
+primary,gc_ever,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,2025-11-21,tle,1,2025-08-14,2,2025-06-12,2025-12-21
+primary,gc_ever,c0adbddc-b070-4c5f-afe0-0474c72a9251,Gemstone Caverns,2006-10-06,tsp,1,2006-08-25,4,2006-06-23,2006-11-05
+primary,gc_ever,c0adbddc-b070-4c5f-afe0-0474c72a9251,Gemstone Caverns,2021-03-19,tsr,1,2021-03-04,1,2020-12-31,2021-04-18
+primary,gc_ever,c0adbddc-b070-4c5f-afe0-0474c72a9251,Gemstone Caverns,2021-07-23,plst,1,2021-06-11,4,2021-04-09,2021-08-22
+primary,gc_ever,c0adbddc-b070-4c5f-afe0-0474c72a9251,Gemstone Caverns,2023-06-23,ltc,3,2023-03-14,2,2023-01-10,2023-07-23
+primary,gc_ever,58aec411-167d-4709-8560-793eaaed62c5,Gifts Ungiven,2004-10-01,chk,1,2004-08-20,4,2004-06-18,2004-10-31
+primary,gc_ever,58aec411-167d-4709-8560-793eaaed62c5,Gifts Ungiven,2013-06-07,mma,1,2013-04-26,4,2013-02-22,2013-07-07
+primary,gc_ever,58aec411-167d-4709-8560-793eaaed62c5,Gifts Ungiven,2017-03-17,mm3,1,2017-02-03,4,2016-12-02,2017-04-16
+primary,gc_ever,58aec411-167d-4709-8560-793eaaed62c5,Gifts Ungiven,2022-07-08,2x2,3,2022-06-19,1,2022-04-17,2022-08-07
+primary,gc_ever,73e7a2ad-d11c-4867-b97d-f971809da778,Glacial Chasm,1995-06-03,ice,1,1995-04-22,4,1995-02-18,1995-07-03
+primary,gc_ever,1f8d4d5f-e82f-45f3-823e-1bb6b536eb18,Grand Arbiter Augustin IV,2006-05-05,dis,1,2006-03-24,4,2006-01-20,2006-06-04
+primary,gc_ever,1f8d4d5f-e82f-45f3-823e-1bb6b536eb18,Grand Arbiter Augustin IV,2013-06-07,mma,1,2013-04-26,4,2013-02-22,2013-07-07
+primary,gc_ever,1f8d4d5f-e82f-45f3-823e-1bb6b536eb18,Grand Arbiter Augustin IV,2021-06-19,plst,1,2021-05-08,4,2021-03-06,2021-07-19
+primary,gc_ever,1f8d4d5f-e82f-45f3-823e-1bb6b536eb18,Grand Arbiter Augustin IV,2022-07-08,2x2,3,2022-05-12,2,2022-03-10,2022-08-07
+primary,gc_ever,229d6627-1292-4ae1-8849-b0f956fa6540,Grim Monolith,1999-02-15,ulg,1,1999-01-04,4,1998-11-02,1999-03-17
+primary,gc_ever,f759d112-76db-4091-a22b-b9f19ab6fa5f,Griselbrand,2012-05-04,avr,1,2012-03-23,4,2012-01-20,2012-06-03
+primary,gc_ever,f759d112-76db-4091-a22b-b9f19ab6fa5f,Griselbrand,2017-03-17,mm3,1,2017-02-03,4,2016-12-02,2017-04-16
+primary,gc_ever,f759d112-76db-4091-a22b-b9f19ab6fa5f,Griselbrand,2025-01-24,inr,3,2024-10-25,2,2024-08-23,2025-02-23
+primary,gc_ever,ed7bdb3e-5c51-4547-9266-76a791e0b2b0,Humility,1997-10-14,tmp,1,1997-09-02,4,1997-07-01,1997-11-13
+primary,gc_ever,16cd0b90-f70c-4efa-b252-8de8784ef9a3,Imperial Seal,1999-05-01,ptk,1,1999-03-20,4,1999-01-16,1999-05-31
+primary,gc_ever,16cd0b90-f70c-4efa-b252-8de8784ef9a3,Imperial Seal,2022-07-08,2x2,3,2022-06-16,1,2022-04-14,2022-08-07
+primary,gc_ever,3c9faba7-f2d3-4978-be94-020dc8003dc0,Intuition,1997-10-14,tmp,1,1997-09-02,4,1997-07-01,1997-11-13
+primary,gc_ever,0fd114c4-092b-4e28-b0dc-ef529f3bc73e,Jeska's Will,2020-11-20,cmr,2,2020-10-29,1,2020-08-27,2020-12-20
+primary,gc_ever,0fd114c4-092b-4e28-b0dc-ef529f3bc73e,Jeska's Will,2022-06-10,clb,1,2022-05-10,2,2022-03-08,2022-07-10
+primary,gc_ever,0fd114c4-092b-4e28-b0dc-ef529f3bc73e,Jeska's Will,2024-02-09,mkc,1,2024-01-24,2,2023-11-22,2024-03-10
+primary,gc_ever,eb23aed0-c450-4e57-96f2-2866dceca004,"Jin-Gitaxias, Core Augur",2011-05-13,nph,1,2011-04-01,4,2011-01-28,2011-06-12
+primary,gc_ever,eb23aed0-c450-4e57-96f2-2866dceca004,"Jin-Gitaxias, Core Augur",2017-11-17,ima,1,2017-10-06,4,2017-08-04,2017-12-17
+primary,gc_ever,eb23aed0-c450-4e57-96f2-2866dceca004,"Jin-Gitaxias, Core Augur",2022-02-18,plst,1,2022-01-07,4,2021-11-05,2022-03-20
+primary,gc_ever,8d11aa49-d4cd-48b1-aa0f-8548fa733416,"Kinnan, Bonder Prodigy",2020-04-24,iko,2,2020-04-09,1,2020-02-06,2020-05-24
+primary,gc_ever,8d11aa49-d4cd-48b1-aa0f-8548fa733416,"Kinnan, Bonder Prodigy",2023-05-08,plst,1,2023-03-27,4,2023-01-23,2023-06-07
+primary,gc_ever,ee6099b0-fb1f-42f1-b862-7708c6e36d05,Lion's Eye Diamond,1996-10-08,mir,1,1996-08-27,4,1996-06-25,1996-11-07
+primary,gc_ever,74d3277a-38e5-4732-afed-084a56148f20,Mana Drain,1994-06-01,leg,1,1994-04-20,4,1994-02-16,1994-07-01
+primary,gc_ever,74d3277a-38e5-4732-afed-084a56148f20,Mana Drain,2017-11-17,ima,1,2017-10-06,4,2017-08-04,2017-12-17
+primary,gc_ever,74d3277a-38e5-4732-afed-084a56148f20,Mana Drain,2020-11-20,cmr,2,2020-11-03,1,2020-09-01,2020-12-20
+primary,gc_ever,74d3277a-38e5-4732-afed-084a56148f20,Mana Drain,2022-07-08,2x2,3,2022-06-21,1,2022-04-19,2022-08-07
+primary,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,1993-08-05,lea,1,1993-06-24,4,1993-04-22,1993-09-04
+primary,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,1993-10-04,leb,1,1993-08-23,4,1993-06-21,1993-11-03
+primary,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,1993-12-01,2ed,1,1993-10-20,4,1993-08-18,1993-12-31
+primary,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,1994-04-11,3ed|fbb,2,1994-02-28,4,1993-12-27,1994-05-11
+primary,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,1994-06-21,sum,1,1994-05-10,4,1994-03-08,1994-07-21
+primary,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,1995-04-01,4bb|4ed,2,1995-02-18,4,1994-12-17,1995-05-01
+primary,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,1997-03-24,5ed,1,1997-02-10,4,1996-12-09,1997-04-23
+primary,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,2018-12-07,uma,1,2018-10-26,4,2018-08-24,2019-01-06
+primary,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,2022-07-08,2x2,3,2022-06-16,1,2022-04-14,2022-08-07
+primary,gc_ever,ba284fe6-bb29-455c-8321-9714a0cdc05e,Mishra's Workshop,1994-03-04,atq,1,1994-01-21,4,1993-11-19,1994-04-03
+primary,gc_ever,7a43bd27-fdd8-41f0-9bc4-92568f3408f1,Mox Amber,2018-04-27,dom,1,2018-03-16,4,2018-01-12,2018-05-27
+primary,gc_ever,7a43bd27-fdd8-41f0-9bc4-92568f3408f1,Mox Amber,2026-08-14,hoc,1,2026-07-20,2,2026-05-18,2026-09-13
+primary,gc_ever,f3c5978a-70fa-431f-933b-b954bd0db0ea,Mox Diamond,1998-03-02,sth,1,1998-01-19,4,1997-11-17,1998-04-01
+primary,gc_ever,de2440de-e948-4811-903c-0bbe376ff64d,Mox Opal,2010-10-01,som,1,2010-08-20,4,2010-06-18,2010-10-31
+primary,gc_ever,de2440de-e948-4811-903c-0bbe376ff64d,Mox Opal,2015-05-22,mm2,1,2015-04-10,4,2015-02-06,2015-06-21
+primary,gc_ever,de2440de-e948-4811-903c-0bbe376ff64d,Mox Opal,2020-08-07,2xm,2,2020-07-23,1,2020-05-21,2020-09-06
+primary,gc_ever,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Mystical Tutor,1996-10-08,mir,1,1996-08-27,4,1996-06-25,1996-11-07
+primary,gc_ever,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Mystical Tutor,1999-04-21,6ed,1,1999-03-10,4,1999-01-06,1999-05-21
+primary,gc_ever,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Mystical Tutor,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+primary,gc_ever,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Mystical Tutor,2021-02-05,plst,1,2020-12-25,4,2020-10-23,2021-03-07
+primary,gc_ever,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Mystical Tutor,2023-01-13,dmr,3,2022-12-02,4,2022-09-30,2023-02-12
+primary,gc_ever,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Mystical Tutor,2025-11-21,tle,1,2025-08-14,2,2025-06-12,2025-12-21
+primary,gc_ever,ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f,"Narset, Parter of Veils",2019-05-03,war,2,2019-03-31,2,2019-01-27,2019-06-02
+primary,gc_ever,ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f,"Narset, Parter of Veils",2023-08-04,cmm,1,2023-02-21,2,2022-12-20,2023-09-03
+primary,gc_ever,ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f,"Narset, Parter of Veils",2024-08-02,blc|mb2,2,2024-06-21,4,2024-04-19,2024-09-01
+primary,gc_ever,8c1fe337-375a-4add-93b6-0ac39ed72b4f,Natural Order,1997-02-03,vis,1,1996-12-23,4,1996-10-21,1997-03-05
+primary,gc_ever,8c1fe337-375a-4add-93b6-0ac39ed72b4f,Natural Order,1997-05-01,por,1,1997-03-20,4,1997-01-16,1997-05-31
+primary,gc_ever,8c1fe337-375a-4add-93b6-0ac39ed72b4f,Natural Order,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+primary,gc_ever,8c1fe337-375a-4add-93b6-0ac39ed72b4f,Natural Order,2024-08-02,mb2,1,2024-06-21,4,2024-04-19,2024-09-01
+primary,gc_ever,94a844d2-0574-45a7-b347-e0e329767c42,Necropotence,1995-06-03,ice,1,1995-04-22,4,1995-02-18,1995-07-03
+primary,gc_ever,94a844d2-0574-45a7-b347-e0e329767c42,Necropotence,1997-03-24,5ed,1,1997-02-10,4,1996-12-09,1997-04-23
+primary,gc_ever,94a844d2-0574-45a7-b347-e0e329767c42,Necropotence,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+primary,gc_ever,94a844d2-0574-45a7-b347-e0e329767c42,Necropotence,2017-11-17,ima,1,2017-10-06,4,2017-08-04,2017-12-17
+primary,gc_ever,f8dab16e-1d50-443e-9431-8b6f1cf61c9c,Notion Thief,2013-05-03,dgm,1,2013-03-22,4,2013-01-18,2013-06-02
+primary,gc_ever,f8dab16e-1d50-443e-9431-8b6f1cf61c9c,Notion Thief,2018-03-16,a25,1,2018-02-02,4,2017-12-01,2018-04-15
+primary,gc_ever,f8dab16e-1d50-443e-9431-8b6f1cf61c9c,Notion Thief,2020-09-25,znc,1,2020-09-09,2,2020-07-08,2020-10-25
+primary,gc_ever,f8dab16e-1d50-443e-9431-8b6f1cf61c9c,Notion Thief,2023-06-23,ltc,1,2023-03-14,2,2023-01-10,2023-07-23
+primary,gc_ever,1f438b8f-fe23-4f3b-ab2e-f6c33676c462,Opposition Agent,2020-11-20,cmr,2,2020-10-27,1,2020-08-25,2020-12-20
+primary,gc_ever,ea5103f5-27e0-4eb1-902c-7f34652d6bf3,Orcish Bowmasters,2023-06-23,ltr,2,2023-03-13,2,2023-01-09,2023-07-23
+primary,gc_ever,ea5103f5-27e0-4eb1-902c-7f34652d6bf3,Orcish Bowmasters,2023-11-03,ltr,1,2023-05-31,2,2023-03-29,2023-12-03
+primary,gc_ever,ea5103f5-27e0-4eb1-902c-7f34652d6bf3,Orcish Bowmasters,2026-08-14,hoc,2,2026-07-20,2,2026-05-18,2026-09-13
+primary,gc_ever,505cb78d-b292-4d16-b3f2-110164b4cc93,Panoptic Mirror,2004-02-06,dst,1,2003-12-26,4,2003-10-24,2004-03-07
+primary,gc_ever,53236dd7-845a-444c-96d5-f41ed7325d8f,Rhystic Study,2000-06-05,pcy,1,2000-04-24,4,2000-02-21,2000-07-05
+primary,gc_ever,53236dd7-845a-444c-96d5-f41ed7325d8f,Rhystic Study,2019-11-07,plst,1,2019-09-26,4,2019-07-25,2019-12-07
+primary,gc_ever,53236dd7-845a-444c-96d5-f41ed7325d8f,Rhystic Study,2020-07-17,jmp,1,2020-06-18,1,2020-04-16,2020-08-16
+primary,gc_ever,53236dd7-845a-444c-96d5-f41ed7325d8f,Rhystic Study,2022-12-02,j22,1,2022-11-12,2,2022-09-10,2023-01-01
+primary,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2003-02-03,lgn,1,2002-12-23,4,2002-10-21,2003-03-05
+primary,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2005-07-29,9ed,2,2005-06-17,4,2005-04-15,2005-08-28
+primary,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2007-07-13,10e,1,2007-06-01,4,2007-03-30,2007-08-12
+primary,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2018-06-08,bbd,1,2018-04-27,4,2018-02-23,2018-07-08
+primary,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2019-08-23,c19,1,2019-08-01,1,2019-05-30,2019-09-22
+primary,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2024-02-09,mkc,1,2024-01-24,2,2023-11-22,2024-03-10
+primary,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2024-12-02,plst,1,2024-10-21,4,2024-08-19,2025-01-01
+primary,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2025-04-11,tdc,1,2025-02-23,2,2024-12-22,2025-05-11
+primary,gc_ever,34187c71-6033-4058-aadc-2bc266f762be,Serra's Sanctum,1998-10-12,usg,1,1998-08-31,4,1998-06-29,1998-11-11
+primary,gc_ever,153376c9-dffd-458c-8ce3-a4c8269bc4e9,Smothering Tithe,2019-01-25,rna,1,2019-01-03,1,2018-11-01,2019-02-24
+primary,gc_ever,153376c9-dffd-458c-8ce3-a4c8269bc4e9,Smothering Tithe,2022-07-08,2x2,3,2022-06-23,1,2022-04-21,2022-08-07
+primary,gc_ever,153376c9-dffd-458c-8ce3-a4c8269bc4e9,Smothering Tithe,2023-08-04,cmm,3,2023-02-21,2,2022-12-20,2023-09-03
+primary,gc_ever,119d719d-e965-45b4-9bc9-ac03211b10c2,Survival of the Fittest,1998-06-15,exo,1,1998-05-04,4,1998-03-02,1998-07-15
+primary,gc_ever,c4fccdd5-5b51-46b9-9937-9167c108743d,Sway of the Stars,2005-02-04,bok,1,2004-12-24,4,2004-10-22,2005-03-06
+primary,gc_ever,52b88034-bf0f-4d29-b776-40ce421f1107,Sylvan Primordial,2013-02-01,gtc,1,2012-12-21,4,2012-10-19,2013-03-03
+primary,gc_ever,1a85ba2b-ae10-4917-954a-7709b75a9740,Tainted Pact,2001-10-01,ody,1,2001-08-20,4,2001-06-18,2001-10-31
+primary,gc_ever,0d4ecdb1-ec90-497f-a7a4-1c68092b8757,Teferi's Protection,2017-08-25,c17,1,2017-07-14,4,2017-05-12,2017-09-24
+primary,gc_ever,0d4ecdb1-ec90-497f-a7a4-1c68092b8757,Teferi's Protection,2019-11-07,plst,1,2019-09-26,4,2019-07-25,2019-12-07
+primary,gc_ever,0d4ecdb1-ec90-497f-a7a4-1c68092b8757,Teferi's Protection,2022-07-08,2x2,3,2022-06-16,1,2022-04-14,2022-08-07
+primary,gc_ever,0d4ecdb1-ec90-497f-a7a4-1c68092b8757,Teferi's Protection,2025-11-21,tle,1,2025-11-03,1,2025-09-01,2025-12-21
+primary,gc_ever,8485cfaa-1dbf-432b-b5d0-92a6aa6a329b,"Tergrid, God of Fright // Tergrid's Lantern",2021-02-05,khm,2,2021-01-09,1,2020-11-07,2021-03-07
+primary,gc_ever,1de1b591-a73f-4974-b507-8c63e07a0868,Thassa's Oracle,2020-01-24,thb,2,2020-01-07,1,2019-11-05,2020-02-23
+primary,gc_ever,1de1b591-a73f-4974-b507-8c63e07a0868,Thassa's Oracle,2024-08-02,mb2,1,2024-06-21,4,2024-04-19,2024-09-01
+primary,gc_ever,3aa83ed2-f48b-4ce6-a614-2c54ddf50538,The One Ring,2023-06-23,ltr,4,2023-03-13,1,2023-01-09,2023-07-23
+primary,gc_ever,3aa83ed2-f48b-4ce6-a614-2c54ddf50538,The One Ring,2023-11-03,ltr,4,2023-05-31,2,2023-03-29,2023-12-03
+primary,gc_ever,3aa83ed2-f48b-4ce6-a614-2c54ddf50538,The One Ring,2026-08-14,hoc,2,2026-07-20,2,2026-05-18,2026-09-13
+primary,gc_ever,69b409b3-fa16-4c79-8b46-215a7036ed46,The Tabernacle at Pendrell Vale,1994-06-01,leg,1,1994-04-20,4,1994-02-16,1994-07-01
+primary,gc_ever,69d994f2-b8f6-425f-9655-977c2144d40c,Trinisphere,2004-02-06,dst,1,2003-12-26,4,2003-10-24,2004-03-07
+primary,gc_ever,69d994f2-b8f6-425f-9655-977c2144d40c,Trinisphere,2020-08-07,2xm,1,2020-07-22,1,2020-05-20,2020-09-06
+primary,gc_ever,f349f58b-8cc8-45e4-9565-2b46fdf976c9,Trouble in Pairs,2024-02-09,mkc,2,2024-01-24,2,2023-11-22,2024-03-10
+primary,gc_ever,27e0948b-9916-473b-8d8c-a51bdfbc7457,Underworld Breach,2020-01-24,thb,2,2019-12-30,1,2019-10-28,2020-02-23
+primary,gc_ever,27e0948b-9916-473b-8d8c-a51bdfbc7457,Underworld Breach,2024-08-02,mb2,1,2024-06-21,4,2024-04-19,2024-09-01
+primary,gc_ever,e87906d2-db1a-4e19-b910-adb4eb339945,"Urza, Lord High Artificer",2019-06-14,mh1,1,2019-05-21,1,2019-03-19,2019-07-14
+primary,gc_ever,e87906d2-db1a-4e19-b910-adb4eb339945,"Urza, Lord High Artificer",2021-06-18,h1r,1,2021-05-27,1,2021-03-25,2021-07-18
+primary,gc_ever,e87906d2-db1a-4e19-b910-adb4eb339945,"Urza, Lord High Artificer",2023-01-13,dmr,3,2022-12-02,4,2022-09-30,2023-02-12
+primary,gc_ever,e87906d2-db1a-4e19-b910-adb4eb339945,"Urza, Lord High Artificer",2023-08-04,cmm,4,2023-07-12,1,2023-05-10,2023-09-03
+primary,gc_ever,e87906d2-db1a-4e19-b910-adb4eb339945,"Urza, Lord High Artificer",2024-08-02,mb2,1,2024-06-21,4,2024-04-19,2024-09-01
+primary,gc_ever,ededbdae-d9dc-4206-9335-d7158f2d7700,Vampiric Tutor,1997-02-03,vis,1,1996-12-23,4,1996-10-21,1997-03-05
+primary,gc_ever,ededbdae-d9dc-4206-9335-d7158f2d7700,Vampiric Tutor,1999-04-21,6ed,1,1999-03-10,4,1999-01-06,1999-05-21
+primary,gc_ever,ededbdae-d9dc-4206-9335-d7158f2d7700,Vampiric Tutor,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+primary,gc_ever,ededbdae-d9dc-4206-9335-d7158f2d7700,Vampiric Tutor,2020-11-20,cmr,2,2020-10-26,1,2020-08-24,2020-12-20
+primary,gc_ever,ededbdae-d9dc-4206-9335-d7158f2d7700,Vampiric Tutor,2021-11-19,plst,1,2021-10-08,4,2021-08-06,2021-12-19
+primary,gc_ever,ededbdae-d9dc-4206-9335-d7158f2d7700,Vampiric Tutor,2023-01-13,dmr,3,2022-12-02,4,2022-09-30,2023-02-12
+primary,gc_ever,dbf0ad03-ab31-49d2-89b1-05b45948a61f,"Vorinclex, Voice of Hunger",2011-05-13,nph,1,2011-04-01,4,2011-01-28,2011-06-12
+primary,gc_ever,dbf0ad03-ab31-49d2-89b1-05b45948a61f,"Vorinclex, Voice of Hunger",2017-11-17,ima,1,2017-10-06,4,2017-08-04,2017-12-17
+primary,gc_ever,dbf0ad03-ab31-49d2-89b1-05b45948a61f,"Vorinclex, Voice of Hunger",2021-02-05,plst,1,2020-12-25,4,2020-10-23,2021-03-07
+primary,gc_ever,02598a35-1b11-4abe-89cd-fc44c8c36c15,"Winota, Joiner of Forces",2020-04-24,iko,2,2020-04-09,1,2020-02-06,2020-05-24
+primary,gc_ever,e8863518-0bfa-49c3-8c6e-6c9116a81051,Worldly Tutor,1996-10-08,mir,1,1996-08-27,4,1996-06-25,1996-11-07
+primary,gc_ever,e8863518-0bfa-49c3-8c6e-6c9116a81051,Worldly Tutor,1999-04-21,6ed,1,1999-03-10,4,1999-01-06,1999-05-21
+primary,gc_ever,e8863518-0bfa-49c3-8c6e-6c9116a81051,Worldly Tutor,2023-01-13,dmr,3,2022-12-02,4,2022-09-30,2023-02-12
+primary,gc_ever,e8863518-0bfa-49c3-8c6e-6c9116a81051,Worldly Tutor,2025-11-21,tle,1,2025-08-14,2,2025-06-12,2025-12-21
+primary,gc_ever,a7043fbd-1dfd-42cf-be4b-cc343d0949e5,"Yuriko, the Tiger's Shadow",2018-08-10,c18,1,2018-06-29,4,2018-04-27,2018-09-09
+primary,gc_ever,a7043fbd-1dfd-42cf-be4b-cc343d0949e5,"Yuriko, the Tiger's Shadow",2019-11-07,plst,1,2019-09-26,4,2019-07-25,2019-12-07
+primary,gc_ever,a7043fbd-1dfd-42cf-be4b-cc343d0949e5,"Yuriko, the Tiger's Shadow",2020-11-20,cmr,1,2020-11-03,1,2020-09-01,2020-12-20
+primary,gc_ever,a7043fbd-1dfd-42cf-be4b-cc343d0949e5,"Yuriko, the Tiger's Shadow",2023-08-04,cmm,3,2023-02-21,2,2022-12-20,2023-09-03
+primary,timeline_other,158a6225-a246-4fd6-aa57-0df8067b4383,"Lutri, the Spellchaser",2020-04-24,iko,2,2020-04-02,1,2020-01-30,2020-05-24
+primary,donor,697bcfe1-ecbf-42a1-bfc7-0766d48ca56b,Dockside Extortionist,2019-08-23,c19,1,2019-08-06,1,2019-06-04,2019-09-22
+primary,donor,697bcfe1-ecbf-42a1-bfc7-0766d48ca56b,Dockside Extortionist,2022-07-08,2x2,3,2022-06-16,1,2022-04-14,2022-08-07
+primary,donor,697bcfe1-ecbf-42a1-bfc7-0766d48ca56b,Dockside Extortionist,2023-11-17,plst,1,2023-10-06,4,2023-08-04,2023-12-17
+primary,donor,697bcfe1-ecbf-42a1-bfc7-0766d48ca56b,Dockside Extortionist,2025-11-21,tle,1,2025-10-31,1,2025-08-29,2025-12-21
+primary,donor,23216e59-f147-4bb7-a698-12777c2f8584,Jeweled Lotus,2020-11-20,cmr,2,2020-10-29,1,2020-08-27,2020-12-20
+primary,donor,23216e59-f147-4bb7-a698-12777c2f8584,Jeweled Lotus,2023-08-04,cmm,4,2023-02-21,1,2022-12-20,2023-09-03
+primary,donor,2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a,Mana Crypt,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+primary,donor,2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a,Mana Crypt,2019-11-07,plst,1,2019-09-26,4,2019-07-25,2019-12-07
+primary,donor,2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a,Mana Crypt,2020-08-07,2xm,2,2020-05-21,1,2020-03-19,2020-09-06
+primary,donor,0ff11a61-6fe3-4c70-aba8-417023a5e54e,"Nadu, Winged Wisdom",2024-06-14,mh3,3,2024-05-24,1,2024-03-22,2024-07-14
+every_printing,gc_ever,981b0e21-e5e6-4a1e-bfde-679d56623f7f,Ad Nauseam,2008-10-03,ala,1,2008-08-22,4,2008-06-20,2008-11-02
+every_printing,gc_ever,981b0e21-e5e6-4a1e-bfde-679d56623f7f,Ad Nauseam,2020-08-07,2xm,1,2020-07-28,1,2020-05-26,2020-09-06
+every_printing,gc_ever,981b0e21-e5e6-4a1e-bfde-679d56623f7f,Ad Nauseam,2026-04-24,soa,3,2026-01-27,2,2025-11-25,2026-05-24
+every_printing,gc_ever,23467047-6dba-4498-b783-1ebc4f74b8c2,Ancient Tomb,1997-10-14,tmp,1,1997-09-02,4,1997-07-01,1997-11-13
+every_printing,gc_ever,23467047-6dba-4498-b783-1ebc4f74b8c2,Ancient Tomb,2012-08-31,v12,1,2012-07-20,4,2012-05-18,2012-09-30
+every_printing,gc_ever,23467047-6dba-4498-b783-1ebc4f74b8c2,Ancient Tomb,2016-01-22,exp,1,2015-12-11,4,2015-10-09,2016-02-21
+every_printing,gc_ever,23467047-6dba-4498-b783-1ebc4f74b8c2,Ancient Tomb,2018-12-07,puma|uma,2,2018-10-26,4,2018-08-24,2019-01-06
+every_printing,gc_ever,23467047-6dba-4498-b783-1ebc4f74b8c2,Ancient Tomb,2020-09-25,zne,1,2020-09-01,1,2020-06-30,2020-10-25
+every_printing,gc_ever,23467047-6dba-4498-b783-1ebc4f74b8c2,Ancient Tomb,2021-09-25,plst,1,2021-08-14,4,2021-06-12,2021-10-25
+every_printing,gc_ever,23467047-6dba-4498-b783-1ebc4f74b8c2,Ancient Tomb,2023-06-23,ltc,3,2023-03-14,2,2023-01-10,2023-07-23
+every_printing,gc_ever,23467047-6dba-4498-b783-1ebc4f74b8c2,Ancient Tomb,2025-08-01,eos,4,2025-06-20,2,2025-04-18,2025-08-31
+every_printing,gc_ever,8d03d050-391c-4311-8c42-4ee632d40fdc,Aura Shards,2000-10-02,inv,1,2000-08-21,4,2000-06-19,2000-11-01
+every_printing,gc_ever,8d03d050-391c-4311-8c42-4ee632d40fdc,Aura Shards,2011-06-17,cmd,1,2011-05-06,4,2011-03-04,2011-07-17
+every_printing,gc_ever,8d03d050-391c-4311-8c42-4ee632d40fdc,Aura Shards,2019-11-07,plst,1,2019-09-26,4,2019-07-25,2019-12-07
+every_printing,gc_ever,8d03d050-391c-4311-8c42-4ee632d40fdc,Aura Shards,2021-06-19,plst,1,2021-05-08,4,2021-03-06,2021-07-19
+every_printing,gc_ever,8d03d050-391c-4311-8c42-4ee632d40fdc,Aura Shards,2024-04-08,sld,2,2024-02-24,2,2023-12-23,2024-05-08
+every_printing,gc_ever,8d03d050-391c-4311-8c42-4ee632d40fdc,Aura Shards,2026-06-15,sld,1,2026-05-04,4,2026-03-02,2026-07-15
+every_printing,gc_ever,447de961-106c-4189-83ce-ca63d487e1cd,Biorhythm,2002-10-07,ons,1,2002-08-26,4,2002-06-24,2002-11-06
+every_printing,gc_ever,447de961-106c-4189-83ce-ca63d487e1cd,Biorhythm,2005-07-29,9ed,2,2005-06-17,4,2005-04-15,2005-08-28
+every_printing,gc_ever,447de961-106c-4189-83ce-ca63d487e1cd,Biorhythm,2026-11-02,slc,2,2026-09-21,4,2026-07-20,2026-12-02
+every_printing,gc_ever,2bd111bb-ce02-414c-b5b7-e0e037d8d96b,Bolas's Citadel,2019-05-03,pwar|war,4,2019-03-31,1,2019-01-27,2019-06-02
+every_printing,gc_ever,2bd111bb-ce02-414c-b5b7-e0e037d8d96b,Bolas's Citadel,2021-06-22,plg21,1,2021-05-11,4,2021-03-09,2021-07-22
+every_printing,gc_ever,2bd111bb-ce02-414c-b5b7-e0e037d8d96b,Bolas's Citadel,2022-11-28,sld,1,2022-10-17,4,2022-08-15,2022-12-28
+every_printing,gc_ever,2bd111bb-ce02-414c-b5b7-e0e037d8d96b,Bolas's Citadel,2024-08-02,mb2,1,2024-06-21,4,2024-04-19,2024-09-01
+every_printing,gc_ever,2bd111bb-ce02-414c-b5b7-e0e037d8d96b,Bolas's Citadel,2025-06-13,fca,1,2025-02-18,2,2024-12-17,2025-07-13
+every_printing,gc_ever,d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9,"Braids, Cabal Minion",2001-10-01,ody,1,2001-08-20,4,2001-06-18,2001-10-31
+every_printing,gc_ever,d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9,"Braids, Cabal Minion",2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+every_printing,gc_ever,d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9,"Braids, Cabal Minion",2021-06-18,mh2,1,2021-05-28,1,2021-03-26,2021-07-18
+every_printing,gc_ever,ec3d4466-547c-4e02-b1b5-a156ec4637e9,Chrome Mox,2003-10-02,mrd,1,2003-08-21,4,2003-06-19,2003-11-01
+every_printing,gc_ever,ec3d4466-547c-4e02-b1b5-a156ec4637e9,Chrome Mox,2009-01-01,pgpx,1,2008-11-20,4,2008-09-18,2009-01-31
+every_printing,gc_ever,ec3d4466-547c-4e02-b1b5-a156ec4637e9,Chrome Mox,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+every_printing,gc_ever,ec3d4466-547c-4e02-b1b5-a156ec4637e9,Chrome Mox,2016-09-30,mps,1,2016-08-19,4,2016-06-17,2016-10-30
+every_printing,gc_ever,ec3d4466-547c-4e02-b1b5-a156ec4637e9,Chrome Mox,2020-08-07,2xm,2,2020-07-24,1,2020-05-22,2020-09-06
+every_printing,gc_ever,ec3d4466-547c-4e02-b1b5-a156ec4637e9,Chrome Mox,2022-11-01,slc,1,2022-09-20,4,2022-07-19,2022-12-01
+every_printing,gc_ever,ec3d4466-547c-4e02-b1b5-a156ec4637e9,Chrome Mox,2025-02-14,spg,2,2025-01-22,2,2024-11-20,2025-03-16
+every_printing,gc_ever,ec3d4466-547c-4e02-b1b5-a156ec4637e9,Chrome Mox,2026-09-02,slz,3,2026-08-25,1,2026-06-23,2026-10-02
+every_printing,gc_ever,e9e25800-9ee7-40c9-b22d-611c7281c125,Coalition Victory,2000-10-02,inv,1,2000-08-21,4,2000-06-19,2000-11-01
+every_printing,gc_ever,e9e25800-9ee7-40c9-b22d-611c7281c125,Coalition Victory,2006-10-06,tsb,1,2006-08-25,4,2006-06-23,2006-11-05
+every_printing,gc_ever,e9e25800-9ee7-40c9-b22d-611c7281c125,Coalition Victory,2022-09-09,plst,1,2022-07-29,4,2022-05-27,2022-10-09
+every_printing,gc_ever,311a449d-dc74-46e6-9a47-6a597931f736,Consecrated Sphinx,2011-02-04,mbs,1,2010-12-24,4,2010-10-22,2011-03-06
+every_printing,gc_ever,311a449d-dc74-46e6-9a47-6a597931f736,Consecrated Sphinx,2017-04-28,mp2,1,2017-03-17,4,2017-01-13,2017-05-28
+every_printing,gc_ever,311a449d-dc74-46e6-9a47-6a597931f736,Consecrated Sphinx,2017-11-17,ima,1,2017-10-06,4,2017-08-04,2017-12-17
+every_printing,gc_ever,311a449d-dc74-46e6-9a47-6a597931f736,Consecrated Sphinx,2020-11-06,sld,1,2020-09-25,4,2020-07-24,2020-12-06
+every_printing,gc_ever,311a449d-dc74-46e6-9a47-6a597931f736,Consecrated Sphinx,2022-07-08,2x2,3,2022-06-17,1,2022-04-15,2022-08-07
+every_printing,gc_ever,311a449d-dc74-46e6-9a47-6a597931f736,Consecrated Sphinx,2024-07-29,sld,1,2024-07-23,2,2024-05-21,2024-08-28
+every_printing,gc_ever,311a449d-dc74-46e6-9a47-6a597931f736,Consecrated Sphinx,2025-06-09,sld,2,2025-04-28,4,2025-02-24,2025-07-09
+every_printing,gc_ever,311a449d-dc74-46e6-9a47-6a597931f736,Consecrated Sphinx,2026-04-13,pf26,1,2026-03-02,4,2025-12-29,2026-05-13
+every_printing,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,1999-02-15,ulg,1,1999-01-04,4,1998-11-02,1999-03-17
+every_printing,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,2016-09-02,ddr,1,2016-07-22,4,2016-05-20,2016-10-02
+every_printing,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,2019-11-07,plst,1,2019-09-26,4,2019-07-25,2019-12-07
+every_printing,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,2020-04-17,c20,1,2020-04-03,1,2020-01-31,2020-05-17
+every_printing,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,2020-08-07,2xm,2,2020-07-22,1,2020-05-20,2020-09-06
+every_printing,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,2020-11-25,pmei,1,2020-10-23,1,2020-08-21,2020-12-25
+every_printing,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,2023-01-13,dmr,1,2022-12-02,4,2022-09-30,2023-02-12
+every_printing,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,2024-10-12,pewk,1,2024-10-12,1,2024-08-10,2024-11-11
+every_printing,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,2025-09-11,pmei,1,2025-07-31,4,2025-05-29,2025-10-11
+every_printing,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,2025-11-03,slc,2,2025-09-22,4,2025-07-21,2025-12-03
+every_printing,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,2026-04-24,soa,3,2026-01-27,2,2025-11-25,2026-05-24
+every_printing,gc_ever,28b46183-c62f-47b1-9fee-3ba148202cab,Crop Rotation,2026-07-27,sld,1,2026-06-15,4,2026-04-13,2026-08-26
+every_printing,gc_ever,d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,Cyclonic Rift,2012-10-05,rtr,1,2012-08-24,4,2012-06-22,2012-11-04
+every_printing,gc_ever,d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,Cyclonic Rift,2014-11-07,c14,1,2014-09-26,4,2014-07-25,2014-12-07
+every_printing,gc_ever,d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,Cyclonic Rift,2017-03-17,mm3,1,2017-02-03,4,2016-12-02,2017-04-16
+every_printing,gc_ever,d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,Cyclonic Rift,2020-08-07,2xm,2,2020-07-21,1,2020-05-19,2020-09-06
+every_printing,gc_ever,d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,Cyclonic Rift,2023-08-04,cmm,2,2023-07-12,1,2023-05-10,2023-09-03
+every_printing,gc_ever,d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,Cyclonic Rift,2024-01-12,rvr,4,2023-09-22,2,2023-07-21,2024-02-11
+every_printing,gc_ever,d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,Cyclonic Rift,2025-06-09,sld,1,2025-04-28,4,2025-02-24,2025-07-09
+every_printing,gc_ever,d75b9c82-1b49-4c3e-a1b5-aeef57d6644b,Cyclonic Rift,2026-04-24,soa,3,2026-01-27,2,2025-11-25,2026-05-24
+every_printing,gc_ever,ae120613-97d6-4393-b39d-c3e6c076f5d6,Deflecting Swat,2020-04-17,c20,1,2020-04-05,1,2020-02-02,2020-05-17
+every_printing,gc_ever,ae120613-97d6-4393-b39d-c3e6c076f5d6,Deflecting Swat,2023-08-04,cmm,3,2023-07-14,1,2023-05-12,2023-09-03
+every_printing,gc_ever,ae120613-97d6-4393-b39d-c3e6c076f5d6,Deflecting Swat,2025-02-10,sld,1,2025-02-05,2,2024-12-04,2025-03-12
+every_printing,gc_ever,ae120613-97d6-4393-b39d-c3e6c076f5d6,Deflecting Swat,2025-11-21,tle,1,2025-11-05,1,2025-09-03,2025-12-21
+every_printing,gc_ever,9a1412db-45ad-46ea-8f12-a85d203113d8,Demonic Consultation,1995-06-03,ice,1,1995-04-22,4,1995-02-18,1995-07-03
+every_printing,gc_ever,9a1412db-45ad-46ea-8f12-a85d203113d8,Demonic Consultation,2022-12-02,sld,1,2022-10-21,4,2022-08-19,2023-01-01
+every_printing,gc_ever,9a1412db-45ad-46ea-8f12-a85d203113d8,Demonic Consultation,2024-08-02,mb2,1,2024-06-21,4,2024-04-19,2024-09-01
+every_printing,gc_ever,9a1412db-45ad-46ea-8f12-a85d203113d8,Demonic Consultation,2025-11-03,slc,2,2025-09-22,4,2025-07-21,2025-12-03
+every_printing,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,1993-08-05,lea,1,1993-06-24,4,1993-04-22,1993-09-04
+every_printing,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,1993-10-04,leb,1,1993-08-23,4,1993-06-21,1993-11-03
+every_printing,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,1993-12-01,2ed,1,1993-10-20,4,1993-08-18,1993-12-31
+every_printing,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,1994-04-11,3ed|fbb,2,1994-02-28,4,1993-12-27,1994-05-11
+every_printing,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,1994-06-21,sum,1,1994-05-10,4,1994-03-08,1994-07-21
+every_printing,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,2008-01-01,g08,1,2007-11-20,4,2007-09-18,2008-01-31
+every_printing,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,2009-04-10,ddc,1,2009-02-27,4,2008-12-26,2009-05-10
+every_printing,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,2014-12-05,dvd,1,2014-10-24,4,2014-08-22,2015-01-04
+every_printing,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,2018-12-07,puma|uma,2,2018-10-26,4,2018-08-24,2019-01-06
+every_printing,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,2019-11-07,plst,1,2019-09-26,4,2019-07-25,2019-12-07
+every_printing,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,2020-01-01,j20,1,2019-11-20,4,2019-09-18,2020-01-31
+every_printing,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,2021-04-23,sta,2,2021-03-25,2,2021-01-21,2021-05-23
+every_printing,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,2021-07-23,plst,1,2021-06-11,4,2021-04-09,2021-08-22
+every_printing,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,2023-08-04,cmm,3,2023-07-14,1,2023-05-12,2023-09-03
+every_printing,gc_ever,82004860-e589-4e38-8d61-8c0210e4ea39,Demonic Tutor,2025-10-13,sld,1,2025-09-28,1,2025-07-27,2025-11-12
+every_printing,gc_ever,09ef446c-a13d-49d9-a94c-cd5f5a2d440b,Displacer Kitten,2022-06-10,clb|pclb,3,2022-04-29,4,2022-02-25,2022-07-10
+every_printing,gc_ever,09ef446c-a13d-49d9-a94c-cd5f5a2d440b,Displacer Kitten,2023-11-17,pclb,1,2023-10-06,4,2023-08-04,2023-12-17
+every_printing,gc_ever,09ef446c-a13d-49d9-a94c-cd5f5a2d440b,Displacer Kitten,2024-08-02,mb2,1,2024-06-21,4,2024-04-19,2024-09-01
+every_printing,gc_ever,09ef446c-a13d-49d9-a94c-cd5f5a2d440b,Displacer Kitten,2026-02-09,sld,1,2025-12-29,4,2025-10-27,2026-03-11
+every_printing,gc_ever,aadd10d0-6dd0-4bdc-8d93-ff08e29a5863,Drannith Magistrate,2020-04-24,iko|piko,4,2020-03-13,4,2020-01-10,2020-05-24
+every_printing,gc_ever,aadd10d0-6dd0-4bdc-8d93-ff08e29a5863,Drannith Magistrate,2025-11-21,tle,1,2025-11-05,1,2025-09-03,2025-12-21
+every_printing,gc_ever,c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,1996-10-08,mir,1,1996-08-27,4,1996-06-25,1996-11-07
+every_printing,gc_ever,c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,1999-04-21,6ed,1,1999-03-10,4,1999-01-06,1999-05-21
+every_printing,gc_ever,c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,2000-01-01,pal00,1,1999-11-20,4,1999-09-18,2000-01-31
+every_printing,gc_ever,c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+every_printing,gc_ever,c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,2020-01-01,j20,1,2019-11-20,4,2019-09-18,2020-01-31
+every_printing,gc_ever,c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,2020-09-01,plst,1,2020-07-21,4,2020-05-19,2020-10-01
+every_printing,gc_ever,c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,2023-01-13,dmr,3,2022-12-02,4,2022-09-30,2023-02-12
+every_printing,gc_ever,c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,2025-11-21,tle,1,2025-08-14,2,2025-06-12,2025-12-21
+every_printing,gc_ever,299fc083-0834-4064-8344-f895aff68867,Entomb,2001-10-01,ody,1,2001-08-20,4,2001-06-18,2001-10-31
+every_printing,gc_ever,299fc083-0834-4064-8344-f895aff68867,Entomb,2011-01-01,g11,1,2010-11-20,4,2010-09-18,2011-01-31
+every_printing,gc_ever,299fc083-0834-4064-8344-f895aff68867,Entomb,2011-11-18,pd3,1,2011-10-07,4,2011-08-05,2011-12-18
+every_printing,gc_ever,299fc083-0834-4064-8344-f895aff68867,Entomb,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+every_printing,gc_ever,299fc083-0834-4064-8344-f895aff68867,Entomb,2017-04-28,mp2,1,2017-03-17,4,2017-01-13,2017-05-28
+every_printing,gc_ever,299fc083-0834-4064-8344-f895aff68867,Entomb,2018-12-07,uma,1,2018-10-26,4,2018-08-24,2019-01-06
+every_printing,gc_ever,299fc083-0834-4064-8344-f895aff68867,Entomb,2023-01-13,dmr,3,2022-12-02,4,2022-09-30,2023-02-12
+every_printing,gc_ever,299fc083-0834-4064-8344-f895aff68867,Entomb,2025-11-21,tle,1,2025-08-14,2,2025-06-12,2025-12-21
+every_printing,gc_ever,a69265b2-0e37-4d86-866e-e4a923233b4d,Expropriate,2016-08-26,cn2,1,2016-07-15,4,2016-05-13,2016-09-25
+every_printing,gc_ever,a69265b2-0e37-4d86-866e-e4a923233b4d,Expropriate,2019-11-07,plst,1,2019-09-26,4,2019-07-25,2019-12-07
+every_printing,gc_ever,a69265b2-0e37-4d86-866e-e4a923233b4d,Expropriate,2024-09-27,spg,1,2024-09-04,1,2024-07-03,2024-10-27
+every_printing,gc_ever,a69265b2-0e37-4d86-866e-e4a923233b4d,Expropriate,2026-02-23,sld,1,2026-02-23,2,2025-12-22,2026-03-25
+every_printing,gc_ever,4eb813fd-2d5a-4b02-8193-662681ef4e7d,Farewell,2022-02-18,neo|pneo,6,2021-12-17,2,2021-10-15,2022-03-20
+every_printing,gc_ever,4eb813fd-2d5a-4b02-8193-662681ef4e7d,Farewell,2022-09-22,pwcs,1,2022-08-11,4,2022-06-09,2022-10-22
+every_printing,gc_ever,4eb813fd-2d5a-4b02-8193-662681ef4e7d,Farewell,2023-10-13,who,4,2023-08-29,2,2023-06-27,2023-11-12
+every_printing,gc_ever,4eb813fd-2d5a-4b02-8193-662681ef4e7d,Farewell,2024-02-09,mkc,1,2024-01-24,2,2023-11-22,2024-03-10
+every_printing,gc_ever,4eb813fd-2d5a-4b02-8193-662681ef4e7d,Farewell,2024-03-08,pip,2,2024-02-16,2,2023-12-15,2024-04-07
+every_printing,gc_ever,4eb813fd-2d5a-4b02-8193-662681ef4e7d,Farewell,2024-06-14,m3c,1,2024-04-30,2,2024-02-27,2024-07-14
+every_printing,gc_ever,4eb813fd-2d5a-4b02-8193-662681ef4e7d,Farewell,2025-06-13,fic,1,2025-02-17,2,2024-12-16,2025-07-13
+every_printing,gc_ever,aa959340-c869-4caa-92c7-572bd8d23eef,Field of the Dead,2019-07-12,m20|pm20,3,2019-05-31,4,2019-03-29,2019-08-11
+every_printing,gc_ever,aa959340-c869-4caa-92c7-572bd8d23eef,Field of the Dead,2023-10-02,sld,1,2023-08-21,4,2023-06-19,2023-11-01
+every_printing,gc_ever,aa959340-c869-4caa-92c7-572bd8d23eef,Field of the Dead,2024-02-09,spg,1,2023-12-29,4,2023-10-27,2024-03-10
+every_printing,gc_ever,aa959340-c869-4caa-92c7-572bd8d23eef,Field of the Dead,2025-11-03,slc,2,2025-09-22,4,2025-07-21,2025-12-03
+every_printing,gc_ever,d09c9cba-fdd2-479b-ad5d-d05181c3e3f9,Fierce Guardianship,2020-04-17,c20,1,2020-04-06,1,2020-02-03,2020-05-17
+every_printing,gc_ever,d09c9cba-fdd2-479b-ad5d-d05181c3e3f9,Fierce Guardianship,2023-08-04,cmm,3,2023-02-21,2,2022-12-20,2023-09-03
+every_printing,gc_ever,d09c9cba-fdd2-479b-ad5d-d05181c3e3f9,Fierce Guardianship,2024-10-14,sld,1,2024-09-02,4,2024-07-01,2024-11-13
+every_printing,gc_ever,d09c9cba-fdd2-479b-ad5d-d05181c3e3f9,Fierce Guardianship,2025-11-21,tle,1,2025-08-14,2,2025-06-12,2025-12-21
+every_printing,gc_ever,d09c9cba-fdd2-479b-ad5d-d05181c3e3f9,Fierce Guardianship,2026-11-02,slc,2,2026-09-21,4,2026-07-20,2026-12-02
+every_printing,gc_ever,5c8e5092-962e-49ef-ab82-8434e475e4e7,Food Chain,1999-10-04,mmq,1,1999-08-23,4,1999-06-21,1999-11-03
+every_printing,gc_ever,5c8e5092-962e-49ef-ab82-8434e475e4e7,Food Chain,2018-01-01,j18,1,2017-11-20,4,2017-09-18,2018-01-31
+every_printing,gc_ever,5c8e5092-962e-49ef-ab82-8434e475e4e7,Food Chain,2020-09-01,plst,1,2020-07-21,4,2020-05-19,2020-10-01
+every_printing,gc_ever,5c8e5092-962e-49ef-ab82-8434e475e4e7,Food Chain,2022-07-08,2x2,2,2022-06-22,1,2022-04-20,2022-08-07
+every_printing,gc_ever,5c8e5092-962e-49ef-ab82-8434e475e4e7,Food Chain,2023-09-15,sld,1,2023-08-04,4,2023-06-02,2023-10-15
+every_printing,gc_ever,5c8e5092-962e-49ef-ab82-8434e475e4e7,Food Chain,2026-03-06,tmc,1,2026-02-17,3,2025-12-16,2026-04-05
+every_printing,gc_ever,956381ba-6d37-4a8a-846c-bad79222dbee,Force of Will,1996-06-10,all,1,1996-04-29,4,1996-02-26,1996-07-10
+every_printing,gc_ever,956381ba-6d37-4a8a-846c-bad79222dbee,Force of Will,2014-01-01,j14,1,2013-11-20,4,2013-09-18,2014-01-31
+every_printing,gc_ever,956381ba-6d37-4a8a-846c-bad79222dbee,Force of Will,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+every_printing,gc_ever,956381ba-6d37-4a8a-846c-bad79222dbee,Force of Will,2017-04-28,mp2,1,2017-03-17,4,2017-01-13,2017-05-28
+every_printing,gc_ever,956381ba-6d37-4a8a-846c-bad79222dbee,Force of Will,2020-08-07,2xm,2,2020-07-23,1,2020-05-21,2020-09-06
+every_printing,gc_ever,956381ba-6d37-4a8a-846c-bad79222dbee,Force of Will,2023-01-13,dmr,3,2022-12-02,4,2022-09-30,2023-02-12
+every_printing,gc_ever,956381ba-6d37-4a8a-846c-bad79222dbee,Force of Will,2026-04-24,soa,3,2026-01-27,2,2025-11-25,2026-05-24
+every_printing,gc_ever,7c427c3d-ecd8-45ef-bebd-8f10f4a311db,Gaea's Cradle,1998-01-01,jgp,1,1997-11-20,4,1997-09-18,1998-01-31
+every_printing,gc_ever,7c427c3d-ecd8-45ef-bebd-8f10f4a311db,Gaea's Cradle,1998-10-12,usg,1,1998-08-31,4,1998-06-29,1998-11-11
+every_printing,gc_ever,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,1998-10-12,usg,1,1998-08-31,4,1998-06-29,1998-11-11
+every_printing,gc_ever,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+every_printing,gc_ever,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,2018-12-07,uma,1,2018-10-26,4,2018-08-24,2019-01-06
+every_printing,gc_ever,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,2020-01-01,j20,1,2019-11-20,4,2019-09-18,2020-01-31
+every_printing,gc_ever,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,2021-04-26,sld,1,2021-03-15,4,2021-01-11,2021-05-26
+every_printing,gc_ever,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,2021-11-29,plst,1,2021-10-18,4,2021-08-16,2021-12-29
+every_printing,gc_ever,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,2023-01-13,dmr,3,2022-12-02,4,2022-09-30,2023-02-12
+every_printing,gc_ever,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,2024-02-09,spg,1,2023-12-29,4,2023-10-27,2024-03-10
+every_printing,gc_ever,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,2025-11-21,tle,1,2025-08-14,2,2025-06-12,2025-12-21
+every_printing,gc_ever,c0adbddc-b070-4c5f-afe0-0474c72a9251,Gemstone Caverns,2006-10-06,tsp,1,2006-08-25,4,2006-06-23,2006-11-05
+every_printing,gc_ever,c0adbddc-b070-4c5f-afe0-0474c72a9251,Gemstone Caverns,2021-03-19,tsr,1,2021-03-04,1,2020-12-31,2021-04-18
+every_printing,gc_ever,c0adbddc-b070-4c5f-afe0-0474c72a9251,Gemstone Caverns,2021-07-23,plst,1,2021-06-11,4,2021-04-09,2021-08-22
+every_printing,gc_ever,c0adbddc-b070-4c5f-afe0-0474c72a9251,Gemstone Caverns,2023-06-23,ltc,3,2023-03-14,2,2023-01-10,2023-07-23
+every_printing,gc_ever,c0adbddc-b070-4c5f-afe0-0474c72a9251,Gemstone Caverns,2025-08-01,eos,4,2025-07-08,1,2025-05-06,2025-08-31
+every_printing,gc_ever,58aec411-167d-4709-8560-793eaaed62c5,Gifts Ungiven,2004-10-01,chk,1,2004-08-20,4,2004-06-18,2004-10-31
+every_printing,gc_ever,58aec411-167d-4709-8560-793eaaed62c5,Gifts Ungiven,2009-08-28,v09,1,2009-07-17,4,2009-05-15,2009-09-27
+every_printing,gc_ever,58aec411-167d-4709-8560-793eaaed62c5,Gifts Ungiven,2013-06-07,mma,1,2013-04-26,4,2013-02-22,2013-07-07
+every_printing,gc_ever,58aec411-167d-4709-8560-793eaaed62c5,Gifts Ungiven,2017-03-17,mm3,1,2017-02-03,4,2016-12-02,2017-04-16
+every_printing,gc_ever,58aec411-167d-4709-8560-793eaaed62c5,Gifts Ungiven,2018-06-15,ss1,1,2018-05-04,4,2018-03-02,2018-07-15
+every_printing,gc_ever,58aec411-167d-4709-8560-793eaaed62c5,Gifts Ungiven,2022-07-08,2x2,3,2022-06-19,1,2022-04-17,2022-08-07
+every_printing,gc_ever,73e7a2ad-d11c-4867-b97d-f971809da778,Glacial Chasm,1995-06-03,ice,1,1995-04-22,4,1995-02-18,1995-07-03
+every_printing,gc_ever,73e7a2ad-d11c-4867-b97d-f971809da778,Glacial Chasm,2012-08-31,v12,1,2012-07-20,4,2012-05-18,2012-09-30
+every_printing,gc_ever,1f8d4d5f-e82f-45f3-823e-1bb6b536eb18,Grand Arbiter Augustin IV,2006-05-05,dis,1,2006-03-24,4,2006-01-20,2006-06-04
+every_printing,gc_ever,1f8d4d5f-e82f-45f3-823e-1bb6b536eb18,Grand Arbiter Augustin IV,2013-06-07,mma,1,2013-04-26,4,2013-02-22,2013-07-07
+every_printing,gc_ever,1f8d4d5f-e82f-45f3-823e-1bb6b536eb18,Grand Arbiter Augustin IV,2021-01-01,pj21,1,2020-11-20,4,2020-09-18,2021-01-31
+every_printing,gc_ever,1f8d4d5f-e82f-45f3-823e-1bb6b536eb18,Grand Arbiter Augustin IV,2021-06-19,plst,1,2021-05-08,4,2021-03-06,2021-07-19
+every_printing,gc_ever,1f8d4d5f-e82f-45f3-823e-1bb6b536eb18,Grand Arbiter Augustin IV,2022-07-08,2x2,3,2022-05-12,2,2022-03-10,2022-08-07
+every_printing,gc_ever,1f8d4d5f-e82f-45f3-823e-1bb6b536eb18,Grand Arbiter Augustin IV,2024-04-08,sld,2,2024-02-24,2,2023-12-23,2024-05-08
+every_printing,gc_ever,229d6627-1292-4ae1-8849-b0f956fa6540,Grim Monolith,1999-02-15,ulg,1,1999-01-04,4,1998-11-02,1999-03-17
+every_printing,gc_ever,f759d112-76db-4091-a22b-b9f19ab6fa5f,Griselbrand,2012-05-04,avr,1,2012-03-23,4,2012-01-20,2012-06-03
+every_printing,gc_ever,f759d112-76db-4091-a22b-b9f19ab6fa5f,Griselbrand,2015-01-01,pgpx,1,2014-11-20,4,2014-09-18,2015-01-31
+every_printing,gc_ever,f759d112-76db-4091-a22b-b9f19ab6fa5f,Griselbrand,2017-03-17,mm3,1,2017-02-03,4,2016-12-02,2017-04-16
+every_printing,gc_ever,f759d112-76db-4091-a22b-b9f19ab6fa5f,Griselbrand,2021-10-15,sld,2,2021-10-14,2,2021-08-12,2021-11-14
+every_printing,gc_ever,f759d112-76db-4091-a22b-b9f19ab6fa5f,Griselbrand,2024-05-13,sld,1,2024-04-30,2,2024-02-27,2024-06-12
+every_printing,gc_ever,f759d112-76db-4091-a22b-b9f19ab6fa5f,Griselbrand,2025-01-24,inr,3,2024-10-25,2,2024-08-23,2025-02-23
+every_printing,gc_ever,ed7bdb3e-5c51-4547-9266-76a791e0b2b0,Humility,1997-10-14,tmp,1,1997-09-02,4,1997-07-01,1997-11-13
+every_printing,gc_ever,16cd0b90-f70c-4efa-b252-8de8784ef9a3,Imperial Seal,1999-05-01,ptk,1,1999-03-20,4,1999-01-16,1999-05-31
+every_printing,gc_ever,16cd0b90-f70c-4efa-b252-8de8784ef9a3,Imperial Seal,2016-01-01,j16,1,2015-11-20,4,2015-09-18,2016-01-31
+every_printing,gc_ever,16cd0b90-f70c-4efa-b252-8de8784ef9a3,Imperial Seal,2022-07-08,2x2,3,2022-06-16,1,2022-04-14,2022-08-07
+every_printing,gc_ever,3c9faba7-f2d3-4978-be94-020dc8003dc0,Intuition,1997-10-14,tmp,1,1997-09-02,4,1997-07-01,1997-11-13
+every_printing,gc_ever,3c9faba7-f2d3-4978-be94-020dc8003dc0,Intuition,2003-01-01,g03,1,2002-11-20,4,2002-09-18,2003-01-31
+every_printing,gc_ever,0fd114c4-092b-4e28-b0dc-ef529f3bc73e,Jeska's Will,2020-11-20,cmr,2,2020-10-29,1,2020-08-27,2020-12-20
+every_printing,gc_ever,0fd114c4-092b-4e28-b0dc-ef529f3bc73e,Jeska's Will,2022-06-10,clb,1,2022-05-10,2,2022-03-08,2022-07-10
+every_printing,gc_ever,0fd114c4-092b-4e28-b0dc-ef529f3bc73e,Jeska's Will,2024-02-09,mkc,1,2024-01-24,2,2023-11-22,2024-03-10
+every_printing,gc_ever,0fd114c4-092b-4e28-b0dc-ef529f3bc73e,Jeska's Will,2024-11-04,sld,1,2024-10-18,1,2024-08-16,2024-12-04
+every_printing,gc_ever,0fd114c4-092b-4e28-b0dc-ef529f3bc73e,Jeska's Will,2026-04-24,soa,3,2026-04-09,1,2026-02-05,2026-05-24
+every_printing,gc_ever,eb23aed0-c450-4e57-96f2-2866dceca004,"Jin-Gitaxias, Core Augur",2011-05-13,nph,1,2011-04-01,4,2011-01-28,2011-06-12
+every_printing,gc_ever,eb23aed0-c450-4e57-96f2-2866dceca004,"Jin-Gitaxias, Core Augur",2017-11-17,ima,1,2017-10-06,4,2017-08-04,2017-12-17
+every_printing,gc_ever,eb23aed0-c450-4e57-96f2-2866dceca004,"Jin-Gitaxias, Core Augur",2021-06-21,sld,1,2021-06-17,2,2021-04-15,2021-07-21
+every_printing,gc_ever,eb23aed0-c450-4e57-96f2-2866dceca004,"Jin-Gitaxias, Core Augur",2022-02-18,plst,1,2022-01-07,4,2021-11-05,2022-03-20
+every_printing,gc_ever,eb23aed0-c450-4e57-96f2-2866dceca004,"Jin-Gitaxias, Core Augur",2023-04-21,mul,4,2023-02-19,2,2022-12-18,2023-05-21
+every_printing,gc_ever,8d11aa49-d4cd-48b1-aa0f-8548fa733416,"Kinnan, Bonder Prodigy",2020-04-24,iko|piko,4,2020-03-13,4,2020-01-10,2020-05-24
+every_printing,gc_ever,8d11aa49-d4cd-48b1-aa0f-8548fa733416,"Kinnan, Bonder Prodigy",2023-05-08,plst,1,2023-03-27,4,2023-01-23,2023-06-07
+every_printing,gc_ever,8d11aa49-d4cd-48b1-aa0f-8548fa733416,"Kinnan, Bonder Prodigy",2025-06-13,fca,1,2025-05-30,1,2025-03-28,2025-07-13
+every_printing,gc_ever,ee6099b0-fb1f-42f1-b862-7708c6e36d05,Lion's Eye Diamond,1996-10-08,mir,1,1996-08-27,4,1996-06-25,1996-11-07
+every_printing,gc_ever,74d3277a-38e5-4732-afed-084a56148f20,Mana Drain,1994-06-01,leg,1,1994-04-20,4,1994-02-16,1994-07-01
+every_printing,gc_ever,74d3277a-38e5-4732-afed-084a56148f20,Mana Drain,2016-01-01,j16,1,2015-11-20,4,2015-09-18,2016-01-31
+every_printing,gc_ever,74d3277a-38e5-4732-afed-084a56148f20,Mana Drain,2017-11-17,ima,1,2017-10-06,4,2017-08-04,2017-12-17
+every_printing,gc_ever,74d3277a-38e5-4732-afed-084a56148f20,Mana Drain,2020-11-20,cmr,2,2020-11-03,1,2020-09-01,2020-12-20
+every_printing,gc_ever,74d3277a-38e5-4732-afed-084a56148f20,Mana Drain,2022-07-08,2x2,3,2022-06-21,1,2022-04-19,2022-08-07
+every_printing,gc_ever,74d3277a-38e5-4732-afed-084a56148f20,Mana Drain,2024-04-19,otp,2,2024-03-26,1,2024-01-23,2024-05-19
+every_printing,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,1993-08-05,lea,1,1993-06-24,4,1993-04-22,1993-09-04
+every_printing,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,1993-10-04,leb,1,1993-08-23,4,1993-06-21,1993-11-03
+every_printing,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,1993-12-01,2ed,1,1993-10-20,4,1993-08-18,1993-12-31
+every_printing,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,1994-04-11,3ed|fbb,2,1994-02-28,4,1993-12-27,1994-05-11
+every_printing,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,1994-06-21,sum,1,1994-05-10,4,1994-03-08,1994-07-21
+every_printing,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,1995-04-01,4bb|4ed,2,1995-02-18,4,1994-12-17,1995-05-01
+every_printing,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,1997-03-24,5ed,1,1997-02-10,4,1996-12-09,1997-04-23
+every_printing,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,2016-09-30,mps,1,2016-08-19,4,2016-06-17,2016-10-30
+every_printing,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,2018-12-07,puma|uma,2,2018-10-26,4,2018-08-24,2019-01-06
+every_printing,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,2022-07-08,2x2,3,2022-06-16,1,2022-04-14,2022-08-07
+every_printing,gc_ever,736892cb-a34b-4bb9-b56c-e26e3db207a2,Mana Vault,2024-04-08,sld,1,2024-02-24,2,2023-12-23,2024-05-08
+every_printing,gc_ever,ba284fe6-bb29-455c-8321-9714a0cdc05e,Mishra's Workshop,1994-03-04,atq,1,1994-01-21,4,1993-11-19,1994-04-03
+every_printing,gc_ever,7a43bd27-fdd8-41f0-9bc4-92568f3408f1,Mox Amber,2018-04-27,dom|pdom,2,2018-03-16,4,2018-01-12,2018-05-27
+every_printing,gc_ever,7a43bd27-fdd8-41f0-9bc4-92568f3408f1,Mox Amber,2022-11-18,brr,3,2022-10-30,2,2022-08-28,2022-12-18
+every_printing,gc_ever,7a43bd27-fdd8-41f0-9bc4-92568f3408f1,Mox Amber,2026-08-14,hoc,1,2026-07-20,2,2026-05-18,2026-09-13
+every_printing,gc_ever,f3c5978a-70fa-431f-933b-b954bd0db0ea,Mox Diamond,1998-03-02,sth,1,1998-01-19,4,1997-11-17,1998-04-01
+every_printing,gc_ever,f3c5978a-70fa-431f-933b-b954bd0db0ea,Mox Diamond,2010-08-27,v10,1,2010-07-16,4,2010-05-14,2010-09-26
+every_printing,gc_ever,de2440de-e948-4811-903c-0bbe376ff64d,Mox Opal,2010-10-01,som,1,2010-08-20,4,2010-06-18,2010-10-31
+every_printing,gc_ever,de2440de-e948-4811-903c-0bbe376ff64d,Mox Opal,2015-05-22,mm2,1,2015-04-10,4,2015-02-06,2015-06-21
+every_printing,gc_ever,de2440de-e948-4811-903c-0bbe376ff64d,Mox Opal,2016-09-30,mps,1,2016-08-19,4,2016-06-17,2016-10-30
+every_printing,gc_ever,de2440de-e948-4811-903c-0bbe376ff64d,Mox Opal,2019-04-10,j19,1,2019-02-27,4,2018-12-26,2019-05-10
+every_printing,gc_ever,de2440de-e948-4811-903c-0bbe376ff64d,Mox Opal,2020-08-07,2xm,2,2020-07-23,1,2020-05-21,2020-09-06
+every_printing,gc_ever,de2440de-e948-4811-903c-0bbe376ff64d,Mox Opal,2023-11-06,sld,1,2023-09-25,4,2023-07-24,2023-12-06
+every_printing,gc_ever,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Mystical Tutor,1996-10-08,mir,1,1996-08-27,4,1996-06-25,1996-11-07
+every_printing,gc_ever,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Mystical Tutor,1999-04-21,6ed,1,1999-03-10,4,1999-01-06,1999-05-21
+every_printing,gc_ever,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Mystical Tutor,2009-08-28,v09,1,2009-07-17,4,2009-05-15,2009-09-27
+every_printing,gc_ever,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Mystical Tutor,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+every_printing,gc_ever,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Mystical Tutor,2018-06-15,ss1,1,2018-05-04,4,2018-03-02,2018-07-15
+every_printing,gc_ever,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Mystical Tutor,2021-02-05,plst,1,2020-12-25,4,2020-10-23,2021-03-07
+every_printing,gc_ever,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Mystical Tutor,2021-11-29,sld,1,2021-10-18,4,2021-08-16,2021-12-29
+every_printing,gc_ever,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Mystical Tutor,2023-01-13,dmr,3,2022-12-02,4,2022-09-30,2023-02-12
+every_printing,gc_ever,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Mystical Tutor,2025-11-21,tle,1,2025-08-14,2,2025-06-12,2025-12-21
+every_printing,gc_ever,ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f,"Narset, Parter of Veils",2019-05-03,pwar|war,4,2019-03-31,2,2019-01-27,2019-06-02
+every_printing,gc_ever,ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f,"Narset, Parter of Veils",2020-02-18,sld,1,2020-01-07,4,2019-11-05,2020-03-19
+every_printing,gc_ever,ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f,"Narset, Parter of Veils",2020-04-01,pwcs,1,2020-02-19,4,2019-12-18,2020-05-01
+every_printing,gc_ever,ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f,"Narset, Parter of Veils",2022-11-14,sld,1,2022-10-01,1,2022-07-30,2022-12-14
+every_printing,gc_ever,ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f,"Narset, Parter of Veils",2022-12-02,sld,1,2022-10-21,4,2022-08-19,2023-01-01
+every_printing,gc_ever,ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f,"Narset, Parter of Veils",2023-08-04,cmm,1,2023-02-21,2,2022-12-20,2023-09-03
+every_printing,gc_ever,ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f,"Narset, Parter of Veils",2024-08-02,blc|mb2,2,2024-06-21,4,2024-04-19,2024-09-01
+every_printing,gc_ever,ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f,"Narset, Parter of Veils",2026-02-23,sld,1,2026-02-23,2,2025-12-22,2026-03-25
+every_printing,gc_ever,8c1fe337-375a-4add-93b6-0ac39ed72b4f,Natural Order,1997-02-03,vis,1,1996-12-23,4,1996-10-21,1997-03-05
+every_printing,gc_ever,8c1fe337-375a-4add-93b6-0ac39ed72b4f,Natural Order,1997-05-01,por,1,1997-03-20,4,1997-01-16,1997-05-31
+every_printing,gc_ever,8c1fe337-375a-4add-93b6-0ac39ed72b4f,Natural Order,2010-01-01,g10,1,2009-11-20,4,2009-09-18,2010-01-31
+every_printing,gc_ever,8c1fe337-375a-4add-93b6-0ac39ed72b4f,Natural Order,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+every_printing,gc_ever,8c1fe337-375a-4add-93b6-0ac39ed72b4f,Natural Order,2021-04-23,sta,2,2021-03-25,2,2021-01-21,2021-05-23
+every_printing,gc_ever,8c1fe337-375a-4add-93b6-0ac39ed72b4f,Natural Order,2024-08-02,mb2,1,2024-06-21,4,2024-04-19,2024-09-01
+every_printing,gc_ever,94a844d2-0574-45a7-b347-e0e329767c42,Necropotence,1995-06-03,ice,1,1995-04-22,4,1995-02-18,1995-07-03
+every_printing,gc_ever,94a844d2-0574-45a7-b347-e0e329767c42,Necropotence,1997-03-24,5ed,1,1997-02-10,4,1996-12-09,1997-04-23
+every_printing,gc_ever,94a844d2-0574-45a7-b347-e0e329767c42,Necropotence,2001-12-01,dkm,1,2001-10-20,4,2001-08-18,2001-12-31
+every_printing,gc_ever,94a844d2-0574-45a7-b347-e0e329767c42,Necropotence,2009-08-28,v09,1,2009-07-17,4,2009-05-15,2009-09-27
+every_printing,gc_ever,94a844d2-0574-45a7-b347-e0e329767c42,Necropotence,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+every_printing,gc_ever,94a844d2-0574-45a7-b347-e0e329767c42,Necropotence,2017-11-17,ima,1,2017-10-06,4,2017-08-04,2017-12-17
+every_printing,gc_ever,94a844d2-0574-45a7-b347-e0e329767c42,Necropotence,2022-11-01,slc,1,2022-09-20,4,2022-07-19,2022-12-01
+every_printing,gc_ever,94a844d2-0574-45a7-b347-e0e329767c42,Necropotence,2023-09-08,wot,3,2023-07-28,1,2023-05-26,2023-10-08
+every_printing,gc_ever,f8dab16e-1d50-443e-9431-8b6f1cf61c9c,Notion Thief,2013-05-03,dgm,1,2013-03-22,4,2013-01-18,2013-06-02
+every_printing,gc_ever,f8dab16e-1d50-443e-9431-8b6f1cf61c9c,Notion Thief,2018-03-16,a25,1,2018-02-02,4,2017-12-01,2018-04-15
+every_printing,gc_ever,f8dab16e-1d50-443e-9431-8b6f1cf61c9c,Notion Thief,2020-09-25,znc,1,2020-09-09,2,2020-07-08,2020-10-25
+every_printing,gc_ever,f8dab16e-1d50-443e-9431-8b6f1cf61c9c,Notion Thief,2023-06-23,ltc,1,2023-03-14,2,2023-01-10,2023-07-23
+every_printing,gc_ever,f8dab16e-1d50-443e-9431-8b6f1cf61c9c,Notion Thief,2024-04-19,spg,1,2024-03-27,2,2024-01-24,2024-05-19
+every_printing,gc_ever,f8dab16e-1d50-443e-9431-8b6f1cf61c9c,Notion Thief,2026-04-27,sld,1,2026-03-16,4,2026-01-12,2026-05-27
+every_printing,gc_ever,f8dab16e-1d50-443e-9431-8b6f1cf61c9c,Notion Thief,2026-10-19,sld,1,2026-09-07,4,2026-07-06,2026-11-18
+every_printing,gc_ever,1f438b8f-fe23-4f3b-ab2e-f6c33676c462,Opposition Agent,2020-11-20,cmr,2,2020-10-27,1,2020-08-25,2020-12-20
+every_printing,gc_ever,1f438b8f-fe23-4f3b-ab2e-f6c33676c462,Opposition Agent,2024-02-09,pcmr,1,2023-12-29,4,2023-10-27,2024-03-10
+every_printing,gc_ever,1f438b8f-fe23-4f3b-ab2e-f6c33676c462,Opposition Agent,2025-09-26,mar,1,2025-09-02,1,2025-07-01,2025-10-26
+every_printing,gc_ever,1f438b8f-fe23-4f3b-ab2e-f6c33676c462,Opposition Agent,2026-11-02,slc,2,2026-09-21,4,2026-07-20,2026-12-02
+every_printing,gc_ever,ea5103f5-27e0-4eb1-902c-7f34652d6bf3,Orcish Bowmasters,2023-06-23,ltr|pltr,3,2023-03-13,2,2023-01-09,2023-07-23
+every_printing,gc_ever,ea5103f5-27e0-4eb1-902c-7f34652d6bf3,Orcish Bowmasters,2023-11-03,ltr,1,2023-05-31,2,2023-03-29,2023-12-03
+every_printing,gc_ever,ea5103f5-27e0-4eb1-902c-7f34652d6bf3,Orcish Bowmasters,2026-08-14,hoc,2,2026-07-20,2,2026-05-18,2026-09-13
+every_printing,gc_ever,505cb78d-b292-4d16-b3f2-110164b4cc93,Panoptic Mirror,2004-02-06,dst,1,2003-12-26,4,2003-10-24,2004-03-07
+every_printing,gc_ever,505cb78d-b292-4d16-b3f2-110164b4cc93,Panoptic Mirror,2026-09-02,slz,3,2026-08-27,1,2026-06-25,2026-10-02
+every_printing,gc_ever,53236dd7-845a-444c-96d5-f41ed7325d8f,Rhystic Study,2000-06-05,pcy,1,2000-04-24,4,2000-02-21,2000-07-05
+every_printing,gc_ever,53236dd7-845a-444c-96d5-f41ed7325d8f,Rhystic Study,2012-11-02,cm1,1,2012-09-21,4,2012-07-20,2012-12-02
+every_printing,gc_ever,53236dd7-845a-444c-96d5-f41ed7325d8f,Rhystic Study,2018-01-01,j18,1,2017-11-20,4,2017-09-18,2018-01-31
+every_printing,gc_ever,53236dd7-845a-444c-96d5-f41ed7325d8f,Rhystic Study,2019-11-07,plst,1,2019-09-26,4,2019-07-25,2019-12-07
+every_printing,gc_ever,53236dd7-845a-444c-96d5-f41ed7325d8f,Rhystic Study,2020-07-17,jmp,1,2020-06-18,1,2020-04-16,2020-08-16
+every_printing,gc_ever,53236dd7-845a-444c-96d5-f41ed7325d8f,Rhystic Study,2021-11-29,sld,1,2021-10-18,4,2021-08-16,2021-12-29
+every_printing,gc_ever,53236dd7-845a-444c-96d5-f41ed7325d8f,Rhystic Study,2022-12-02,j22,1,2022-11-12,2,2022-09-10,2023-01-01
+every_printing,gc_ever,53236dd7-845a-444c-96d5-f41ed7325d8f,Rhystic Study,2023-09-08,wot,3,2023-07-28,1,2023-05-26,2023-10-08
+every_printing,gc_ever,53236dd7-845a-444c-96d5-f41ed7325d8f,Rhystic Study,2025-06-13,fca,1,2025-05-15,1,2025-03-13,2025-07-13
+every_printing,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2003-02-03,lgn,1,2002-12-23,4,2002-10-21,2003-03-05
+every_printing,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2005-07-29,9ed,2,2005-06-17,4,2005-04-15,2005-08-28
+every_printing,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2007-07-13,10e,1,2007-06-01,4,2007-03-30,2007-08-12
+every_printing,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2018-06-08,bbd,1,2018-04-27,4,2018-02-23,2018-07-08
+every_printing,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2019-08-23,c19,1,2019-08-01,1,2019-05-30,2019-09-22
+every_printing,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2020-12-04,cc1,1,2020-08-22,1,2020-06-20,2021-01-03
+every_printing,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2024-02-09,mkc,1,2024-01-24,2,2023-11-22,2024-03-10
+every_printing,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2024-05-13,sld,1,2024-04-30,2,2024-02-27,2024-06-12
+every_printing,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2024-12-02,plst,1,2024-10-21,4,2024-08-19,2025-01-01
+every_printing,gc_ever,463865bc-087e-477b-9e86-84e77f1ad931,Seedborn Muse,2025-04-11,tdc,1,2025-02-23,2,2024-12-22,2025-05-11
+every_printing,gc_ever,34187c71-6033-4058-aadc-2bc266f762be,Serra's Sanctum,1998-10-12,usg,1,1998-08-31,4,1998-06-29,1998-11-11
+every_printing,gc_ever,153376c9-dffd-458c-8ce3-a4c8269bc4e9,Smothering Tithe,2019-01-25,prna|rna,2,2018-12-11,2,2018-10-09,2019-02-24
+every_printing,gc_ever,153376c9-dffd-458c-8ce3-a4c8269bc4e9,Smothering Tithe,2022-07-08,2x2,3,2022-06-23,1,2022-04-21,2022-08-07
+every_printing,gc_ever,153376c9-dffd-458c-8ce3-a4c8269bc4e9,Smothering Tithe,2022-07-12,p22,1,2022-07-12,1,2022-05-10,2022-08-11
+every_printing,gc_ever,153376c9-dffd-458c-8ce3-a4c8269bc4e9,Smothering Tithe,2023-08-04,cmm,3,2023-02-21,2,2022-12-20,2023-09-03
+every_printing,gc_ever,153376c9-dffd-458c-8ce3-a4c8269bc4e9,Smothering Tithe,2023-09-08,wot,3,2023-07-28,1,2023-05-26,2023-10-08
+every_printing,gc_ever,153376c9-dffd-458c-8ce3-a4c8269bc4e9,Smothering Tithe,2025-03-30,sld,1,2025-03-30,2,2025-01-26,2025-04-29
+every_printing,gc_ever,119d719d-e965-45b4-9bc9-ac03211b10c2,Survival of the Fittest,1998-06-15,exo,1,1998-05-04,4,1998-03-02,1998-07-15
+every_printing,gc_ever,119d719d-e965-45b4-9bc9-ac03211b10c2,Survival of the Fittest,2009-01-01,g09,1,2008-11-20,4,2008-09-18,2009-01-31
+every_printing,gc_ever,c4fccdd5-5b51-46b9-9937-9167c108743d,Sway of the Stars,2005-02-04,bok,1,2004-12-24,4,2004-10-22,2005-03-06
+every_printing,gc_ever,c4fccdd5-5b51-46b9-9937-9167c108743d,Sway of the Stars,2026-08-31,sld,1,2026-07-20,4,2026-05-18,2026-09-30
+every_printing,gc_ever,52b88034-bf0f-4d29-b776-40ce421f1107,Sylvan Primordial,2013-02-01,gtc,1,2012-12-21,4,2012-10-19,2013-03-03
+every_printing,gc_ever,1a85ba2b-ae10-4917-954a-7709b75a9740,Tainted Pact,2001-10-01,ody,1,2001-08-20,4,2001-06-18,2001-10-31
+every_printing,gc_ever,1a85ba2b-ae10-4917-954a-7709b75a9740,Tainted Pact,2021-04-23,sta,2,2021-03-25,2,2021-01-21,2021-05-23
+every_printing,gc_ever,1a85ba2b-ae10-4917-954a-7709b75a9740,Tainted Pact,2026-11-02,slc,2,2026-09-21,4,2026-07-20,2026-12-02
+every_printing,gc_ever,0d4ecdb1-ec90-497f-a7a4-1c68092b8757,Teferi's Protection,2017-08-25,c17,1,2017-07-14,4,2017-05-12,2017-09-24
+every_printing,gc_ever,0d4ecdb1-ec90-497f-a7a4-1c68092b8757,Teferi's Protection,2018-01-01,j18,1,2017-11-20,4,2017-09-18,2018-01-31
+every_printing,gc_ever,0d4ecdb1-ec90-497f-a7a4-1c68092b8757,Teferi's Protection,2019-11-07,plst,1,2019-09-26,4,2019-07-25,2019-12-07
+every_printing,gc_ever,0d4ecdb1-ec90-497f-a7a4-1c68092b8757,Teferi's Protection,2020-11-06,sld,1,2020-09-25,4,2020-07-24,2020-12-06
+every_printing,gc_ever,0d4ecdb1-ec90-497f-a7a4-1c68092b8757,Teferi's Protection,2021-04-23,sta,2,2021-03-25,2,2021-01-21,2021-05-23
+every_printing,gc_ever,0d4ecdb1-ec90-497f-a7a4-1c68092b8757,Teferi's Protection,2022-07-08,2x2,3,2022-06-16,1,2022-04-14,2022-08-07
+every_printing,gc_ever,0d4ecdb1-ec90-497f-a7a4-1c68092b8757,Teferi's Protection,2024-02-26,sld,1,2024-01-15,4,2023-11-13,2024-03-27
+every_printing,gc_ever,0d4ecdb1-ec90-497f-a7a4-1c68092b8757,Teferi's Protection,2025-11-21,tle,1,2025-11-03,1,2025-09-01,2025-12-21
+every_printing,gc_ever,0d4ecdb1-ec90-497f-a7a4-1c68092b8757,Teferi's Protection,2026-06-26,mar,1,2025-12-09,2,2025-10-07,2026-07-26
+every_printing,gc_ever,8485cfaa-1dbf-432b-b5d0-92a6aa6a329b,"Tergrid, God of Fright // Tergrid's Lantern",2021-02-05,khm|pkhm,3,2020-12-25,4,2020-10-23,2021-03-07
+every_printing,gc_ever,1de1b591-a73f-4974-b507-8c63e07a0868,Thassa's Oracle,2020-01-24,pthb|thb,4,2019-12-13,4,2019-10-11,2020-02-23
+every_printing,gc_ever,1de1b591-a73f-4974-b507-8c63e07a0868,Thassa's Oracle,2023-04-23,sld,1,2023-03-12,4,2023-01-08,2023-05-23
+every_printing,gc_ever,1de1b591-a73f-4974-b507-8c63e07a0868,Thassa's Oracle,2024-08-02,mb2,1,2024-06-21,4,2024-04-19,2024-09-01
+every_printing,gc_ever,3aa83ed2-f48b-4ce6-a614-2c54ddf50538,The One Ring,2023-06-23,ltr|pltr,5,2023-03-13,1,2023-01-09,2023-07-23
+every_printing,gc_ever,3aa83ed2-f48b-4ce6-a614-2c54ddf50538,The One Ring,2023-11-03,ltr,4,2023-05-31,2,2023-03-29,2023-12-03
+every_printing,gc_ever,3aa83ed2-f48b-4ce6-a614-2c54ddf50538,The One Ring,2026-08-14,hoc,2,2026-07-20,2,2026-05-18,2026-09-13
+every_printing,gc_ever,69b409b3-fa16-4c79-8b46-215a7036ed46,The Tabernacle at Pendrell Vale,1994-06-01,leg,1,1994-04-20,4,1994-02-16,1994-07-01
+every_printing,gc_ever,69d994f2-b8f6-425f-9655-977c2144d40c,Trinisphere,2004-02-06,dst,1,2003-12-26,4,2003-10-24,2004-03-07
+every_printing,gc_ever,69d994f2-b8f6-425f-9655-977c2144d40c,Trinisphere,2009-08-28,v09,1,2009-07-17,4,2009-05-15,2009-09-27
+every_printing,gc_ever,69d994f2-b8f6-425f-9655-977c2144d40c,Trinisphere,2016-09-30,mps,1,2016-08-19,4,2016-06-17,2016-10-30
+every_printing,gc_ever,69d994f2-b8f6-425f-9655-977c2144d40c,Trinisphere,2020-08-07,2xm,1,2020-07-22,1,2020-05-20,2020-09-06
+every_printing,gc_ever,69d994f2-b8f6-425f-9655-977c2144d40c,Trinisphere,2024-04-08,sld,2,2024-02-24,2,2023-12-23,2024-05-08
+every_printing,gc_ever,69d994f2-b8f6-425f-9655-977c2144d40c,Trinisphere,2025-10-09,pewk,1,2025-08-28,4,2025-06-26,2025-11-08
+every_printing,gc_ever,69d994f2-b8f6-425f-9655-977c2144d40c,Trinisphere,2026-10-12,sld,1,2026-08-31,4,2026-06-29,2026-11-11
+every_printing,gc_ever,f349f58b-8cc8-45e4-9565-2b46fdf976c9,Trouble in Pairs,2024-02-09,mkc,2,2024-01-24,2,2023-11-22,2024-03-10
+every_printing,gc_ever,f349f58b-8cc8-45e4-9565-2b46fdf976c9,Trouble in Pairs,2026-03-06,pza,1,2026-01-23,4,2025-11-21,2026-04-05
+every_printing,gc_ever,27e0948b-9916-473b-8d8c-a51bdfbc7457,Underworld Breach,2020-01-24,pthb|thb,4,2019-12-13,4,2019-10-11,2020-02-23
+every_printing,gc_ever,27e0948b-9916-473b-8d8c-a51bdfbc7457,Underworld Breach,2023-11-17,spg,1,2023-10-24,1,2023-08-22,2023-12-17
+every_printing,gc_ever,27e0948b-9916-473b-8d8c-a51bdfbc7457,Underworld Breach,2024-08-02,mb2,1,2024-06-21,4,2024-04-19,2024-09-01
+every_printing,gc_ever,27e0948b-9916-473b-8d8c-a51bdfbc7457,Underworld Breach,2025-04-28,sld,2,2025-03-17,4,2025-01-13,2025-05-28
+every_printing,gc_ever,27e0948b-9916-473b-8d8c-a51bdfbc7457,Underworld Breach,2026-03-06,pza,1,2026-01-23,4,2025-11-21,2026-04-05
+every_printing,gc_ever,27e0948b-9916-473b-8d8c-a51bdfbc7457,Underworld Breach,2026-10-12,sld,1,2026-08-31,4,2026-06-29,2026-11-11
+every_printing,gc_ever,e87906d2-db1a-4e19-b910-adb4eb339945,"Urza, Lord High Artificer",2019-06-14,mh1,1,2019-05-21,1,2019-03-19,2019-07-14
+every_printing,gc_ever,e87906d2-db1a-4e19-b910-adb4eb339945,"Urza, Lord High Artificer",2021-06-18,h1r,1,2021-05-27,1,2021-03-25,2021-07-18
+every_printing,gc_ever,e87906d2-db1a-4e19-b910-adb4eb339945,"Urza, Lord High Artificer",2023-01-13,dmr,3,2022-12-02,4,2022-09-30,2023-02-12
+every_printing,gc_ever,e87906d2-db1a-4e19-b910-adb4eb339945,"Urza, Lord High Artificer",2023-08-04,cmm,4,2023-07-12,1,2023-05-10,2023-09-03
+every_printing,gc_ever,e87906d2-db1a-4e19-b910-adb4eb339945,"Urza, Lord High Artificer",2024-08-02,mb2,1,2024-06-21,4,2024-04-19,2024-09-01
+every_printing,gc_ever,e87906d2-db1a-4e19-b910-adb4eb339945,"Urza, Lord High Artificer",2025-06-13,fca,1,2025-02-18,2,2024-12-17,2025-07-13
+every_printing,gc_ever,ededbdae-d9dc-4206-9335-d7158f2d7700,Vampiric Tutor,1997-02-03,vis,1,1996-12-23,4,1996-10-21,1997-03-05
+every_printing,gc_ever,ededbdae-d9dc-4206-9335-d7158f2d7700,Vampiric Tutor,1999-04-21,6ed,1,1999-03-10,4,1999-01-06,1999-05-21
+every_printing,gc_ever,ededbdae-d9dc-4206-9335-d7158f2d7700,Vampiric Tutor,2000-01-01,g00,1,1999-11-20,4,1999-09-18,2000-01-31
+every_printing,gc_ever,ededbdae-d9dc-4206-9335-d7158f2d7700,Vampiric Tutor,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+every_printing,gc_ever,ededbdae-d9dc-4206-9335-d7158f2d7700,Vampiric Tutor,2018-01-01,j18,1,2017-11-20,4,2017-09-18,2018-01-31
+every_printing,gc_ever,ededbdae-d9dc-4206-9335-d7158f2d7700,Vampiric Tutor,2020-11-20,cmr,2,2020-10-26,1,2020-08-24,2020-12-20
+every_printing,gc_ever,ededbdae-d9dc-4206-9335-d7158f2d7700,Vampiric Tutor,2021-11-19,plst,1,2021-10-08,4,2021-08-06,2021-12-19
+every_printing,gc_ever,ededbdae-d9dc-4206-9335-d7158f2d7700,Vampiric Tutor,2023-01-13,dmr,3,2022-12-02,4,2022-09-30,2023-02-12
+every_printing,gc_ever,ededbdae-d9dc-4206-9335-d7158f2d7700,Vampiric Tutor,2026-04-24,soa,3,2026-01-27,2,2025-11-25,2026-05-24
+every_printing,gc_ever,dbf0ad03-ab31-49d2-89b1-05b45948a61f,"Vorinclex, Voice of Hunger",2011-05-13,nph,1,2011-04-01,4,2011-01-28,2011-06-12
+every_printing,gc_ever,dbf0ad03-ab31-49d2-89b1-05b45948a61f,"Vorinclex, Voice of Hunger",2017-11-17,ima,1,2017-10-06,4,2017-08-04,2017-12-17
+every_printing,gc_ever,dbf0ad03-ab31-49d2-89b1-05b45948a61f,"Vorinclex, Voice of Hunger",2021-02-05,plst,1,2020-12-25,4,2020-10-23,2021-03-07
+every_printing,gc_ever,dbf0ad03-ab31-49d2-89b1-05b45948a61f,"Vorinclex, Voice of Hunger",2021-06-21,sld,1,2021-06-17,2,2021-04-15,2021-07-21
+every_printing,gc_ever,dbf0ad03-ab31-49d2-89b1-05b45948a61f,"Vorinclex, Voice of Hunger",2023-04-21,mul,4,2023-02-19,2,2022-12-18,2023-05-21
+every_printing,gc_ever,dbf0ad03-ab31-49d2-89b1-05b45948a61f,"Vorinclex, Voice of Hunger",2024-05-13,sld,1,2024-04-30,2,2024-02-27,2024-06-12
+every_printing,gc_ever,dbf0ad03-ab31-49d2-89b1-05b45948a61f,"Vorinclex, Voice of Hunger",2026-08-10,sld,1,2026-06-29,4,2026-04-27,2026-09-09
+every_printing,gc_ever,02598a35-1b11-4abe-89cd-fc44c8c36c15,"Winota, Joiner of Forces",2020-04-24,iko|piko,4,2020-03-13,4,2020-01-10,2020-05-24
+every_printing,gc_ever,02598a35-1b11-4abe-89cd-fc44c8c36c15,"Winota, Joiner of Forces",2025-06-13,fca,1,2025-02-18,2,2024-12-17,2025-07-13
+every_printing,gc_ever,02598a35-1b11-4abe-89cd-fc44c8c36c15,"Winota, Joiner of Forces",2026-09-14,sld,1,2026-08-03,4,2026-06-01,2026-10-14
+every_printing,gc_ever,e8863518-0bfa-49c3-8c6e-6c9116a81051,Worldly Tutor,1996-10-08,mir,1,1996-08-27,4,1996-06-25,1996-11-07
+every_printing,gc_ever,e8863518-0bfa-49c3-8c6e-6c9116a81051,Worldly Tutor,1999-04-21,6ed,1,1999-03-10,4,1999-01-06,1999-05-21
+every_printing,gc_ever,e8863518-0bfa-49c3-8c6e-6c9116a81051,Worldly Tutor,2020-12-04,cc1,1,2020-08-22,1,2020-06-20,2021-01-03
+every_printing,gc_ever,e8863518-0bfa-49c3-8c6e-6c9116a81051,Worldly Tutor,2023-01-13,dmr,3,2022-12-02,4,2022-09-30,2023-02-12
+every_printing,gc_ever,e8863518-0bfa-49c3-8c6e-6c9116a81051,Worldly Tutor,2025-11-21,tle,1,2025-08-14,2,2025-06-12,2025-12-21
+every_printing,gc_ever,a7043fbd-1dfd-42cf-be4b-cc343d0949e5,"Yuriko, the Tiger's Shadow",2018-08-10,c18,1,2018-06-29,4,2018-04-27,2018-09-09
+every_printing,gc_ever,a7043fbd-1dfd-42cf-be4b-cc343d0949e5,"Yuriko, the Tiger's Shadow",2019-04-10,j19,1,2019-02-27,4,2018-12-26,2019-05-10
+every_printing,gc_ever,a7043fbd-1dfd-42cf-be4b-cc343d0949e5,"Yuriko, the Tiger's Shadow",2019-11-07,plst,1,2019-09-26,4,2019-07-25,2019-12-07
+every_printing,gc_ever,a7043fbd-1dfd-42cf-be4b-cc343d0949e5,"Yuriko, the Tiger's Shadow",2020-11-20,cmr,1,2020-11-03,1,2020-09-01,2020-12-20
+every_printing,gc_ever,a7043fbd-1dfd-42cf-be4b-cc343d0949e5,"Yuriko, the Tiger's Shadow",2021-01-01,plg21,1,2020-11-20,4,2020-09-18,2021-01-31
+every_printing,gc_ever,a7043fbd-1dfd-42cf-be4b-cc343d0949e5,"Yuriko, the Tiger's Shadow",2022-02-25,pl22,1,2022-01-14,4,2021-11-12,2022-03-27
+every_printing,gc_ever,a7043fbd-1dfd-42cf-be4b-cc343d0949e5,"Yuriko, the Tiger's Shadow",2023-08-04,cmm,3,2023-02-21,2,2022-12-20,2023-09-03
+every_printing,gc_ever,a7043fbd-1dfd-42cf-be4b-cc343d0949e5,"Yuriko, the Tiger's Shadow",2025-06-13,fca,1,2025-02-18,2,2024-12-17,2025-07-13
+every_printing,timeline_other,158a6225-a246-4fd6-aa57-0df8067b4383,"Lutri, the Spellchaser",2020-04-24,iko|piko,4,2020-03-13,4,2020-01-10,2020-05-24
+every_printing,timeline_other,158a6225-a246-4fd6-aa57-0df8067b4383,"Lutri, the Spellchaser",2023-04-21,mul,4,2023-02-19,2,2022-12-18,2023-05-21
+every_printing,donor,697bcfe1-ecbf-42a1-bfc7-0766d48ca56b,Dockside Extortionist,2019-08-23,c19,1,2019-08-06,1,2019-06-04,2019-09-22
+every_printing,donor,697bcfe1-ecbf-42a1-bfc7-0766d48ca56b,Dockside Extortionist,2022-07-08,2x2,3,2022-06-16,1,2022-04-14,2022-08-07
+every_printing,donor,697bcfe1-ecbf-42a1-bfc7-0766d48ca56b,Dockside Extortionist,2023-11-17,plst,1,2023-10-06,4,2023-08-04,2023-12-17
+every_printing,donor,697bcfe1-ecbf-42a1-bfc7-0766d48ca56b,Dockside Extortionist,2025-11-21,tle,1,2025-10-31,1,2025-08-29,2025-12-21
+every_printing,donor,23216e59-f147-4bb7-a698-12777c2f8584,Jeweled Lotus,2020-11-20,cmr,2,2020-10-29,1,2020-08-27,2020-12-20
+every_printing,donor,23216e59-f147-4bb7-a698-12777c2f8584,Jeweled Lotus,2023-08-04,cmm,4,2023-02-21,1,2022-12-20,2023-09-03
+every_printing,donor,2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a,Mana Crypt,1995-05-01,phpr,1,1995-03-20,4,1995-01-16,1995-05-31
+every_printing,donor,2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a,Mana Crypt,2011-01-01,g11,1,2010-11-20,4,2010-09-18,2011-01-31
+every_printing,donor,2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a,Mana Crypt,2016-06-10,ema,1,2016-04-29,4,2016-02-26,2016-07-10
+every_printing,donor,2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a,Mana Crypt,2016-09-30,mps,1,2016-08-19,4,2016-06-17,2016-10-30
+every_printing,donor,2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a,Mana Crypt,2019-11-07,plst,1,2019-09-26,4,2019-07-25,2019-12-07
+every_printing,donor,2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a,Mana Crypt,2020-08-07,2xm,2,2020-05-21,1,2020-03-19,2020-09-06
+every_printing,donor,2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a,Mana Crypt,2023-11-17,spg,7,2023-10-24,2,2023-08-22,2023-12-17
+every_printing,donor,0ff11a61-6fe3-4c70-aba8-417023a5e54e,"Nadu, Winged Wisdom",2024-06-14,mh3|pmh3,4,2024-05-03,4,2024-03-01,2024-07-14
